@@ -1,0 +1,745 @@
+{
+ "pope": {
+  "sezione": "Persone · Gerarchia",
+  "titolo": "Il Papa",
+  "descrizione": [
+   "Il Papa è il vescovo di Roma e il successore dell'apostolo Pietro. Per i cattolici è il segno visibile dell'unità di tutta la Chiesa: insieme ai vescovi custodisce la fede e guida il popolo di Dio.",
+   "Viene eletto dai cardinali riuniti in conclave e resta in carica a vita, salvo rinuncia, come ha fatto Benedetto XVI nel 2013. Dall'8 maggio 2025 il Papa è Leone XIV (Robert Francis Prevost), primo Papa nato negli Stati Uniti."
+  ],
+  "curiosita": "Tra i titoli del Papa c'è \"Servo dei servi di Dio\": un'espressione usata già da san Gregorio Magno per ricordare che l'autorità nella Chiesa è un servizio.",
+  "elenco": [
+   "San Pietro, il primo Papa, martire a Roma",
+   "San Gregorio Magno (590-604), riformatore e pastore",
+   "San Giovanni Paolo II (1978-2005), uno dei pontificati più lunghi",
+   "Francesco (2013-2025), primo Papa latinoamericano",
+   "Leone XIV (dal 2025), religioso agostiniano"
+  ],
+  "correlati": [
+   "conclaves",
+   "sede-vacante",
+   "cardinals",
+   "curia"
+  ],
+  "fonti": "Catechismo della Chiesa Cattolica, nn. 880-882; Codice di Diritto Canonico, cann. 331-335"
+ },
+ "cardinals": {
+  "sezione": "Persone · Gerarchia",
+  "titolo": "I Cardinali",
+  "descrizione": [
+   "I cardinali sono i più stretti collaboratori del Papa. Insieme formano il Collegio cardinalizio, che lo consiglia nelle questioni più importanti e, quando la sede di Pietro è vacante, elegge il nuovo Papa.",
+   "Solo i cardinali che non hanno ancora compiuto 80 anni entrano in conclave e votano. Molti guidano grandi diocesi del mondo, altri lavorano nella Curia romana."
+  ],
+  "curiosita": "Il colore rosso dell'abito dei cardinali ricorda che devono essere pronti a servire la Chiesa fino a dare la vita, \"fino all'effusione del sangue\".",
+  "elenco": [
+   "Tre ordini: cardinali vescovi, cardinali presbiteri, cardinali diaconi",
+   "Il Decano guida il Collegio",
+   "Ogni cardinale ha a Roma una chiesa \"titolare\"",
+   "Vengono creati dal Papa durante un concistoro"
+  ],
+  "correlati": [
+   "pope",
+   "conclaves",
+   "curia"
+  ],
+  "fonti": "Codice di Diritto Canonico, cann. 349-359"
+ },
+ "patriarchs": {
+  "sezione": "Persone · Gerarchia",
+  "titolo": "I Patriarchi",
+  "descrizione": [
+   "Il patriarca è il vescovo che guida una delle Chiese più antiche, nate nei primi secoli del cristianesimo. Nelle Chiese cattoliche orientali il patriarca, insieme al suo sinodo, ha un'autorità ampia sulla propria Chiesa.",
+   "Nella Chiesa latina il titolo di patriarca è invece soprattutto onorifico e legato alla storia di alcune sedi."
+  ],
+  "curiosita": "In Italia c'è un patriarca: il patriarca di Venezia. Tre patriarchi di Venezia nel Novecento sono diventati Papa: Pio X, Giovanni XXIII e Giovanni Paolo I.",
+  "elenco": [
+   "Patriarcato maronita (Libano)",
+   "Patriarcato copto cattolico di Alessandria",
+   "Patriarcato melchita greco-cattolico",
+   "Patriarcato caldeo di Babilonia (Iraq)",
+   "Patriarcati latini: Venezia, Lisbona, Gerusalemme, Indie Orientali"
+  ],
+  "correlati": [
+   "majorarchbishops",
+   "dioceses-rites"
+  ]
+ },
+ "majorarchbishops": {
+  "sezione": "Persone · Gerarchia",
+  "titolo": "Gli Arcivescovi maggiori",
+  "descrizione": [
+   "L'arcivescovo maggiore guida una Chiesa cattolica orientale che ha un'organizzazione simile a un patriarcato, ma senza il titolo di patriarca. Ha quasi le stesse responsabilità di un patriarca nei confronti della sua Chiesa."
+  ],
+  "curiosita": "La Chiesa greco-cattolica ucraina, guidata da un arcivescovo maggiore, è la più grande tra le Chiese cattoliche orientali.",
+  "elenco": [
+   "Chiesa greco-cattolica ucraina",
+   "Chiesa siro-malabarese (India)",
+   "Chiesa siro-malankarese (India)",
+   "Chiesa greco-cattolica romena"
+  ],
+  "correlati": [
+   "patriarchs",
+   "dioceses-rites"
+  ]
+ },
+ "prelates": {
+  "sezione": "Persone · Gerarchia",
+  "titolo": "Arcivescovi e vescovi",
+  "descrizione": [
+   "Il vescovo è il successore degli apostoli: guida una diocesi, ordina sacerdoti e diaconi, insegna la fede e celebra i sacramenti. Un arcivescovo guida un'arcidiocesi, spesso a capo di una provincia ecclesiastica con altre diocesi vicine.",
+   "Ci sono anche vescovi ausiliari, che aiutano il vescovo di una grande diocesi, e vescovi coadiutori, che gli succederanno."
+  ],
+  "curiosita": "Al compimento dei 75 anni ogni vescovo diocesano presenta al Papa la rinuncia al proprio incarico.",
+  "elenco": [
+   "Segni del vescovo: mitra, pastorale, anello e croce pettorale",
+   "La cattedra si trova nella cattedrale",
+   "Visita pastorale: il vescovo incontra le parrocchie della diocesi",
+   "Ogni cinque anni circa va a Roma per la visita \"ad limina\""
+  ],
+  "correlati": [
+   "cathedrals",
+   "mottos",
+   "bishops-conferences"
+  ],
+  "fonti": "Codice di Diritto Canonico, cann. 375-411"
+ },
+ "mottos": {
+  "sezione": "Persone · Gerarchia",
+  "titolo": "Motti episcopali",
+  "descrizione": [
+   "Quando diventa vescovo, il sacerdote sceglie un motto: una breve frase, spesso in latino e tratta dalla Bibbia o dai Padri della Chiesa, che riassume il suo programma di vita. Il motto compare nello stemma insieme ai simboli scelti."
+  ],
+  "curiosita": "Il motto di Leone XIV è \"In Illo uno unum\" (\"In Colui che è uno, siamo uno\"), una frase di sant'Agostino.",
+  "elenco": [
+   "Giovanni Paolo II: \"Totus tuus\"",
+   "Benedetto XVI: \"Cooperatores veritatis\"",
+   "Francesco: \"Miserando atque eligendo\"",
+   "Leone XIV: \"In Illo uno unum\""
+  ],
+  "correlati": [
+   "prelates",
+   "pope"
+  ]
+ },
+ "saints": {
+  "sezione": "Persone · Santi e liturgia",
+  "titolo": "I Santi",
+  "descrizione": [
+   "I santi sono uomini e donne che hanno vissuto il Vangelo in modo esemplare e che la Chiesa riconosce in paradiso con Dio. Sono modelli da imitare e amici a cui chiedere preghiere.",
+   "Il cammino verso la canonizzazione passa per alcune tappe: Servo di Dio, Venerabile, Beato e infine Santo. Di norma servono miracoli riconosciuti dopo un attento esame."
+  ],
+  "curiosita": "Il 1° novembre la Chiesa festeggia Tutti i Santi: non solo quelli famosi, ma tutte le persone sante che non conosciamo per nome.",
+  "elenco": [
+   "San Francesco d'Assisi e santa Chiara",
+   "Santa Caterina da Siena, patrona d'Italia e d'Europa",
+   "San Giovanni Bosco, padre dei giovani",
+   "San Carlo Acutis e san Pier Giorgio Frassati, canonizzati nel 2025"
+  ],
+  "correlati": [
+   "beati",
+   "doctors",
+   "martyrology",
+   "calendar"
+  ],
+  "fonti": "Catechismo della Chiesa Cattolica, nn. 828, 956-957"
+ },
+ "beati": {
+  "sezione": "Persone · Santi e liturgia",
+  "titolo": "I Beati",
+  "descrizione": [
+   "Il beato è una persona di cui la Chiesa ha riconosciuto le virtù eroiche o il martirio, e che può essere venerata pubblicamente, di solito in una diocesi, in un Paese o in una famiglia religiosa. La beatificazione è il passo che precede la canonizzazione."
+  ],
+  "curiosita": "Per beatificare un martire non serve un miracolo: basta riconoscere che è stato ucciso in odio alla fede.",
+  "elenco": [
+   "Beata Chiara \"Luce\" Badano, giovane di Sassello",
+   "Beato Pino Puglisi, sacerdote ucciso dalla mafia",
+   "Beato Rosario Livatino, magistrato",
+   "Beati martiri di molte epoche e Paesi"
+  ],
+  "correlati": [
+   "saints",
+   "martyrology"
+  ]
+ },
+ "doctors": {
+  "sezione": "Persone · Santi e liturgia",
+  "titolo": "I Dottori della Chiesa",
+  "descrizione": [
+   "Dottore della Chiesa è un titolo che il Papa conferisce a santi che hanno dato un contributo particolarmente profondo alla comprensione della fede con i loro scritti e il loro insegnamento."
+  ],
+  "curiosita": "Tra i Dottori della Chiesa ci sono quattro donne: Teresa d'Avila, Caterina da Siena, Teresa di Lisieux e Ildegarda di Bingen. L'ultimo dottore proclamato è san John Henry Newman (2025).",
+  "elenco": [
+   "Sant'Agostino d'Ippona",
+   "San Tommaso d'Aquino",
+   "Santa Teresa d'Avila",
+   "Santa Teresa di Gesù Bambino",
+   "Sant'Ireneo di Lione, \"dottore dell'unità\""
+  ],
+  "correlati": [
+   "saints",
+   "documents"
+  ]
+ },
+ "calendar": {
+  "sezione": "Persone · Santi e liturgia",
+  "titolo": "Il Calendario liturgico",
+  "descrizione": [
+   "L'anno liturgico è il modo in cui la Chiesa ripercorre durante l'anno tutta la vita di Gesù. Inizia con l'Avvento e prosegue con Natale, Tempo ordinario, Quaresima, Triduo pasquale e Tempo di Pasqua, fino alla Pentecoste.",
+   "Ogni tempo ha un colore e un clima propri: attesa, gioia, conversione, festa. Nei giorni dell'anno si ricordano anche i santi."
+  ],
+  "curiosita": "La data di Pasqua cambia ogni anno: è la domenica dopo il primo plenilunio di primavera, e da essa dipendono Quaresima, Ascensione e Pentecoste.",
+  "elenco": [
+   "Avvento: attesa del Natale (viola)",
+   "Natale: Dio si fa uomo (bianco)",
+   "Quaresima: conversione (viola)",
+   "Pasqua: risurrezione (bianco)",
+   "Tempo ordinario: crescere nella fede (verde)"
+  ],
+  "correlati": [
+   "celebrations",
+   "commemorations",
+   "martyrology"
+  ]
+ },
+ "martyrology": {
+  "sezione": "Persone · Santi e liturgia",
+  "titolo": "Il Martirologio romano",
+  "descrizione": [
+   "Il Martirologio romano è il libro liturgico che elenca, giorno per giorno, i santi e i beati ricordati dalla Chiesa, con una breve notizia su ciascuno. Nonostante il nome, non contiene solo martiri."
+  ],
+  "curiosita": "In molti monasteri si legge ogni giorno l'elenco dei santi del giorno seguente, così da prepararsi a ricordarli.",
+  "elenco": [
+   "Contiene migliaia di santi e beati",
+   "Organizzato secondo i giorni del calendario",
+   "Edizione rinnovata dopo il Concilio Vaticano II",
+   "Viene aggiornato con le nuove canonizzazioni"
+  ],
+  "correlati": [
+   "saints",
+   "calendar"
+  ]
+ },
+ "countries": {
+  "sezione": "Luoghi · Territori ecclesiali",
+  "titolo": "La Chiesa nei Paesi",
+  "descrizione": [
+   "La Chiesa cattolica è presente in quasi tutti i Paesi del mondo, con forme diverse: diocesi stabili dove la fede è radicata da secoli, territori di missione dove la comunità è giovane o piccola.",
+   "La Santa Sede intrattiene relazioni diplomatiche con la grande maggioranza degli Stati."
+  ],
+  "curiosita": "Il Paese con il maggior numero di cattolici è il Brasile.",
+  "elenco": [
+   "Europa: le Chiese di più antica tradizione",
+   "America Latina: la maggior parte dei cattolici del mondo",
+   "Africa: la Chiesa che cresce più rapidamente",
+   "Asia: comunità spesso minoritarie ma vivaci"
+  ],
+  "correlati": [
+   "statistics",
+   "dioceses-continents",
+   "nunciatures"
+  ]
+ },
+ "statistics": {
+  "sezione": "Luoghi · Territori ecclesiali",
+  "titolo": "Le Statistiche",
+  "descrizione": [
+   "Ogni anno la Santa Sede pubblica dati sulla Chiesa nel mondo: numero di battezzati, vescovi, sacerdoti, religiosi, catechisti, parrocchie e istituzioni educative e caritative.",
+   "Secondo i dati più recenti i cattolici sono circa 1,4 miliardi, quasi un abitante della Terra su sei."
+  ],
+  "curiosita": "Nel mondo i catechisti sono milioni: molti più dei sacerdoti. In tante zone di missione sono loro a tenere viva la comunità.",
+  "elenco": [
+   "Annuario Pontificio",
+   "Annuarium Statisticum Ecclesiae",
+   "Dati di parrocchie, scuole, ospedali e opere di carità"
+  ],
+  "correlati": [
+   "countries",
+   "dioceses-continents"
+  ],
+  "fonti": "Annuarium Statisticum Ecclesiae (Ufficio centrale di statistica della Chiesa)"
+ },
+ "dioceses-continents": {
+  "sezione": "Luoghi · Territori ecclesiali",
+  "titolo": "Diocesi per continente",
+  "descrizione": [
+   "La Chiesa è organizzata in circoscrizioni territoriali, per la maggior parte diocesi. In tutto il mondo sono oltre tremila, distribuite in tutti i continenti."
+  ],
+  "curiosita": "L'Italia, con più di 200 diocesi, è uno dei Paesi con il numero più alto di diocesi, perché molte risalgono ai primi secoli quando quasi ogni città aveva il suo vescovo.",
+  "elenco": [
+   "Africa",
+   "America",
+   "Asia",
+   "Europa",
+   "Oceania"
+  ],
+  "correlati": [
+   "dioceses-names",
+   "dioceses-types",
+   "countries"
+  ]
+ },
+ "dioceses-names": {
+  "sezione": "Luoghi · Territori ecclesiali",
+  "titolo": "Diocesi per nome",
+  "descrizione": [
+   "Una diocesi prende di solito il nome della città in cui si trova la cattedrale, sede del vescovo. Quando due antiche diocesi vengono unite, il nome può essere doppio o triplo."
+  ],
+  "curiosita": "Alcune diocesi hanno nomi molto lunghi perché ricordano più sedi antiche unite insieme nel tempo.",
+  "elenco": [
+   "Arcidiocesi di Milano",
+   "Diocesi di Roma",
+   "Arcidiocesi di Napoli",
+   "Diocesi con nomi doppi, frutto di unioni"
+  ],
+  "correlati": [
+   "dioceses-types",
+   "diocese-changes"
+  ]
+ },
+ "dioceses-types": {
+  "sezione": "Luoghi · Territori ecclesiali",
+  "titolo": "Tipi di diocesi",
+  "descrizione": [
+   "Non tutte le circoscrizioni della Chiesa sono uguali. Accanto alle diocesi esistono forme pensate per situazioni particolari: territori di missione, militari, fedeli di un rito diverso, comunità senza un territorio definito."
+  ],
+  "curiosita": "L'ordinariato militare si occupa della cura pastorale di soldati e famiglie, ovunque si trovino.",
+  "elenco": [
+   "Arcidiocesi metropolitana e diocesi suffraganee",
+   "Prelatura e abbazia territoriale",
+   "Vicariato e prefettura apostolica (terre di missione)",
+   "Ordinariato militare e ordinariato personale",
+   "Eparchia ed esarcato (Chiese orientali)"
+  ],
+  "correlati": [
+   "dioceses-rites",
+   "dioceses-continents"
+  ],
+  "fonti": "Codice di Diritto Canonico, cann. 368-374"
+ },
+ "dioceses-rites": {
+  "sezione": "Luoghi · Territori ecclesiali",
+  "titolo": "Diocesi per rito",
+  "descrizione": [
+   "La Chiesa cattolica è una comunione di 24 Chiese: la Chiesa latina e 23 Chiese cattoliche orientali. Tutte condividono la stessa fede e sono in comunione con il Papa, ma celebrano con tradizioni liturgiche diverse.",
+   "Anche nella Chiesa latina esistono riti particolari, come il rito ambrosiano a Milano."
+  ],
+  "curiosita": "Il rito ambrosiano prende il nome da sant'Ambrogio e ha, ad esempio, un Avvento di sei settimane invece di quattro.",
+  "elenco": [
+   "Tradizione bizantina",
+   "Tradizione alessandrina (copti, etiopi)",
+   "Tradizione antiochena (maroniti, siri, siro-malankaresi)",
+   "Tradizione armena",
+   "Tradizione caldea (caldei, siro-malabaresi)"
+  ],
+  "correlati": [
+   "patriarchs",
+   "majorarchbishops",
+   "dioceses-types"
+  ]
+ },
+ "vacant-sees": {
+  "sezione": "Luoghi · Territori ecclesiali",
+  "titolo": "Sedi vacanti",
+  "descrizione": [
+   "Una diocesi è \"vacante\" quando non ha un vescovo: per la morte del vescovo, per l'accettazione della sua rinuncia o per il suo trasferimento in un'altra sede. In attesa del nuovo vescovo la diocesi è guidata da un amministratore."
+  ],
+  "curiosita": "L'amministratore diocesano viene eletto entro otto giorni dal collegio dei consultori, un gruppo di sacerdoti della diocesi.",
+  "elenco": [
+   "Morte del vescovo",
+   "Rinuncia accettata dal Papa",
+   "Trasferimento ad altra sede",
+   "Nomina di un amministratore"
+  ],
+  "correlati": [
+   "sede-vacante",
+   "prelates"
+  ],
+  "fonti": "Codice di Diritto Canonico, cann. 416-430"
+ },
+ "titular-sees": {
+  "sezione": "Luoghi · Territori ecclesiali",
+  "titolo": "Sedi titolari",
+  "descrizione": [
+   "Le sedi titolari sono antiche diocesi che oggi non esistono più come comunità organizzate, spesso in Nord Africa o in Medio Oriente. Il loro nome viene assegnato ai vescovi che non guidano una diocesi, come i vescovi ausiliari, i nunzi o chi lavora nella Curia."
+  ],
+  "curiosita": "In questo modo la memoria di Chiese antichissime, scomparse da secoli, continua a vivere nel titolo di un vescovo di oggi.",
+  "elenco": [
+   "Vescovi ausiliari",
+   "Nunzi apostolici",
+   "Vescovi della Curia romana"
+  ],
+  "correlati": [
+   "prelates",
+   "nunciatures"
+  ]
+ },
+ "cathedrals": {
+  "sezione": "Luoghi · Chiese e istituzioni",
+  "titolo": "Le Cattedrali",
+  "descrizione": [
+   "La cattedrale è la chiesa principale di una diocesi: lì si trova la cattedra, il seggio del vescovo, segno del suo compito di insegnare e guidare. Per questo è considerata la chiesa madre di tutte le parrocchie della diocesi."
+  ],
+  "curiosita": "La cattedrale di Roma non è San Pietro, ma San Giovanni in Laterano, chiamata \"madre e capo di tutte le chiese di Roma e del mondo\".",
+  "elenco": [
+   "San Giovanni in Laterano (Roma)",
+   "Duomo di Milano",
+   "Cattedrale di Notre-Dame (Parigi)",
+   "Cattedrale di Santiago de Compostela"
+  ],
+  "correlati": [
+   "basilicas",
+   "prelates",
+   "rome"
+  ]
+ },
+ "basilicas": {
+  "sezione": "Luoghi · Chiese e istituzioni",
+  "titolo": "Le Basiliche",
+  "descrizione": [
+   "Basilica è un titolo d'onore che il Papa concede a chiese importanti per storia, arte o vita spirituale. Le quattro basiliche maggiori si trovano a Roma; tutte le altre sono basiliche minori."
+  ],
+  "curiosita": "Ogni basilica può esporre due simboli: l'ombrellino a strisce gialle e rosse (conopeo) e il tintinnabulo, un campanello montato su un'asta.",
+  "elenco": [
+   "San Pietro in Vaticano",
+   "San Giovanni in Laterano",
+   "Santa Maria Maggiore",
+   "San Paolo fuori le Mura",
+   "Basiliche minori in tutto il mondo"
+  ],
+  "correlati": [
+   "cathedrals",
+   "rome",
+   "national-shrines"
+  ]
+ },
+ "national-shrines": {
+  "sezione": "Luoghi · Chiese e istituzioni",
+  "titolo": "I Santuari",
+  "descrizione": [
+   "Il santuario è una chiesa o un luogo sacro verso cui i fedeli vanno in pellegrinaggio, spesso legato a un'apparizione, a un santo o a una storia di fede particolare. Alcuni santuari sono riconosciuti come nazionali o internazionali."
+  ],
+  "curiosita": "La Santa Casa di Loreto, secondo la tradizione, è la casa di Nazareth in cui visse Maria.",
+  "elenco": [
+   "Loreto",
+   "Pompei",
+   "San Giovanni Rotondo",
+   "Lourdes (Francia)",
+   "Fatima (Portogallo)",
+   "Guadalupe (Messico)"
+  ],
+  "correlati": [
+   "basilicas",
+   "celebrations"
+  ],
+  "fonti": "Codice di Diritto Canonico, cann. 1230-1234"
+ },
+ "world-heritage": {
+  "sezione": "Luoghi · Chiese e istituzioni",
+  "titolo": "Chiese patrimonio dell'umanità",
+  "descrizione": [
+   "Molte chiese, monasteri e interi complessi religiosi sono iscritti nella lista del Patrimonio mondiale UNESCO per il loro valore artistico, storico e culturale."
+  ],
+  "curiosita": "L'intera Città del Vaticano è patrimonio UNESCO: è l'unico caso di uno Stato interamente iscritto nella lista.",
+  "elenco": [
+   "Città del Vaticano",
+   "Basilica di San Francesco ad Assisi",
+   "Santa Maria delle Grazie a Milano, con il Cenacolo di Leonardo",
+   "Cattedrale di Monreale",
+   "Cattedrale di Chartres (Francia)"
+  ],
+  "correlati": [
+   "basilicas",
+   "cathedrals"
+  ]
+ },
+ "rome": {
+  "sezione": "Luoghi · Chiese e istituzioni",
+  "titolo": "Roma",
+  "descrizione": [
+   "Roma è la città in cui gli apostoli Pietro e Paolo hanno dato la vita per Cristo. Per questo il vescovo di Roma, il Papa, ha un ruolo unico nella Chiesa.",
+   "Nel cuore di Roma si trova la Città del Vaticano, il più piccolo Stato sovrano del mondo, nato con i Patti Lateranensi del 1929."
+  ],
+  "curiosita": "La Città del Vaticano misura meno di mezzo chilometro quadrato: si può attraversare a piedi in pochi minuti.",
+  "elenco": [
+   "Basilica e Piazza San Pietro",
+   "Musei Vaticani e Cappella Sistina",
+   "Le catacombe dei primi cristiani",
+   "Le quattro basiliche papali"
+  ],
+  "correlati": [
+   "pope",
+   "curia",
+   "basilicas"
+  ]
+ },
+ "curia": {
+  "sezione": "Luoghi · Chiese e istituzioni",
+  "titolo": "La Curia romana",
+  "descrizione": [
+   "La Curia romana è l'insieme degli uffici che aiutano il Papa a guidare la Chiesa universale. Dal 2022, con la costituzione apostolica Praedicate Evangelium, è organizzata in Segreteria di Stato, Dicasteri e altri organismi."
+  ],
+  "curiosita": "Il Dicastero per l'Evangelizzazione è presieduto direttamente dal Papa, per sottolineare che annunciare il Vangelo è il primo compito della Chiesa.",
+  "elenco": [
+   "Segreteria di Stato",
+   "Dicastero per la Dottrina della Fede",
+   "Dicastero per il Culto Divino",
+   "Dicastero per il Servizio della Carità",
+   "Dicastero per i Laici, la Famiglia e la Vita"
+  ],
+  "correlati": [
+   "pope",
+   "cardinals",
+   "rome"
+  ],
+  "fonti": "Costituzione apostolica Praedicate Evangelium (2022)"
+ },
+ "organizations": {
+  "sezione": "Luoghi · Chiese e istituzioni",
+  "titolo": "Organizzazioni",
+  "descrizione": [
+   "Nella Chiesa vivono tantissime realtà associative: movimenti, associazioni di laici, organismi di carità, accademie e istituzioni educative. Sono modi diversi di vivere il Vangelo insieme e di servire la società."
+  ],
+  "curiosita": "La Caritas è presente in quasi tutte le diocesi e coordina l'aiuto a poveri, migranti e persone in difficoltà.",
+  "elenco": [
+   "Caritas",
+   "Azione Cattolica",
+   "Scout cattolici (AGESCI in Italia)",
+   "Comunità di Sant'Egidio",
+   "Movimento dei Focolari"
+  ],
+  "correlati": [
+   "religious-orders",
+   "bishops-conferences"
+  ]
+ },
+ "religious-orders": {
+  "sezione": "Luoghi · Chiese e istituzioni",
+  "titolo": "Ordini religiosi",
+  "descrizione": [
+   "Gli ordini e le congregazioni religiose riuniscono uomini e donne che si consacrano a Dio con i voti di povertà, castità e obbedienza e vivono in comunità secondo una regola. Ogni famiglia religiosa ha un carisma particolare: preghiera, educazione, missione, cura dei malati."
+  ],
+  "curiosita": "Papa Leone XIV appartiene all'Ordine di Sant'Agostino: è stato anche priore generale degli Agostiniani.",
+  "elenco": [
+   "Benedettini: \"Ora et labora\"",
+   "Francescani",
+   "Domenicani (Ordine dei Predicatori)",
+   "Gesuiti (Compagnia di Gesù)",
+   "Salesiani di Don Bosco",
+   "Agostiniani"
+  ],
+  "correlati": [
+   "organizations",
+   "saints"
+  ],
+  "fonti": "Codice di Diritto Canonico, cann. 573-746"
+ },
+ "bishops-conferences": {
+  "sezione": "Luoghi · Chiese e istituzioni",
+  "titolo": "Conferenze episcopali",
+  "descrizione": [
+   "La conferenza episcopale riunisce i vescovi di una nazione (o di un territorio) per affrontare insieme le questioni pastorali comuni: catechesi, liturgia, carità, formazione."
+  ],
+  "curiosita": "La Conferenza Episcopale Italiana (CEI) cura anche la traduzione ufficiale italiana della Bibbia e dei libri liturgici.",
+  "elenco": [
+   "CEI – Conferenza Episcopale Italiana",
+   "CCEE – Consiglio delle Conferenze Episcopali d'Europa",
+   "CELAM – America Latina e Caraibi",
+   "SECAM – Africa e Madagascar"
+  ],
+  "correlati": [
+   "prelates",
+   "organizations"
+  ],
+  "fonti": "Codice di Diritto Canonico, cann. 447-459"
+ },
+ "nunciatures": {
+  "sezione": "Luoghi · Chiese e istituzioni",
+  "titolo": "Nunziature apostoliche",
+  "descrizione": [
+   "Il nunzio apostolico è l'ambasciatore della Santa Sede presso uno Stato e il rappresentante del Papa presso la Chiesa di quel Paese. La nunziatura è la sua sede, l'equivalente di un'ambasciata."
+  ],
+  "curiosita": "In molti Paesi di tradizione cattolica il nunzio è per consuetudine il decano del corpo diplomatico.",
+  "elenco": [
+   "Rappresenta il Papa presso lo Stato",
+   "Sostiene i vescovi locali",
+   "Partecipa alla scelta dei nuovi vescovi",
+   "È di solito un arcivescovo titolare"
+  ],
+  "correlati": [
+   "countries",
+   "titular-sees"
+  ]
+ },
+ "documents": {
+  "sezione": "Cose · Documenti",
+  "titolo": "Documenti della Chiesa",
+  "descrizione": [
+   "Il Papa e gli organismi della Chiesa pubblicano documenti di diverso tipo e importanza. Conoscerne i nomi aiuta a capire che peso hanno."
+  ],
+  "curiosita": "I documenti prendono il nome dalle loro prime parole in latino: per esempio \"Laudato si'\" viene dal Cantico delle creature di san Francesco.",
+  "elenco": [
+   "Costituzione apostolica: documento solenne, ad esempio quelli del Concilio",
+   "Enciclica: lettera del Papa a tutta la Chiesa (es. Rerum Novarum, 1891; Laudato si', 2015)",
+   "Esortazione apostolica: spesso dopo un Sinodo",
+   "Motu proprio: decisione presa dal Papa di sua iniziativa",
+   "Catechismo della Chiesa Cattolica (1992)"
+  ],
+  "correlati": [
+   "doctors",
+   "curia"
+  ],
+  "fonti": "vatican.va – Documenti dei Pontefici"
+ },
+ "recent-appointments": {
+  "sezione": "Cose · Eventi",
+  "titolo": "Nomine recenti",
+  "descrizione": [
+   "Ogni giorno la Sala Stampa della Santa Sede pubblica il Bollettino con le nomine decise dal Papa: nuovi vescovi, nunzi, responsabili della Curia, oltre alle rinunce accettate.",
+   "In una prossima versione di Centro Chiesa questa pagina potrà mostrare le nomine più recenti."
+  ],
+  "curiosita": "Le nomine vengono rese note di norma a mezzogiorno, ora di Roma.",
+  "elenco": [
+   "Nomine di vescovi diocesani e ausiliari",
+   "Rinunce per raggiunti limiti di età",
+   "Nomine di nunzi apostolici",
+   "Incarichi nella Curia romana"
+  ],
+  "correlati": [
+   "prelates",
+   "diocese-changes"
+  ],
+  "fonti": "Bollettino della Sala Stampa della Santa Sede"
+ },
+ "papal-audiences": {
+  "sezione": "Cose · Eventi",
+  "titolo": "Udienze papali",
+  "descrizione": [
+   "Il Papa incontra regolarmente i fedeli. L'appuntamento più conosciuto è l'udienza generale del mercoledì, con una catechesi su un tema scelto per un ciclo di incontri.",
+   "La domenica a mezzogiorno il Papa recita l'Angelus (nel tempo di Pasqua il Regina Caeli) dalla finestra del Palazzo Apostolico."
+  ],
+  "curiosita": "I biglietti per l'udienza generale sono gratuiti e si richiedono alla Prefettura della Casa Pontificia.",
+  "elenco": [
+   "Udienza generale del mercoledì",
+   "Angelus della domenica",
+   "Udienze a gruppi e associazioni",
+   "Visite e viaggi apostolici"
+  ],
+  "correlati": [
+   "pope",
+   "rome"
+  ]
+ },
+ "necrology": {
+  "sezione": "Cose · Eventi",
+  "titolo": "Necrologio",
+  "descrizione": [
+   "La Chiesa ricorda nella preghiera i vescovi, i cardinali e tutti i fedeli defunti. Il necrologio raccoglie le notizie su chi ha concluso la propria vita terrena dopo aver servito la Chiesa."
+  ],
+  "curiosita": "Il 2 novembre si celebra la Commemorazione di tutti i fedeli defunti: è un giorno di preghiera per tutti, non solo per i nostri cari.",
+  "elenco": [
+   "Preghiera di suffragio",
+   "Messe per i defunti",
+   "Commemorazione dei defunti (2 novembre)"
+  ],
+  "correlati": [
+   "commemorations",
+   "cardinals"
+  ]
+ },
+ "diocese-changes": {
+  "sezione": "Cose · Eventi",
+  "titolo": "Cambiamenti delle diocesi",
+  "descrizione": [
+   "Le diocesi non sono immutabili: il Papa può erigerne di nuove, unirne due o più, cambiarne i confini o il nome per rispondere ai bisogni pastorali e ai cambiamenti della popolazione."
+  ],
+  "curiosita": "In Italia negli ultimi anni diverse diocesi sono state affidate a un unico vescovo (\"in persona episcopi\"), restando però distinte.",
+  "elenco": [
+   "Erezione di una nuova diocesi",
+   "Unione di diocesi",
+   "Modifica dei confini",
+   "Elevazione ad arcidiocesi"
+  ],
+  "correlati": [
+   "dioceses-names",
+   "recent-appointments"
+  ]
+ },
+ "celebrations": {
+  "sezione": "Cose · Eventi",
+  "titolo": "Celebrazioni",
+  "descrizione": [
+   "Nel calendario della Chiesa le celebrazioni hanno gradi diversi: solennità, feste e memorie. Le solennità sono i giorni più importanti, come Natale, Pasqua o l'Assunzione di Maria."
+  ],
+  "curiosita": "In Italia alcune solennità sono anche giorni di precetto: i fedeli sono chiamati a partecipare alla Messa come la domenica.",
+  "elenco": [
+   "Solennità: es. Natale, Pasqua, Pentecoste, Tutti i Santi",
+   "Feste: es. Presentazione del Signore, santi apostoli",
+   "Memorie obbligatorie e facoltative",
+   "Domenica: la festa primordiale dei cristiani"
+  ],
+  "correlati": [
+   "calendar",
+   "commemorations"
+  ]
+ },
+ "commemorations": {
+  "sezione": "Cose · Eventi",
+  "titolo": "Commemorazioni",
+  "descrizione": [
+   "Le memorie sono il grado più semplice di celebrazione dei santi. Alcune sono obbligatorie, altre facoltative: il sacerdote può scegliere se celebrarle. In certi tempi forti, come la Quaresima, le memorie diventano commemorazioni."
+  ],
+  "curiosita": "Ogni giorno dell'anno, nel Martirologio romano, si ricordano molti santi, anche se nella Messa se ne celebra al massimo uno.",
+  "elenco": [
+   "Memoria obbligatoria",
+   "Memoria facoltativa",
+   "Commemorazione dei fedeli defunti"
+  ],
+  "correlati": [
+   "calendar",
+   "martyrology",
+   "necrology"
+  ]
+ },
+ "conclaves": {
+  "sezione": "Cose · Eventi",
+  "titolo": "I Conclavi",
+  "descrizione": [
+   "Il conclave è la riunione dei cardinali elettori che, alla morte o alla rinuncia di un Papa, eleggono il successore. Si svolge nella Cappella Sistina, in assoluta riservatezza: \"conclave\" significa infatti \"chiuso a chiave\".",
+   "Per essere eletto, un candidato deve ottenere i due terzi dei voti."
+  ],
+  "curiosita": "Dopo ogni votazione le schede vengono bruciate: il fumo nero indica che il Papa non è ancora stato eletto, il fumo bianco annuncia l'\"Habemus Papam\".",
+  "elenco": [
+   "Cardinali elettori sotto gli 80 anni",
+   "Votazioni nella Cappella Sistina",
+   "Maggioranza dei due terzi",
+   "Annuncio dalla loggia di San Pietro",
+   "Conclave del 2025: eletto Leone XIV"
+  ],
+  "correlati": [
+   "pope",
+   "cardinals",
+   "sede-vacante"
+  ],
+  "fonti": "Costituzione apostolica Universi Dominici Gregis (1996)"
+ },
+ "sede-vacante": {
+  "sezione": "Cose · Eventi",
+  "titolo": "Sede vacante",
+  "descrizione": [
+   "Si parla di sede vacante quando la sede di Pietro, cioè il ruolo di Papa, è senza titolare, dopo la morte o la rinuncia del Pontefice. In questo periodo il Collegio dei cardinali si occupa solo degli affari ordinari e urgenti, in attesa del conclave.",
+   "Il Camerlengo amministra i beni della Santa Sede fino all'elezione del nuovo Papa."
+  ],
+  "curiosita": "Durante la sede vacante lo stemma pontificio è sostituito da un ombrellone a strisce rosse e gialle con due chiavi incrociate.",
+  "elenco": [
+   "Morte o rinuncia del Papa",
+   "Ruolo del Camerlengo",
+   "Congregazioni dei cardinali",
+   "Inizio del conclave"
+  ],
+  "correlati": [
+   "conclaves",
+   "pope",
+   "vacant-sees"
+  ],
+  "fonti": "Costituzione apostolica Universi Dominici Gregis (1996)"
+ }
+}

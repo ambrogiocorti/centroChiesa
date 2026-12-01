@@ -1,0 +1,244 @@
+{
+  "anni": [
+    {
+      "id": "1",
+      "nome": "Primo anno",
+      "eta": "7-8 anni",
+      "tema": "Dio è Padre e ci ama",
+      "descrizione": "Il primo passo: scoprire che Dio ha creato il mondo con amore, che ci conosce per nome e che siamo parte di una grande famiglia, la Chiesa.",
+      "lezioni": [
+        {
+          "id": "1-1",
+          "titolo": "Dio crea il mondo per amore",
+          "sintesi": "Scopriamo la bellezza del creato e impariamo a dire grazie.",
+          "obiettivo": "Riconoscere il creato come un dono di Dio e imparare a ringraziare.",
+          "parola": "Genesi 1",
+          "racconto": [
+            "All'inizio non c'era niente. Dio, che è amore, ha voluto che esistessero la luce, il cielo, il mare, le piante, gli animali e infine l'uomo e la donna.",
+            "Ogni volta che creava qualcosa, Dio guardava e diceva: \"È cosa buona!\". Anche ognuno di noi è voluto e amato da Dio."
+          ],
+          "attivita": [
+            "Passeggiata o foto: ogni bambino sceglie una cosa bella del creato e racconta perché gli piace.",
+            "Cartellone dei sette giorni: disegniamo insieme ciò che Dio crea in ogni giorno.",
+            "Un \"grazie\" a turno: ognuno dice grazie a Dio per una cosa concreta."
+          ],
+          "preghiera": "Grazie, Signore, per il sole e per la pioggia,\nper gli animali, per le piante e per i miei amici.\nGrazie perché hai creato anche me. Amen."
+        },
+        {
+          "id": "1-2",
+          "titolo": "Dio mi conosce per nome",
+          "sintesi": "Ognuno è unico e prezioso agli occhi di Dio.",
+          "obiettivo": "Capire che Dio conosce e ama ciascuno personalmente.",
+          "parola": "Isaia 43,1-4 · Salmo 139",
+          "racconto": [
+            "Il profeta Isaia dice a nome di Dio: \"Ti ho chiamato per nome, tu mi appartieni\". Il nostro nome è importante: è il modo con cui chi ci vuole bene ci chiama.",
+            "Nel Battesimo siamo stati chiamati per nome e siamo diventati figli di Dio."
+          ],
+          "attivita": [
+            "Scopriamo il significato del nostro nome e chi ce lo ha scelto.",
+            "Ognuno scrive il proprio nome su un cuore di carta da appendere nel cartellone del gruppo.",
+            "Chiediamo a casa la data del nostro Battesimo e portiamo una foto."
+          ],
+          "preghiera": "Signore, tu conosci il mio nome\ne mi vuoi bene così come sono.\nAiutami a voler bene anche agli altri. Amen."
+        },
+        {
+          "id": "1-3",
+          "titolo": "La Chiesa, la famiglia di Dio",
+          "sintesi": "La comunità che si riunisce nel nome di Gesù.",
+          "obiettivo": "Conoscere la propria parrocchia e le persone che la animano.",
+          "parola": "Atti 2,42-47",
+          "racconto": [
+            "I primi cristiani stavano insieme, ascoltavano gli apostoli, pregavano, condividevano il pane e aiutavano chi era nel bisogno.",
+            "La Chiesa non è solo un edificio: siamo noi, la comunità che si ritrova ogni domenica intorno a Gesù."
+          ],
+          "attivita": [
+            "Visita guidata della chiesa parrocchiale: altare, ambone, fonte battesimale, tabernacolo.",
+            "Intervista al parroco o a un volontario: che cosa fai in parrocchia?",
+            "Disegno: la mia parrocchia e le persone che conosco."
+          ],
+          "preghiera": "Gesù, grazie per la mia parrocchia,\nper i sacerdoti, i catechisti e i miei amici.\nFa' che siamo una vera famiglia. Amen."
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "nome": "Secondo anno",
+      "eta": "8-9 anni",
+      "tema": "Gesù, amico e maestro",
+      "descrizione": "Conosciamo Gesù attraverso i Vangeli: la sua nascita, le sue parole e i suoi gesti. Ci prepariamo al sacramento della Riconciliazione.",
+      "lezioni": [
+        {
+          "id": "2-1",
+          "titolo": "Gesù nasce a Betlemme",
+          "sintesi": "Dio si fa piccolo e viene ad abitare in mezzo a noi.",
+          "obiettivo": "Comprendere il significato del Natale oltre i regali.",
+          "parola": "Luca 2,1-20",
+          "racconto": [
+            "Maria e Giuseppe arrivano a Betlemme e non trovano posto. Gesù nasce in una mangiatoia e i primi a sapere la notizia sono i pastori, persone semplici.",
+            "Dio non sceglie un palazzo: sceglie la povertà per essere vicino a tutti."
+          ],
+          "attivita": [
+            "Costruiamo il presepe del gruppo dando un ruolo a ogni personaggio.",
+            "Pensiamo a chi oggi \"non trova posto\" e scegliamo un piccolo gesto di aiuto.",
+            "Impariamo un canto di Natale."
+          ],
+          "preghiera": "Gesù bambino, sei venuto per stare con noi.\nFa' che il mio cuore sia una casa accogliente per te\ne per chi è solo. Amen."
+        },
+        {
+          "id": "2-2",
+          "titolo": "Gesù chiama gli amici",
+          "sintesi": "La chiamata dei primi discepoli sul lago di Galilea.",
+          "obiettivo": "Scoprire che seguire Gesù è una risposta libera a un invito.",
+          "parola": "Marco 1,16-20",
+          "racconto": [
+            "Gesù cammina lungo il lago e vede alcuni pescatori: Simone, Andrea, Giacomo e Giovanni. Dice loro: \"Venite dietro a me\". Loro lasciano le reti e lo seguono.",
+            "Gesù chiama persone normali, con i loro pregi e difetti. Anche oggi chiama ciascuno di noi."
+          ],
+          "attivita": [
+            "Gioco del \"seguimi\": a turno un bambino guida il gruppo e gli altri seguono.",
+            "Conosciamo i nomi dei dodici apostoli.",
+            "Scriviamo: che cosa vorrei lasciare per seguire meglio Gesù?"
+          ],
+          "preghiera": "Gesù, tu mi chiami a seguirti.\nDammi il coraggio di dirti di sì ogni giorno. Amen."
+        },
+        {
+          "id": "2-3",
+          "titolo": "Il Padre che perdona",
+          "sintesi": "La parabola del padre misericordioso e il dono del perdono.",
+          "obiettivo": "Prepararsi alla prima Confessione scoprendo il volto misericordioso di Dio.",
+          "parola": "Luca 15,11-32",
+          "racconto": [
+            "Un figlio lascia la casa del padre, spreca tutto e si ritrova solo. Decide di tornare. Il padre lo vede da lontano, gli corre incontro e fa festa.",
+            "Così è Dio con noi: quando sbagliamo e torniamo da lui, ci aspetta a braccia aperte. Nel sacramento della Riconciliazione riceviamo questo abbraccio."
+          ],
+          "attivita": [
+            "Leggiamo la parabola a più voci (narratore, padre, figlio minore, figlio maggiore).",
+            "Esame di coscienza guidato con domande semplici sui rapporti con Dio, con gli altri e con se stessi.",
+            "Impariamo l'atto di dolore."
+          ],
+          "preghiera": "Padre buono, a volte mi allontano da te.\nGrazie perché mi aspetti sempre\ne mi abbracci quando ritorno. Amen."
+        }
+      ]
+    },
+    {
+      "id": "3",
+      "nome": "Terzo anno",
+      "eta": "9-10 anni",
+      "tema": "L'Eucaristia, Gesù pane di vita",
+      "descrizione": "L'anno della preparazione alla Messa di Prima Comunione: scopriamo le parti della Messa e il significato del pane spezzato.",
+      "lezioni": [
+        {
+          "id": "3-1",
+          "titolo": "La moltiplicazione dei pani",
+          "sintesi": "Cinque pani e due pesci condivisi bastano per una folla.",
+          "obiettivo": "Collegare la condivisione al dono dell'Eucaristia.",
+          "parola": "Giovanni 6,1-15",
+          "racconto": [
+            "Una grande folla segue Gesù. Un ragazzo ha solo cinque pani e due pesci. Gesù li prende, rende grazie e li distribuisce: tutti mangiano e avanza ancora.",
+            "Il poco messo nelle mani di Gesù diventa abbondanza."
+          ],
+          "attivita": [
+            "Che cosa posso mettere io nelle mani di Gesù? Scriviamolo su un pane di cartoncino.",
+            "Raccolta di alimenti per la Caritas parrocchiale.",
+            "Confronto: dove nella Messa il sacerdote \"rende grazie\"?"
+          ],
+          "preghiera": "Gesù, ti offro il mio poco:\nil mio tempo, i miei talenti, il mio sorriso.\nMoltiplicali tu per il bene di tutti. Amen."
+        },
+        {
+          "id": "3-2",
+          "titolo": "L'Ultima Cena",
+          "sintesi": "Gesù dona se stesso nel pane e nel vino.",
+          "obiettivo": "Comprendere il significato dell'Eucaristia istituita da Gesù.",
+          "parola": "Luca 22,14-20",
+          "racconto": [
+            "La sera prima di morire, Gesù cena con i suoi amici. Prende il pane e dice: \"Questo è il mio corpo, dato per voi\". Poi il calice: \"Questo è il mio sangue\".",
+            "Gesù chiede: \"Fate questo in memoria di me\". Ogni Messa rende presente quel dono di amore."
+          ],
+          "attivita": [
+            "Osserviamo da vicino calice, patena e pane azzimo con l'aiuto del sacrestano.",
+            "Mettiamo in ordine le parti della Messa su cartellini.",
+            "Prepariamo insieme le preghiere dei fedeli per la domenica."
+          ],
+          "preghiera": "Signore Gesù, nel pane spezzato\nti doni tutto a noi.\nInsegnami ad amare come tu ami. Amen."
+        },
+        {
+          "id": "3-3",
+          "titolo": "La Messa, festa della comunità",
+          "sintesi": "Le due grandi parti della Messa: Parola ed Eucaristia.",
+          "obiettivo": "Partecipare alla Messa domenicale con consapevolezza.",
+          "parola": "Luca 24,13-35 (i discepoli di Emmaus)",
+          "racconto": [
+            "Due discepoli tristi camminano verso Emmaus. Un viandante spiega loro le Scritture e, quando spezza il pane, lo riconoscono: è Gesù risorto.",
+            "Anche la Messa ha queste due parti: la Liturgia della Parola, in cui ascoltiamo, e la Liturgia eucaristica, in cui riconosciamo Gesù nel pane."
+          ],
+          "attivita": [
+            "Gioco a squadre sulle risposte della Messa (\"Rendiamo grazie a Dio\", \"Lode a te, o Cristo\"...).",
+            "Ogni bambino ha un compito alla Messa del gruppo: letture, offertorio, accoglienza.",
+            "Diario della domenica: che cosa mi ha colpito nel Vangelo?"
+          ],
+          "preghiera": "Resta con noi, Signore, perché si fa sera.\nFa' che ti riconosciamo quando spezzi il pane. Amen."
+        }
+      ]
+    },
+    {
+      "id": "4",
+      "nome": "Quarto anno",
+      "eta": "10-12 anni",
+      "tema": "Lo Spirito Santo e la Cresima",
+      "descrizione": "In cammino verso la Confermazione: lo Spirito Santo, i suoi doni e la vita del cristiano come testimone.",
+      "lezioni": [
+        {
+          "id": "4-1",
+          "titolo": "Pentecoste, nasce la Chiesa",
+          "sintesi": "Lo Spirito Santo scende sugli apostoli e li rende coraggiosi.",
+          "obiettivo": "Conoscere chi è lo Spirito Santo e come agisce.",
+          "parola": "Atti 2,1-13",
+          "racconto": [
+            "Gli apostoli sono chiusi nel cenacolo per paura. Arriva un vento forte e lingue come di fuoco si posano su di loro. Escono e annunciano Gesù a tutti, e ciascuno li capisce nella propria lingua.",
+            "Lo Spirito Santo trasforma la paura in coraggio."
+          ],
+          "attivita": [
+            "Simboli dello Spirito: vento, fuoco, colomba, acqua. Cosa ci dice ognuno?",
+            "Racconto di un testimone: un adulto della comunità racconta quando ha sentito il coraggio della fede.",
+            "Mappa delle lingue: come si dice \"Gesù è risorto\" nelle lingue che conosciamo?"
+          ],
+          "preghiera": "Vieni, Spirito Santo,\nriempi il mio cuore e accendi in me il fuoco del tuo amore. Amen."
+        },
+        {
+          "id": "4-2",
+          "titolo": "I sette doni dello Spirito",
+          "sintesi": "Sapienza, intelletto, consiglio, fortezza, scienza, pietà e timore di Dio.",
+          "obiettivo": "Riconoscere i doni dello Spirito nella vita quotidiana.",
+          "parola": "Isaia 11,1-3 · Galati 5,22",
+          "racconto": [
+            "Il profeta Isaia descrive lo spirito che si poserà sul Messia. La tradizione della Chiesa vi legge i sette doni dello Spirito Santo, che riceviamo in modo speciale nella Cresima.",
+            "Sono come attrezzi per vivere bene: scegliere con saggezza, avere coraggio, voler bene a Dio e agli altri."
+          ],
+          "attivita": [
+            "Sette buste, sette doni: a gruppi si associa ogni dono a una situazione concreta della vita a scuola o in famiglia.",
+            "Scegliamo il dono di cui abbiamo più bisogno e scriviamo perché.",
+            "Impariamo la sequenza di Pentecoste \"Vieni, Santo Spirito\"."
+          ],
+          "preghiera": "Spirito Santo, donami sapienza per scegliere il bene,\nfortezza per non avere paura\ne amore per servire. Amen."
+        },
+        {
+          "id": "4-3",
+          "titolo": "Testimoni nel mondo",
+          "sintesi": "Dopo la Cresima: vivere da cristiani a scuola, in famiglia, con gli amici.",
+          "obiettivo": "Scoprire che la fede si vive con scelte concrete.",
+          "parola": "Matteo 5,13-16",
+          "racconto": [
+            "Gesù dice ai discepoli: \"Voi siete il sale della terra, voi siete la luce del mondo\". Il cristiano non tiene la fede nascosta, ma la mostra con la vita.",
+            "Molti santi giovani lo hanno fatto in modo semplice: con lo studio, lo sport, l'amicizia e il servizio."
+          ],
+          "attivita": [
+            "Conosciamo la storia di un santo o beato giovane (per esempio Carlo Acutis o Pier Giorgio Frassati).",
+            "Progetto di servizio del gruppo: un'attività concreta per la parrocchia o il quartiere.",
+            "Lettera a me stesso: che cristiano voglio essere tra cinque anni?"
+          ],
+          "preghiera": "Signore, fammi sale e luce\nnei luoghi in cui vivo ogni giorno.\nChe chi mi incontra possa incontrare un po' di te. Amen."
+        }
+      ]
+    }
+  ]
+}
