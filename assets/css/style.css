@@ -479,3 +479,8 @@ button.contact-link:hover { background: var(--primary-hover-color); color: #fff;
     background: var(--bg-secondary-color); border: 1px solid var(--border-color);
 }
 .read-cei p { margin: 0.6rem 0 0; font-size: 0.9rem; }
+
+.bible-text { font-family: var(--font-heading); font-size: 1.15rem; line-height: 1.85; color: var(--text-color); }
+.bible-text .pericope { font-family: var(--font-body); font-size: 0.95rem; font-weight: 600; color: var(--primary-color); margin: 1.6rem 0 0.4rem; }
+.bible-text .verse:target { background: var(--primary-soft-color); border-radius: 4px; }
+.bible-copyright { margin-top: 1rem; color: var(--text-secondary-color); }

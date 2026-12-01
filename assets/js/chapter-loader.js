@@ -51,14 +51,19 @@
             html += '<h2>' + (en ? 'What this chapter is about' : 'Di cosa parla') + '</h2><p>' + CC.escape(c.sintesi) + '</p>';
         }
         if (data.testo && data.testo.versetti) {
+            // versetti: [{ "n": "1", "t": "testo", "titolo": "eventuale titoletto" }] oppure semplici stringhe
             html += '<div class="bible-text">' + data.testo.versetti.map(function (v, i) {
-                return '<span class="verse-num">' + (i + 1) + '</span>' + CC.escape(v) + ' ';
+                if (typeof v === 'string') v = { n: String(i + 1), t: v };
+                return (v.titolo ? '<h3 class="pericope">' + CC.escape(v.titolo) + '</h3>' : '') +
+                    '<span class="verse" id="v' + CC.escape(v.n) + '"><sup class="verse-num">' + CC.escape(v.n) + '</sup>' + CC.escape(v.t) + '</span> ';
             }).join('') + '</div>';
-            if (data.testo.fonte) html += '<p class="sources">' + CC.escape(data.testo.fonte) + '</p>';
+            var fonte = data.testo.fonte || (data.info && data.info.copyright);
+            if (fonte) html += '<p class="sources bible-copyright">' + CC.escape(fonte) + '</p>';
         }
         // Testo ufficiale CEI 2008 sul sito della CEI (diritti riservati: si rimanda alla fonte)
         var ceiUrl = 'https://www.bibbiaedu.it/CEI2008/' + data.found.group.testamento + '/' + b.cei + '/' + cap + '/';
-        html += '<div class="read-cei"><a class="btn btn-primary" href="' + ceiUrl + '" target="_blank" rel="noopener">' +
+        if (data.testo) html += '<p class="sources"><a href="' + ceiUrl + '" target="_blank" rel="noopener">' + (en ? 'Compare on BibbiaEDU ↗' : 'Confronta su BibbiaEDU ↗') + '</a></p>';
+        else html += '<div class="read-cei"><a class="btn btn-primary" href="' + ceiUrl + '" target="_blank" rel="noopener">' +
             (en ? 'Read ' : 'Leggi ') + CC.escape(label) + (en ? ' on BibbiaEDU' : ' su BibbiaEDU') + ' ↗</a>' +
             '<p>' + (en ? 'Official text of the Italian Bishops\' Conference (CEI 2008), on bibbiaedu.it.' : 'Testo ufficiale della Conferenza Episcopale Italiana (CEI 2008), su bibbiaedu.it.') + '</p></div>';
 
@@ -97,8 +102,12 @@
         if (!found) return render();
         // Testo opzionale: assets/data/bibbia/<libro>-<cap>.json  { "versetti": [...], "fonte": "..." }
         // l'indice elenca i capitoli il cui testo è già presente (es. "lc-15")
-        return CC.fetchJSON('assets/data/bibbia/indice.json')
-            .then(function (idx) {
+        return Promise.all([
+            CC.fetchJSON('assets/data/bibbia/indice.json'),
+            CC.fetchJSON('assets/data/bibbia/info.json').catch(function () { return {}; })
+        ])
+            .then(function (r) {
+                var idx = r[0]; data.info = r[1];
                 if (idx.indexOf(bookId + '-' + cap) === -1) return;
                 return CC.fetchJSON('assets/data/bibbia/' + bookId + '-' + cap + '.json').then(function (t) { data.testo = t; });
             })
