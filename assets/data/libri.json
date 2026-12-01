@@ -22,31 +22,36 @@
      "id": "gen",
      "nome": "Genesi",
      "nome_en": "Genesis",
-     "capitoli": 50
+     "capitoli": 50,
+     "cei": "Gen"
     },
     {
      "id": "es",
      "nome": "Esodo",
      "nome_en": "Exodus",
-     "capitoli": 40
+     "capitoli": 40,
+     "cei": "Es"
     },
     {
      "id": "lv",
      "nome": "Levitico",
      "nome_en": "Leviticus",
-     "capitoli": 27
+     "capitoli": 27,
+     "cei": "Lv"
     },
     {
      "id": "nm",
      "nome": "Numeri",
      "nome_en": "Numbers",
-     "capitoli": 36
+     "capitoli": 36,
+     "cei": "Nm"
     },
     {
      "id": "dt",
      "nome": "Deuteronomio",
      "nome_en": "Deuteronomy",
-     "capitoli": 34
+     "capitoli": 34,
+     "cei": "Dt"
     }
    ]
   },
@@ -60,97 +65,113 @@
      "id": "gs",
      "nome": "Giosuè",
      "nome_en": "Joshua",
-     "capitoli": 24
+     "capitoli": 24,
+     "cei": "Gs"
     },
     {
      "id": "gdc",
      "nome": "Giudici",
      "nome_en": "Judges",
-     "capitoli": 21
+     "capitoli": 21,
+     "cei": "Gdc"
     },
     {
      "id": "rt",
      "nome": "Rut",
      "nome_en": "Ruth",
-     "capitoli": 4
+     "capitoli": 4,
+     "cei": "Rt"
     },
     {
      "id": "1sam",
      "nome": "1 Samuele",
      "nome_en": "1 Samuel",
-     "capitoli": 31
+     "capitoli": 31,
+     "cei": "1Sam"
     },
     {
      "id": "2sam",
      "nome": "2 Samuele",
      "nome_en": "2 Samuel",
-     "capitoli": 24
+     "capitoli": 24,
+     "cei": "2Sam"
     },
     {
      "id": "1re",
      "nome": "1 Re",
      "nome_en": "1 Kings",
-     "capitoli": 22
+     "capitoli": 22,
+     "cei": "1Re"
     },
     {
      "id": "2re",
      "nome": "2 Re",
      "nome_en": "2 Kings",
-     "capitoli": 25
+     "capitoli": 25,
+     "cei": "2Re"
     },
     {
      "id": "1cr",
      "nome": "1 Cronache",
      "nome_en": "1 Chronicles",
-     "capitoli": 29
+     "capitoli": 29,
+     "cei": "1Cr"
     },
     {
      "id": "2cr",
      "nome": "2 Cronache",
      "nome_en": "2 Chronicles",
-     "capitoli": 36
+     "capitoli": 36,
+     "cei": "2Cr"
     },
     {
      "id": "esd",
      "nome": "Esdra",
      "nome_en": "Ezra",
-     "capitoli": 10
+     "capitoli": 10,
+     "cei": "Esd"
     },
     {
      "id": "ne",
      "nome": "Neemia",
      "nome_en": "Nehemiah",
-     "capitoli": 13
+     "capitoli": 13,
+     "cei": "Ne"
     },
     {
      "id": "tb",
      "nome": "Tobia",
      "nome_en": "Tobit",
-     "capitoli": 14
+     "capitoli": 14,
+     "cei": "Tb"
     },
     {
      "id": "gdt",
      "nome": "Giuditta",
      "nome_en": "Judith",
-     "capitoli": 16
+     "capitoli": 16,
+     "cei": "Gdt"
     },
     {
      "id": "est",
      "nome": "Ester",
      "nome_en": "Esther",
-     "capitoli": 10
+     "capitoli": 10,
+     "cei": "Est"
     },
     {
      "id": "1mac",
      "nome": "1 Maccabei",
      "nome_en": "1 Maccabees",
-     "capitoli": 16
+     "capitoli": 16,
+     "cei": "1Mac"
     },
     {
      "id": "2mac",
      "nome": "2 Maccabei",
      "nome_en": "2 Maccabees",
-     "capitoli": 15
+     "capitoli": 15,
+     "cei": "2Mac"
     }
    ]
   },
@@ -164,43 +185,50 @@
      "id": "gb",
      "nome": "Giobbe",
      "nome_en": "Job",
-     "capitoli": 42
+     "capitoli": 42,
+     "cei": "Gb"
     },
     {
      "id": "sal",
      "nome": "Salmi",
      "nome_en": "Psalms",
-     "capitoli": 150
+     "capitoli": 150,
+     "cei": "Sal"
     },
     {
      "id": "pr",
      "nome": "Proverbi",
      "nome_en": "Proverbs",
-     "capitoli": 31
+     "capitoli": 31,
+     "cei": "Pr"
     },
     {
      "id": "qo",
      "nome": "Qoèlet",
      "nome_en": "Ecclesiastes",
-     "capitoli": 12
+     "capitoli": 12,
+     "cei": "Qo"
     },
     {
      "id": "ct",
      "nome": "Cantico dei Cantici",
      "nome_en": "Song of Songs",
-     "capitoli": 8
+     "capitoli": 8,
+     "cei": "Ct"
     },
     {
      "id": "sap",
      "nome": "Sapienza",
      "nome_en": "Wisdom",
-     "capitoli": 19
+     "capitoli": 19,
+     "cei": "Sap"
     },
     {
      "id": "sir",
      "nome": "Siracide",
      "nome_en": "Sirach",
-     "capitoli": 51
+     "capitoli": 51,
+     "cei": "Sir"
     }
    ]
   },
@@ -214,109 +242,127 @@
      "id": "is",
      "nome": "Isaia",
      "nome_en": "Isaiah",
-     "capitoli": 66
+     "capitoli": 66,
+     "cei": "Is"
     },
     {
      "id": "ger",
      "nome": "Geremia",
      "nome_en": "Jeremiah",
-     "capitoli": 52
+     "capitoli": 52,
+     "cei": "Ger"
     },
     {
      "id": "lam",
      "nome": "Lamentazioni",
      "nome_en": "Lamentations",
-     "capitoli": 5
+     "capitoli": 5,
+     "cei": "Lam"
     },
     {
      "id": "bar",
      "nome": "Baruc",
      "nome_en": "Baruch",
-     "capitoli": 6
+     "capitoli": 6,
+     "cei": "Bar"
     },
     {
      "id": "ez",
      "nome": "Ezechiele",
      "nome_en": "Ezekiel",
-     "capitoli": 48
+     "capitoli": 48,
+     "cei": "Ez"
     },
     {
      "id": "dn",
      "nome": "Daniele",
      "nome_en": "Daniel",
-     "capitoli": 14
+     "capitoli": 14,
+     "cei": "Dn"
     },
     {
      "id": "os",
      "nome": "Osea",
      "nome_en": "Hosea",
-     "capitoli": 14
+     "capitoli": 14,
+     "cei": "Os"
     },
     {
      "id": "gl",
      "nome": "Gioele",
      "nome_en": "Joel",
-     "capitoli": 4
+     "capitoli": 4,
+     "cei": "Gl"
     },
     {
      "id": "am",
      "nome": "Amos",
      "nome_en": "Amos",
-     "capitoli": 9
+     "capitoli": 9,
+     "cei": "Am"
     },
     {
      "id": "abd",
      "nome": "Abdia",
      "nome_en": "Obadiah",
-     "capitoli": 1
+     "capitoli": 1,
+     "cei": "Abd"
     },
     {
      "id": "gio",
      "nome": "Giona",
      "nome_en": "Jonah",
-     "capitoli": 4
+     "capitoli": 4,
+     "cei": "Gn"
     },
     {
      "id": "mi",
      "nome": "Michea",
      "nome_en": "Micah",
-     "capitoli": 7
+     "capitoli": 7,
+     "cei": "Mi"
     },
     {
      "id": "na",
      "nome": "Naum",
      "nome_en": "Nahum",
-     "capitoli": 3
+     "capitoli": 3,
+     "cei": "Na"
     },
     {
      "id": "ab",
      "nome": "Abacuc",
      "nome_en": "Habakkuk",
-     "capitoli": 3
+     "capitoli": 3,
+     "cei": "Ab"
     },
     {
      "id": "sof",
      "nome": "Sofonia",
      "nome_en": "Zephaniah",
-     "capitoli": 3
+     "capitoli": 3,
+     "cei": "Sof"
     },
     {
      "id": "ag",
      "nome": "Aggeo",
      "nome_en": "Haggai",
-     "capitoli": 2
+     "capitoli": 2,
+     "cei": "Ag"
     },
     {
      "id": "zc",
      "nome": "Zaccaria",
      "nome_en": "Zechariah",
-     "capitoli": 14
+     "capitoli": 14,
+     "cei": "Zc"
     },
     {
      "id": "ml",
      "nome": "Malachia",
      "nome_en": "Malachi",
-     "capitoli": 3
+     "capitoli": 3,
+     "cei": "Ml"
     }
    ]
   },
@@ -330,25 +376,29 @@
      "id": "mt",
      "nome": "Matteo",
      "nome_en": "Matthew",
-     "capitoli": 28
+     "capitoli": 28,
+     "cei": "Mt"
     },
     {
      "id": "mc",
      "nome": "Marco",
      "nome_en": "Mark",
-     "capitoli": 16
+     "capitoli": 16,
+     "cei": "Mc"
     },
     {
      "id": "lc",
      "nome": "Luca",
      "nome_en": "Luke",
-     "capitoli": 24
+     "capitoli": 24,
+     "cei": "Lc"
     },
     {
      "id": "gv",
      "nome": "Giovanni",
      "nome_en": "John",
-     "capitoli": 21
+     "capitoli": 21,
+     "cei": "Gv"
     }
    ]
   },
@@ -362,139 +412,162 @@
      "id": "atti",
      "nome": "Atti degli Apostoli",
      "nome_en": "Acts",
-     "capitoli": 28
+     "capitoli": 28,
+     "cei": "At"
     },
     {
      "id": "rm",
      "nome": "Romani",
      "nome_en": "Romans",
-     "capitoli": 16
+     "capitoli": 16,
+     "cei": "Rm"
     },
     {
      "id": "1cor",
      "nome": "1 Corinzi",
      "nome_en": "1 Corinthians",
-     "capitoli": 16
+     "capitoli": 16,
+     "cei": "1Cor"
     },
     {
      "id": "2cor",
      "nome": "2 Corinzi",
      "nome_en": "2 Corinthians",
-     "capitoli": 13
+     "capitoli": 13,
+     "cei": "2Cor"
     },
     {
      "id": "gal",
      "nome": "Galati",
      "nome_en": "Galatians",
-     "capitoli": 6
+     "capitoli": 6,
+     "cei": "Gal"
     },
     {
      "id": "ef",
      "nome": "Efesini",
      "nome_en": "Ephesians",
-     "capitoli": 6
+     "capitoli": 6,
+     "cei": "Ef"
     },
     {
      "id": "fil",
      "nome": "Filippesi",
      "nome_en": "Philippians",
-     "capitoli": 4
+     "capitoli": 4,
+     "cei": "Fil"
     },
     {
      "id": "col",
      "nome": "Colossesi",
      "nome_en": "Colossians",
-     "capitoli": 4
+     "capitoli": 4,
+     "cei": "Col"
     },
     {
      "id": "1ts",
      "nome": "1 Tessalonicesi",
      "nome_en": "1 Thessalonians",
-     "capitoli": 5
+     "capitoli": 5,
+     "cei": "1Ts"
     },
     {
      "id": "2ts",
      "nome": "2 Tessalonicesi",
      "nome_en": "2 Thessalonians",
-     "capitoli": 3
+     "capitoli": 3,
+     "cei": "2Ts"
     },
     {
      "id": "1tm",
      "nome": "1 Timoteo",
      "nome_en": "1 Timothy",
-     "capitoli": 6
+     "capitoli": 6,
+     "cei": "1Tm"
     },
     {
      "id": "2tm",
      "nome": "2 Timoteo",
      "nome_en": "2 Timothy",
-     "capitoli": 4
+     "capitoli": 4,
+     "cei": "2Tm"
     },
     {
      "id": "tt",
      "nome": "Tito",
      "nome_en": "Titus",
-     "capitoli": 3
+     "capitoli": 3,
+     "cei": "Tt"
     },
     {
      "id": "fm",
      "nome": "Filemone",
      "nome_en": "Philemon",
-     "capitoli": 1
+     "capitoli": 1,
+     "cei": "Fm"
     },
     {
      "id": "eb",
      "nome": "Ebrei",
      "nome_en": "Hebrews",
-     "capitoli": 13
+     "capitoli": 13,
+     "cei": "Eb"
     },
     {
      "id": "gc",
      "nome": "Giacomo",
      "nome_en": "James",
-     "capitoli": 5
+     "capitoli": 5,
+     "cei": "Gc"
     },
     {
      "id": "1pt",
      "nome": "1 Pietro",
      "nome_en": "1 Peter",
-     "capitoli": 5
+     "capitoli": 5,
+     "cei": "1Pt"
     },
     {
      "id": "2pt",
      "nome": "2 Pietro",
      "nome_en": "2 Peter",
-     "capitoli": 3
+     "capitoli": 3,
+     "cei": "2Pt"
     },
     {
      "id": "1gv",
      "nome": "1 Giovanni",
      "nome_en": "1 John",
-     "capitoli": 5
+     "capitoli": 5,
+     "cei": "1Gv"
     },
     {
      "id": "2gv",
      "nome": "2 Giovanni",
      "nome_en": "2 John",
-     "capitoli": 1
+     "capitoli": 1,
+     "cei": "2Gv"
     },
     {
      "id": "3gv",
      "nome": "3 Giovanni",
      "nome_en": "3 John",
-     "capitoli": 1
+     "capitoli": 1,
+     "cei": "3Gv"
     },
     {
      "id": "gd",
      "nome": "Giuda",
      "nome_en": "Jude",
-     "capitoli": 1
+     "capitoli": 1,
+     "cei": "Gd"
     },
     {
      "id": "ap",
      "nome": "Apocalisse",
      "nome_en": "Revelation",
-     "capitoli": 22
+     "capitoli": 22,
+     "cei": "Ap"
     }
    ]
   }

@@ -473,3 +473,9 @@ button.contact-link:hover { background: var(--primary-hover-color); color: #fff;
 @media (prefers-reduced-motion: reduce) {
     * { transition: none !important; scroll-behavior: auto !important; }
 }
+
+.read-cei {
+    margin: 1.5rem 0; padding: 1.25rem 1.5rem; border-radius: var(--border-radius);
+    background: var(--bg-secondary-color); border: 1px solid var(--border-color);
+}
+.read-cei p { margin: 0.6rem 0 0; font-size: 0.9rem; }

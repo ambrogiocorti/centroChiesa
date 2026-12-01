@@ -37,7 +37,6 @@
         card3_title: 'Bring it into life', card3_text: 'Find ideas and values to apply to your choices, relationships and personal growth.',
         cta_title: 'Start from a chapter', cta_subtitle: 'Open the Bible, choose a book and let yourself be guided step by step.',
         contact_title: 'Write to us', contact_subtitle: 'For questions, suggestions or reflections, you can contact us here.',
-        contact_follow: 'Instagram',
 
         footer_about: 'The Catholic faith explained simply: Bible, liturgy, Church and catechism.',
         footer_discover: 'Discover', footer_learn: 'Learn', footer_info: 'Info', footer_glossary: 'Glossary',

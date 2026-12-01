@@ -55,11 +55,12 @@
                 return '<span class="verse-num">' + (i + 1) + '</span>' + CC.escape(v) + ' ';
             }).join('') + '</div>';
             if (data.testo.fonte) html += '<p class="sources">' + CC.escape(data.testo.fonte) + '</p>';
-        } else {
-            html += '<p class="notice">' + (en
-                ? 'The full text of this chapter will be added soon. In the meantime you can read it in your Bible and use the guide on this page.'
-                : 'Il testo integrale del capitolo sarà aggiunto a breve. Intanto puoi leggerlo nella tua Bibbia e usare la guida di questa pagina.') + '</p>';
         }
+        // Testo ufficiale CEI 2008 sul sito della CEI (diritti riservati: si rimanda alla fonte)
+        var ceiUrl = 'https://www.bibbiaedu.it/CEI2008/' + data.found.group.testamento + '/' + b.cei + '/' + cap + '/';
+        html += '<div class="read-cei"><a class="btn btn-primary" href="' + ceiUrl + '" target="_blank" rel="noopener">' +
+            (en ? 'Read ' : 'Leggi ') + CC.escape(label) + (en ? ' on BibbiaEDU' : ' su BibbiaEDU') + ' ↗</a>' +
+            '<p>' + (en ? 'Official text of the Italian Bishops\' Conference (CEI 2008), on bibbiaedu.it.' : 'Testo ufficiale della Conferenza Episcopale Italiana (CEI 2008), su bibbiaedu.it.') + '</p></div>';
 
         // Navigazione tra capitoli
         var books = allBooks(data.libri);
