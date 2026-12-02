@@ -37,7 +37,7 @@ assets/
 ## Aggiungere contenuti
 
 - **Commento a un capitolo**: aggiungi una voce in `assets/data/commenti.json`, ad esempio `"mc-4": { "tema", "sintesi", "commento": [...], "domande": [...] }`.
-- **Testo biblico**: ogni capitolo rimanda al testo ufficiale CEI 2008 su [bibbiaedu.it](https://www.bibbiaedu.it/CEI2008/) (`https://www.bibbiaedu.it/CEI2008/<at|nt>/<sigla>/<capitolo>/`, sigla nel campo `cei` di `libri.json`). Il testo CEI ha i diritti riservati, quindi non viene copiato nel sito. Un testo con licenza libera si può aggiungere in `assets/data/bibbia/<libro>-<cap>.json` (`{ "versetti": [...], "fonte": "..." }`) elencandolo in `indice.json`.
+- **Testo biblico**: il testo CEI 2008 completo (1.328 capitoli, note escluse) è in `assets/data/bibbia/<libro>-<capitolo>.json`, pubblicato con l'autorizzazione della parrocchia. Si rigenera con `python3 tools/importa_cei.py [id libri]` (richiede `beautifulsoup4` e accesso a bibbiaedu.it; salta i capitoli già presenti). La dicitura di copyright è in `assets/data/bibbia/info.json`. I versetti assenti nei manoscritti più antichi (es. Mt 17,21) sono marcati `"omesso": true`.
 - **Lezione di catechismo**: aggiungi un oggetto nell'array `lezioni` dell'anno in `assets/data/catechismo.json`.
 - **Scheda della Chiesa**: aggiungi una chiave in `assets/data/chiesa.json` e il link `dettaglio-chiesa.html?id=<chiave>` in `chiesa.html`.
 

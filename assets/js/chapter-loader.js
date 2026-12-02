@@ -54,6 +54,7 @@
             // versetti: [{ "n": "1", "t": "testo", "titolo": "eventuale titoletto" }] oppure semplici stringhe
             html += '<div class="bible-text">' + data.testo.versetti.map(function (v, i) {
                 if (typeof v === 'string') v = { n: String(i + 1), t: v };
+                if (v.omesso) return '<span class="verse verse-omitted" id="v' + CC.escape(v.n) + '" title="' + (en ? 'Verse absent from the oldest manuscripts' : 'Versetto assente nei manoscritti più antichi') + '">[' + CC.escape(v.n) + ']</span> ';
                 return (v.titolo ? '<h3 class="pericope">' + CC.escape(v.titolo) + '</h3>' : '') +
                     '<span class="verse" id="v' + CC.escape(v.n) + '"><sup class="verse-num">' + CC.escape(v.n) + '</sup>' + CC.escape(v.t) + '</span> ';
             }).join('') + '</div>';

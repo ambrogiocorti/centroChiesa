@@ -60,6 +60,8 @@ def parse(html):
         for br in span.find_all('br'):
             br.replace_with(' ')
         text = clean(span.get_text(''))
+        text = re.sub(r'\s+([,.;:!?])', r'\1', text)
+        text = re.sub(r"(\w)' (?=\w)", r"\1'", text)  # apostrofo prima di una parola in corsivo
         if not text:
             continue
         if num:

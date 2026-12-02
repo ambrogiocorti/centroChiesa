@@ -484,3 +484,4 @@ button.contact-link:hover { background: var(--primary-hover-color); color: #fff;
 .bible-text .pericope { font-family: var(--font-body); font-size: 0.95rem; font-weight: 600; color: var(--primary-color); margin: 1.6rem 0 0.4rem; }
 .bible-text .verse:target { background: var(--primary-soft-color); border-radius: 4px; }
 .bible-copyright { margin-top: 1rem; color: var(--text-secondary-color); }
+.bible-text .verse-omitted { color: var(--text-secondary-color); font-size: 0.85em; }
