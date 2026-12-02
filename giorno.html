@@ -3,9 +3,9 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Giorno dell’anno - Centro Chiesa</title>
-    <meta name="description" content="Scegli una data e un rito: ti mostriamo colore liturgico, santi del giorno e letture (demo) per ogni rito selezionato." />
-    <link rel="shortcut icon" href="assets/img/favicon.png" type="image/x-icon">
+    <title>Oggi nella liturgia – Centro Chiesa</title>
+    <meta name="description" content="Che cosa si celebra oggi: tempo liturgico, colore e celebrazione del giorno nel rito romano, ambrosiano e nel rito romano antico." />
+    <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -18,19 +18,21 @@
     <div class="header-container">
         <div class="logo">
             <a href="index.html" aria-label="Home page">
-                <img src="assets/img/logo.png" alt="Logo ParolaViva.net">
+                <img src="assets/img/logo.svg" alt="">
                     <span class="logo-text">Centro Chiesa</span>
             </a>
         </div>
 
         <nav>
-            <ul>
-                <li><a href="index.html" data-lang-key="nav_home">Home</a></li>
-                <li id="bible-menu-container"></li>
-                <li><a href="chiesa.html" data-lang-key="nav_church">Chiesa</a></li>
-                <li><a href="catechismo.html" data-lang-key="nav_catechism">Catechismo</a></li>
-            </ul>
-        </nav>
+                <ul>
+                    <li><a href="index.html" data-lang-key="nav_home">Home</a></li>
+                    <li id="bible-menu-container"><a href="bibbia.html" data-lang-key="nav_bible">Bibbia</a></li>
+                    <li><a href="giorno.html" data-lang-key="nav_today">Oggi</a></li>
+                    <li><a href="paramenti.html" data-lang-key="nav_vestments">Paramenti</a></li>
+                    <li><a href="chiesa.html" data-lang-key="nav_church">Chiesa</a></li>
+                    <li><a href="catechismo.html" data-lang-key="nav_catechism">Catechismo</a></li>
+                </ul>
+            </nav>
 
         <div class="header-controls">
             <button id="lang-it" onclick="setLanguage('it')" class="control-btn" aria-label="Italiano">IT</button>
@@ -50,14 +52,14 @@
         <div class="container">
             <div class="section-heading" style="max-width:860px;">
                 <p class="eyebrow">Calendario del giorno</p>
-                <h2 data-lang-key="day_title">Cosa si celebra oggi</h2>
-                <p data-lang-key="day_subtitle">Seleziona una data e un rito: output per ciascun rito scelto (demo struttura).</p>
+                <h1 data-lang-key="day_title" style="font-size:clamp(1.8rem,4vw,2.4rem)">Cosa si celebra oggi</h1>
+                <p data-lang-key="day_subtitle">Scegli una data e uno o più riti: vedrai il tempo liturgico, il colore e la celebrazione del giorno.</p>
             </div>
 
             <div style="display:grid; grid-template-columns: minmax(0,1fr) minmax(320px,0.9fr); gap:2rem; align-items:start;">
 
                 <div style="padding:1.25rem; background:var(--surface-color); border:1px solid var(--border-color); border-radius:var(--border-radius); box-shadow: var(--shadow-card);">
-                    <h3 style="margin-bottom:0.85rem;">1) Parametri</h3>
+                    <h3 style="margin-bottom:0.85rem;">Scegli il giorno</h3>
 
                     <div style="display:grid; gap:0.75rem;">
                         <label style="font-weight:900; color:var(--text-secondary-color); display:flex; gap:0.6rem; align-items:center;">
@@ -72,7 +74,7 @@
                             <!-- generated -->
                         </div>
 
-                        <button id="btn-load" class="contact-link" style="justify-content:center; border:none; cursor:pointer;">Carica</button>
+                        <button id="btn-load" class="contact-link" style="justify-content:center; border:none; cursor:pointer;">Mostra</button>
                     </div>
                 </div>
 
@@ -92,146 +94,69 @@
 <script src="assets/js/lang.js"></script>
 <script src="assets/js/theme.js"></script>
 
+<script src="assets/js/liturgy.js"></script>
 <script>
-const RITES = [
-  { key: 'roman', label_it:'Rito romano (post-Vaticano II)', label_en:'Roman rite (post-Vatican II)' },
-  { key: 'roman-tridentine', label_it:'Rito romano antico (1962)', label_en:'Roman rite (1962)' },
-  { key: 'ambrosian', label_it:'Rito ambrosiano', label_en:'Ambrosian rite' },
-  { key: 'byzantine', label_it:'Rito bizantino', label_en:'Byzantine rite (var.)' }
-];
+(function () {
+  'use strict';
+  var L = window.Liturgy;
+  var en = function () { return window.CC.lang() === 'en'; };
+  var esc = window.CC.escape;
 
-// DEMO: finché non inserisci un dataset liturgico completo, mostriamo struttura.
-// Le logiche “colore paramenti / santi / letture / vangelo” vanno collegate a un dataset reale.
-function getPseudoColorForDate(iso){
-  // deterministico: mappa giorno del mese → colore (demo)
-  const d = Number(iso.slice(-2));
-  const colors = ['verde','viola','bianco','rosso','rosa','nero','gold'];
-  return colors[d % colors.length];
-}
-
-function renderResultCard({ritoKey, dateIso, colorKey}){
-  const lang = localStorage.getItem('language') || 'it';
-  const rite = RITES.find(r=>r.key===ritoKey);
-
-  const colorLabel = {
-    verde: lang==='en'?'Green':'Verde',
-    viola: lang==='en'?'Violet':'Viola',
-    bianco: lang==='en'?'White':'Bianco',
-    rosso: lang==='en'?'Red':'Rosso',
-    rosa: lang==='en'?'Rose':'Rosa',
-    nero: lang==='en'?'Black':'Nero',
-    gold: lang==='en'?'Gold':'Dorato'
-  }[colorKey] || colorKey;
-
-  const section = document.createElement('section');
-  section.style.padding='1.25rem';
-  section.style.background='var(--surface-color)';
-  section.style.border='1px solid var(--border-color)';
-  section.style.borderRadius='var(--border-radius)';
-  section.style.boxShadow='var(--shadow-card)';
-
-  section.innerHTML = `
-    <h3 style="margin-bottom:0.75rem; color: var(--primary-color);">${lang==='en'?rite.label_en:rite.label_it}</h3>
-
-    <div style="display:grid; gap:0.7rem;">
-      <div>
-        <div style="font-weight:900; color: var(--text-secondary-color);">${lang==='en'?'Liturgical color':'Colore liturgico'}</div>
-        <div style="margin-top:0.2rem; font-weight:1000; font-size:1.15rem;">${colorLabel}</div>
-      </div>
-
-      <div style="border-top:1px solid var(--border-color); padding-top:0.75rem;">
-        <div style="font-weight:900; color: var(--text-secondary-color); margin-bottom:0.4rem;">${lang==='en'?'Saints of the day':'Santi del giorno'}</div>
-        <div style="color: var(--text-secondary-color);">(demo) Inserire qui i santi del giorno per ${dateIso} e per ${ritoKey}</div>
-      </div>
-
-      <div style="border-top:1px solid var(--border-color); padding-top:0.75rem;">
-        <div style="font-weight:900; color: var(--text-secondary-color); margin-bottom:0.4rem;">${lang==='en'?'Readings':'Letture'}</div>
-        <div style="color: var(--text-secondary-color);">(demo) 1ª lettura / Salmo / 2ª lettura</div>
-      </div>
-
-      <div style="border-top:1px solid var(--border-color); padding-top:0.75rem;">
-        <div style="font-weight:900; color: var(--text-secondary-color); margin-bottom:0.4rem;">${lang==='en'?'Gospel':'Vangelo'}</div>
-        <div style="color: var(--text-secondary-color);">(demo) Vangelo del giorno</div>
-
-        <div style="margin-top:0.7rem;">
-          <div style="font-weight:900; color: var(--primary-color); margin-bottom:0.2rem;">${lang==='en'?'Youth comment':'Commento giovani (Vangelo)'}</div>
-          <div style="color: var(--text-secondary-color);">(demo) Spiegazione per giovani collegata al Vangelo</div>
-        </div>
-
-        <div style="margin-top:0.7rem;">
-          <div style="font-weight:900; color: var(--primary-color); margin-bottom:0.2rem;">${lang==='en'?'Youth comment':'Commento giovani (Letture)'}</div>
-          <div style="color: var(--text-secondary-color);">(demo) Spiegazione per giovani collegata alle letture</div>
-        </div>
-      </div>
-    </div>
-  `;
-
-  return section;
-}
-
-function initCheckboxes(){
-  const container = document.getElementById('rite-checkboxes');
-  container.innerHTML = '';
-  const lang = localStorage.getItem('language') || 'it';
-
-  RITES.forEach((r, idx)=>{
-    const line = document.createElement('label');
-    line.style.display='flex';
-    line.style.gap='0.6rem';
-    line.style.alignItems='center';
-    line.style.fontWeight='900';
-    line.style.color='var(--text-secondary-color)';
-
-    const cb = document.createElement('input');
-    cb.type='checkbox';
-    cb.value=r.key;
-    cb.checked = idx===0; // default primo
-
-    const text = document.createElement('span');
-    text.textContent = lang==='en'?r.label_en:r.label_it;
-
-    line.append(cb, text);
-    container.appendChild(line);
-  });
-}
-
-function getSelectedRites(){
-  return Array.from(document.querySelectorAll('#rite-checkboxes input[type="checkbox"]:checked')).map(x=>x.value);
-}
-
-function load(){
-  const dateInput = document.getElementById('date-input');
-  const dateIso = dateInput.value;
-  const results = document.getElementById('day-results');
-
-  results.innerHTML = '';
-  const selectedRites = getSelectedRites();
-
-  if(!dateIso){
-    results.innerHTML = '<p style="color:var(--text-secondary-color)">Seleziona una data.</p>';
-    return;
+  function cardHtml(riteKey, iso) {
+    var rite = L.RITES[riteKey];
+    var x = L.forDate(iso, riteKey);
+    var c = x.colorInfo;
+    return '<section style="padding:1.25rem; background:var(--surface-color); border:1px solid var(--border-color); border-radius:var(--border-radius); box-shadow:var(--shadow-card);">' +
+      '<h3 style="margin-bottom:0.9rem; color:var(--primary-color);">' + esc(en() ? rite.label_en : rite.label) + '</h3>' +
+      '<div style="display:flex; gap:1rem; align-items:center; margin-bottom:1rem;">' +
+        '<div style="width:56px;height:56px;border-radius:14px;background:' + c.hex + ';border:1px solid rgba(0,0,0,0.15);flex-shrink:0"></div>' +
+        '<div><div class="eyebrow" style="margin:0">' + (en() ? 'Liturgical colour' : 'Colore liturgico') + '</div>' +
+        '<div style="font-weight:700; font-size:1.2rem;">' + esc(en() ? c.en : c.it) + '</div></div>' +
+      '</div>' +
+      '<div style="border-top:1px solid var(--border-color); padding-top:0.8rem; display:grid; gap:0.6rem;">' +
+        '<div><div class="eyebrow" style="margin:0">' + (en() ? 'Season' : 'Tempo liturgico') + '</div><div style="font-weight:600">' + esc(x.season) + '</div></div>' +
+        '<div><div class="eyebrow" style="margin:0">' + (en() ? 'Celebration' : 'Celebrazione') + '</div><div style="font-weight:600">' +
+          esc(x.celebration || (en() ? 'Weekday' : 'Feria (giorno feriale)')) + (x.rank && x.rank !== 'Domenica' ? ' <span class="tag">' + esc(x.rank) + '</span>' : '') + '</div></div>' +
+      '</div>' +
+      '<p style="margin:1rem 0 0"><a href="paramenti.html?colore=' + x.color + '&rito=' + riteKey + '">' + (en() ? 'What does this colour mean? →' : 'Che cosa significa questo colore? →') + '</a></p>' +
+    '</section>';
   }
 
-  selectedRites.forEach(riteKey=>{
-    const colorKey = getPseudoColorForDate(dateIso);
-    results.appendChild(renderResultCard({ritoKey: riteKey, dateIso, colorKey}));
-  });
-}
+  function initCheckboxes() {
+    var box = document.getElementById('rite-checkboxes');
+    var checked = Array.prototype.map.call(box.querySelectorAll('input:checked'), function (i) { return i.value; });
+    if (!checked.length) checked = ['roman'];
+    box.innerHTML = Object.keys(L.RITES).map(function (k) {
+      return '<label style="display:flex; gap:0.6rem; align-items:center; font-weight:600; color:var(--text-secondary-color);">' +
+        '<input type="checkbox" value="' + k + '"' + (checked.indexOf(k) !== -1 ? ' checked' : '') + '> <span>' + esc(en() ? L.RITES[k].label_en : L.RITES[k].label) + '</span></label>';
+    }).join('');
+  }
 
-function init(){
-  const dateInput = document.getElementById('date-input');
-  const now = new Date();
-  const yyyy = now.getFullYear();
-  const mm = String(now.getMonth()+1).padStart(2,'0');
-  const dd = String(now.getDate()).padStart(2,'0');
-  dateInput.value = `${yyyy}-${mm}-${dd}`;
+  function load() {
+    var iso = document.getElementById('date-input').value;
+    var out = document.getElementById('day-results');
+    if (!iso) { out.innerHTML = '<p class="notice">' + (en() ? 'Choose a date.' : 'Seleziona una data.') + '</p>'; return; }
+    var rites = Array.prototype.map.call(document.querySelectorAll('#rite-checkboxes input:checked'), function (i) { return i.value; });
+    if (!rites.length) { out.innerHTML = '<p class="notice">' + (en() ? 'Choose at least one rite.' : 'Seleziona almeno un rito.') + '</p>'; return; }
+    var date = new Date(iso + 'T12:00:00');
+    var title = date.toLocaleDateString(en() ? 'en-GB' : 'it-IT', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' });
+    title = title.charAt(0).toUpperCase() + title.slice(1);
+    out.innerHTML = '<h3 style="margin:0">' + esc(title) + '</h3>' +
+      rites.map(function (k) { return cardHtml(k, iso); }).join('') +
+      '<p class="notice">' + (en()
+        ? 'Season, colour and main celebrations are calculated automatically. Saints of the day and readings will be added soon.'
+        : 'Tempo, colore e principali celebrazioni sono calcolati automaticamente. Santi del giorno e letture saranno aggiunti a breve.') + '</p>';
+  }
 
+  var input = document.getElementById('date-input');
+  input.value = window.CC.param('data') || L.todayIso();
   initCheckboxes();
-
   document.getElementById('btn-load').addEventListener('click', load);
-}
-
-document.addEventListener('DOMContentLoaded', init);
+  input.addEventListener('change', load);
+  document.getElementById('rite-checkboxes').addEventListener('change', load);
+  document.addEventListener('languagechange', function () { initCheckboxes(); load(); });
+  load();
+})();
 </script>
 </body>
 </html>

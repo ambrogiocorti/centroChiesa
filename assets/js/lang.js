@@ -1,0 +1,91 @@
+/* =========================================================
+   Centro Chiesa – lingua (IT / EN)
+   Il testo italiano è quello scritto nell'HTML; qui ci sono
+   solo le traduzioni inglesi. Gli elementi tradotti usano
+   l'attributo data-lang-key.
+   ========================================================= */
+(function () {
+    'use strict';
+
+    var EN = {
+        title: 'Centro Chiesa – The Catholic faith, clear and close',
+        nav_home: 'Home', nav_bible: 'Bible', nav_today: 'Today', nav_vestments: 'Vestments',
+        nav_church: 'Church', nav_catechism: 'Catechism',
+        bible_all_books: 'All books', bible_ot: 'Old Testament', bible_nt: 'New Testament',
+        bible_pentateuch: 'Pentateuch', bible_wisdom: 'Wisdom books and Psalms', bible_prophets: 'Prophets',
+        bible_gospels: 'Gospels', bible_letters: 'Acts and Letters',
+        bible_title: 'The Bible', bible_subtitle: 'Choose a book, then a chapter. Chapters with a commentary for young people are highlighted.',
+        bible_search_placeholder: 'Search a book (e.g. Luke, Psalms)…',
+
+        hero_title: 'The faith, clear and close.',
+        hero_subtitle: 'Centro Chiesa helps you read the Bible, follow the liturgy of the day, understand how the Church works and walk the catechism path.',
+        hero_cta_bible: 'Open the Bible', hero_cta_today: 'What we celebrate today',
+        today_eyebrow: 'Today in the liturgy', today_open: 'Open the day',
+        sections_title: 'Explore Centro Chiesa',
+        sec_bible_title: 'Bible', sec_bible_text: 'All 73 books, chapter by chapter, with commentaries for young people.',
+        sec_today_title: 'Today', sec_today_text: 'Liturgical season and colour of any day, in several rites.',
+        sec_vestments_title: 'Vestments', sec_vestments_text: 'Colours and liturgical garments: what they are and what they mean.',
+        sec_church_title: 'Church', sec_church_text: 'Hierarchy, places, saints, documents and history explained simply.',
+        sec_catechism_title: 'Catechism', sec_catechism_text: 'Faith journeys by year, with ready-to-use lessons.',
+        go: 'Go',
+        verse_text: '"For where two or three are gathered in my name, there am I among them."',
+        verse_reference: 'Matthew 18:20',
+        why_youth_title: 'Why for young people?',
+        why_youth_text: 'Young people have open, curious hearts ready to be amazed. Presenting the faith in a simple and engaging way helps them see that these teachings are not just ancient stories, but living words that can accompany them every day and answer the big questions of life.',
+        card1_title: 'Read in order', card1_text: 'Choose a book and go straight to the chapter you want, without confusion.',
+        card2_title: 'Understand the message', card2_text: 'Each commentary explains the meaning of the text in simple, concrete words.',
+        card3_title: 'Bring it into life', card3_text: 'Find ideas and values to apply to your choices, relationships and personal growth.',
+        cta_title: 'Start from a chapter', cta_subtitle: 'Open the Bible, choose a book and let yourself be guided step by step.',
+        contact_title: 'Write to us', contact_subtitle: 'For questions, suggestions or reflections, you can contact us here.',
+
+        footer_about: 'The Catholic faith explained simply: Bible, liturgy, Church and catechism.',
+        footer_discover: 'Discover', footer_learn: 'Learn', footer_info: 'Info', footer_glossary: 'Glossary',
+
+        commentary_title: 'Commentary for young people', commentary_loading: 'Commentary not yet available.',
+        catechism_eyebrow: 'Formation paths', catechism_hero_title: 'Catechism',
+        catechism_hero_subtitle: 'Faith journeys divided by year, designed to help children and young people grow together in the love of Jesus.',
+        back_to_catechism: 'Back to Catechism', back_to_church: 'Back to the Church',
+        church_detail_eyebrow: 'Structure detail', did_you_know: 'Did you know?', key_examples: 'Key elements and examples',
+        day_title: 'What we celebrate today',
+        day_subtitle: 'Choose a date and one or more rites: you will see the liturgical season, the colour and the celebration.',
+        vestments_title: 'Discover the vestments',
+        vestments_subtitle: 'Choose the rite, pick a colour and open the details of each vestment.'
+    };
+
+    var originals = new WeakMap();
+
+    function apply(lang) {
+        document.querySelectorAll('[data-lang-key]').forEach(function (el) {
+            if (!originals.has(el)) originals.set(el, el.innerHTML);
+            var key = el.getAttribute('data-lang-key');
+            if (lang === 'en' && EN[key]) {
+                el.textContent = EN[key];
+            } else {
+                el.innerHTML = originals.get(el);
+            }
+        });
+        document.querySelectorAll('[data-lang-placeholder]').forEach(function (el) {
+            if (!el.dataset.placeholderIt) el.dataset.placeholderIt = el.placeholder;
+            var key = el.getAttribute('data-lang-placeholder');
+            el.placeholder = lang === 'en' && EN[key] ? EN[key] : el.dataset.placeholderIt;
+        });
+        document.documentElement.lang = lang;
+        var it = document.getElementById('lang-it');
+        var en = document.getElementById('lang-en');
+        if (it) { it.classList.toggle('active', lang === 'it'); it.setAttribute('aria-pressed', String(lang === 'it')); }
+        if (en) { en.classList.toggle('active', lang === 'en'); en.setAttribute('aria-pressed', String(lang === 'en')); }
+    }
+
+    window.setLanguage = function (lang) {
+        if (lang !== 'en') lang = 'it';
+        try { localStorage.setItem('language', lang); } catch (e) {}
+        apply(lang);
+        document.dispatchEvent(new CustomEvent('languagechange', { detail: { lang: lang } }));
+    };
+
+    window.applyTranslations = function () {
+        apply((window.CC && window.CC.lang()) || 'it');
+    };
+
+    window.applyTranslations();
+})();

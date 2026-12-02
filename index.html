@@ -3,9 +3,13 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title data-lang-key="title">Centro Chiesa - La Bibbia per i Giovani</title>
-    <meta name="description" content="ParolaViva.net: la Bibbia spiegata ai bambini con parole semplici, omelie e percorsi educativi.">
-    <link rel="shortcut icon" href="assets/img/favicon.png" type="image/x-icon">
+    <title data-lang-key="title">Centro Chiesa – La fede cattolica, chiara e vicina</title>
+    <meta name="description" content="Centro Chiesa: la fede cattolica spiegata in modo semplice. Bibbia con commenti per i giovani, liturgia del giorno, colori e paramenti, struttura della Chiesa e catechismo.">
+    <meta property="og:title" content="Centro Chiesa">
+    <meta property="og:description" content="La fede cattolica, chiara e vicina: Bibbia, liturgia, Chiesa e catechismo.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://centro-chiesa.it/">
+    <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
 
     <!-- Nuovi Font -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -20,15 +24,17 @@
         <div class="header-container">
             <div class="logo">
                 <a href="index.html" aria-label="Home page">
-                    <img src="assets/img/logo.png" alt="Logo ParolaViva.net">
+                    <img src="assets/img/logo.svg" alt="">
                     <span class="logo-text">Centro Chiesa</span>
                 </a>
             </div>
 
             <nav>
                 <ul>
-                    <li><a href="#home" data-lang-key="nav_home">Home</a></li>
-                    <li id="bible-menu-container"></li>
+                    <li><a href="index.html" data-lang-key="nav_home">Home</a></li>
+                    <li id="bible-menu-container"><a href="bibbia.html" data-lang-key="nav_bible">Bibbia</a></li>
+                    <li><a href="giorno.html" data-lang-key="nav_today">Oggi</a></li>
+                    <li><a href="paramenti.html" data-lang-key="nav_vestments">Paramenti</a></li>
                     <li><a href="chiesa.html" data-lang-key="nav_church">Chiesa</a></li>
                     <li><a href="catechismo.html" data-lang-key="nav_catechism">Catechismo</a></li>
                 </ul>
@@ -49,40 +55,76 @@
 
     <!-- MAIN -->
     <main>
-        <!-- SEZIONE HERO -->
+        <!-- HERO -->
         <section id="home" class="hero">
             <div class="container">
                 <div class="hero-content">
-                    <h1 data-lang-key="hero_title">La Bibbia, chiara e vicina.</h1>
-                    <p class="subtitle" data-lang-key="hero_subtitle">ParolaViva ti aiuta a leggere i capitoli, capirne il messaggio e ritrovare parole utili per la vita di ogni giorno.</p>
+                    <p class="eyebrow">Centro Chiesa</p>
+                    <h1 data-lang-key="hero_title">La fede, chiara e vicina.</h1>
+                    <p class="subtitle" data-lang-key="hero_subtitle">Centro Chiesa ti aiuta a leggere la Bibbia, seguire la liturgia del giorno, capire come è fatta la Chiesa e percorrere il cammino del catechismo.</p>
+                    <div class="hero-actions">
+                        <a class="btn btn-primary" href="bibbia.html" data-lang-key="hero_cta_bible">Apri la Bibbia</a>
+                        <a class="btn btn-secondary" href="giorno.html" data-lang-key="hero_cta_today">Cosa si celebra oggi</a>
+                    </div>
                 </div>
             </div>
         </section>
 
-        <!-- VERSETTO DEL GIORNO -->
+        <!-- OGGI -->
+        <section id="oggi" class="section" style="padding-top:0">
+            <div class="container">
+                <div class="today-card" id="today-card" aria-live="polite">
+                    <div class="today-swatch" id="today-swatch"></div>
+                    <div>
+                        <p class="eyebrow" style="margin-bottom:0.2rem" data-lang-key="today_eyebrow">Oggi nella liturgia</p>
+                        <h3 id="today-title">…</h3>
+                        <p id="today-sub"></p>
+                    </div>
+                    <a class="btn btn-secondary" href="giorno.html" data-lang-key="today_open">Apri il giorno</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- SEZIONI -->
+        <section id="sezioni" class="section section-highlight">
+            <div class="container">
+                <div class="section-heading">
+                    <h2 data-lang-key="sections_title">Esplora Centro Chiesa</h2>
+                </div>
+                <div class="sections-grid">
+                    <a class="section-card" href="bibbia.html"><span class="card-icon" aria-hidden="true">📖</span><h3 data-lang-key="sec_bible_title">Bibbia</h3><p data-lang-key="sec_bible_text">Tutti i 73 libri, capitolo per capitolo, con commenti pensati per i giovani.</p><span class="card-link" data-lang-key="go">Vai</span></a>
+                    <a class="section-card" href="giorno.html"><span class="card-icon" aria-hidden="true">📅</span><h3 data-lang-key="sec_today_title">Oggi</h3><p data-lang-key="sec_today_text">Tempo liturgico e colore di qualsiasi giorno, in più riti.</p><span class="card-link" data-lang-key="go">Vai</span></a>
+                    <a class="section-card" href="paramenti.html"><span class="card-icon" aria-hidden="true">🎨</span><h3 data-lang-key="sec_vestments_title">Paramenti</h3><p data-lang-key="sec_vestments_text">Colori e vesti liturgiche: che cosa sono e che cosa significano.</p><span class="card-link" data-lang-key="go">Vai</span></a>
+                    <a class="section-card" href="chiesa.html"><span class="card-icon" aria-hidden="true">⛪</span><h3 data-lang-key="sec_church_title">Chiesa</h3><p data-lang-key="sec_church_text">Gerarchia, luoghi, santi, documenti e storia spiegati con semplicità.</p><span class="card-link" data-lang-key="go">Vai</span></a>
+                    <a class="section-card" href="catechismo.html"><span class="card-icon" aria-hidden="true">✝️</span><h3 data-lang-key="sec_catechism_title">Catechismo</h3><p data-lang-key="sec_catechism_text">Cammini di fede divisi per anni, con lezioni pronte da usare.</p><span class="card-link" data-lang-key="go">Vai</span></a>
+                </div>
+            </div>
+        </section>
+
+        <!-- VERSETTO -->
         <section id="verse" class="section">
             <div class="container">
                 <div class="verse-of-the-day">
-                    <p class="verse-text" data-lang-key="verse_text">"Poiché dove due o tre sono riuniti nel mio nome, lì sono io in mezzo a loro."</p>
-                    <p class="verse-reference" data-lang-key="verse_reference">Matteo 18:20</p>
+                    <p class="verse-text" data-lang-key="verse_text">"Dove sono due o tre riuniti nel mio nome, lì sono io in mezzo a loro."</p>
+                    <p class="verse-reference" data-lang-key="verse_reference">Matteo 18,20</p>
                 </div>
             </div>
         </section>
 
-        <!-- SEZIONE PERCHÉ PER GIOVANI -->
+        <!-- PERCHÉ PER I GIOVANI -->
         <section id="perche-giovani" class="section section-highlight">
             <div class="container">
                 <div class="split-layout">
                     <div class="split-content">
-                        <h2 data-lang-key="why_youth_title">Perché per i Giovani?</h2>
-                        <p data-lang-key="why_youth_text">I giovani hanno un cuore aperto, curioso e pronto a meravigliarsi. Proporre la Bibbia in modo semplice e coinvolgente permette loro di capire che questi insegnamenti non sono solo storie antiche, ma parole vive che possono accompagnarli ogni giorno, offrendo risposte alle grandi domande della vita.</p>
+                        <h2 data-lang-key="why_youth_title">Perché per i giovani?</h2>
+                        <p data-lang-key="why_youth_text">I giovani hanno un cuore aperto, curioso e pronto a meravigliarsi. Proporre la fede in modo semplice e coinvolgente permette loro di capire che questi insegnamenti non sono solo storie antiche, ma parole vive che possono accompagnarli ogni giorno, offrendo risposte alle grandi domande della vita.</p>
                     </div>
-                    <div class="split-image"></div>
+                    <div class="split-image" aria-hidden="true"></div>
                 </div>
             </div>
         </section>
 
-        <!-- FEATURES ALTERNATE -->
+        <!-- COME FUNZIONA -->
         <section id="features" class="section">
             <div class="container">
                 <div class="feature-list-item">
@@ -113,11 +155,12 @@
         <section class="cta-section">
             <div class="container">
                 <h2 data-lang-key="cta_title">Inizia da un capitolo</h2>
-                <p data-lang-key="cta_subtitle">Apri il menu della Bibbia, scegli il libro e lasciati guidare passo dopo passo.</p>
+                <p data-lang-key="cta_subtitle">Apri la Bibbia, scegli il libro e lasciati guidare passo dopo passo.</p>
+                <a class="btn" href="bibbia.html" data-lang-key="hero_cta_bible">Apri la Bibbia</a>
             </div>
         </section>
 
-        <!-- SEZIONE CONTATTI -->
+        <!-- CONTATTI -->
         <section id="contatti" class="section">
             <div class="container">
                 <div class="contact-wrapper">
@@ -125,24 +168,20 @@
                     <p data-lang-key="contact_subtitle">Per domande, suggerimenti o riflessioni, puoi contattarci qui.</p>
                     <div class="contact-links">
                         <a href="mailto:s.ambrogiocorti@gmail.com" class="contact-link">s.ambrogiocorti@gmail.com</a>
-                        <a href="https://www.instagram.com/_parolaviva_" target="_blank" class="contact-link" aria-label="Instagram" data-lang-key="contact_follow">Instagram</a>
                     </div>
                 </div>
             </div>
         </section>
     </main>
 
-    <!-- FOOTER -->
-    <footer>
-        <div class="container">
-            <p data-lang-key="footer_text">&copy; 2026 Ambrogio Corti - Centro Chiesa</p>
-        </div>
-    </footer>
+    <footer></footer>
 
     <!-- SCRIPTS -->
     <script src="assets/js/main.js"></script>
     <script src="assets/js/bible-menu.js"></script>
     <script src="assets/js/lang.js"></script>
     <script src="assets/js/theme.js"></script>
+    <script src="assets/js/liturgy.js"></script>
+    <script src="assets/js/home.js"></script>
 </body>
 </html>

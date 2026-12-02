@@ -1,0 +1,123 @@
+/* Centro Chiesa – pagina capitolo (capitolo.html?libro=lc&cap=15) */
+(function () {
+    'use strict';
+    var CC = window.CC;
+    var titleEl = document.getElementById('chapter-title');
+    var textEl = document.getElementById('chapter-text');
+    var commEl = document.getElementById('commentary-text');
+    var bookId = CC.param('libro');
+    var cap = parseInt(CC.param('cap'), 10) || 1;
+    var data = null;
+
+    function findBook(libri, id) {
+        var found = null;
+        libri.gruppi.forEach(function (g) {
+            g.libri.forEach(function (b, i) {
+                if (b.id === id) found = { book: b, group: g };
+            });
+        });
+        return found;
+    }
+
+    function allBooks(libri) {
+        var list = [];
+        libri.gruppi.forEach(function (g) { list = list.concat(g.libri); });
+        return list;
+    }
+
+    function chapterUrl(id, c) { return 'capitolo.html?libro=' + encodeURIComponent(id) + '&cap=' + c; }
+
+    function render() {
+        var en = CC.lang() === 'en';
+        if (!data || !data.found) {
+            titleEl.textContent = en ? 'Chapter not found' : 'Capitolo non trovato';
+            textEl.innerHTML = '<p>' + (en ? 'Choose a book from the ' : 'Scegli un libro dall\'') +
+                '<a href="bibbia.html">' + (en ? 'index of the Bible' : 'indice della Bibbia') + '</a>.</p>';
+            document.getElementById('commentary-section').hidden = true;
+            return;
+        }
+        var b = data.found.book;
+        var name = CC.t(b, 'nome');
+        var label = name + ' ' + cap;
+        titleEl.textContent = label;
+        document.title = label + ' – Centro Chiesa';
+
+        var html = '<p class="breadcrumb"><a href="bibbia.html">' + (en ? 'Bible' : 'Bibbia') + '</a> › ' +
+            CC.escape(CC.t(data.found.group, 'nome')) + ' › ' + CC.escape(name) + '</p>';
+
+        var c = data.commento;
+        if (c) {
+            html += '<p><span class="tag">' + CC.escape(c.tema) + '</span></p>';
+            html += '<h2>' + (en ? 'What this chapter is about' : 'Di cosa parla') + '</h2><p>' + CC.escape(c.sintesi) + '</p>';
+        }
+        if (data.testo && data.testo.versetti) {
+            // versetti: [{ "n": "1", "t": "testo", "titolo": "eventuale titoletto" }] oppure semplici stringhe
+            html += '<div class="bible-text">' + data.testo.versetti.map(function (v, i) {
+                if (typeof v === 'string') v = { n: String(i + 1), t: v };
+                if (v.omesso) return '<span class="verse verse-omitted" id="v' + CC.escape(v.n) + '" title="' + (en ? 'Verse absent from the oldest manuscripts' : 'Versetto assente nei manoscritti più antichi') + '">[' + CC.escape(v.n) + ']</span> ';
+                return (v.titolo ? '<h3 class="pericope">' + CC.escape(v.titolo) + '</h3>' : '') +
+                    '<span class="verse" id="v' + CC.escape(v.n) + '"><sup class="verse-num">' + CC.escape(v.n) + '</sup>' + CC.escape(v.t) + '</span> ';
+            }).join('') + '</div>';
+            var fonte = data.testo.fonte || (data.info && data.info.copyright);
+            if (fonte) html += '<p class="sources bible-copyright">' + CC.escape(fonte) + '</p>';
+        }
+        // Testo ufficiale CEI 2008 sul sito della CEI (diritti riservati: si rimanda alla fonte)
+        var ceiUrl = 'https://www.bibbiaedu.it/CEI2008/' + data.found.group.testamento + '/' + b.cei + '/' + cap + '/';
+        if (data.testo) html += '<p class="sources"><a href="' + ceiUrl + '" target="_blank" rel="noopener">' + (en ? 'Compare on BibbiaEDU ↗' : 'Confronta su BibbiaEDU ↗') + '</a></p>';
+        else html += '<div class="read-cei"><a class="btn btn-primary" href="' + ceiUrl + '" target="_blank" rel="noopener">' +
+            (en ? 'Read ' : 'Leggi ') + CC.escape(label) + (en ? ' on BibbiaEDU' : ' su BibbiaEDU') + ' ↗</a>' +
+            '<p>' + (en ? 'Official text of the Italian Bishops\' Conference (CEI 2008), on bibbiaedu.it.' : 'Testo ufficiale della Conferenza Episcopale Italiana (CEI 2008), su bibbiaedu.it.') + '</p></div>';
+
+        // Navigazione tra capitoli
+        var books = allBooks(data.libri);
+        var idx = books.indexOf(b);
+        var prev = cap > 1 ? chapterUrl(b.id, cap - 1) : (idx > 0 ? chapterUrl(books[idx - 1].id, books[idx - 1].capitoli) : null);
+        var next = cap < b.capitoli ? chapterUrl(b.id, cap + 1) : (idx < books.length - 1 ? chapterUrl(books[idx + 1].id, 1) : null);
+        html += '<nav class="chapter-nav" aria-label="' + (en ? 'Chapters' : 'Capitoli') + '">' +
+            (prev ? '<a class="btn btn-secondary" href="' + prev + '">← ' + (en ? 'Previous' : 'Precedente') + '</a>' : '<span></span>') +
+            '<a class="btn btn-secondary" href="bibbia.html#libro-' + b.id + '">' + (en ? 'All chapters' : 'Tutti i capitoli') + '</a>' +
+            (next ? '<a class="btn btn-secondary" href="' + next + '">' + (en ? 'Next' : 'Successivo') + ' →</a>' : '<span></span>') +
+            '</nav>';
+        textEl.innerHTML = html;
+
+        if (c) {
+            var ch = c.commento.map(function (p) { return '<p>' + CC.escape(p) + '</p>'; }).join('');
+            if (c.domande && c.domande.length) {
+                ch += '<div class="questions-box"><h3>' + (en ? 'Questions for reflection' : 'Domande per riflettere') + '</h3><ol>' +
+                    c.domande.map(function (q) { return '<li>' + CC.escape(q) + '</li>'; }).join('') + '</ol></div>';
+            }
+            commEl.innerHTML = ch;
+        } else {
+            commEl.innerHTML = '<p>' + (en ? 'Commentary not yet available for this chapter.' : 'Il commento per questo capitolo non è ancora disponibile.') + '</p>';
+        }
+    }
+
+    Promise.all([
+        CC.fetchJSON('assets/data/libri.json'),
+        CC.fetchJSON('assets/data/commenti.json').catch(function () { return {}; })
+    ]).then(function (res) {
+        var libri = res[0];
+        var found = bookId ? findBook(libri, bookId) : null;
+        if (found && (cap < 1 || cap > found.book.capitoli)) found = null;
+        data = { libri: libri, found: found, commento: found ? res[1][bookId + '-' + cap] : null };
+        if (!found) return render();
+        // Testo opzionale: assets/data/bibbia/<libro>-<cap>.json  { "versetti": [...], "fonte": "..." }
+        // l'indice elenca i capitoli il cui testo è già presente (es. "lc-15")
+        return Promise.all([
+            CC.fetchJSON('assets/data/bibbia/indice.json'),
+            CC.fetchJSON('assets/data/bibbia/info.json').catch(function () { return {}; })
+        ])
+            .then(function (r) {
+                var idx = r[0]; data.info = r[1];
+                if (idx.indexOf(bookId + '-' + cap) === -1) return;
+                return CC.fetchJSON('assets/data/bibbia/' + bookId + '-' + cap + '.json').then(function (t) { data.testo = t; });
+            })
+            .catch(function () { /* testo non ancora presente */ })
+            .then(render);
+    }).catch(function () {
+        titleEl.textContent = 'Errore';
+        textEl.innerHTML = '<p class="notice">Impossibile caricare i dati. Riprova più tardi.</p>';
+    });
+
+    document.addEventListener('languagechange', render);
+})();
