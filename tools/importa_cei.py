@@ -87,7 +87,7 @@ def job(args):
         return key, 'EMPTY ' + url, 0
     with open(path, 'w', encoding='utf-8') as f:
         json.dump({'versetti': verses}, f, ensure_ascii=False, separators=(',', ':'))
-    time.sleep(1.5)
+    time.sleep(0.5)
     return key, 'ok', len(verses)
 
 
