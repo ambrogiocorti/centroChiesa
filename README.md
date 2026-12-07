@@ -36,6 +36,15 @@ assets/
   img/                   logo, favicon, segnaposto
 ```
 
+## Riti
+
+Il sito si legge in tre riti: **romano**, **ambrosiano** e **bizantino** (Chiese cattoliche italo-albanesi). Il rito si sceglie dal menu in alto (o con `?rito=roman|ambrosian|byzantine`) e resta salvato nel browser; le pagine ascoltano l'evento `ritechange`.
+
+- `liturgy.js` calcola tempo, colore e celebrazione per ogni rito (romano, 1962, ambrosiano, bizantino).
+- Letture: `assets/data/liturgia/` (romano), `assets/data/liturgia/ambrosiano/` e `assets/data/liturgia/bizantino/`, ognuna con il proprio `indice.json`.
+- Paramenti: elenco latino e bizantino in `paramenti.html`.
+- Catechismo: ogni lezione può avere un campo `riti` con paragrafi per `roman`, `ambrosian`, `byzantine`.
+
 ## Aggiungere contenuti
 
 - **Commento a un capitolo**: aggiungi una voce in `assets/data/commenti.json`, ad esempio `"mc-4": { "tema", "sintesi", "commento": [...], "domande": [...] }`.

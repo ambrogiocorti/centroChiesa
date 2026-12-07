@@ -56,6 +56,7 @@
             l.racconto.map(function (p) { return '<p>' + CC.escape(p) + '</p>'; }).join('') + '</section>' +
             '<section class="lesson-section"><h2>🧩 ' + (en ? 'Activities' : 'Attività') + '</h2><ul>' +
             l.attivita.map(function (x) { return '<li>' + CC.escape(x) + '</li>'; }).join('') + '</ul></section>' +
+            riteBox(l) +
             '<div class="prayer-box"><p>' + CC.escape(l.preghiera) + '</p></div>';
 
         var prev = a.lezioni[found.index - 1], next = a.lezioni[found.index + 1];
@@ -64,6 +65,14 @@
             (next ? '<a class="btn btn-secondary" href="lezione-catechismo.html?lezione=' + next.id + '">' + CC.escape(next.titolo) + ' →</a>' : '<span></span>') +
             '</nav>';
         body.innerHTML = html;
+    }
+
+    // Approfondimento per il rito scelto (romano, ambrosiano, bizantino)
+    function riteBox(l) {
+        var rt = CC.rite ? CC.rite() : 'roman', x = l.riti && l.riti[rt];
+        if (!x) return '';
+        return '<section class="lesson-section rite-note"><h2>⛪ ' + CC.escape((CC.lang() === 'en' ? 'In the ' + CC.riteLabel(rt) + ' rite' : 'Nel rito ' + CC.riteLabel(rt).toLowerCase())) + '</h2>' +
+            x.map(function (p) { return '<p>' + CC.escape(p) + '</p>'; }).join('') + '</section>';
     }
 
     function render() { if (!db) return; isLessonPage ? renderLesson() : renderList(); }
@@ -76,6 +85,7 @@
         renderList();
     });
     document.addEventListener('languagechange', render);
+    document.addEventListener('ritechange', render);
 
     CC.fetchJSON('assets/data/catechismo.json').then(function (d) { db = d; render(); }).catch(function () {
         var el = document.getElementById(isLessonPage ? 'lesson-body' : 'lessons-list-container');

@@ -3,9 +3,18 @@
     'use strict';
     var CC = window.CC, L = window.Liturgy, esc = CC.escape;
     var input = document.getElementById('date-input');
-    var indice = null;
-    var COLOR_KEYS = { bianco: 'white', rosso: 'red', verde: 'green', viola: 'violet', rosa: 'rose', nero: 'black', oro: 'gold' };
-    var READING_TITLES = ['Prima Lettura', 'Salmo Responsoriale', 'Seconda Lettura', 'Acclamazione al Vangelo', 'Vangelo', 'Lettura', 'Sequenza'];
+    var COLOR_KEYS = { bianco: 'white', rosso: 'red', verde: 'green', viola: 'violet', rosa: 'rose', nero: 'black', oro: 'gold', porpora: 'purple', azzurro: 'blue' };
+    var READING_TITLES = ['Prima Lettura', 'Salmo Responsoriale', 'Seconda Lettura', 'Acclamazione al Vangelo', 'Vangelo', 'Lettura', 'Sequenza',
+        'Salmo', 'Epistola', 'Lettura vigiliare', 'Prokimenon', 'Apostolo', 'Alleluia'];
+    // Dove si trovano le letture di ogni rito
+    var DATA_DIR = { roman: 'assets/data/liturgia/', ambrosian: 'assets/data/liturgia/ambrosiano/', byzantine: 'assets/data/liturgia/bizantino/' };
+    var MASS_NAME = {
+        roman: ['Letture della Messa', 'Readings of the Mass', 'Preghiere della Messa', 'Prayers of the Mass'],
+        ambrosian: ['Letture della Messa ambrosiana', 'Readings of the Ambrosian Mass', 'Preghiere della Messa', 'Prayers of the Mass'],
+        byzantine: ['Letture della Divina Liturgia', 'Readings of the Divine Liturgy', 'Altri testi', 'Other texts']
+    };
+    var indici = {};
+    function rite() { return DATA_DIR[CC.rite()] ? CC.rite() : 'roman'; }
 
     function en() { return CC.lang() === 'en'; }
     function iso(d) { return d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0'); }
@@ -16,7 +25,7 @@
     }
     function setDate(v) {
         input.value = v;
-        history.replaceState(null, '', '?data=' + v);
+        history.replaceState(null, '', '?data=' + v + (CC.param('rito') ? '&rito=' + CC.param('rito') : ''));
         load();
     }
     function sentence(s) { // "III DOMENICA DI AVVENTO" -> "III Domenica di Avvento"
@@ -47,20 +56,22 @@
     }
 
     function messaHtml(sezioni) {
-        var readings = [], prayers = [];
+        var readings = [], prayers = [], names = MASS_NAME[rite()];
         sezioni.forEach(function (s) {
             (READING_TITLES.indexOf(s.titolo) !== -1 || (s.rubrica && readings.length && !prayers.length) ? readings : prayers).push(s);
         });
-        return '<h2>' + (en() ? 'Readings of the Mass' : 'Letture della Messa') + '</h2>' +
-            readings.map(function (s) { return sectionHtml(s, s.titolo === 'Vangelo' || s.titolo === 'Prima Lettura'); }).join('') +
-            (prayers.length ? '<h3 class="prayers-title">' + (en() ? 'Prayers of the Mass' : 'Preghiere della Messa') + '</h3>' + prayers.map(function (s) { return sectionHtml(s, false); }).join('') : '');
+        var first = readings.filter(function (s) { return !s.rubrica; })[0];
+        return '<h2>' + names[en() ? 1 : 0] + '</h2>' +
+            readings.map(function (s) { return sectionHtml(s, s.titolo === 'Vangelo' || s === first); }).join('') +
+            (prayers.length ? '<h3 class="prayers-title">' + names[en() ? 3 : 2] + '</h3>' + prayers.map(function (s) { return sectionHtml(s, false); }).join('') : '');
     }
 
     function render(day, data) {
         var date = new Date(day + 'T12:00:00');
         var dateLabel = date.toLocaleDateString(en() ? 'en-GB' : 'it-IT', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' });
         dateLabel = dateLabel.charAt(0).toUpperCase() + dateLabel.slice(1);
-        var calc = L.forDate(day, 'roman');
+        var rt = rite();
+        var calc = L.forDate(day, rt);
         var colorKey = data && COLOR_KEYS[data.colore] || calc.color;
         var c = L.COLORS[colorKey] || calc.colorInfo;
         var title = data && data.titolo ? sentence(data.titolo) : (calc.celebration || (en() ? 'Weekday' : 'Feria'));
@@ -69,8 +80,8 @@
             '<div class="today-card"><div class="today-swatch" style="background:' + c.hex + '"></div><div>' +
             '<p class="eyebrow" style="margin-bottom:0.2rem">' + esc(dateLabel) + '</p>' +
             '<h2 class="day-title">' + esc(title) + '</h2>' +
-            '<p>' + esc(calc.season) + ' · ' + (en() ? 'Colour: ' + c.en : 'Colore: ' + c.it) + '</p></div>' +
-            '<a class="btn btn-secondary" href="paramenti.html?colore=' + colorKey + '">' + (en() ? 'About this colour' : 'Il colore') + '</a></div>';
+            '<p>' + esc(CC.riteLabel(rt) ? (en() ? CC.riteLabel(rt) + ' rite' : 'Rito ' + CC.riteLabel(rt).toLowerCase()) : '') + ' · ' + esc(calc.season) + ' · ' + (en() ? 'Colour: ' + c.en : 'Colore: ' + c.it) + '</p></div>' +
+            '<a class="btn btn-secondary" href="paramenti.html?colore=' + colorKey + '&rito=' + rt + '">' + (en() ? 'About this colour' : 'Il colore') + '</a></div>';
 
         var r = document.getElementById('day-readings');
         if (data && data.sezioni) {
@@ -78,12 +89,15 @@
             (data.altre_messe || []).forEach(function (m) {
                 html += '<details class="other-mass"><summary>' + esc(sentence(m.titolo)) + '</summary>' + messaHtml(m.sezioni) + '</details>';
             });
-            html += '<p class="sources">' + (en() ? 'Source: ' : 'Fonte: ') + esc(data.fonte || '') + '. Testi liturgici © CEI.</p>';
+            html += '<p class="sources">' + (en() ? 'Source: ' : 'Fonte: ') + esc(data.fonte || '') + '. ' + esc(data.copyright || 'Testi liturgici © CEI.') + '</p>';
             r.innerHTML = html;
         } else {
+            var other = rt !== 'roman' ? ' <a href="#" id="show-roman">' + (en() ? 'Show the Roman rite readings' : 'Mostra le letture del rito romano') + '</a>' : '';
             r.innerHTML = '<p class="notice">' + (en()
-                ? 'The readings for this day are not available yet. Season and colour are calculated automatically.'
-                : 'Le letture di questo giorno non sono ancora disponibili. Tempo e colore sono calcolati automaticamente.') + '</p>';
+                ? 'The readings of the ' + CC.riteLabel(rt) + ' rite for this day are not available yet. Season and colour are calculated automatically.'
+                : 'Le letture del rito ' + CC.riteLabel(rt).toLowerCase() + ' per questo giorno non sono ancora disponibili. Tempo e colore sono calcolati automaticamente.') + other + '</p>';
+            var sr = document.getElementById('show-roman');
+            if (sr) sr.addEventListener('click', function (e) { e.preventDefault(); CC.setRite('roman'); });
         }
 
         var s = document.getElementById('day-saint');
@@ -103,8 +117,10 @@
     function renderRites(day) {
         var box = document.getElementById('rite-checkboxes');
         var checked = Array.prototype.map.call(box.querySelectorAll('input:checked'), function (i) { return i.value; });
-        if (!box.children.length) checked = ['ambrosian'];
-        box.innerHTML = Object.keys(L.RITES).filter(function (k) { return k !== 'roman'; }).map(function (k) {
+        var rt = rite();
+        if (!box.children.length || box.getAttribute('data-for') !== rt) checked = Object.keys(L.RITES).filter(function (k) { return k !== rt && k !== 'roman-tridentine'; });
+        box.setAttribute('data-for', rt);
+        box.innerHTML = Object.keys(L.RITES).filter(function (k) { return k !== rt; }).map(function (k) {
             return '<label><input type="checkbox" value="' + k + '"' + (checked.indexOf(k) !== -1 ? ' checked' : '') + '> ' + esc(en() ? L.RITES[k].label_en : L.RITES[k].label) + '</label>';
         }).join('');
         document.getElementById('day-results').innerHTML = checked.filter(function (k) { return L.RITES[k]; }).map(function (k) {
@@ -115,13 +131,26 @@
         }).join('');
     }
 
+    function index(rt) {
+        if (!indici[rt]) indici[rt] = CC.fetchJSON(DATA_DIR[rt] + 'indice.json').catch(function () { return []; });
+        return indici[rt];
+    }
     function load() {
-        var day = input.value;
+        var day = input.value, rt = rite();
         if (!day) return;
-        var p = indice && indice.indexOf(day) !== -1
-            ? CC.fetchJSON('assets/data/liturgia/' + day + '.json').catch(function () { return null; })
-            : Promise.resolve(null);
-        p.then(function (data) { render(day, data); });
+        var own = index(rt).then(function (i) {
+            return i.indexOf(day) !== -1 ? CC.fetchJSON(DATA_DIR[rt] + day + '.json').catch(function () { return null; }) : null;
+        });
+        // Il santo del giorno del Martirologio Romano vale anche per il rito ambrosiano
+        var roman = rt === 'ambrosian' ? index('roman').then(function (i) {
+            return i.indexOf(day) !== -1 ? CC.fetchJSON(DATA_DIR.roman + day + '.json').catch(function () { return null; }) : null;
+        }) : Promise.resolve(null);
+        Promise.all([own, roman]).then(function (res) {
+            var data = res[0];
+            if (rt === 'ambrosian' && res[1] && res[1].santo) { data = data || {}; if (!data.santo) data.santo = res[1].santo; }
+            if (data && !data.sezioni && !data.santo) data = null;
+            render(day, data);
+        });
     }
 
     document.getElementById('day-prev').addEventListener('click', function () { shift(-1); });
@@ -130,7 +159,8 @@
     input.addEventListener('change', function () { setDate(input.value); });
     document.getElementById('rite-checkboxes').addEventListener('change', function () { renderRites(input.value); });
     document.addEventListener('languagechange', load);
+    document.addEventListener('ritechange', load);
 
     input.value = CC.param('data') || L.todayIso();
-    CC.fetchJSON('assets/data/liturgia/indice.json').catch(function () { return []; }).then(function (i) { indice = i; load(); });
+    load();
 })();

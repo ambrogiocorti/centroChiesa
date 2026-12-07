@@ -2,7 +2,7 @@
    Centro Chiesa – calcolo del tempo liturgico e del colore
    Calcolo algoritmico (data della Pasqua + regole del calendario).
    Copre tempi, domeniche e principali solennità e feste.
-   Non include ancora santi del giorno e letture (dataset in arrivo).
+   Santi e letture del giorno arrivano dai file in assets/data/liturgia.
    ========================================================= */
 (function () {
     'use strict';
@@ -32,7 +32,11 @@
         green: { it: 'Verde', en: 'Green', hex: '#1f8a3b' },
         violet: { it: 'Viola', en: 'Violet', hex: '#6a3dc8' },
         rose: { it: 'Rosa', en: 'Rose', hex: '#f08db1' },
-        black: { it: 'Nero', en: 'Black', hex: '#1b1b1b' }
+        black: { it: 'Nero', en: 'Black', hex: '#1b1b1b' },
+        // Tradizione bizantina: i colori non sono fissati da norme rigide; si distinguono vesti festive e penitenziali
+        gold: { it: 'Oro', en: 'Gold', hex: '#c9a227' },
+        blue: { it: 'Azzurro', en: 'Blue', hex: '#3b6fc4' },
+        purple: { it: 'Porpora', en: 'Purple', hex: '#6d1a36' }
     };
 
     var ORD = ['', 'I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX', 'X', 'XI', 'XII', 'XIII', 'XIV', 'XV', 'XVI', 'XVII',
@@ -188,10 +192,115 @@
         return base;
     }
 
+
+    // ---------- Rito bizantino (Chiese cattoliche italo-albanesi: calendario gregoriano) ----------
+    function byzantine(date) {
+        var y = date.getUTCFullYear();
+        var E = easter(y);
+        var md = (date.getUTCMonth() + 1) * 100 + date.getUTCDate();
+        var dow = date.getUTCDay(), isSunday = dow === 0;
+        var k = diffDays(date, E);
+        var pentecost = add(E, 49), allSaints = add(E, 56);
+
+        // Grandi feste e feste principali a data fissa
+        var fixed = {
+            101: ['Circoncisione del Signore e San Basilio il Grande', 'white', 'Festa'],
+            106: ['Santa Teofania del Signore', 'white', 'Grande festa'],
+            130: ['Santi Tre Gerarchi: Basilio, Gregorio e Giovanni Crisostomo', 'gold', 'Festa'],
+            202: ['Incontro del Signore (Ipapandì)', 'blue', 'Grande festa'],
+            325: ['Annunciazione della Madre di Dio (Evanghelismòs)', 'blue', 'Grande festa'],
+            624: ['Natività di San Giovanni il Precursore', 'gold', 'Festa'],
+            629: ['Santi Apostoli Pietro e Paolo', 'red', 'Festa'],
+            806: ['Santa Trasfigurazione del Signore', 'white', 'Grande festa'],
+            815: ['Dormizione della Madre di Dio', 'blue', 'Grande festa'],
+            829: ['Decollazione di San Giovanni il Precursore', 'red', 'Festa'],
+            901: ['Inizio dell\'anno liturgico (Indizione)', 'gold', 'Festa'],
+            908: ['Natività della Madre di Dio', 'blue', 'Grande festa'],
+            914: ['Esaltazione universale della Santa Croce', 'purple', 'Grande festa'],
+            1121: ['Ingresso al Tempio della Madre di Dio', 'blue', 'Grande festa'],
+            1206: ['San Nicola, arcivescovo di Mira', 'gold', 'Festa'],
+            1225: ['Natività secondo la carne del Signore', 'white', 'Grande festa'],
+            1226: ['Sinassi della Madre di Dio', 'blue', 'Festa'],
+            1227: ['Santo Stefano, protomartire', 'red', 'Festa']
+        };
+
+        // Ciclo pasquale: Triodio, Grande Quaresima, Grande Settimana, Pentecostario
+        var movable = {
+            '-70': ['Triodio', 'gold', 'Domenica del Pubblicano e del Fariseo'],
+            '-63': ['Triodio', 'gold', 'Domenica del Figliol prodigo'],
+            '-56': ['Triodio', 'gold', 'Domenica di Carnevale (del Giudizio universale)'],
+            '-49': ['Triodio', 'gold', 'Domenica dei Latticini (del Perdono)'],
+            '-48': ['Grande Quaresima', 'purple', 'Lunedì puro: inizio della Grande Quaresima'],
+            '-42': ['Grande Quaresima', 'purple', 'I Domenica di Quaresima – dell\'Ortodossia (le sante icone)'],
+            '-35': ['Grande Quaresima', 'purple', 'II Domenica di Quaresima – San Gregorio Palamas'],
+            '-28': ['Grande Quaresima', 'purple', 'III Domenica di Quaresima – Adorazione della Santa Croce'],
+            '-21': ['Grande Quaresima', 'purple', 'IV Domenica di Quaresima – San Giovanni Climaco'],
+            '-14': ['Grande Quaresima', 'purple', 'V Domenica di Quaresima – Santa Maria Egiziaca'],
+            '-8': ['Grande Quaresima', 'gold', 'Sabato di Lazzaro'],
+            '-7': ['Grande Settimana', 'gold', 'Domenica delle Palme – Ingresso del Signore in Gerusalemme', 'Grande festa'],
+            '-6': ['Grande Settimana', 'purple', 'Grande Lunedì'],
+            '-5': ['Grande Settimana', 'purple', 'Grande Martedì'],
+            '-4': ['Grande Settimana', 'purple', 'Grande Mercoledì'],
+            '-3': ['Grande Settimana', 'purple', 'Grande Giovedì – Mistica Cena'],
+            '-2': ['Grande Settimana', 'black', 'Grande Venerdì – Santa Passione'],
+            '-1': ['Grande Settimana', 'white', 'Grande Sabato – Sepoltura e discesa agli inferi'],
+            '0': ['Pentecostario', 'white', 'Santa e Grande Domenica di Pasqua', 'Festa delle feste'],
+            '7': ['Pentecostario', 'white', 'Domenica di Tommaso (Antipascha)'],
+            '14': ['Pentecostario', 'white', 'Domenica delle Mirofore'],
+            '21': ['Pentecostario', 'white', 'Domenica del Paralitico'],
+            '24': ['Pentecostario', 'white', 'Mezza Pentecoste'],
+            '28': ['Pentecostario', 'white', 'Domenica della Samaritana'],
+            '35': ['Pentecostario', 'white', 'Domenica del Cieco nato'],
+            '38': ['Pentecostario', 'white', 'Congedo della Pasqua (Apodosis)'],
+            '39': ['Pentecostario', 'white', 'Ascensione del Signore', 'Grande festa'],
+            '42': ['Pentecostario', 'white', 'Domenica dei Santi Padri del I Concilio di Nicea'],
+            '49': ['Pentecostario', 'green', 'Santa Pentecoste', 'Grande festa'],
+            '50': ['Pentecostario', 'green', 'Lunedì dello Spirito Santo'],
+            '56': ['Pentecostario', 'gold', 'Domenica di Tutti i Santi']
+        };
+        var m = movable[String(k)];
+        if (m) return r(m[0], m[1], m[2], m[3] || (isSunday ? 'Domenica' : null));
+
+        var season, color, celebration = null;
+        if (k > -70 && k < -48) { season = 'Triodio'; color = 'gold'; }
+        else if (k > -48 && k < -7) { season = 'Grande Quaresima'; color = 'purple'; }
+        else if (k > 0 && k < 7) { season = 'Pentecostario'; color = 'white'; celebration = 'Settimana luminosa (del Rinnovamento)'; }
+        else if (k > 0 && k < 56) { season = 'Pentecostario'; color = 'white'; }
+        else if (md >= 1115 && md <= 1224) { season = 'Digiuno della Natività'; color = 'purple'; }
+        else if (md >= 1225 || md <= 105) { season = 'Dodecaemeron (dal Natale alla Teofania)'; color = 'white'; }
+        else if (date > allSaints && md < 629) { season = 'Digiuno dei Santi Apostoli'; color = 'gold'; }
+        else if (md >= 801 && md <= 814) { season = 'Digiuno della Dormizione'; color = 'gold'; }
+        else { season = 'Tempo dell\'Ottoeco'; color = 'gold'; }
+
+        if (isSunday && !celebration) {
+            if (md >= 1211 && md <= 1217) celebration = 'Domenica dei Santi Progenitori';
+            else if (md >= 1218 && md <= 1224) celebration = 'Domenica dei Santi Padri (prima del Natale)';
+            else if (md >= 1226 || md <= 105) celebration = 'Domenica dopo il Natale';
+            else if (md >= 107 && md <= 113) celebration = 'Domenica dopo la Teofania';
+            else if (date > allSaints) celebration = (diffDays(date, pentecost) / 7) + 'ª Domenica dopo Pentecoste';
+            else if (date < add(E, -70)) {
+                var py = add(easter(y - 1), 49);
+                celebration = (diffDays(date, py) / 7) + 'ª Domenica dopo Pentecoste';
+            }
+        }
+
+        var f = fixed[md];
+        if (f) {
+            // Le grandi feste prevalgono sempre; le altre non nei periodi della Quaresima e della Grande Settimana
+            if (f[2] === 'Grande festa' || !(k > -49 && k < 7)) {
+                return r(season, f[1], f[0] + (isSunday && celebration ? ' · ' + celebration : ''), f[2]);
+            }
+        }
+        if (md === 1224) return r(season, 'purple', 'Vigilia della Natività del Signore');
+        if (md === 105) return r('Tempo dell\'Ottoeco', 'gold', 'Vigilia della Santa Teofania');
+        return r(season, color, celebration, isSunday ? 'Domenica' : null);
+    }
+
     var RITES = {
         roman: { label: 'Rito romano', label_en: 'Roman rite', fn: roman },
         'roman-tridentine': { label: 'Rito romano antico (1962)', label_en: 'Roman rite (1962)', fn: tridentine },
-        ambrosian: { label: 'Rito ambrosiano', label_en: 'Ambrosian rite', fn: ambrosian }
+        ambrosian: { label: 'Rito ambrosiano', label_en: 'Ambrosian rite', fn: ambrosian },
+        byzantine: { label: 'Rito bizantino', label_en: 'Byzantine rite', fn: byzantine }
     };
 
     function parse(iso) { var p = iso.split('-'); return d(+p[0], +p[1], +p[2]); }
