@@ -1,0 +1,65 @@
+{
+ "data": "2026-12-26",
+ "titolo": "SANTO STEFANO, PRIMO MARTIRE – FESTA",
+ "colore": "rosso",
+ "sezioni": [
+  {
+   "titolo": "Antifona",
+   "testo": "Si aprirono le porte del cielo per santo Stefano;\negli è il primo della schiera dei martiri:\nha ricevuto in cielo la corona di gloria.\n\nSi dice il Gloria."
+  },
+  {
+   "titolo": "Colletta",
+   "testo": "Donaci, o Padre, di esprimere con la vita\nil mistero che celebriamo\nnel giorno natalizio di santo Stefano primo martire\ne insegnaci ad amare anche i nostri nemici\nsull'esempio di lui,\nche morendo pregò per i suoi persecutori.\nPer il nostro Signore Gesù Cristo."
+  },
+  {
+   "titolo": "Prima Lettura",
+   "sottotitolo": "Ecco, contemplo i cieli aperti.",
+   "rif": "At 6,8-10.12;7,54-60",
+   "intro": "Dagli Atti degli Apostoli",
+   "testo": "In quei giorni, Stefano, pieno di grazia e di potenza, faceva grandi prodigi e segni tra il popolo. Allora alcuni della sinagoga detta dei Liberti, dei Cirenei, degli Alessandrini e di quelli della Cilìcia e dell'Asia, si alzarono a discutere con Stefano, ma non riuscivano a resistere alla sapienza e allo Spirito con cui egli parlava. E così sollevarono il popolo, gli anziani e gli scribi, gli piombarono addosso, lo catturarono e lo condussero davanti al Sinedrio.\nTutti quelli che sedevano nel Sinedrio, [udendo le sue parole,] erano furibondi in cuor loro e digrignavano i denti contro Stefano. Ma egli, pieno di Spirito Santo, fissando il cielo, vide la gloria di Dio e Gesù che stava alla destra di Dio e disse: «Ecco, contemplo i cieli aperti e il Figlio dell'uomo che sta alla destra di Dio».\nAllora, gridando a gran voce, si turarono gli orecchi e si scagliarono tutti insieme contro di lui, lo trascinarono fuori della città e si misero a lapidarlo. E i testimoni deposero i loro mantelli ai piedi di un giovane, chiamato Saulo. E lapidavano Stefano, che pregava e diceva: «Signore Gesù, accogli il mio spirito». Poi piegò le ginocchia e gridò a gran voce: «Signore, non imputare loro questo peccato». Detto questo, morì.\n\nParola di Dio."
+  },
+  {
+   "titolo": "Salmo Responsoriale",
+   "intro": "Dal Sal 30 (31)",
+   "testo": "R. Alle tue mani, Signore, affido il mio spirito.\n\nSii per me una roccia di rifugio,\nun luogo fortificato che mi salva.\nPerché mia rupe e mia fortezza tu sei,\nper il tuo nome guidami e conducimi. R.\n\nAlle tue mani affido il mio spirito;\ntu mi hai riscattato, Signore, Dio fedele.\nEsulterò e gioirò per la tua grazia,\nperché hai guardato alla mia miseria. R.\n\nLiberami dalla mano dei miei nemici\ne dai miei persecutori:\nsul tuo servo fa' splendere il tuo volto,\nsalvami per la tua misericordia. R."
+  },
+  {
+   "titolo": "Acclamazione al Vangelo",
+   "testo": "Alleluia, alleluia.\n\nBenedetto colui che viene nel nome del Signore;\nil Signore è Dio, egli ci illumina. (Sal 117 (118),26a.27a)\n\nAlleluia."
+  },
+  {
+   "titolo": "Vangelo",
+   "sottotitolo": "Non siete voi a parlare, ma è lo Spirito del Padre vostro.",
+   "rif": "Mt 10,17-22",
+   "intro": "Dal Vangelo secondo Matteo",
+   "testo": "In quel tempo, Gesù disse ai suoi apostoli: «Guardatevi dagli uomini, perché vi consegneranno ai tribunali e vi flagelleranno nelle loro sinagoghe; e sarete condotti davanti a governatori e re per causa mia, per dare testimonianza a loro e ai pagani. Ma, quando vi consegneranno, non preoccupatevi di come o di che cosa direte, perché vi sarà dato in quell'ora ciò che dovrete dire: infatti non siete voi a parlare, ma è lo Spirito del Padre vostro che parla in voi. Il fratello farà morire il fratello e il padre il figlio, e i figli si alzeranno ad accusare i genitori e li uccideranno. Sarete odiati da tutti a causa del mio nome. Ma chi avrà perseverato fino alla fine sarà salvato».\n\nParola del Signore."
+  },
+  {
+   "titolo": "Sulle offerte",
+   "testo": "Ti siano graditi, o Signore,\ni doni del servizio sacerdotale\nche oggi ti presentiamo nella gloriosa memoria\ndel santo martire Stefano.\nPer Cristo nostro Signore."
+  },
+  {
+   "titolo": "Antifona alla comunione",
+   "testo": "Lapidavano Stefano, che pregava e diceva:\n«Signore Gesù, accogli il mio spirito». (At 7,59)"
+  },
+  {
+   "titolo": "Dopo la comunione",
+   "testo": "Ti rendiamo grazie\nper i molteplici doni della tua misericordia, o Padre,\nche ci salvi con la nascita del tuo Figlio\ne ci allieti con la celebrazione del santo martire Stefano.\nPer Cristo nostro Signore."
+  }
+ ],
+ "santo": {
+  "nome": "Santo Stefano, protomartire",
+  "grado": "Festa",
+  "martirologio": "Festa di santo Stefano, protomartire, uomo pieno di fede e di Spirito Santo, che, primo dei sette diaconi scelti dagli Apostoli come loro collaboratori nel ministero, fu anche il primo tra i discepoli del Signore a versare il suo sangue a Gerusalemme, dove, lapidato mentre pregava per i suoi persecutori, rese la sua testimonianza di fede in Cristo Gesù, affermando di vederlo seduto nella gloria alla destra del Padre.",
+  "altri": [
+   "San Dionigi, papa",
+   "San Zenone, vescovo",
+   "San Zosimo, papa",
+   "Sant’Eutimio, vescovo e martire",
+   "Santa Vincenza Maria López Vicuña, vergine",
+   "Beate Agnese Phila, Lucia Khambang e compagne martiri",
+   "Beato Secondo Pollo, sacerdote"
+  ]
+ },
+ "fonte": "Liturgia del giorno e Santo del giorno – chiesacattolica.it (CEI)"
+}

@@ -485,3 +485,41 @@ button.contact-link:hover { background: var(--primary-hover-color); color: #fff;
 .bible-text .verse:target { background: var(--primary-soft-color); border-radius: 4px; }
 .bible-copyright { margin-top: 1rem; color: var(--text-secondary-color); }
 .bible-text .verse-omitted { color: var(--text-secondary-color); font-size: 0.85em; }
+
+/* ---------- Pagina Oggi ---------- */
+.day-page { padding-top: 56px; }
+.page-title { font-size: clamp(1.8rem, 4vw, 2.4rem); }
+.day-nav { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-bottom: 1.25rem; }
+.day-date { min-height: 44px; padding: 8px 12px; border-radius: 12px; border: 1px solid var(--border-color); background: var(--surface-color); color: var(--text-color); font: inherit; }
+.day-title { margin: 0 0 0.2rem; font-size: 1.35rem; }
+.day-layout { display: grid; grid-template-columns: minmax(0, 1fr) 340px; gap: 2rem; align-items: start; margin-top: 2rem; }
+@media (max-width: 900px) { .day-layout { grid-template-columns: 1fr; } }
+.day-aside { display: grid; gap: 1rem; }
+.tool-card { padding: 1.25rem; background: var(--surface-color); border: 1px solid var(--border-color); border-radius: var(--border-radius); box-shadow: var(--shadow-card); }
+.tool-card h3 { margin-bottom: 0.6rem; }
+.saint-card .martyrology { color: var(--text-color); font-style: italic; margin: 0.75rem 0 0.25rem; }
+.saint-card ul { padding-left: 1.1rem; margin: 0.5rem 0 0; font-size: 0.92rem; color: var(--text-secondary-color); }
+.saint-card summary, .other-mass > summary { cursor: pointer; font-weight: 600; color: var(--primary-color); }
+.rite-list { display: grid; gap: 6px; margin-bottom: 0.75rem; }
+.rite-list label { display: flex; gap: 8px; align-items: center; font-weight: 500; color: var(--text-secondary-color); }
+.rite-row { display: flex; gap: 10px; align-items: flex-start; padding: 0.6rem 0; border-top: 1px solid var(--border-color); font-size: 0.92rem; }
+.rite-swatch { width: 22px; height: 22px; border-radius: 6px; border: 1px solid rgba(0,0,0,0.15); flex-shrink: 0; margin-top: 2px; }
+
+.reading { border: 1px solid var(--border-color); border-radius: 12px; background: var(--surface-color); margin-bottom: 0.75rem; }
+.reading > summary { cursor: pointer; padding: 0.9rem 1.1rem; list-style: none; display: flex; flex-wrap: wrap; gap: 8px; align-items: baseline; }
+.reading > summary::-webkit-details-marker { display: none; }
+.reading > summary::after { content: "▾"; margin-left: auto; color: var(--text-secondary-color); }
+.reading[open] > summary::after { content: "▴"; }
+.reading-title { font-family: var(--font-heading); font-weight: 600; font-size: 1.1rem; color: var(--text-color); }
+.reading-ref { font-weight: 600; color: var(--primary-color); font-size: 0.92rem; }
+.reading > :not(summary) { padding: 0 1.1rem; }
+.reading-text { padding-bottom: 0.6rem !important; font-family: var(--font-heading); font-size: 1.08rem; line-height: 1.8; }
+.reading-text p { color: var(--text-color); }
+.reading-sub { font-style: italic; color: var(--text-color); margin-bottom: 0.4rem; }
+.reading-intro { font-size: 0.9rem; margin-bottom: 0.6rem; }
+.reading-gospel { border-left: 4px solid var(--accent-color); }
+.rubric, .rubric-line { color: #b3261e; font-weight: 600; }
+[data-theme="dark"] .rubric, [data-theme="dark"] .rubric-line { color: #ff8a80; }
+.rubric-line { font-size: 0.9rem; margin: 0 0 0.75rem; }
+.prayers-title { margin-top: 1.75rem; }
+.other-mass { margin-top: 1.5rem; padding: 1rem 1.1rem; border: 1px dashed var(--border-color); border-radius: 12px; }

@@ -1,0 +1,65 @@
+{
+ "data": "2026-12-28",
+ "titolo": "SANTI INNOCENTI, MARTIRI – FESTA",
+ "colore": "rosso",
+ "sezioni": [
+  {
+   "titolo": "Antifona",
+   "testo": "I santi Innocenti furono uccisi per Cristo, Agnello senza macchia,\ne in cielo lo seguono cantando sempre: Gloria a te, o Signore.\n\nSi dice il Gloria."
+  },
+  {
+   "titolo": "Colletta",
+   "testo": "O Dio, che oggi nei santi Innocenti\nsei stato glorificato non a parole ma con il martirio,\nconcedi anche a noi di esprimere nella vita\nla fede che professiamo con le labbra.\nPer il nostro Signore Gesù Cristo."
+  },
+  {
+   "titolo": "Prima Lettura",
+   "sottotitolo": "Il sangue di Gesù ci purifica da ogni peccato.",
+   "rif": "1Gv 1,5-2,2",
+   "intro": "Dalla prima lettera di san Giovanni apostolo",
+   "testo": "Figlioli miei, questo è il messaggio che abbiamo udito da lui e che noi vi annunciamo: Dio è luce e in lui non c'è tenebra alcuna. Se diciamo di essere in comunione con lui e camminiamo nelle tenebre, siamo bugiardi e non mettiamo in pratica la verità. Ma se camminiamo nella luce, come egli è nella luce, siamo in comunione gli uni con gli altri, e il sangue di Gesù, il Figlio suo, ci purifica da ogni peccato.\nSe diciamo di essere senza peccato, inganniamo noi stessi e la verità non è in noi. Se confessiamo i nostri peccati, egli è fedele e giusto tanto da perdonarci i peccati e purificarci da ogni iniquità. Se diciamo di non avere peccato, facciamo di lui un bugiardo e la sua parola non è in noi.\nFiglioli miei, vi scrivo queste cose perché non pecchiate; ma se qualcuno ha peccato, abbiamo un Paràclito presso il Padre: Gesù Cristo, il giusto. È lui la vittima di espiazione per i nostri peccati; non soltanto per i nostri, ma anche per quelli di tutto il mondo.\n\nParola di Dio."
+  },
+  {
+   "titolo": "Salmo Responsoriale",
+   "intro": "Dal Sal 123 (124)",
+   "testo": "R. Chi dona la sua vita risorge nel Signore.\nOppure:\nR. A te grida, Signore, il dolore innocente.\n\nSe il Signore non fosse stato per noi,\nquando eravamo assaliti,\nallora ci avrebbero inghiottiti vivi,\nquando divampò contro di noi la loro collera. R.\n\nAllora le acque ci avrebbero travolti,\nun torrente ci avrebbe sommersi;\nallora ci avrebbero sommersi\nacque impetuose. R.\n\nSiamo stati liberati come un passero\ndal laccio dei cacciatori.\nIl nostro aiuto è nel nome del Signore:\negli ha fatto cielo e terra. R."
+  },
+  {
+   "titolo": "Acclamazione al Vangelo",
+   "testo": "Alleluia, alleluia.\n\nNoi ti lodiamo, Dio, ti proclamiamo Signore;\nti acclama la candida schiera dei martiri.\n\nAlleluia."
+  },
+  {
+   "titolo": "Vangelo",
+   "sottotitolo": "Erode mandò a uccidere tutti i bambini che stavano a Betlemme.",
+   "rif": "Mt 2,13-18",
+   "intro": "Dal Vangelo secondo Matteo",
+   "testo": "I Magi erano appena partiti, quando un angelo del Signore apparve in sogno a Giuseppe e gli disse: «Àlzati, prendi con te il bambino e sua madre, fuggi in Egitto e resta là finché non ti avvertirò: Erode infatti vuole cercare il bambino per ucciderlo».\nEgli si alzò, nella notte, prese il bambino e sua madre e si rifugiò in Egitto, dove rimase fino alla morte di Erode, perché si compisse ciò che era stato detto dal Signore per mezzo del profeta:\n«Dall'Egitto ho chiamato mio figlio».\nQuando Erode si accorse che i Magi si erano presi gioco di lui, si infuriò e mandò a uccidere tutti i bambini che stavano a Betlemme e in tutto il suo territorio e che avevano da due anni in giù, secondo il tempo che aveva appreso con esattezza dai Magi.\nAllora si compì ciò che era stato detto per mezzo del profeta Geremìa:\n«Un grido è stato udito in Rama,\nun pianto e un lamento grande:\nRachele piange i suoi figli\ne non vuole essere consolata,\nperché non sono più».\n\nParola del Signore."
+  },
+  {
+   "titolo": "Sulle offerte",
+   "testo": "Accogli, o Signore, i doni dei tuoi servi fedeli\ne purifica coloro che celebrano con devozione i tuoi misteri,\nfonte di salvezza anche per quelli che ancora non ti conoscono.\nPer Cristo nostro Signore."
+  },
+  {
+   "titolo": "Antifona alla comunione",
+   "testo": "Sono stati redenti tra gli uomini\ncome primizie per Dio e per l'Agnello\ne lo seguono ovunque vada. (Cf. Ap 14,4)"
+  },
+  {
+   "titolo": "Dopo la comunione",
+   "testo": "O Padre, concedi con abbondanza la tua salvezza\nai fedeli nutriti dei tuoi santi misteri\nnella festa dei martiri Innocenti che,\nancora incapaci di confessare il nome del tuo Figlio,\nper la sua nascita furono coronati di grazia celeste.\nPer Cristo nostro Signore."
+  }
+ ],
+ "santo": {
+  "nome": "Santi Innocenti martiri",
+  "grado": "Festa",
+  "martirologio": "Festa dei santi Innocenti martiri, i bambini che a Betlemme di Giuda furono uccisi dall’empio re Erode, perché insieme ad essi morisse il bambino Gesù che i Magi avevano adorato, onorati come martiri fin dai primi secoli e primizia di tutti coloro che avrebbero versato il loro sangue per Dio e per l’Agnello.",
+  "altri": [
+   "San Teone, vescovo",
+   "Beata Mattia Nazzareni, badessa",
+   "Sant’Antonio, monaco",
+   "Morte di san Francesco di Sales, vescovo",
+   "San Gaspare del Bufalo, sacerdote",
+   "Beata Caterina Volpicelli, vergine",
+   "Beato Gregorio Khomysyn, vescovo"
+  ]
+ },
+ "fonte": "Liturgia del giorno e Santo del giorno – chiesacattolica.it (CEI)"
+}
