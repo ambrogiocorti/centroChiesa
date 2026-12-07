@@ -91,7 +91,7 @@
                         <div id="vestments-grid" style="display:grid; grid-template-columns: 1fr; gap: 0.75rem;">
                             <!-- filled by JS -->
                         </div>
-                        <p style="margin-top:1rem; font-size:0.92rem;">Le fotografie dei paramenti saranno aggiunte prossimamente.</p>
+                        <p style="margin-top:1rem; font-size:0.85rem; color: var(--text-secondary-color);">Foto da <a href="https://commons.wikimedia.org" target="_blank" rel="noopener">Wikimedia Commons</a> con licenze libere: autore e licenza di ogni immagine sono indicati nella sua pagina, raggiungibile dal dettaglio del paramento.</p>
                     </div>
                 </div>
             </div>
@@ -116,6 +116,7 @@
         <div style="padding: 1.25rem; display:grid; grid-template-columns: 220px minmax(0,1fr); gap: 1.25rem; align-items:start;">
             <div style="background: var(--bg-secondary-color); border:1px solid var(--border-color); border-radius: 10px; padding: 0.8rem;">
                 <img id="popup-image" alt="" style="width:100%; height:auto; border-radius:8px;" src="assets/img/placeholder.svg" />
+                <p id="popup-credit" hidden style="margin:0.5rem 0 0; font-size:0.75rem; color: var(--text-secondary-color);"></p>
             </div>
             <div>
                 <p id="popup-description" style="margin-bottom: 1rem; font-size:1.04rem;">Descrizione...</p>
@@ -131,6 +132,8 @@
         </div>
     </div>
 </div>
+
+<footer></footer>
 
 <script src="assets/js/main.js"></script>
 <script src="assets/js/bible-menu.js"></script>
@@ -169,34 +172,40 @@
 
   // Paramenti (vesti liturgiche)
   var VESTMENTS = [
-    { n: 'Alba', n_en: 'Alb', colored: false, who: 'Tutti i ministri',
+    { n: 'Alba', img: "Catholic priest vesting (La Ravoire Morrow - My Catholic Faith, 1949).png", lic: 'Pubblico dominio', w: 500, n_en: 'Alb', colored: false, who: 'Tutti i ministri',
       d: 'Lunga veste bianca che ricorda la veste del Battesimo: chi serve all\'altare si \"riveste di Cristo\".',
       u: 'Si indossa sotto gli altri paramenti in quasi tutte le celebrazioni.' },
-    { n: 'Amitto', n_en: 'Amice', colored: false, who: 'Sacerdote e diacono',
+    { n: 'Amitto', img: "Catholic Picture Dictionary (Pfeiffer) - Amice.jpg", lic: 'Pubblico dominio', w: 330, n_en: 'Amice', colored: false, who: 'Sacerdote e diacono',
       d: 'Panno rettangolare di lino che si pone sulle spalle e attorno al collo, sotto l\'alba. Simboleggia l\'\"elmo della salvezza\".',
       u: 'Quando l\'alba non copre completamente l\'abito al collo.' },
-    { n: 'Cingolo', n_en: 'Cincture', colored: false, who: 'Tutti i ministri',
+    { n: 'Cingolo', img: "Catholic priest vesting (La Ravoire Morrow - My Catholic Faith, 1949).png", lic: 'Pubblico dominio', w: 500, n_en: 'Cincture', colored: false, who: 'Tutti i ministri',
       d: 'Cordone che stringe l\'alba ai fianchi: richiama la disponibilità a servire.',
       u: 'Con l\'alba, se la sua forma lo richiede.' },
-    { n: 'Stola', n_en: 'Stole', colored: true, who: 'Vescovo, sacerdote, diacono',
+    { n: 'Stola', img: "Chasuble, Stole, and Alb worn by Monsignor John Prendergast, 1891-1913, silk brocade, gold thread, cotton, synthetic material - Saint Ignatius Church, San Francisco, CA - DSC02585.JPG", lic: 'CC0', w: 500, n_en: 'Stole', colored: true, who: 'Vescovo, sacerdote, diacono',
       d: 'Striscia di stoffa del colore del giorno, segno del ministero ordinato. Il sacerdote la porta sul collo; il diacono di traverso, dalla spalla sinistra al fianco destro.',
       u: 'Nella Messa, nei sacramenti e nelle benedizioni.' },
-    { n: 'Casula', n_en: 'Chasuble', colored: true, who: 'Vescovo e sacerdote',
+    { n: 'Casula', img: "Chasuble-saam 1916.6.21.jpg", lic: 'CC0', w: 500, n_en: 'Chasuble', colored: true, who: 'Vescovo e sacerdote',
       d: 'La veste propria di chi presiede la Messa, indossata sopra alba e stola. Avvolgendo tutta la persona ricorda la carità che deve \"coprire\" ogni cosa.',
       u: 'Nella celebrazione della Messa.' },
-    { n: 'Dalmatica', n_en: 'Dalmatic', colored: true, who: 'Diacono',
+    { n: 'Dalmatica', img: "Dalmatic.jpg", lic: 'CC BY-SA 2.5', w: 330, n_en: 'Dalmatic', colored: true, who: 'Diacono',
       d: 'Veste con maniche, propria del diacono, indossata sopra alba e stola. È segno di servizio e di gioia.',
       u: 'Nella Messa e nelle celebrazioni solenni.' },
-    { n: 'Piviale', n_en: 'Cope', colored: true, who: 'Vescovo, sacerdote, diacono',
+    { n: 'Piviale', img: "Piviale dei pappagalli 01.jpg", lic: 'CC BY 2.5', w: 500, n_en: 'Cope', colored: true, who: 'Vescovo, sacerdote, diacono',
       d: 'Ampio mantello aperto davanti e chiuso da un fermaglio.',
       u: 'Nelle processioni, nella benedizione eucaristica, nella Liturgia delle Ore solenne e in altre celebrazioni fuori dalla Messa.' },
-    { n: 'Velo omerale', n_en: 'Humeral veil', colored: false, who: 'Sacerdote o diacono',
+    { n: 'Velo omerale', img: "Humeral veil Poland.jpg", lic: 'CC0', w: 500, n_en: 'Humeral veil', colored: false, who: 'Sacerdote o diacono',
       d: 'Lungo velo posato sulle spalle con cui si avvolgono le mani per portare l\'ostensorio o la pisside: chi lo porta \"scompare\" dietro Gesù.',
       u: 'Nella benedizione eucaristica e nelle processioni con il Santissimo.' },
-    { n: 'Mitra', n_en: 'Mitre', colored: false, who: 'Vescovo',
+    { n: 'Mitra', img: "Catholic Picture Dictionary (Pfeiffer) - Mitre.jpg", lic: 'Pubblico dominio', w: 330, n_en: 'Mitre', colored: false, who: 'Vescovo',
       d: 'Il copricapo del vescovo, con due punte e due nastri sul retro. Richiama la sua missione di pastore e maestro.',
       u: 'Nelle celebrazioni presiedute dal vescovo, in alcuni momenti stabiliti.' }
   ];
+
+  // Foto da Wikimedia Commons (caricate direttamente da upload.wikimedia.org, licenze libere)
+  function imgUrl(v) {
+    return 'https://commons.wikimedia.org/wiki/Special:FilePath/' + encodeURIComponent(v.img.replace(/ /g, '_')) + '?width=' + v.w;
+  }
+  function pageUrl(v) { return 'https://commons.wikimedia.org/wiki/File:' + encodeURIComponent(v.img.replace(/ /g, '_')); }
 
   var select = document.getElementById('ritual-select');
   var grid = document.getElementById('colors-grid');
@@ -229,7 +238,9 @@
     list.innerHTML = VESTMENTS.map(function (v, i) {
       var swatch = v.colored ? c.hex : '#ffffff';
       return '<button type="button" data-v="' + i + '" style="border:1px solid var(--border-color); border-radius:12px; background:var(--surface-color); cursor:pointer; display:grid; grid-template-columns:52px 1fr; align-items:center; gap:12px; padding:10px; text-align:left; color:var(--text-color);">' +
-        '<span style="width:52px;height:52px;border-radius:12px;background:' + swatch + ';border:1px solid var(--border-color);display:flex;align-items:center;justify-content:center;font-size:0.7rem;color:#555">' + (v.colored ? '' : (en() ? 'white' : 'bianco')) + '</span>' +
+        '<span style="position:relative;width:52px;height:52px;border-radius:12px;background:' + swatch + ';border:1px solid var(--border-color);overflow:hidden;display:block">' +
+          (v.img ? '<img src="' + imgUrl(v) + '" alt="" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block" onerror="this.remove()">' : '') +
+          '<span title="' + esc(v.colored ? (en() ? c.en : c.it) : (en() ? 'white' : 'bianco')) + '" style="position:absolute;left:0;right:0;bottom:0;height:8px;background:' + swatch + ';border-top:1px solid rgba(0,0,0,0.15)"></span></span>' +
         '<span><span style="display:block;font-weight:700">' + esc(en() ? v.n_en : v.n) + '</span>' +
         '<span style="display:block;color:var(--text-secondary-color);font-size:0.9rem">' + esc(v.who) + ' · ' + (en() ? 'open details' : 'apri dettagli') + '</span></span></button>';
     }).join('');
@@ -242,6 +253,13 @@
     document.getElementById('popup-color').textContent = v.colored ? (en() ? 'Colour of the day: ' + c.en : 'Colore del giorno: ' + c.it) : (en() ? 'Usually white' : 'Di norma bianco');
     document.getElementById('popup-description').textContent = v.d;
     document.getElementById('popup-uses').textContent = v.u + ' (' + v.who + ')';
+    var im = document.getElementById('popup-image'), cr = document.getElementById('popup-credit');
+    im.onerror = function () { im.onerror = null; im.src = 'assets/img/placeholder.svg'; cr.hidden = true; };
+    if (v.img) {
+      im.src = imgUrl(v); im.alt = (en() ? v.n_en : v.n);
+      cr.innerHTML = (en() ? 'Photo: ' : 'Foto: ') + '<a href="' + pageUrl(v) + '" target="_blank" rel="noopener">Wikimedia Commons</a> · ' + esc(v.lic);
+      cr.hidden = false;
+    } else { im.src = 'assets/img/placeholder.svg'; im.alt = ''; cr.hidden = true; }
     var p = document.getElementById('vestments-popup');
     p.hidden = false;
     document.getElementById('popup-close').focus();

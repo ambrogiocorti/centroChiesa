@@ -1,0 +1,86 @@
+{
+ "data": "2027-01-01",
+ "titolo": "MARIA SANTISSIMA MADRE DI DIO – SOLENNITÀ",
+ "colore": "bianco",
+ "sezioni": [
+  {
+   "titolo": "Antifona",
+   "testo": "Salve, Madre santa: hai dato alla luce il Re\nche governa il cielo e la terra nei secoli dei secoli.\n\nOppure:\n\nOggi la luce splenderà su di noi: è nato per noi il Signore.\nIl suo nome sarà: Consigliere mirabile, Dio potente,\nPadre per sempre, Principe della pace.\nIl suo regno non avrà fine. (Cf. Is 9,1.5; Lc 1,33).\n\nSi dice il Gloria."
+  },
+  {
+   "titolo": "Colletta",
+   "testo": "O Dio, che nella verginità feconda di Maria\nhai donato agli uomini i beni della salvezza eterna,\nfa’ che sperimentiamo la sua intercessione,\npoiché per mezzo di lei abbiamo ricevuto l’autore della vita,\nGesù Cristo, tuo Figlio.\nEgli è Dio, e vive e regna con te."
+  },
+  {
+   "titolo": "Prima Lettura",
+   "sottotitolo": "Porranno il mio nome sugli Israeliti e io li benedirò.",
+   "rif": "Nm 6,22-27",
+   "intro": "Dal libro dei Numeri",
+   "testo": "Il Signore parlò a Mosè e disse: «Parla ad Aronne e ai suoi figli dicendo: \"Così benedirete gli Israeliti: direte loro:\nTi benedica il Signore\ne ti custodisca.\nIl Signore faccia risplendere per te il suo volto\ne ti faccia grazia.\nIl Signore rivolga a te il suo volto\ne ti conceda pace\".\nCosì porranno il mio nome sugli Israeliti e io li benedirò».\n\nParola di Dio."
+  },
+  {
+   "titolo": "Salmo Responsoriale",
+   "intro": "Dal Sal 66 (67)",
+   "testo": "R. Dio abbia pietà di noi e ci benedica.\n\nDio abbia pietà di noi e ci benedica,\nsu di noi faccia splendere il suo volto;\nperché si conosca sulla terra la tua via,\nla tua salvezza fra tutte le genti. R.\n\nGioiscano le nazioni e si rallegrino,\nperché tu giudichi i popoli con rettitudine,\ngoverni le nazioni sulla terra. R.\n\nTi lodino i popoli, o Dio,\nti lodino i popoli tutti.\nCi benedica Dio e lo temano\ntutti i confini della terra. R."
+  },
+  {
+   "titolo": "Seconda Lettura",
+   "sottotitolo": "Dio mandò il suo Figlio, nato da donna.",
+   "rif": "Gal 4,4-7",
+   "intro": "Dalla lettera di san Paolo apostolo ai Gàlati",
+   "testo": "Fratelli, quando venne la pienezza del tempo, Dio mandò il suo Figlio, nato da donna, nato sotto la Legge, per riscattare quelli che erano sotto la Legge, perché ricevessimo l'adozione a figli.\nE che voi siete figli lo prova il fatto che Dio mandò nei nostri cuori lo Spirito del suo Figlio, il quale grida: «Abbà! Padre!».\nQuindi non sei più schiavo, ma figlio e, se figlio, sei anche erede per grazia di Dio.\n\nParola di Dio."
+  },
+  {
+   "titolo": "Acclamazione al Vangelo",
+   "testo": "Alleluia, alleluia.\n\nMolte volte e in diversi modi nei tempi antichi\nDio ha parlato ai padri per mezzo dei profeti;\nultimamente, in questi giorni,\nha parlato a noi per mezzo del Figlio. (Eb 1,1-2)\n\nAlleluia."
+  },
+  {
+   "titolo": "Vangelo",
+   "sottotitolo": "I pastori trovarono Maria e Giuseppe e il bambino. Dopo otto giorni gli fu messo nome Gesù.",
+   "rif": "Lc 2,16-21",
+   "intro": "Dal Vangelo secondo Luca",
+   "testo": "In quel tempo, [i pastori] andarono, senza indugio, e trovarono Maria e Giuseppe e il bambino, adagiato nella mangiatoia. E dopo averlo visto, riferirono ciò che del bambino era stato detto loro.\nTutti quelli che udivano si stupirono delle cose dette loro dai pastori. Maria, da parte sua, custodiva tutte queste cose, meditandole nel suo cuore.\nI pastori se ne tornarono, glorificando e lodando Dio per tutto quello che avevano udito e visto, com'era stato detto loro.\nQuando furono compiuti gli otto giorni prescritti per la circoncisione, gli fu messo nome Gesù, come era stato chiamato dall'angelo prima che fosse concepito nel grembo.\n\nParola del Signore."
+  },
+  {
+   "titolo": "",
+   "testo": "Si dice il Credo.",
+   "rubrica": true
+  },
+  {
+   "titolo": "Sulle offerte",
+   "testo": "O Dio, che nella tua provvidenza\ndai inizio e compimento a tutto il bene che è nel mondo,\nconcedi a noi, nella solennità della divina maternità di Maria,\ndi gustare le primizie del tuo amore misericordioso\nper goderne felicemente i frutti.\nPer Cristo nostro Signore."
+  },
+  {
+   "titolo": "Antifona alla comunione",
+   "testo": "Gesù Cristo è lo stesso\nieri e oggi e sempre. (Eb 13,8)\n\nOppure:\n\nMaria custodiva tutte queste cose, meditandole nel suo cuore. (Lc 2,19)"
+  },
+  {
+   "titolo": "Dopo la comunione",
+   "testo": "I sacramenti ricevuti con gioia, o Signore,\nconducano alla vita eterna noi che ci gloriamo di riconoscere\nla beata sempre Vergine Maria\nMadre del tuo Figlio e Madre della Chiesa.\nPer Cristo nostro Signore."
+  }
+ ],
+ "santo": {
+  "nome": "Maria Santissima Madre di Dio",
+  "grado": "Solennità",
+  "martirologio": "Nell'ottava del Natale del Signore e nel giorno della sua Circoncisione, solennità della santa Madre di Dio, Maria: i Padri del Concilio di Efeso l'acclamarono Theotókos, perché da lei il Verbo prese la carne e il Figlio di Dio abitò in mezzo agli uomini, principe della pace, a cui fu dato il Nome che è al di sopra di ogni nome.",
+  "altri": [
+   "Deposizione di san Basilio",
+   "San Giustino, vescovo",
+   "Sant’Almachio, martire",
+   "Sant’Eugendo, abate",
+   "San Fulgenzio, vescovo",
+   "San Chiaro, abate",
+   "San Frodoberto, abate",
+   "Transito di san Guglielmo, abate",
+   "Transito di sant’Odilone, abate",
+   "Santa Zdisláva",
+   "Beato Ugolino, eremita",
+   "San Giuseppe Maria Tomasi, sacerdote",
+   "San Vincenzo Maria Strambi, vescovo",
+   "Beato Valentino Paquay, sacerdote",
+   "San Sigismondo Gorazdowski, sacerdote",
+   "Beato Mariano Konopiński, sacerdote e martire"
+  ]
+ },
+ "fonte": "Liturgia del giorno e Santo del giorno – chiesacattolica.it (CEI)"
+}

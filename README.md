@@ -9,8 +9,8 @@ Sito statico ([centro-chiesa.it](https://centro-chiesa.it)) che spiega la fede c
 | `index.html` | Home: liturgia di oggi, accesso alle sezioni, contatti |
 | `bibbia.html` | Indice dei 73 libri con ricerca e scelta del capitolo |
 | `capitolo.html?libro=lc&cap=15` | Capitolo: sintesi, testo (quando presente), commento e domande |
-| `giorno.html` | Tempo liturgico, colore e celebrazione di una data (rito romano, 1962, ambrosiano) |
-| `paramenti.html` | Significato dei colori liturgici e dei paramenti |
+| `giorno.html?data=2026-12-08` | Liturgia di un giorno: letture, Vangelo, orazioni, santo, colore e confronto con il rito del 1962 e ambrosiano |
+| `paramenti.html?colore=violet` | Significato dei colori liturgici e dei paramenti, con foto |
 | `chiesa.html` | Mappa della Chiesa, gerarchia, storia, glossario |
 | `dettaglio-chiesa.html?id=pope` | Schede di approfondimento |
 | `catechismo.html`, `lezione-catechismo.html?lezione=1-1` | Percorsi per anno e lezioni |
@@ -31,6 +31,8 @@ assets/
   data/catechismo.json   anni e lezioni
   data/chiesa.json       schede della sezione Chiesa
   data/bibbia/           testo dei capitoli (elencati in indice.json)
+  data/liturgia/         liturgia di ogni giorno (YYYY-MM-DD.json, elencati in indice.json)
+  img/paramenti/         foto dei paramenti (licenze libere, crediti in paramenti.html)
   img/                   logo, favicon, segnaposto
 ```
 
@@ -38,6 +40,7 @@ assets/
 
 - **Commento a un capitolo**: aggiungi una voce in `assets/data/commenti.json`, ad esempio `"mc-4": { "tema", "sintesi", "commento": [...], "domande": [...] }`.
 - **Testo biblico**: il testo CEI 2008 completo (1.328 capitoli, note escluse) è in `assets/data/bibbia/<libro>-<capitolo>.json`, pubblicato con l'autorizzazione della parrocchia. Si rigenera con `python3 tools/importa_cei.py [id libri]` (richiede `beautifulsoup4` e accesso a bibbiaedu.it; salta i capitoli già presenti). La dicitura di copyright è in `assets/data/bibbia/info.json`. I versetti assenti nei manoscritti più antichi (es. Mt 17,21) sono marcati `"omesso": true`.
+- **Liturgia del giorno**: `python3 tools/importa_liturgia.py [AAAA-MM-GG] [giorni]` scarica da chiesacattolica.it letture, orazioni e santo del giorno (predefinito: oggi e i 40 giorni successivi). La GitHub Action `.github/workflows/liturgia.yml` lo esegue ogni notte e fa il commit dei nuovi file. Le letture sono quelle del rito romano.
 - **Lezione di catechismo**: aggiungi un oggetto nell'array `lezioni` dell'anno in `assets/data/catechismo.json`.
 - **Scheda della Chiesa**: aggiungi una chiave in `assets/data/chiesa.json` e il link `dettaglio-chiesa.html?id=<chiave>` in `chiesa.html`.
 

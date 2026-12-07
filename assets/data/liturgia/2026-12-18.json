@@ -1,0 +1,64 @@
+{
+ "data": "2026-12-18",
+ "titolo": "Feria propria del 18 Dicembre",
+ "colore": "viola",
+ "sezioni": [
+  {
+   "titolo": "Antifona",
+   "testo": "Verrà il Cristo, il nostro re,\nl'Agnello annunciato da Giovanni."
+  },
+  {
+   "titolo": "Colletta",
+   "testo": "Oppressi a lungo sotto il giogo del peccato,\naspettiamo, o Padre, la nostra redenzione;\nla nuova nascita del tuo Figlio unigenito\nci liberi dalla schiavitù antica.\nPer il nostro Signore Gesù Cristo."
+  },
+  {
+   "titolo": "Prima Lettura",
+   "sottotitolo": "Susciterò a Davide un germoglio giusto.",
+   "rif": "Ger 23,5-8",
+   "intro": "Dal libro del profeta Geremìa",
+   "testo": "«Ecco, verranno giorni - oracolo del Signore -\nnei quali susciterò a Davide un germoglio giusto,\nche regnerà da vero re e sarà saggio\ned eserciterà il diritto e la giustizia sulla terra.\nNei suoi giorni Giuda sarà salvato\ne Israele vivrà tranquillo,\ne lo chiameranno con questo nome:\nSignore-nostra-giustizia.\nPertanto, ecco, verranno giorni - oracolo del Signore - nei quali non si dirà più: \"Per la vita del Signore che ha fatto uscire gli Israeliti dalla terra d'Egitto!\", ma piuttosto: \"Per la vita del Signore che ha fatto uscire e ha ricondotto la discendenza della casa d'Israele dalla terra del settentrione e da tutte le regioni dove li aveva dispersi!\"; costoro dimoreranno nella propria terra».\n\nParola di Dio."
+  },
+  {
+   "titolo": "Salmo Responsoriale",
+   "intro": "Dal Sal 71 (72)",
+   "testo": "R. Nei suoi giorni fioriranno giustizia e pace.\n\nO Dio, affida al re il tuo diritto,\nal figlio di re la tua giustizia;\negli giudichi il tuo popolo secondo giustizia\ne i tuoi poveri secondo il diritto. R.\n\nPerché egli libererà il misero che invoca\ne il povero che non trova aiuto.\nAbbia pietà del debole e del misero\ne salvi la vita dei miseri. R.\n\nBenedetto il Signore, Dio d'Israele:\negli solo compie meraviglie.\nE benedetto il suo nome glorioso per sempre:\ndella sua gloria sia piena tutta la terra.\nAmen, amen. R."
+  },
+  {
+   "titolo": "Acclamazione al Vangelo",
+   "testo": "Alleluia, alleluia.\n\nO Signore, guida della casa d’Israele,\nche hai dato la Legge a Mosè sul monte Sinai:\nvieni a liberarci con braccio potente.\n\nAlleluia."
+  },
+  {
+   "titolo": "Vangelo",
+   "sottotitolo": "Gesù nascerà da Maria, sposa di Giuseppe, figlio di Davide.",
+   "rif": "Mt 1,18-24",
+   "intro": "Dal Vangelo secondo Matteo",
+   "testo": "Così fu generato Gesù Cristo: sua madre Maria, essendo promessa sposa di Giuseppe, prima che andassero a vivere insieme si trovò incinta per opera dello Spirito Santo. Giuseppe suo sposo, poiché era uomo giusto e non voleva accusarla pubblicamente, pensò di ripudiarla in segreto.\nMentre però stava considerando queste cose, ecco, gli apparve in sogno un angelo del Signore e gli disse: «Giuseppe, figlio di Davide, non temere di prendere con te Maria, tua sposa. Infatti il bambino che è generato in lei viene dallo Spirito Santo; ella darà alla luce un figlio e tu lo chiamerai Gesù: egli infatti salverà il suo popolo dai suoi peccati».\nTutto questo è avvenuto perché si compisse ciò che era stato detto dal Signore per mezzo del profeta:\n«Ecco, la vergine concepirà e darà alla luce un figlio:\na lui sarà dato il nome di Emmanuele»,\nche significa «Dio con noi».\nQuando si destò dal sonno, Giuseppe fece come gli aveva ordinato l'angelo del Signore e prese con sé la sua sposa.\n\nParola del Signore."
+  },
+  {
+   "titolo": "Sulle offerte",
+   "testo": "Il sacrificio che celebriamo, o Signore,\nci renda graditi al tuo nome,\nperché possiamo partecipare\nalla vita eterna del tuo Figlio\nche, facendosi mortale,\nha guarito la nostra mortalità.\nEgli vive e regna nei secoli dei secoli."
+  },
+  {
+   "titolo": "Antifona alla comunione",
+   "testo": "Gli sarà dato il nome di Emmanuele,\nche significa Dio con noi. (Mt 1,23)"
+  },
+  {
+   "titolo": "Dopo la comunione",
+   "testo": "Disponi, o Padre, i nostri cuori\na ricevere nel tempio vivo della Chiesa la tua misericordia,\nperché possiamo prepararci con devota esultanza\nalla festa ormai vicina della nostra redenzione.\nPer Cristo nostro Sgnore."
+  }
+ ],
+ "santo": {
+  "nome": "San Malachia, profeta",
+  "grado": "",
+  "martirologio": "Commemorazione di san Malachia, profeta, che, dopo il ritorno da Babilonia preannunciò il grande giorno del Signore e la sua venuta nel tempio e che sempre e dovunque si deve offrire al suo nome una oblazione pura.",
+  "altri": [
+   "Santi martiri Namfamone, Míggine, Sanámis e Lucítas",
+   "San Gaziano, vescovo",
+   "San Flannano, vescovo",
+   "San Vinebaldo, abate",
+   "Santi Paolo Nguy n Van My, Pietro Truong Van Duong e Pietro Vu Van Truat, martiri",
+   "Beata Nemesia (Giulia) Valle, vergine"
+  ]
+ },
+ "fonte": "Liturgia del giorno e Santo del giorno – chiesacattolica.it (CEI)"
+}
