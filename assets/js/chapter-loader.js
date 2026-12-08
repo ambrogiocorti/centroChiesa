@@ -124,8 +124,8 @@
         // l'indice elenca i capitoli il cui testo è già presente (es. "lc-15")
         return loadText();
     }).catch(function () {
-        titleEl.textContent = 'Errore';
-        textEl.innerHTML = '<p class="notice">Impossibile caricare i dati. Riprova più tardi.</p>';
+        titleEl.textContent = CC.lang() === 'en' ? 'Error' : 'Errore';
+        textEl.innerHTML = '<p class="notice">' + (CC.lang() === 'en' ? 'Could not load the data. Please try again later.' : 'Impossibile caricare i dati. Riprova più tardi.') + '</p>';
     });
 
     document.addEventListener('languagechange', function () { if (data && data.found) loadText(); else render(); });

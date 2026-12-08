@@ -91,6 +91,6 @@
 
     CC.fetchJSON('assets/data/catechismo.json').then(function (d) { db = d; render(); }).catch(function () {
         var el = document.getElementById(isLessonPage ? 'lesson-body' : 'lessons-list-container');
-        if (el) el.innerHTML = '<p class="notice">Impossibile caricare le lezioni. Riprova più tardi.</p>';
+        if (el) el.innerHTML = '<p class="notice">' + (CC.lang() === 'en' ? 'Could not load the lessons. Please try again later.' : 'Impossibile caricare le lezioni. Riprova più tardi.') + '</p>';
     });
 })();

@@ -61,6 +61,6 @@
         document.getElementById('intro-more').innerHTML = more;
     }
     Promise.all([CC.fetchJSON('assets/data/libri.json'), CC.fetchJSON('assets/data/introduzioni.json'), CC.fetchJSON('assets/data/introduzioni-en.json').catch(function () { return null; })]).then(function (d) { data = d; render(); })
-        .catch(function () { document.getElementById('intro-text').innerHTML = '<p class="notice">Impossibile caricare l\'introduzione.</p>'; });
+        .catch(function () { document.getElementById('intro-text').innerHTML = '<p class="notice">' + (CC.lang() === 'en' ? 'Could not load the introduction.' : 'Impossibile caricare l\'introduzione.') + '</p>'; });
     document.addEventListener('languagechange', render);
 })();

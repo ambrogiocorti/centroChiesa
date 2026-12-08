@@ -271,6 +271,6 @@
         var v = CC.param('paramento');
         if (v && db.paramenti[v]) openPopup(v);
     }).catch(function () {
-        document.getElementById('vest-figure').innerHTML = '<p class="notice">Impossibile caricare i paramenti. Riprova più tardi.</p>';
+        document.getElementById('vest-figure').innerHTML = '<p class="notice">' + (CC.lang() === 'en' ? 'Could not load the vestments. Please try again later.' : 'Impossibile caricare i paramenti. Riprova più tardi.') + '</p>';
     });
 })();

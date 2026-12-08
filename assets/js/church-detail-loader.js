@@ -51,6 +51,6 @@
 
     document.addEventListener('languagechange', render);
     CC.fetchJSON('assets/data/chiesa.json').then(function (d) { db = d; render(); }).catch(function () {
-        document.getElementById('detail-desc').innerHTML = '<p class="notice">Impossibile caricare la scheda. Riprova più tardi.</p>';
+        document.getElementById('detail-desc').innerHTML = '<p class="notice">' + (CC.lang() === 'en' ? 'Could not load this page. Please try again later.' : 'Impossibile caricare la scheda. Riprova più tardi.') + '</p>';
     });
 })();
