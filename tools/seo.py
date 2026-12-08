@@ -22,9 +22,9 @@ NAME = 'Centro Chiesa'
 # Pagine con contenuto che dipende dall'indirizzo: canonical sulla pagina generica, fuori dalla sitemap
 DYNAMIC = {'capitolo.html', 'dettaglio-chiesa.html', 'lezione-catechismo.html', 'introduzione.html'}
 # Priorità nella sitemap
-PRIORITY = {'index.html': '1.0', 'giorno.html': '0.9', 'bibbia.html': '0.9', 'preghiere.html': '0.8',
+PRIORITY = {'index.html': '1.0', 'giorno.html': '0.9', 'ore.html': '0.9', 'bibbia.html': '0.9', 'preghiere.html': '0.8',
             'paramenti.html': '0.8', 'chiesa.html': '0.8', 'catechismo.html': '0.8', 'cerca.html': '0.5'}
-CHANGEFREQ = {'index.html': 'daily', 'giorno.html': 'daily'}
+CHANGEFREQ = {'index.html': 'daily', 'giorno.html': 'daily', 'ore.html': 'daily'}
 
 
 def url_of(page):

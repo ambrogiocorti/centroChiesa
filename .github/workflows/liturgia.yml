@@ -21,13 +21,15 @@ jobs:
         run: python3 tools/importa_liturgia.py "$(date -u +%F)" 40
       - name: Letture ambrosiane (chiesadimilano.it)
         run: python3 tools/importa_ambrosiano.py "$(date -u +%F)" 40
+      - name: Liturgia delle Ore (romano e ambrosiano)
+        run: python3 tools/importa_ore.py "$(date -u +%F)" 40
       - name: Indice di ricerca
         run: python3 tools/crea_indice_ricerca.py
       - name: Salva le modifiche
         run: |
           git config user.name "centro-chiesa-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/data/liturgia assets/data/ricerca.json assets/data/ricerca-bibbia.json
+          git add -A assets/data/liturgia assets/data/ore assets/data/ricerca.json assets/data/ricerca-bibbia.json
           if git diff --cached --quiet; then echo "Nessuna novità"; exit 0; fi
           git commit -m "Liturgia del giorno: aggiornamento automatico"
           git push

@@ -54,6 +54,7 @@ def main():
         ('Home', 'index.html', 'Liturgia di oggi, versetto del giorno, sezioni del sito'),
         ('Bibbia', 'bibbia.html', 'Tutti i 73 libri della Bibbia CEI capitolo per capitolo'),
         ('Oggi – liturgia del giorno', 'giorno.html', 'Santo del giorno, letture, Vangelo, colore liturgico, rito romano e ambrosiano'),
+        ('Liturgia delle Ore', 'ore.html', 'Ufficio delle letture, Lodi mattutine, Ora media, Vespri, Compieta, breviario, rito romano e ambrosiano'),
         ('Paramenti', 'paramenti.html', 'Colori liturgici e vesti del sacerdote, del diacono e del vescovo'),
         ('Chiesa', 'chiesa.html', 'Gerarchia, luoghi, santi, documenti, glossario'),
         ('Catechismo', 'catechismo.html', 'Percorsi di catechismo per anni con lezioni'),

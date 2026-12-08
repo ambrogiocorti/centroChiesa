@@ -112,6 +112,8 @@
             s.innerHTML = '';
         }
         renderRites(day);
+        var hl = document.getElementById('day-hours-link');
+        if (hl) hl.href = 'ore.html?data=' + day;
     }
 
     function renderRites(day) {
