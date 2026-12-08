@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Colori liturgici e paramenti – Centro Chiesa</title>
-    <meta name="description" content="Colori liturgici e paramenti: scegli il rito, scegli il colore e scopri i paramenti con spiegazioni in popup." />
+    <meta name="description" content="Colori liturgici e paramenti del rito romano e ambrosiano: una figura vestita con i paramenti che cambiano colore, con le spiegazioni di ciascuno." />
     <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -48,50 +48,35 @@
 </header>
 
 <main>
-    <section class="section" style="padding-top:96px;">
+    <section class="section vest-page">
         <div class="container">
-            <div class="section-heading" style="max-width:860px;">
-                <p class="eyebrow">Colori liturgici & paramenti</p>
-                <h1 data-lang-key="vestments_title" style="font-size:clamp(1.8rem,4vw,2.4rem)">Scopri i paramenti</h1>
-                <p data-lang-key="vestments_subtitle">Seleziona il rito, scegli il colore e apri i dettagli dei paramenti con un popup.</p>
+            <div class="section-heading">
+                <p class="eyebrow">Colori liturgici e paramenti</p>
+                <h1 data-lang-key="vestments_title" class="page-title">Scopri i paramenti</h1>
+                <p data-lang-key="vestments_subtitle">Scegli il rito, la figura e il colore: i paramenti cambiano colore. Tocca un paramento per scoprire che cos'è.</p>
             </div>
 
-            <div style="display:grid; grid-template-columns: minmax(0, 1fr) minmax(320px, 0.9fr); gap: 2rem; align-items:start;">
-                <div>
-                    <div style="padding:1.25rem; background:var(--surface-color); border:1px solid var(--border-color); border-radius:var(--border-radius); box-shadow: var(--shadow-card);">
-                        <h3 style="margin-bottom: 0.75rem;">1. Rito</h3>
-                        <div style="display:grid; gap:0.6rem;">
-                            <label style="display:flex; gap:0.6rem; align-items:center; font-weight:700; color:var(--text-secondary-color);">
-                                <span>📜</span>
-                                <select id="ritual-select" style="width:100%; padding:0.65rem; border:1px solid var(--border-color); border-radius:8px; background:var(--bg-secondary-color); color: var(--text-color); font-weight:800;">
-                                    <option value="roman">Rito romano (post-Vaticano II)</option>
-                                    <option value="roman-tridentine">Rito romano antico (1962)</option>
-                                    <option value="ambrosian">Rito ambrosiano</option>
-                                    <option value="byzantine">Rito bizantino (Chiese italo-albanesi)</option>
-                                </select>
-                            </label>
-                        </div>
+            <div class="vest-layout">
+                <div class="vest-controls">
+                    <div class="tool-card">
+                        <h3>Rito</h3>
+                        <div class="segmented" id="rite-buttons" role="group" aria-label="Rito"></div>
                     </div>
-
-                    <div style="height: 14px;"></div>
-
-                    <div style="padding:1.25rem; background:var(--surface-color); border:1px solid var(--border-color); border-radius:var(--border-radius); box-shadow: var(--shadow-card);">
-                        <h3 style="margin-bottom: 0.75rem;">2. Colore</h3>
-                        <div id="colors-grid" style="display:grid; grid-template-columns: repeat(auto-fill, minmax(110px, 1fr)); gap: 0.75rem;">
-                            <!-- filled by JS -->
-                        </div>
+                    <div class="tool-card">
+                        <h3>Figura</h3>
+                        <div class="figure-buttons" id="figure-buttons" role="group" aria-label="Figura"></div>
+                    </div>
+                    <div class="tool-card">
+                        <h3>Colore liturgico</h3>
+                        <div class="color-chips" id="colors-grid" role="group" aria-label="Colore"></div>
+                        <div id="color-info" class="color-info" aria-live="polite"></div>
                     </div>
                 </div>
 
-                <div>
-                    <div style="padding:1.25rem; background:var(--bg-secondary-color); border:1px solid var(--border-color); border-radius:var(--border-radius); box-shadow: var(--shadow-card);">
-                        <h3 style="margin-bottom: 0.75rem;">3. Significato e paramenti</h3>
-                        <p id="selected-color-subtitle" style="margin-bottom:1rem; font-weight:800; color: var(--text-secondary-color);">Seleziona un colore per vedere i paramenti.</p>
-                        <div id="vestments-grid" style="display:grid; grid-template-columns: 1fr; gap: 0.75rem;">
-                            <!-- filled by JS -->
-                        </div>
-                        <p style="margin-top:1rem; font-size:0.85rem; color: var(--text-secondary-color);">Foto da <a href="https://commons.wikimedia.org" target="_blank" rel="noopener">Wikimedia Commons</a> con licenze libere: autore e licenza di ogni immagine sono indicati nella sua pagina, raggiungibile dal dettaglio del paramento.</p>
-                    </div>
+                <div class="vest-stage tool-card">
+                    <div class="vest-figure" id="vest-figure" aria-label="Figura con i paramenti"></div>
+                    <p class="vest-hint">Tocca o clicca un paramento sulla figura o nell'elenco.</p>
+                    <ul class="vest-list" id="vestments-grid"></ul>
                 </div>
             </div>
         </div>
@@ -99,35 +84,30 @@
 </main>
 
 <!-- Popup -->
-<div id="vestments-popup" hidden
-     style="position:fixed; inset:0; background: rgba(0,0,0,0.5); display:flex; align-items:center; justify-content:center; z-index: 2000; padding: 18px;">
-
-    <div style="width: min(780px, 100%); background: var(--surface-color); border:1px solid var(--border-color); border-radius: var(--border-radius); box-shadow: var(--shadow-card); overflow:hidden;">
-        <div style="padding: 1rem 1.25rem; border-bottom: 1px solid var(--border-color); display:flex; align-items:flex-start; justify-content:space-between; gap:1rem;">
+<div id="vestments-popup" class="vest-popup" hidden>
+    <div class="vest-dialog" role="dialog" aria-modal="true" aria-labelledby="popup-title">
+        <div class="vest-dialog-head">
             <div>
-                <div style="font-size:0.78rem; font-weight:900; letter-spacing:0.04em; text-transform:uppercase; color: var(--primary-color); margin-bottom: 0.35rem;" id="popup-tag">Paramento</div>
-                <h3 id="popup-title" style="margin:0;">Titolo</h3>
-                <p id="popup-color" style="margin:0.35rem 0 0; color: var(--text-secondary-color); font-weight:800;"></p>
+                <p class="eyebrow" id="popup-tag">Paramento</p>
+                <h3 id="popup-title">Titolo</h3>
+                <p id="popup-color" class="vest-popup-color"></p>
             </div>
-            <button id="popup-close" class="control-btn" style="width:40px; height:40px; border-radius:12px;" aria-label="Chiudi popup">✕</button>
+            <button id="popup-close" class="control-btn" aria-label="Chiudi">✕</button>
         </div>
-
-        <div style="padding: 1.25rem; display:grid; grid-template-columns: 220px minmax(0,1fr); gap: 1.25rem; align-items:start;">
-            <div style="background: var(--bg-secondary-color); border:1px solid var(--border-color); border-radius: 10px; padding: 0.8rem;">
-                <img id="popup-image" alt="" style="width:100%; height:auto; border-radius:8px;" src="assets/img/placeholder.svg" />
-                <p id="popup-credit" hidden style="margin:0.5rem 0 0; font-size:0.75rem; color: var(--text-secondary-color);"></p>
+        <div class="vest-dialog-body">
+            <div class="vest-dialog-media">
+                <div id="popup-figure"></div>
+                <img id="popup-image" alt="" hidden>
+                <p id="popup-credit" class="sources" hidden></p>
             </div>
             <div>
-                <p id="popup-description" style="margin-bottom: 1rem; font-size:1.04rem;">Descrizione...</p>
-                <div style="display:grid; gap:0.6rem;">
-                    <h4 style="margin:0; color: var(--primary-color); font-size: 1rem; font-family: var(--font-body);">Quando si usa</h4>
-                    <div id="popup-uses" style="color: var(--text-secondary-color); line-height: 1.8;">...</div>
-                </div>
+                <p id="popup-description"></p>
+                <p id="popup-rite" class="notice" hidden></p>
+                <h4>Chi lo indossa</h4>
+                <p id="popup-who"></p>
+                <h4>Quando si usa</h4>
+                <p id="popup-uses"></p>
             </div>
-        </div>
-
-        <div style="padding: 0.9rem 1.25rem; border-top: 1px solid var(--border-color); background: var(--bg-secondary-color); display:flex; justify-content:flex-end;">
-            <button id="popup-ok" class="contact-link" style="min-height: 40px;">OK</button>
         </div>
     </div>
 </div>
@@ -139,178 +119,7 @@
 <script src="assets/js/lang.js"></script>
 <script src="assets/js/theme.js"></script>
 
-<script>
-(function () {
-  'use strict';
-  var esc = window.CC.escape;
-  var en = function () { return window.CC.lang() === 'en'; };
-
-  // Significato dei colori liturgici
-  var COLORS = {
-    white:  { it: 'Bianco', en: 'White', hex: '#f4f1e8', d: 'Gioia, luce e purezza: è il colore della risurrezione.', d_en: 'Joy, light and purity: the colour of the resurrection.',
-              u: 'Tempo di Natale e di Pasqua, feste del Signore, della Madonna, degli angeli e dei santi non martiri; spesso anche nei funerali.', u_en: 'Christmas and Easter seasons, feasts of the Lord, of Our Lady, of angels and non-martyr saints; often at funerals.' },
-    red:    { it: 'Rosso', en: 'Red', hex: '#c4161c', d: 'Il fuoco dello Spirito Santo e il sangue dei martiri.', d_en: 'The fire of the Holy Spirit and the blood of the martyrs.',
-              u: 'Domenica delle Palme, Venerdì Santo, Pentecoste, feste degli apostoli, degli evangelisti e dei martiri.', u_en: 'Palm Sunday, Good Friday, Pentecost, feasts of apostles, evangelists and martyrs.' },
-    green:  { it: 'Verde', en: 'Green', hex: '#1f8a3b', d: 'Speranza e crescita: la vita cristiana che matura giorno per giorno.', d_en: 'Hope and growth: Christian life maturing day by day.',
-              u: 'Tempo ordinario.', u_en: 'Ordinary Time.' },
-    violet: { it: 'Viola', en: 'Violet', hex: '#6a3dc8', d: 'Attesa, conversione e penitenza.', d_en: 'Waiting, conversion and penance.',
-              u: 'Avvento e Quaresima; può essere usato nelle Messe per i defunti.', u_en: 'Advent and Lent; may be used at Masses for the dead.' },
-    rose:   { it: 'Rosa', en: 'Rose', hex: '#f08db1', d: 'Una gioia che si affaccia nel mezzo dell\'attesa: il viola che si schiarisce.', d_en: 'Joy breaking through the waiting: violet getting lighter.',
-              u: 'Facoltativo nella III domenica di Avvento (Gaudete) e nella IV di Quaresima (Laetare).', u_en: 'Optional on the 3rd Sunday of Advent (Gaudete) and 4th of Lent (Laetare).' },
-    black:  { it: 'Nero', en: 'Black', hex: '#1b1b1b', d: 'Il lutto e la preghiera per i defunti.', d_en: 'Mourning and prayer for the dead.',
-              u: 'Dove è in uso, nelle Messe per i defunti; nel rito del 1962 anche il Venerdì Santo e il 2 novembre.', u_en: 'Where customary, at Masses for the dead; in the 1962 rite also on Good Friday and 2 November.' },
-    gold:   { it: 'Oro', en: 'Gold', hex: '#d4b24d', d: 'Solennità e festa grande.', d_en: 'Solemnity and great celebration.',
-              u: 'Nei giorni più solenni può sostituire il bianco, il rosso o il verde. Nel rito bizantino è il colore delle domeniche e dei giorni ordinari.', u_en: 'On the most solemn days it may replace white, red or green. In the Byzantine rite it is the colour of ordinary Sundays and days.' },
-    purple: { it: 'Porpora', en: 'Purple', hex: '#6d1a36', d: 'Penitenza e regalità della Croce: le vesti scure dei giorni di digiuno.', d_en: 'Penance and the kingship of the Cross: the dark vestments of fasting days.',
-              u: 'Nel rito bizantino: Grande Quaresima, Grande Settimana, digiuno della Natività, feste della Santa Croce.', u_en: 'Byzantine rite: Great Lent, Holy Week, Nativity Fast, feasts of the Holy Cross.' },
-    blue:   { it: 'Azzurro', en: 'Blue', hex: '#3b6fc4', d: 'Il cielo e la purezza: il colore della Madre di Dio.', d_en: 'Heaven and purity: the colour of the Mother of God.',
-              u: 'Nel rito bizantino, in molte comunità, nelle feste della Madre di Dio.', u_en: 'Byzantine rite, in many communities, on feasts of the Mother of God.' }
-  };
-
-  var RITES = {
-    roman: { colors: ['white', 'red', 'green', 'violet', 'rose', 'black', 'gold'], note: '' },
-    'roman-tridentine': { colors: ['white', 'red', 'green', 'violet', 'rose', 'black', 'gold'], note: 'Nel rito del 1962 il nero è usato più spesso e il viola anche nel tempo di Settuagesima.' },
-    ambrosian: { colors: ['white', 'red', 'green', 'violet', 'black'], note: 'Il rito ambrosiano ha un proprio calendario (Avvento di sei settimane, Quaresima che inizia di domenica) e alcune differenze nell\'uso dei colori. I paramenti sono quelli del rito romano, con qualche uso proprio: ad esempio il diacono porta la stola sopra la dalmatica.' },
-    byzantine: { colors: ['gold', 'white', 'purple', 'red', 'blue', 'green', 'black'], byz: true, note: 'Nella tradizione bizantina i colori non sono fissati da norme come nel rito romano: si distinguono soprattutto vesti chiare e festive e vesti scure per i digiuni. Le indicazioni sono l\'uso più diffuso nelle Chiese italo-albanesi.' }
-  };
-
-  // Paramenti (vesti liturgiche)
-  var VESTMENTS = [
-    { n: 'Alba', img: "Catholic priest vesting (La Ravoire Morrow - My Catholic Faith, 1949).png", lic: 'Pubblico dominio', w: 500, n_en: 'Alb', colored: false, who: 'Tutti i ministri',
-      d: 'Lunga veste bianca che ricorda la veste del Battesimo: chi serve all\'altare si \"riveste di Cristo\".',
-      u: 'Si indossa sotto gli altri paramenti in quasi tutte le celebrazioni.' },
-    { n: 'Amitto', img: "Catholic Picture Dictionary (Pfeiffer) - Amice.jpg", lic: 'Pubblico dominio', w: 330, n_en: 'Amice', colored: false, who: 'Sacerdote e diacono',
-      d: 'Panno rettangolare di lino che si pone sulle spalle e attorno al collo, sotto l\'alba. Simboleggia l\'\"elmo della salvezza\".',
-      u: 'Quando l\'alba non copre completamente l\'abito al collo.' },
-    { n: 'Cingolo', img: "Catholic priest vesting (La Ravoire Morrow - My Catholic Faith, 1949).png", lic: 'Pubblico dominio', w: 500, n_en: 'Cincture', colored: false, who: 'Tutti i ministri',
-      d: 'Cordone che stringe l\'alba ai fianchi: richiama la disponibilità a servire.',
-      u: 'Con l\'alba, se la sua forma lo richiede.' },
-    { n: 'Stola', img: "Chasuble, Stole, and Alb worn by Monsignor John Prendergast, 1891-1913, silk brocade, gold thread, cotton, synthetic material - Saint Ignatius Church, San Francisco, CA - DSC02585.JPG", lic: 'CC0', w: 500, n_en: 'Stole', colored: true, who: 'Vescovo, sacerdote, diacono',
-      d: 'Striscia di stoffa del colore del giorno, segno del ministero ordinato. Il sacerdote la porta sul collo; il diacono di traverso, dalla spalla sinistra al fianco destro.',
-      u: 'Nella Messa, nei sacramenti e nelle benedizioni.' },
-    { n: 'Casula', img: "Chasuble-saam 1916.6.21.jpg", lic: 'CC0', w: 500, n_en: 'Chasuble', colored: true, who: 'Vescovo e sacerdote',
-      d: 'La veste propria di chi presiede la Messa, indossata sopra alba e stola. Avvolgendo tutta la persona ricorda la carità che deve \"coprire\" ogni cosa.',
-      u: 'Nella celebrazione della Messa.' },
-    { n: 'Dalmatica', img: "Dalmatic.jpg", lic: 'CC BY-SA 2.5', w: 330, n_en: 'Dalmatic', colored: true, who: 'Diacono',
-      d: 'Veste con maniche, propria del diacono, indossata sopra alba e stola. È segno di servizio e di gioia.',
-      u: 'Nella Messa e nelle celebrazioni solenni.' },
-    { n: 'Piviale', img: "Piviale dei pappagalli 01.jpg", lic: 'CC BY 2.5', w: 500, n_en: 'Cope', colored: true, who: 'Vescovo, sacerdote, diacono',
-      d: 'Ampio mantello aperto davanti e chiuso da un fermaglio.',
-      u: 'Nelle processioni, nella benedizione eucaristica, nella Liturgia delle Ore solenne e in altre celebrazioni fuori dalla Messa.' },
-    { n: 'Velo omerale', img: "Humeral veil Poland.jpg", lic: 'CC0', w: 500, n_en: 'Humeral veil', colored: false, who: 'Sacerdote o diacono',
-      d: 'Lungo velo posato sulle spalle con cui si avvolgono le mani per portare l\'ostensorio o la pisside: chi lo porta \"scompare\" dietro Gesù.',
-      u: 'Nella benedizione eucaristica e nelle processioni con il Santissimo.' },
-    { n: 'Mitra', img: "Catholic Picture Dictionary (Pfeiffer) - Mitre.jpg", lic: 'Pubblico dominio', w: 330, n_en: 'Mitre', colored: false, who: 'Vescovo',
-      d: 'Il copricapo del vescovo, con due punte e due nastri sul retro. Richiama la sua missione di pastore e maestro.',
-      u: 'Nelle celebrazioni presiedute dal vescovo, in alcuni momenti stabiliti.' }
-  ];
-
-  // Foto da Wikimedia Commons (caricate direttamente da upload.wikimedia.org, licenze libere)
-  function imgUrl(v) {
-    return 'https://commons.wikimedia.org/wiki/Special:FilePath/' + encodeURIComponent(v.img.replace(/ /g, '_')) + '?width=' + v.w;
-  }
-  function pageUrl(v) { return 'https://commons.wikimedia.org/wiki/File:' + encodeURIComponent(v.img.replace(/ /g, '_')); }
-
-  // Paramenti del rito bizantino (nomi greci in uso nelle Chiese italo-albanesi)
-  var BYZ_VESTMENTS = [
-    { n: 'Sticario', n_en: 'Sticharion', colored: true, who: 'Vescovo, sacerdote, diacono',
-      d: 'Lunga tunica con maniche, corrispondente all\'alba: ricorda la veste battesimale e la purezza.', u: 'La prima veste che si indossa in ogni celebrazione; il diacono la porta come veste esterna.' },
-    { n: 'Orario', n_en: 'Orarion', colored: true, who: 'Diacono',
-      d: 'Lunga stola che il diacono porta sulla spalla sinistra e che solleva per invitare il popolo alla preghiera: richiama le ali degli angeli.', u: 'Nella Divina Liturgia e negli uffici, quando il diacono proclama le litanie.' },
-    { n: 'Epitrachilio', n_en: 'Epitrachelion', colored: true, who: 'Vescovo e sacerdote',
-      d: 'La stola del sacerdote, che scende davanti unita in un\'unica striscia: senza di essa il sacerdote non celebra alcun sacramento.', u: 'In ogni celebrazione sacramentale.' },
-    { n: 'Zoni', n_en: 'Zone (belt)', colored: true, who: 'Vescovo e sacerdote',
-      d: 'Cintura di stoffa che stringe sticario ed epitrachilio: segno della forza che viene da Dio.', u: 'Nella Divina Liturgia.' },
-    { n: 'Epimanichia', n_en: 'Epimanikia', colored: true, who: 'Vescovo, sacerdote, diacono',
-      d: 'Polsini ricamati che stringono le maniche: ricordano che le mani del ministro agiscono per la potenza di Dio.', u: 'Nella Divina Liturgia.' },
-    { n: 'Felonio', n_en: 'Phelonion', colored: true, who: 'Sacerdote',
-      d: 'Ampio mantello senza maniche, simile alla casula, che avvolge tutta la persona: è il manto di giustizia del sacerdote.', u: 'Nella Divina Liturgia e nelle celebrazioni solenni.' },
-    { n: 'Sakkos', n_en: 'Sakkos', colored: true, who: 'Vescovo',
-      d: 'Tunica corta con maniche ampie, propria del vescovo, che nel rito bizantino sostituisce il felonio.', u: 'Nella Divina Liturgia presieduta dal vescovo.' },
-    { n: 'Omoforio', n_en: 'Omophorion', colored: true, who: 'Vescovo',
-      d: 'Ampia stola posata sulle spalle del vescovo: rappresenta la pecora smarrita portata dal Buon Pastore.', u: 'Insegna propria del vescovo in ogni celebrazione.' },
-    { n: 'Mitra', n_en: 'Mitre', colored: false, fixed: ['Di norma dorata', 'Usually gold', '#d4b24d'], who: 'Vescovo',
-      d: 'Nel rito bizantino ha la forma di una corona tonda, decorata con icone: richiama la corona di spine e la regalità di Cristo.', u: 'Nelle celebrazioni presiedute dal vescovo.' }
-  ];
-  function currentVestments() { return RITES[select.value].byz ? BYZ_VESTMENTS : VESTMENTS; }
-
-  var select = document.getElementById('ritual-select');
-  var grid = document.getElementById('colors-grid');
-  var list = document.getElementById('vestments-grid');
-  var subtitle = document.getElementById('selected-color-subtitle');
-  var current = window.CC.param('colore') || 'white';
-
-  // Il rito anglicano e bizantino non hanno ancora dati: si mostrano solo i riti completi
-  Array.prototype.slice.call(select.options).forEach(function (o) { if (!RITES[o.value]) o.remove(); });
-  var r = window.CC.param('rito') || window.CC.rite(); if (r && RITES[r]) select.value = r;
-  document.addEventListener('ritechange', function (e) { if (RITES[e.detail.rite]) { select.value = e.detail.rite; renderColors(); renderVestments(); } });
-
-  function renderColors() {
-    var rite = RITES[select.value];
-    if (rite.colors.indexOf(current) === -1) current = rite.colors[0];
-    grid.innerHTML = rite.colors.map(function (k) {
-      var c = COLORS[k], on = k === current;
-      return '<button type="button" data-color="' + k + '" aria-pressed="' + on + '" style="border:' + (on ? '2px solid var(--primary-color)' : '1px solid var(--border-color)') + '; border-radius:12px; padding:10px; background:var(--surface-color); cursor:pointer; display:flex; flex-direction:column; align-items:center; gap:8px; color:var(--text-color);">' +
-        '<span style="width:44px;height:44px;border-radius:12px;background:' + c.hex + ';border:1px solid rgba(0,0,0,0.15)"></span>' +
-        '<span style="font-weight:600">' + esc(en() ? c.en : c.it) + '</span></button>';
-    }).join('');
-  }
-
-  function renderVestments() {
-    var c = COLORS[current];
-    var rite = RITES[select.value];
-    subtitle.innerHTML = '<span style="display:block;color:var(--text-color);font-weight:700;font-size:1.1rem">' + esc(en() ? c.en : c.it) + '</span>' +
-      '<span style="display:block;font-weight:400;margin-top:4px">' + esc(en() ? c.d_en : c.d) + '</span>' +
-      '<span style="display:block;font-weight:400;margin-top:6px"><strong>' + (en() ? 'When: ' : 'Quando: ') + '</strong>' + esc(en() ? c.u_en : c.u) + '</span>' +
-      (rite.note && !en() ? '<span class="notice" style="display:block;margin-top:10px">' + esc(rite.note) + '</span>' : '');
-    list.innerHTML = currentVestments().map(function (v, i) {
-      var swatch = v.colored ? c.hex : (v.fixed ? v.fixed[2] : '#ffffff');
-      return '<button type="button" data-v="' + i + '" style="border:1px solid var(--border-color); border-radius:12px; background:var(--surface-color); cursor:pointer; display:grid; grid-template-columns:52px 1fr; align-items:center; gap:12px; padding:10px; text-align:left; color:var(--text-color);">' +
-        '<span style="position:relative;width:52px;height:52px;border-radius:12px;background:' + swatch + ';border:1px solid var(--border-color);overflow:hidden;display:block">' +
-          (v.img ? '<img src="' + imgUrl(v) + '" alt="" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block" onerror="this.remove()">' : '') +
-          '<span title="' + esc(v.colored ? (en() ? c.en : c.it) : (en() ? 'white' : 'bianco')) + '" style="position:absolute;left:0;right:0;bottom:0;height:8px;background:' + swatch + ';border-top:1px solid rgba(0,0,0,0.15)"></span></span>' +
-        '<span><span style="display:block;font-weight:700">' + esc(en() ? v.n_en : v.n) + '</span>' +
-        '<span style="display:block;color:var(--text-secondary-color);font-size:0.9rem">' + esc(v.who) + ' · ' + (en() ? 'open details' : 'apri dettagli') + '</span></span></button>';
-    }).join('');
-  }
-
-  function openPopup(v) {
-    var c = COLORS[current];
-    document.getElementById('popup-tag').textContent = en() ? 'Vestment' : 'Paramento';
-    document.getElementById('popup-title').textContent = en() ? v.n_en : v.n;
-    document.getElementById('popup-color').textContent = v.colored ? (en() ? 'Colour of the day: ' + c.en : 'Colore del giorno: ' + c.it) : (v.fixed ? v.fixed[en() ? 1 : 0] : (en() ? 'Usually white' : 'Di norma bianco'));
-    document.getElementById('popup-description').textContent = v.d;
-    document.getElementById('popup-uses').textContent = v.u + ' (' + v.who + ')';
-    var im = document.getElementById('popup-image'), cr = document.getElementById('popup-credit');
-    im.onerror = function () { im.onerror = null; im.src = 'assets/img/placeholder.svg'; cr.hidden = true; };
-    if (v.img) {
-      im.src = imgUrl(v); im.alt = (en() ? v.n_en : v.n);
-      cr.innerHTML = (en() ? 'Photo: ' : 'Foto: ') + '<a href="' + pageUrl(v) + '" target="_blank" rel="noopener">Wikimedia Commons</a> · ' + esc(v.lic);
-      cr.hidden = false;
-    } else { im.src = 'assets/img/placeholder.svg'; im.alt = ''; cr.hidden = true; }
-    var p = document.getElementById('vestments-popup');
-    p.hidden = false;
-    document.getElementById('popup-close').focus();
-  }
-  function closePopup() { document.getElementById('vestments-popup').hidden = true; }
-
-  grid.addEventListener('click', function (e) {
-    var b = e.target.closest('button[data-color]'); if (!b) return;
-    current = b.dataset.color; renderColors(); renderVestments();
-  });
-  list.addEventListener('click', function (e) {
-    var b = e.target.closest('button[data-v]'); if (b) openPopup(currentVestments()[+b.dataset.v]);
-  });
-  select.addEventListener('change', function () { if (window.CC.RITE_LABELS[select.value]) window.CC.setRite(select.value); renderColors(); renderVestments(); });
-  document.getElementById('popup-close').addEventListener('click', closePopup);
-  document.getElementById('popup-ok').addEventListener('click', closePopup);
-  document.getElementById('vestments-popup').addEventListener('click', function (e) { if (e.target.id === 'vestments-popup') closePopup(); });
-  document.addEventListener('keydown', function (e) { if (e.key === 'Escape') closePopup(); });
-  document.addEventListener('languagechange', function () { renderColors(); renderVestments(); });
-
-  renderColors(); renderVestments();
-})();
-</script>
+<script src="assets/js/paramenti.js"></script>
 </body>
 </html>
 

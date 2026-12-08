@@ -47,9 +47,9 @@
         back_to_catechism: 'Back to Catechism', back_to_church: 'Back to the Church',
         church_detail_eyebrow: 'Structure detail', did_you_know: 'Did you know?', key_examples: 'Key elements and examples',
         day_title: 'What we celebrate today',
-        day_subtitle: 'Choose a date and one or more rites: you will see the liturgical season, the colour and the celebration.',
+        day_subtitle: 'Saint of the day, Mass readings and Gospel, liturgical season and colour, in the Roman and Ambrosian rites.',
         vestments_title: 'Discover the vestments',
-        vestments_subtitle: 'Choose the rite, pick a colour and open the details of each vestment.'
+        vestments_subtitle: 'Choose the rite, the figure and the colour: the vestments change colour. Tap a vestment to find out what it is.'
     };
 
     var originals = new WeakMap();

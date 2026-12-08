@@ -1,0 +1,308 @@
+{
+  "bibbia": [
+    "La Bibbia è la raccolta dei libri che la Chiesa riconosce come Parola di Dio scritta da autori umani ispirati dallo Spirito Santo. La Bibbia cattolica ne conta 73: 46 nell'Antico Testamento e 27 nel Nuovo.",
+    "È stata scritta in ebraico, aramaico e greco nell'arco di oltre mille anni. Il testo pubblicato su questo sito è la traduzione ufficiale della Conferenza Episcopale Italiana (CEI 2008).",
+    "Al centro di tutta la Scrittura c'è Gesù Cristo: l'Antico Testamento prepara e annuncia la sua venuta, il Nuovo racconta la sua vita, la sua morte e risurrezione e la nascita della Chiesa."
+  ],
+  "at": [
+    "L'Antico Testamento raccoglie i 46 libri scritti prima di Gesù. Racconta la storia dell'alleanza tra Dio e il popolo d'Israele: la creazione, i patriarchi, l'uscita dall'Egitto, la Legge, la terra promessa, i re, l'esilio e il ritorno.",
+    "Comprende libri di natura molto diversa: racconti, leggi, preghiere (i Salmi), proverbi, poesia e le parole dei profeti. I cristiani lo leggono alla luce di Cristo, che lo porta a compimento."
+  ],
+  "nt": [
+    "Il Nuovo Testamento raccoglie i 27 libri scritti dopo la risurrezione di Gesù, nel I secolo, in lingua greca.",
+    "Comprende i quattro Vangeli, gli Atti degli Apostoli, le lettere di san Paolo e degli altri apostoli e l'Apocalisse. Racconta la vita e l'insegnamento di Gesù e i primi passi della Chiesa."
+  ],
+  "pentateuco": [
+    "Pentateuco significa «cinque astucci»: sono i primi cinque libri della Bibbia, che la tradizione ebraica chiama Torah, cioè «Legge» o «insegnamento».",
+    "Vanno dalla creazione del mondo alla morte di Mosè, alle porte della terra promessa: le origini, i patriarchi, la liberazione dall'Egitto e l'alleanza al Sinai."
+  ],
+  "storici": [
+    "I libri storici raccontano la vita del popolo d'Israele nella terra promessa: la conquista, il tempo dei giudici, la monarchia, la divisione del regno, l'esilio in Babilonia, il ritorno e la lotta dei Maccabei.",
+    "Non sono cronache neutrali: leggono la storia alla luce della fedeltà di Dio e dell'infedeltà del popolo."
+  ],
+  "sapienziali": [
+    "I libri sapienziali e poetici raccolgono la preghiera e la riflessione d'Israele sulla vita: il dolore, l'amore, il lavoro, la morte, la ricerca della felicità.",
+    "Comprendono Giobbe, i Salmi, i Proverbi, il Qoèlet, il Cantico dei Cantici, la Sapienza e il Siracide."
+  ],
+  "profetici": [
+    "I profeti sono uomini chiamati da Dio a parlare in suo nome: richiamano il popolo all'alleanza, denunciano l'ingiustizia e annunciano la speranza e la salvezza futura.",
+    "Si distinguono i profeti «maggiori» (Isaia, Geremia, Ezechiele, Daniele, con Lamentazioni e Baruc) e i dodici profeti «minori», chiamati così per la brevità dei loro scritti."
+  ],
+  "vangeli": [
+    "Vangelo significa «buona notizia». I quattro Vangeli, secondo Matteo, Marco, Luca e Giovanni, raccontano la vita, le parole, la morte e la risurrezione di Gesù.",
+    "Matteo, Marco e Luca sono detti «sinottici» perché, messi in colonne affiancate, si possono leggere con un solo sguardo; Giovanni segue una via propria."
+  ],
+  "atti": [
+    "Scritto da Luca come seguito del suo Vangelo, racconta la Pentecoste, la vita della prima comunità di Gerusalemme, la predicazione di Pietro e la chiamata di Paolo.",
+    "Segue i viaggi missionari di Paolo fino al suo arrivo a Roma."
+  ],
+  "paoline": [
+    "Le lettere di san Paolo sono 13 scritti inviati alle comunità da lui fondate o a singoli collaboratori. Sono i testi più antichi del Nuovo Testamento.",
+    "Rispondono a problemi concreti delle comunità e annunciano il cuore della fede: la salvezza in Cristo morto e risorto, la vita nuova nello Spirito, la Chiesa come corpo di Cristo."
+  ],
+  "altre-lettere": [
+    "Comprendono la Lettera agli Ebrei e le sette lettere «cattoliche», cioè indirizzate a tutta la Chiesa: Giacomo, 1 e 2 Pietro, 1, 2 e 3 Giovanni, Giuda.",
+    "Esortano a una fede concreta, alla perseveranza nelle prove e all'amore fraterno."
+  ],
+  "apocalisse": [
+    "L'Apocalisse, cioè «rivelazione», è l'ultimo libro della Bibbia. Con un linguaggio fatto di simboli e visioni sostiene i cristiani perseguitati.",
+    "Il suo messaggio è di speranza: Cristo, l'Agnello immolato e vittorioso, guida la storia, e alla fine Dio farà «nuove tutte le cose»."
+  ],
+  "gen": [
+    "Il libro delle origini: la creazione del mondo e dell'uomo, il peccato, il diluvio, la torre di Babele (capitoli 1-11).",
+    "Poi la storia dei patriarchi: Abramo, Isacco, Giacobbe e Giuseppe, con cui la famiglia di Israele giunge in Egitto (capitoli 12-50)."
+  ],
+  "es": [
+    "Racconta la schiavitù d'Israele in Egitto, la chiamata di Mosè, le dieci piaghe, la Pasqua e il passaggio del Mar Rosso.",
+    "Al Sinai Dio stringe l'alleanza con il suo popolo e dona i dieci comandamenti. Il libro si chiude con la costruzione della tenda del convegno."
+  ],
+  "lv": [
+    "Prende il nome dai leviti, la tribù incaricata del culto. Raccoglie le norme sui sacrifici, sul sacerdozio, sulla purità e sulle feste.",
+    "Il suo invito centrale è: «Siate santi, perché io, il Signore, vostro Dio, sono santo». Contiene anche il comandamento «amerai il tuo prossimo come te stesso» (Lv 19,18)."
+  ],
+  "nm": [
+    "Prende il nome dai censimenti del popolo. Racconta i quarant'anni di cammino nel deserto, dal Sinai alle steppe di Moab.",
+    "Tra mormorazioni e ribellioni, Dio resta fedele e guida il suo popolo verso la terra promessa."
+  ],
+  "dt": [
+    "«Seconda legge»: raccoglie i grandi discorsi di Mosè prima di morire, che ripete e spiega la Legge al popolo pronto a entrare nella terra promessa.",
+    "Contiene lo «Shemà, Israele»: «Ascolta, Israele: il Signore è il nostro Dio, unico è il Signore. Tu amerai il Signore tuo Dio con tutto il cuore» (Dt 6,4-5)."
+  ],
+  "gs": [
+    "Racconta l'ingresso d'Israele nella terra promessa sotto la guida di Giosuè, successore di Mosè, e la divisione della terra tra le dodici tribù.",
+    "Si chiude con il rinnovo dell'alleanza a Sichem: «Io e la mia casa serviremo il Signore»."
+  ],
+  "gdc": [
+    "Racconta il periodo tra la conquista e la monarchia, quando Israele era guidato da «giudici», capi carismatici come Debora, Gedeone e Sansone.",
+    "Si ripete un ciclo: infedeltà del popolo, oppressione, grido a Dio, liberazione."
+  ],
+  "rt": [
+    "Breve racconto di Rut, donna straniera di Moab, che resta fedele alla suocera Noemi e al suo Dio.",
+    "Sposando Booz diventa bisnonna del re Davide e antenata di Gesù."
+  ],
+  "1sam": [
+    "Racconta il passaggio dai giudici alla monarchia: il profeta Samuele, il primo re Saul e la scelta del giovane Davide.",
+    "Contiene l'episodio di Davide e Golia."
+  ],
+  "2sam": [
+    "È la storia del regno di Davide: la conquista di Gerusalemme, la promessa di Dio di una dinastia eterna (il profeta Natan), ma anche il peccato di Davide e il suo pentimento."
+  ],
+  "1re": [
+    "Racconta la morte di Davide, il regno di Salomone e la costruzione del Tempio di Gerusalemme, poi la divisione del regno in Israele (nord) e Giuda (sud).",
+    "Vi compare il grande profeta Elia."
+  ],
+  "2re": [
+    "Continua la storia dei due regni: il profeta Eliseo, la caduta del regno del nord (722 a.C.) e quella di Gerusalemme con l'esilio in Babilonia (587 a.C.)."
+  ],
+  "1cr": [
+    "«Cronache» ripercorre la storia d'Israele dalle origini a Davide, con molte genealogie. Mette al centro Davide come organizzatore del culto."
+  ],
+  "2cr": [
+    "Continua da Salomone fino all'esilio, raccontando soprattutto i re di Giuda e il Tempio. Si chiude con l'editto di Ciro che permette il ritorno."
+  ],
+  "esd": [
+    "Racconta il ritorno degli esuli da Babilonia, la ricostruzione del Tempio e l'opera dello scriba Esdra, che rinnova l'osservanza della Legge."
+  ],
+  "ne": [
+    "Neemia, funzionario alla corte persiana, torna a Gerusalemme e guida la ricostruzione delle mura. Con Esdra, rinnova l'alleanza del popolo con Dio."
+  ],
+  "tb": [
+    "Racconto edificante ambientato tra gli esuli: il giovane Tobia, accompagnato dall'arcangelo Raffaele, compie un viaggio, guarisce il padre Tobi e sposa Sara.",
+    "Esalta la preghiera, l'elemosina, la fedeltà familiare e la provvidenza di Dio."
+  ],
+  "gdt": [
+    "Giuditta, vedova pia e coraggiosa, salva la sua città dall'esercito di Oloferne. È un racconto che mostra come Dio salva il suo popolo anche attraverso i deboli."
+  ],
+  "est": [
+    "La regina Ester, ebrea alla corte di Persia, rischia la vita per salvare il suo popolo da uno sterminio. La festa ebraica di Purim ricorda questo evento.",
+    "Nella Bibbia cattolica il libro comprende anche le parti in greco, tra cui le preghiere di Mardocheo e di Ester."
+  ],
+  "1mac": [
+    "Racconta la resistenza degli ebrei, guidati da Giuda Maccabeo e dai suoi fratelli, contro il re Antioco IV che voleva imporre i costumi pagani (II secolo a.C.).",
+    "Narra la purificazione del Tempio, ricordata dalla festa di Hanukkà."
+  ],
+  "2mac": [
+    "Non continua il primo libro, ma riprende alcuni fatti dello stesso periodo con uno scopo spirituale.",
+    "Contiene il martirio dei sette fratelli e della loro madre e testimonianze importanti sulla fede nella risurrezione e sulla preghiera per i defunti."
+  ],
+  "gb": [
+    "Giobbe, uomo giusto, perde tutto: beni, figli, salute. Il libro, in forma di dialogo poetico, affronta la grande domanda: perché soffre l'innocente?",
+    "Alla fine Dio parla a Giobbe e lui riconosce: «Io ti conoscevo per sentito dire, ma ora i miei occhi ti hanno veduto»."
+  ],
+  "sal": [
+    "Il libro della preghiera d'Israele e della Chiesa: 150 salmi di lode, supplica, ringraziamento, pentimento e fiducia.",
+    "Gesù li ha pregati, e la Chiesa li prega ogni giorno nella Liturgia delle Ore e nella Messa. La numerazione CEI segue quella ebraica; tra parentesi a volte si trova quella greca."
+  ],
+  "pr": [
+    "Raccolta di detti sapienti, attribuiti in gran parte al re Salomone, sulla vita di ogni giorno: il lavoro, le parole, la famiglia, l'amicizia.",
+    "Il punto di partenza è che «il timore del Signore è principio della sapienza»."
+  ],
+  "qo": [
+    "Qoèlet, cioè «colui che parla all'assemblea», osserva la vita e conclude: «Vanità delle vanità, tutto è vanità».",
+    "È un libro sincero che mette in discussione le facili certezze e invita a godere dei doni di Dio e a temerlo."
+  ],
+  "ct": [
+    "Il Cantico dei Cantici, cioè «il canto più bello», è un poema d'amore tra un uomo e una donna.",
+    "La tradizione ebraica e cristiana vi ha letto anche l'amore tra Dio e il suo popolo, tra Cristo e la Chiesa, tra Dio e l'anima."
+  ],
+  "sap": [
+    "Scritto in greco ad Alessandria d'Egitto poco prima di Cristo, invita a cercare la sapienza che viene da Dio.",
+    "Afferma con forza che «le anime dei giusti sono nelle mani di Dio» e rilegge l'uscita dall'Egitto."
+  ],
+  "sir": [
+    "Detto anche Ecclesiastico, è opera di Gesù figlio di Sira, saggio di Gerusalemme (II secolo a.C.); suo nipote lo tradusse in greco e vi aggiunse un prologo.",
+    "Raccoglie insegnamenti sulla vita morale, sulla famiglia e sulla Legge, e termina con l'elogio dei grandi personaggi della storia d'Israele."
+  ],
+  "is": [
+    "Il grande profeta della santità di Dio e della speranza messianica. Annuncia l'Emmanuele, «Dio con noi», nato da una vergine.",
+    "Le parti più recenti del libro consolano gli esuli e presentano il Servo del Signore che soffre per i peccati del popolo: la Chiesa vi riconosce Gesù."
+  ],
+  "ger": [
+    "Geremia vive gli anni drammatici della caduta di Gerusalemme. Perseguitato per la sua predicazione, soffre in prima persona il suo ministero.",
+    "Annuncia una «nuova alleanza» scritta nei cuori (Ger 31,31-34)."
+  ],
+  "lam": [
+    "Cinque poemi di lamento sulla distruzione di Gerusalemme e del Tempio. Nel dolore si apre la fiducia: «Le misericordie del Signore non sono finite»."
+  ],
+  "bar": [
+    "Attribuito a Baruc, segretario di Geremia, si rivolge agli esuli: confessione dei peccati, lode della sapienza e speranza nel ritorno.",
+    "L'ultimo capitolo è la Lettera di Geremia contro gli idoli."
+  ],
+  "ez": [
+    "Ezechiele, sacerdote e profeta tra gli esuli in Babilonia, annuncia la caduta di Gerusalemme e poi la sua rinascita.",
+    "Celebre la visione delle ossa aride che tornano alla vita e la promessa di un cuore nuovo e di uno spirito nuovo."
+  ],
+  "dn": [
+    "Racconti di Daniele e dei suoi compagni, fedeli a Dio alla corte di Babilonia (la fornace, la fossa dei leoni), e visioni sul futuro.",
+    "Vi compare il «Figlio dell'uomo» che riceve un regno eterno, titolo che Gesù userà per sé. La Bibbia cattolica comprende anche le parti in greco (Susanna, Bel e il drago)."
+  ],
+  "os": [
+    "Osea vive nel regno del nord nell'VIII secolo a.C. Il suo matrimonio con una donna infedele diventa immagine dell'amore fedele di Dio per un popolo che lo tradisce.",
+    "«Voglio l'amore e non il sacrificio»."
+  ],
+  "gl": [
+    "Gioele, partendo da un'invasione di cavallette, chiama alla conversione e annuncia il giorno del Signore e il dono dello Spirito «sopra ogni uomo», citato da Pietro a Pentecoste."
+  ],
+  "am": [
+    "Amos, pastore del regno di Giuda mandato a profetizzare nel nord, denuncia con forza l'ingiustizia sociale e il culto vuoto: «Scorra come acqua il diritto»."
+  ],
+  "abd": [
+    "Il libro più breve dell'Antico Testamento: un solo capitolo contro Edom, che si era rallegrato della caduta di Gerusalemme, e l'annuncio del regno del Signore."
+  ],
+  "gio": [
+    "Racconta del profeta Giona, che fugge davanti alla missione, viene inghiottito da un grande pesce e infine predica a Ninive, città nemica, che si converte.",
+    "Insegna che la misericordia di Dio è per tutti i popoli. Gesù cita il «segno di Giona»."
+  ],
+  "mi": [
+    "Michea, contemporaneo di Isaia, difende i poveri e annuncia che da Betlemme uscirà colui che deve governare Israele.",
+    "«Che cosa richiede il Signore da te: praticare la giustizia, amare la bontà, camminare umilmente con il tuo Dio»."
+  ],
+  "na": [
+    "Naum annuncia la caduta di Ninive, capitale dell'Assiria che aveva oppresso molti popoli: Dio è giudice della storia."
+  ],
+  "ab": [
+    "Abacuc dialoga con Dio sul perché del male e riceve la risposta: «Il giusto vivrà per la sua fede», frase ripresa da san Paolo."
+  ],
+  "sof": [
+    "Sofonia annuncia il giorno del Signore e la salvezza di un «resto» umile e povero. Contiene il canto: «Rallègrati, figlia di Sion»."
+  ],
+  "ag": [
+    "Aggeo, dopo il ritorno dall'esilio, esorta il popolo a ricostruire il Tempio e annuncia che la sua gloria sarà più grande di quella del primo."
+  ],
+  "zc": [
+    "Zaccaria sostiene la ricostruzione con visioni e annunci messianici. Annuncia il re umile che entra a Gerusalemme su un asino, e colui che hanno trafitto."
+  ],
+  "ml": [
+    "Malachia, ultimo dei profeti minori, richiama sacerdoti e popolo alla fedeltà e annuncia il messaggero che preparerà la via del Signore, il ritorno di Elia."
+  ],
+  "mt": [
+    "Scritto per cristiani di origine ebraica, mostra che Gesù è il Messia promesso, il compimento delle Scritture.",
+    "Raccoglie l'insegnamento di Gesù in cinque grandi discorsi, tra cui il Discorso della montagna con le Beatitudini e il Padre nostro."
+  ],
+  "mc": [
+    "Il Vangelo più breve e, secondo la maggior parte degli studiosi, il più antico. La tradizione lo collega alla predicazione di Pietro.",
+    "Al centro c'è la domanda: «Ma voi, chi dite che io sia?». La risposta piena arriva sotto la croce: «Davvero quest'uomo era Figlio di Dio»."
+  ],
+  "lc": [
+    "Luca, medico e compagno di Paolo, scrive un racconto ordinato per Teòfilo. È il Vangelo della misericordia, dei poveri, delle donne, della preghiera e della gioia.",
+    "Solo lui racconta l'annunciazione, il Magnificat, il figlio prodigo, il buon samaritano e i discepoli di Emmaus. Continua negli Atti degli Apostoli."
+  ],
+  "gv": [
+    "L'ultimo dei quattro Vangeli, attribuito all'apostolo Giovanni, «il discepolo che Gesù amava». Ha uno stile proprio, ricco di simboli e lunghi discorsi.",
+    "Si apre con il prologo «In principio era il Verbo» e racconta i «segni» di Gesù, tra cui le nozze di Cana e la risurrezione di Lazzaro."
+  ],
+  "rm": [
+    "La più ampia lettera di Paolo, scritta alla comunità di Roma prima di visitarla. Espone il cuore del Vangelo: tutti siamo salvati non per le opere della Legge ma per la fede in Cristo.",
+    "Celebre il capitolo 8 sulla vita nello Spirito: «Nulla potrà separarci dall'amore di Dio»."
+  ],
+  "1cor": [
+    "Paolo risponde ai problemi della vivace comunità di Corinto: divisioni, morale, matrimonio, Eucaristia, carismi.",
+    "Contiene l'inno alla carità (cap. 13) e il più antico annuncio della risurrezione (cap. 15)."
+  ],
+  "2cor": [
+    "Lettera molto personale in cui Paolo difende il suo ministero e mostra che la forza di Dio si manifesta nella debolezza.",
+    "Organizza anche una colletta per i poveri di Gerusalemme."
+  ],
+  "gal": [
+    "Lettera appassionata contro chi voleva imporre ai cristiani di origine pagana la circoncisione e la Legge mosaica: siamo liberi in Cristo.",
+    "«Non vivo più io, ma Cristo vive in me»."
+  ],
+  "ef": [
+    "Contempla il disegno di Dio di riunire tutte le cose in Cristo e presenta la Chiesa come suo corpo e sua sposa.",
+    "Contiene l'inno di benedizione iniziale e le esortazioni alla vita nuova in famiglia e nella comunità."
+  ],
+  "fil": [
+    "Scritta dal carcere, è la lettera della gioia: «Siate sempre lieti nel Signore».",
+    "Contiene l'inno a Cristo che «svuotò se stesso» e fu innalzato (Fil 2,6-11)."
+  ],
+  "col": [
+    "Presenta Cristo come capo di tutta la creazione e della Chiesa, «immagine del Dio invisibile», contro dottrine che ne sminuivano il ruolo."
+  ],
+  "1ts": [
+    "Probabilmente il più antico scritto del Nuovo Testamento. Paolo incoraggia una giovane comunità e risponde a domande sul ritorno del Signore e sui defunti."
+  ],
+  "2ts": [
+    "Corregge chi pensava che il giorno del Signore fosse imminente e per questo smetteva di lavorare: «Chi non vuole lavorare, neppure mangi»."
+  ],
+  "1tm": [
+    "Prima delle tre lettere «pastorali», rivolte a collaboratori di Paolo che guidano le comunità. Dà indicazioni sulla preghiera, sui ministri e sulla sana dottrina."
+  ],
+  "2tm": [
+    "Il testamento spirituale di Paolo, prigioniero a Roma, al discepolo Timoteo: «Ho combattuto la buona battaglia, ho terminato la corsa, ho conservato la fede»."
+  ],
+  "tt": [
+    "Lettera pastorale a Tito, collaboratore di Paolo a Creta, con indicazioni sull'organizzazione della comunità e sulla vita cristiana."
+  ],
+  "fm": [
+    "Brevissimo biglietto a Filèmone perché accolga lo schiavo fuggitivo Onèsimo, divenuto cristiano, «non più come schiavo, ma come fratello carissimo»."
+  ],
+  "eb": [
+    "Più che una lettera è una grande omelia: presenta Cristo come sommo sacerdote della nuova alleanza, che offre se stesso una volta per sempre.",
+    "Il capitolo 11 è un elogio della fede dei grandi personaggi della Bibbia."
+  ],
+  "gc": [
+    "Lettera pratica e concreta: la fede senza le opere è morta. Insegna a controllare la lingua, a non fare preferenze per i ricchi e a pregare per i malati."
+  ],
+  "1pt": [
+    "Pietro incoraggia i cristiani dispersi e provati: sono un popolo sacerdotale, chiamati a rendere ragione della speranza che è in loro."
+  ],
+  "2pt": [
+    "Testamento spirituale attribuito a Pietro: mette in guardia dai falsi maestri e conferma l'attesa del ritorno del Signore."
+  ],
+  "1gv": [
+    "Lettera dell'amore: «Dio è amore» e chi ama il fratello rimane in Dio. Invita a credere che Gesù è venuto nella carne."
+  ],
+  "2gv": [
+    "Breve biglietto a una comunità («la Signora eletta») sull'amore reciproco e sulla verità."
+  ],
+  "3gv": [
+    "Breve biglietto a Gaio che lo loda per l'ospitalità verso i missionari."
+  ],
+  "gd": [
+    "Breve lettera contro i falsi maestri, che esorta a combattere per la fede trasmessa una volta per sempre."
+  ],
+  "ap": [
+    "Scritto da Giovanni nell'isola di Patmos, si apre con sette lettere a sette Chiese dell'Asia e prosegue con visioni simboliche sul combattimento tra il bene e il male.",
+    "Si chiude con la Gerusalemme nuova e l'invocazione: «Vieni, Signore Gesù»."
+  ]
+}

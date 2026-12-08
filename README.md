@@ -9,8 +9,9 @@ Sito statico ([centro-chiesa.it](https://centro-chiesa.it)) che spiega la fede c
 | `index.html` | Home: liturgia di oggi, accesso alle sezioni, contatti |
 | `bibbia.html` | Indice dei 73 libri con ricerca e scelta del capitolo |
 | `capitolo.html?libro=lc&cap=15` | Capitolo: sintesi, testo (quando presente), commento e domande |
-| `giorno.html?data=2026-12-08` | Liturgia di un giorno: letture, Vangelo, orazioni, santo, colore e confronto con il rito del 1962 e ambrosiano |
-| `paramenti.html?colore=violet` | Significato dei colori liturgici e dei paramenti, con foto |
+| `giorno.html?data=2026-12-08` | Liturgia di un giorno nel rito romano o ambrosiano: letture, Vangelo, orazioni, santo, colore |
+| `paramenti.html?figura=sacerdote&colore=violet` | Figura con i paramenti indosso (sacerdote, diacono, vescovo, benedizione eucaristica), cliccabili e del colore scelto |
+| `introduzione.html?id=gv` | Introduzione alla Bibbia, ai Testamenti, ai gruppi e ai libri |
 | `chiesa.html` | Mappa della Chiesa, gerarchia, storia, glossario |
 | `dettaglio-chiesa.html?id=pope` | Schede di approfondimento |
 | `catechismo.html`, `lezione-catechismo.html?lezione=1-1` | Percorsi per anno e lezioni |
@@ -38,12 +39,16 @@ assets/
 
 ## Riti
 
-Il sito si legge in tre riti: **romano**, **ambrosiano** e **bizantino** (Chiese cattoliche italo-albanesi). Il rito si sceglie dal menu in alto (o con `?rito=roman|ambrosian|byzantine`) e resta salvato nel browser; le pagine ascoltano l'evento `ritechange`.
+Il sito segue il **rito romano** e il **rito ambrosiano**. Il rito si sceglie nelle pagine Oggi e Paramenti (o con `?rito=roman|ambrosian`), resta salvato nel browser e le pagine ascoltano l'evento `ritechange`.
 
-- `liturgy.js` calcola tempo, colore e celebrazione per ogni rito (romano, 1962, ambrosiano, bizantino).
-- Letture: `assets/data/liturgia/` (romano), `assets/data/liturgia/ambrosiano/` e `assets/data/liturgia/bizantino/`, ognuna con il proprio `indice.json`.
-- Paramenti: elenco latino e bizantino in `paramenti.html`.
-- Catechismo: ogni lezione può avere un campo `riti` con paragrafi per `roman`, `ambrosian`, `byzantine`.
+- `liturgy.js` calcola tempo, colore e celebrazione per i due riti. Il calendario ambrosiano (Avvento di sei domeniche, Quaresima dalla domenica, Settimana Autentica, tempi dopo Pentecoste, dopo il Martirio del Precursore e dopo la Dedicazione) è stato confrontato con il calendario delle letture della diocesi di Milano.
+- Letture: `assets/data/liturgia/` (romano) e `assets/data/liturgia/ambrosiano/` (da importare), ognuna con il proprio `indice.json`.
+- Paramenti: `assets/data/paramenti.json` (colori, figure, schede); la figura è disegnata in `assets/js/paramenti.js`.
+- Catechismo: ogni lezione può avere un campo `riti` con paragrafi per `roman` e `ambrosian`.
+
+## Bibbia: menu e introduzioni
+
+Il menu Bibbia (`bible-menu.js`) si apre al passaggio del mouse ed è a fisarmonica: Testamento → gruppo → libro → capitoli. Ogni livello ha un'introduzione in `assets/data/introduzioni.json`, mostrata da `introduzione.html?id=<bibbia|at|nt|gruppo|libro>`.
 
 ## Aggiungere contenuti
 

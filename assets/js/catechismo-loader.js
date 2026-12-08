@@ -67,7 +67,7 @@
         body.innerHTML = html;
     }
 
-    // Approfondimento per il rito scelto (romano, ambrosiano, bizantino)
+    // Approfondimento per il rito scelto (romano o ambrosiano)
     function riteBox(l) {
         var rt = CC.rite ? CC.rite() : 'roman', x = l.riti && l.riti[rt];
         if (!x) return '';
