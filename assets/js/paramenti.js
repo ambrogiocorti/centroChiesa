@@ -266,7 +266,11 @@
     document.addEventListener('ritechange', function (e) { state.rite = e.detail.rite; render(); });
     document.addEventListener('languagechange', render);
 
-    CC.fetchJSON('assets/data/paramenti.json').then(function (d) { db = d; render(); }).catch(function () {
+    CC.fetchJSON('assets/data/paramenti.json').then(function (d) {
+        db = d; render();
+        var v = CC.param('paramento');
+        if (v && db.paramenti[v]) openPopup(v);
+    }).catch(function () {
         document.getElementById('vest-figure').innerHTML = '<p class="notice">Impossibile caricare i paramenti. Riprova più tardi.</p>';
     });
 })();

@@ -6,7 +6,7 @@ Sito statico ([centro-chiesa.it](https://centro-chiesa.it)) che spiega la fede c
 
 | Pagina | Contenuto |
 | --- | --- |
-| `index.html` | Home: liturgia di oggi, accesso alle sezioni, contatti |
+| `index.html` | Home: liturgia di oggi, ricerca, versetto del giorno, sezioni, contatti |
 | `bibbia.html` | Indice dei 73 libri con ricerca e scelta del capitolo |
 | `capitolo.html?libro=lc&cap=15` | Capitolo: sintesi, testo (quando presente), commento e domande |
 | `giorno.html?data=2026-12-08` | Liturgia di un giorno nel rito romano o ambrosiano: letture, Vangelo, orazioni, santo, colore |
@@ -15,6 +15,9 @@ Sito statico ([centro-chiesa.it](https://centro-chiesa.it)) che spiega la fede c
 | `chiesa.html` | Mappa della Chiesa, gerarchia, storia, glossario |
 | `dettaglio-chiesa.html?id=pope` | Schede di approfondimento |
 | `catechismo.html`, `lezione-catechismo.html?lezione=1-1` | Percorsi per anno e lezioni |
+| `preghiere.html` | Preghiere di ogni giorno, preghiere a Maria e guida al Rosario con i misteri del giorno |
+| `cerca.html?q=pastore` | Ricerca in pagine, libri, commenti, schede, glossario, lezioni, preghiere, paramenti e nel testo biblico |
+| `chi-siamo.html`, `fonti.html`, `privacy.html` | Chi siamo e contatti, fonti dei testi, informativa privacy |
 
 ## Struttura
 
@@ -28,7 +31,10 @@ assets/
   js/liturgy.js          calcolo di tempo, colore e solennità
   js/*-loader.js         caricatori di capitoli, lezioni, schede
   data/libri.json        libri e numero di capitoli
-  data/commenti.json     commenti per capitolo (chiave "libro-capitolo")
+  data/commenti.json     commenti per capitolo
+  data/preghiere.json    preghiere e misteri del Rosario
+  data/versetti.json     versetti del giorno (uno al giorno, a rotazione)
+  data/ricerca*.json     indici di ricerca (creati da tools/crea_indice_ricerca.py) (chiave "libro-capitolo")
   data/catechismo.json   anni e lezioni
   data/chiesa.json       schede della sezione Chiesa
   data/bibbia/           testo dei capitoli (elencati in indice.json)
@@ -81,3 +87,8 @@ e poi apri http://localhost:8000.
 ## Licenza
 
 Vedi [LICENSE.md](LICENSE.md).
+
+## Ricerca e SEO
+
+- `python3 tools/crea_indice_ricerca.py` rigenera gli indici di ricerca dopo aver cambiato i dati (la Action notturna lo fa da sola). Il testo biblico (`ricerca-bibbia.json`) è caricato solo quando qualcuno cerca.
+- `python3 tools/seo.py` rigenera in ogni pagina il blocco `<!-- SEO -->` (canonical, Open Graph, dati strutturati schema.org) partendo da `<title>` e `<meta name="description">`, e riscrive `sitemap.xml` e `robots.txt`. Va rieseguito quando si aggiunge una pagina o si cambia un titolo.

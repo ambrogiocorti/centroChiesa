@@ -1,0 +1,446 @@
+{
+ "categorie": [
+  {
+   "id": "base",
+   "n": "Preghiere di ogni giorno",
+   "n_en": "Everyday prayers"
+  },
+  {
+   "id": "mariane",
+   "n": "Preghiere a Maria",
+   "n_en": "Prayers to Mary"
+  },
+  {
+   "id": "rosario",
+   "n": "Per il Rosario",
+   "n_en": "For the Rosary"
+  }
+ ],
+ "preghiere": [
+  {
+   "id": "segno-croce",
+   "cat": "base",
+   "n": "Segno della croce",
+   "n_en": "Sign of the Cross",
+   "t": [
+    "Nel nome del Padre e del Figlio e dello Spirito Santo. Amen."
+   ],
+   "t_en": [
+    "In the name of the Father, and of the Son, and of the Holy Spirit. Amen."
+   ],
+   "nota": "Si traccia con la mano destra: fronte, petto, spalla sinistra, spalla destra.",
+   "nota_en": "Traced with the right hand: forehead, chest, left shoulder, right shoulder."
+  },
+  {
+   "id": "padre-nostro",
+   "cat": "base",
+   "n": "Padre nostro",
+   "n_en": "Our Father",
+   "t": [
+    "Padre nostro, che sei nei cieli, sia santificato il tuo nome, venga il tuo regno, sia fatta la tua volontà, come in cielo così in terra.",
+    "Dacci oggi il nostro pane quotidiano, e rimetti a noi i nostri debiti come anche noi li rimettiamo ai nostri debitori, e non abbandonarci alla tentazione, ma liberaci dal male. Amen."
+   ],
+   "t_en": [
+    "Our Father, who art in heaven, hallowed be thy name; thy kingdom come, thy will be done on earth as it is in heaven.",
+    "Give us this day our daily bread, and forgive us our trespasses, as we forgive those who trespass against us; and lead us not into temptation, but deliver us from evil. Amen."
+   ],
+   "nota": "È la preghiera che Gesù stesso ha insegnato (Mt 6,9-13; Lc 11,2-4). Testo del Messale Romano, terza edizione italiana (2020).",
+   "nota_en": "The prayer Jesus himself taught (Mt 6:9-13; Lk 11:2-4)."
+  },
+  {
+   "id": "ave-maria",
+   "cat": "base",
+   "n": "Ave Maria",
+   "n_en": "Hail Mary",
+   "t": [
+    "Ave, o Maria, piena di grazia, il Signore è con te. Tu sei benedetta fra le donne e benedetto è il frutto del tuo seno, Gesù.",
+    "Santa Maria, Madre di Dio, prega per noi peccatori, adesso e nell'ora della nostra morte. Amen."
+   ],
+   "t_en": [
+    "Hail Mary, full of grace, the Lord is with thee. Blessed art thou among women, and blessed is the fruit of thy womb, Jesus.",
+    "Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen."
+   ],
+   "nota": "La prima parte riprende le parole dell'angelo Gabriele e di Elisabetta (Lc 1,28.42).",
+   "nota_en": "The first part repeats the words of the angel Gabriel and of Elizabeth (Lk 1:28.42)."
+  },
+  {
+   "id": "gloria",
+   "cat": "base",
+   "n": "Gloria al Padre",
+   "n_en": "Glory Be",
+   "t": [
+    "Gloria al Padre e al Figlio e allo Spirito Santo. Come era nel principio, e ora e sempre, nei secoli dei secoli. Amen."
+   ],
+   "t_en": [
+    "Glory be to the Father, and to the Son, and to the Holy Spirit, as it was in the beginning, is now, and ever shall be, world without end. Amen."
+   ]
+  },
+  {
+   "id": "credo",
+   "cat": "base",
+   "n": "Credo (Simbolo degli Apostoli)",
+   "n_en": "Apostles' Creed",
+   "t": [
+    "Io credo in Dio, Padre onnipotente, creatore del cielo e della terra; e in Gesù Cristo, suo unico Figlio, nostro Signore, il quale fu concepito di Spirito Santo, nacque da Maria Vergine, patì sotto Ponzio Pilato, fu crocifisso, morì e fu sepolto; discese agli inferi; il terzo giorno risuscitò da morte; salì al cielo, siede alla destra di Dio Padre onnipotente; di là verrà a giudicare i vivi e i morti.",
+    "Credo nello Spirito Santo, la santa Chiesa cattolica, la comunione dei santi, la remissione dei peccati, la risurrezione della carne, la vita eterna. Amen."
+   ],
+   "t_en": [
+    "I believe in God, the Father almighty, Creator of heaven and earth, and in Jesus Christ, his only Son, our Lord, who was conceived by the Holy Spirit, born of the Virgin Mary, suffered under Pontius Pilate, was crucified, died and was buried; he descended into hell; on the third day he rose again from the dead; he ascended into heaven, and is seated at the right hand of God the Father almighty; from there he will come to judge the living and the dead.",
+    "I believe in the Holy Spirit, the holy catholic Church, the communion of saints, the forgiveness of sins, the resurrection of the body, and life everlasting. Amen."
+   ],
+   "nota": "È il riassunto della fede della Chiesa di Roma, usato fin dai primi secoli per il Battesimo.",
+   "nota_en": "The summary of the faith of the Church of Rome, used for Baptism since the early centuries."
+  },
+  {
+   "id": "angelo-di-dio",
+   "cat": "base",
+   "n": "Angelo di Dio",
+   "n_en": "Angel of God",
+   "t": [
+    "Angelo di Dio, che sei il mio custode, illumina, custodisci, reggi e governa me, che ti fui affidato dalla pietà celeste. Amen."
+   ],
+   "t_en": [
+    "Angel of God, my guardian dear, to whom God's love commits me here, ever this day be at my side, to light and guard, to rule and guide. Amen."
+   ]
+  },
+  {
+   "id": "atto-di-dolore",
+   "cat": "base",
+   "n": "Atto di dolore",
+   "n_en": "Act of Contrition",
+   "t": [
+    "Mio Dio, mi pento e mi dolgo con tutto il cuore dei miei peccati, perché peccando ho meritato i tuoi castighi, e molto più perché ho offeso te, infinitamente buono e degno di essere amato sopra ogni cosa.",
+    "Propongo con il tuo santo aiuto di non offenderti mai più e di fuggire le occasioni prossime di peccato. Signore, misericordia, perdonami."
+   ],
+   "t_en": [
+    "O my God, I am heartily sorry for having offended you, and I detest all my sins because of your just punishments, but most of all because they offend you, my God, who are all good and deserving of all my love.",
+    "I firmly resolve, with the help of your grace, to sin no more and to avoid the near occasions of sin. Amen."
+   ],
+   "nota": "Si recita nella Confessione, dopo aver detto i peccati. Testo del Compendio del Catechismo.",
+   "nota_en": "Said in Confession, after confessing one's sins."
+  },
+  {
+   "id": "eterno-riposo",
+   "cat": "base",
+   "n": "L'eterno riposo",
+   "n_en": "Eternal Rest",
+   "t": [
+    "L'eterno riposo dona loro, o Signore, e splenda ad essi la luce perpetua. Riposino in pace. Amen."
+   ],
+   "t_en": [
+    "Eternal rest grant unto them, O Lord, and let perpetual light shine upon them. May they rest in peace. Amen."
+   ],
+   "nota": "Preghiera per i defunti.",
+   "nota_en": "Prayer for the dead."
+  },
+  {
+   "id": "prima-dei-pasti",
+   "cat": "base",
+   "n": "Prima dei pasti",
+   "n_en": "Grace before meals",
+   "t": [
+    "Benedici, Signore, noi e questi doni che stiamo per ricevere dalla tua generosità. Per Cristo nostro Signore. Amen."
+   ],
+   "t_en": [
+    "Bless us, O Lord, and these thy gifts, which we are about to receive from thy bounty. Through Christ our Lord. Amen."
+   ]
+  },
+  {
+   "id": "salve-regina",
+   "cat": "mariane",
+   "n": "Salve Regina",
+   "n_en": "Hail, Holy Queen",
+   "t": [
+    "Salve, Regina, madre di misericordia, vita, dolcezza e speranza nostra, salve. A te ricorriamo, esuli figli di Eva; a te sospiriamo, gementi e piangenti in questa valle di lacrime.",
+    "Orsù dunque, avvocata nostra, rivolgi a noi gli occhi tuoi misericordiosi. E mostraci, dopo questo esilio, Gesù, il frutto benedetto del tuo seno. O clemente, o pia, o dolce Vergine Maria."
+   ],
+   "t_en": [
+    "Hail, holy Queen, Mother of mercy, our life, our sweetness and our hope. To thee do we cry, poor banished children of Eve; to thee do we send up our sighs, mourning and weeping in this valley of tears.",
+    "Turn then, most gracious advocate, thine eyes of mercy toward us, and after this our exile show unto us the blessed fruit of thy womb, Jesus. O clement, O loving, O sweet Virgin Mary."
+   ],
+   "nota": "Si recita alla fine del Rosario e di Compieta.",
+   "nota_en": "Said at the end of the Rosary and of Night Prayer."
+  },
+  {
+   "id": "angelus",
+   "cat": "mariane",
+   "n": "Angelus",
+   "n_en": "Angelus",
+   "t": [
+    "L'angelo del Signore portò l'annuncio a Maria. – Ed ella concepì per opera dello Spirito Santo. Ave Maria…",
+    "Eccomi, sono la serva del Signore. – Si compia in me la tua parola. Ave Maria…",
+    "E il Verbo si fece carne. – E venne ad abitare in mezzo a noi. Ave Maria…",
+    "Prega per noi, santa Madre di Dio. – Perché siamo resi degni delle promesse di Cristo.",
+    "Preghiamo. Infondi nel nostro spirito la tua grazia, o Padre; tu, che nell'annuncio dell'angelo ci hai rivelato l'incarnazione del tuo Figlio, per la sua passione e la sua croce guidaci alla gloria della risurrezione. Per Cristo nostro Signore. Amen."
+   ],
+   "t_en": [
+    "The angel of the Lord declared unto Mary. – And she conceived of the Holy Spirit. Hail Mary…",
+    "Behold the handmaid of the Lord. – Be it done unto me according to thy word. Hail Mary…",
+    "And the Word was made flesh. – And dwelt among us. Hail Mary…",
+    "Pray for us, O holy Mother of God. – That we may be made worthy of the promises of Christ.",
+    "Let us pray. Pour forth, we beseech thee, O Lord, thy grace into our hearts, that we, to whom the incarnation of Christ thy Son was made known by the message of an angel, may by his passion and cross be brought to the glory of his resurrection. Through the same Christ our Lord. Amen."
+   ],
+   "nota": "Si recita al mattino, a mezzogiorno e alla sera, fuori dal Tempo di Pasqua.",
+   "nota_en": "Said morning, noon and evening, outside Easter Time."
+  },
+  {
+   "id": "regina-caeli",
+   "cat": "mariane",
+   "n": "Regina Caeli",
+   "n_en": "Regina Caeli",
+   "t": [
+    "Regina dei cieli, rallegrati, alleluia. – Cristo, che hai portato nel grembo, alleluia, – è risorto, come aveva promesso, alleluia. – Prega il Signore per noi, alleluia.",
+    "Rallegrati, Vergine Maria, alleluia. – Il Signore è veramente risorto, alleluia.",
+    "Preghiamo. O Dio, che nella gloriosa risurrezione del tuo Figlio hai ridato la gioia al mondo intero, per intercessione di Maria Vergine concedi a noi di godere la gioia della vita senza fine. Per Cristo nostro Signore. Amen."
+   ],
+   "t_en": [
+    "Queen of Heaven, rejoice, alleluia. – For he whom you did merit to bear, alleluia, – has risen, as he said, alleluia. – Pray for us to God, alleluia.",
+    "Rejoice and be glad, O Virgin Mary, alleluia. – For the Lord has truly risen, alleluia.",
+    "Let us pray. O God, who through the resurrection of your Son our Lord Jesus Christ did vouchsafe to give joy to the world, grant, we beseech you, that through his Mother, the Virgin Mary, we may obtain the joys of everlasting life. Through the same Christ our Lord. Amen."
+   ],
+   "nota": "Sostituisce l'Angelus nel Tempo di Pasqua.",
+   "nota_en": "Replaces the Angelus in Easter Time."
+  },
+  {
+   "id": "o-gesu",
+   "cat": "rosario",
+   "n": "O Gesù, perdona le nostre colpe",
+   "n_en": "O my Jesus",
+   "t": [
+    "O Gesù, perdona le nostre colpe, preservaci dal fuoco dell'inferno, porta in cielo tutte le anime, specialmente le più bisognose della tua misericordia."
+   ],
+   "t_en": [
+    "O my Jesus, forgive us our sins, save us from the fires of hell, lead all souls to heaven, especially those in most need of thy mercy."
+   ],
+   "nota": "Si aggiunge dopo il Gloria al termine di ogni decina del Rosario.",
+   "nota_en": "Added after the Glory Be at the end of each decade."
+  }
+ ],
+ "rosario": {
+  "passi": [
+   [
+    "Segno della croce e, se si vuole, il Credo.",
+    "Sign of the Cross and, if desired, the Creed."
+   ],
+   [
+    "Un Padre nostro, tre Ave Maria (per la fede, la speranza e la carità) e un Gloria.",
+    "One Our Father, three Hail Marys (for faith, hope and charity) and one Glory Be."
+   ],
+   [
+    "Per ognuno dei cinque misteri: si annuncia il mistero, si legge se si vuole il brano del Vangelo, poi un Padre nostro, dieci Ave Maria, un Gloria e «O Gesù, perdona le nostre colpe».",
+    "For each of the five mysteries: announce the mystery, read the Gospel passage if desired, then one Our Father, ten Hail Marys, one Glory Be and \"O my Jesus\"."
+   ],
+   [
+    "Alla fine: Salve Regina, le litanie se si vuole, e un Padre nostro, Ave Maria e Gloria secondo le intenzioni del Papa.",
+    "At the end: Hail, Holy Queen, the litany if desired, and an Our Father, Hail Mary and Glory Be for the Pope's intentions."
+   ]
+  ],
+  "misteri": [
+   {
+    "id": "gaudiosi",
+    "n": "Misteri gaudiosi",
+    "n_en": "Joyful Mysteries",
+    "giorni": [
+     1,
+     6
+    ],
+    "m": [
+     {
+      "n": "L'annuncio dell'angelo a Maria",
+      "n_en": "The Annunciation",
+      "rif": "Lc 1,26-38",
+      "libro": "lc",
+      "cap": 1,
+      "v": "26-38"
+     },
+     {
+      "n": "La visita di Maria a Elisabetta",
+      "n_en": "The Visitation",
+      "rif": "Lc 1,39-56",
+      "libro": "lc",
+      "cap": 1,
+      "v": "39-56"
+     },
+     {
+      "n": "La nascita di Gesù a Betlemme",
+      "n_en": "The Nativity",
+      "rif": "Lc 2,1-20",
+      "libro": "lc",
+      "cap": 2,
+      "v": "1-20"
+     },
+     {
+      "n": "La presentazione di Gesù al Tempio",
+      "n_en": "The Presentation in the Temple",
+      "rif": "Lc 2,22-40",
+      "libro": "lc",
+      "cap": 2,
+      "v": "22-40"
+     },
+     {
+      "n": "Il ritrovamento di Gesù nel Tempio",
+      "n_en": "The Finding in the Temple",
+      "rif": "Lc 2,41-52",
+      "libro": "lc",
+      "cap": 2,
+      "v": "41-52"
+     }
+    ]
+   },
+   {
+    "id": "luminosi",
+    "n": "Misteri luminosi",
+    "n_en": "Luminous Mysteries",
+    "giorni": [
+     4
+    ],
+    "m": [
+     {
+      "n": "Il Battesimo di Gesù al Giordano",
+      "n_en": "The Baptism in the Jordan",
+      "rif": "Mt 3,13-17",
+      "libro": "mt",
+      "cap": 3,
+      "v": "13-17"
+     },
+     {
+      "n": "Le nozze di Cana",
+      "n_en": "The Wedding at Cana",
+      "rif": "Gv 2,1-12",
+      "libro": "gv",
+      "cap": 2,
+      "v": "1-12"
+     },
+     {
+      "n": "L'annuncio del Regno di Dio",
+      "n_en": "The Proclamation of the Kingdom",
+      "rif": "Mc 1,14-15",
+      "libro": "mc",
+      "cap": 1,
+      "v": "14-15"
+     },
+     {
+      "n": "La Trasfigurazione",
+      "n_en": "The Transfiguration",
+      "rif": "Lc 9,28-36",
+      "libro": "lc",
+      "cap": 9,
+      "v": "28-36"
+     },
+     {
+      "n": "L'istituzione dell'Eucaristia",
+      "n_en": "The Institution of the Eucharist",
+      "rif": "Lc 22,14-20",
+      "libro": "lc",
+      "cap": 22,
+      "v": "14-20"
+     }
+    ]
+   },
+   {
+    "id": "dolorosi",
+    "n": "Misteri dolorosi",
+    "n_en": "Sorrowful Mysteries",
+    "giorni": [
+     2,
+     5
+    ],
+    "m": [
+     {
+      "n": "L'agonia di Gesù nell'orto",
+      "n_en": "The Agony in the Garden",
+      "rif": "Lc 22,39-46",
+      "libro": "lc",
+      "cap": 22,
+      "v": "39-46"
+     },
+     {
+      "n": "La flagellazione",
+      "n_en": "The Scourging at the Pillar",
+      "rif": "Mc 15,1-15",
+      "libro": "mc",
+      "cap": 15,
+      "v": "1-15"
+     },
+     {
+      "n": "La coronazione di spine",
+      "n_en": "The Crowning with Thorns",
+      "rif": "Mt 27,27-31",
+      "libro": "mt",
+      "cap": 27,
+      "v": "27-31"
+     },
+     {
+      "n": "Gesù sale al Calvario con la croce",
+      "n_en": "The Carrying of the Cross",
+      "rif": "Gv 19,16-17",
+      "libro": "gv",
+      "cap": 19,
+      "v": "16-17"
+     },
+     {
+      "n": "La crocifissione e la morte di Gesù",
+      "n_en": "The Crucifixion",
+      "rif": "Lc 23,33-46",
+      "libro": "lc",
+      "cap": 23,
+      "v": "33-46"
+     }
+    ]
+   },
+   {
+    "id": "gloriosi",
+    "n": "Misteri gloriosi",
+    "n_en": "Glorious Mysteries",
+    "giorni": [
+     3,
+     0
+    ],
+    "m": [
+     {
+      "n": "La risurrezione di Gesù",
+      "n_en": "The Resurrection",
+      "rif": "Mt 28,1-10",
+      "libro": "mt",
+      "cap": 28,
+      "v": "1-10"
+     },
+     {
+      "n": "L'ascensione di Gesù al cielo",
+      "n_en": "The Ascension",
+      "rif": "At 1,6-11",
+      "libro": "atti",
+      "cap": 1,
+      "v": "6-11"
+     },
+     {
+      "n": "La discesa dello Spirito Santo",
+      "n_en": "The Descent of the Holy Spirit",
+      "rif": "At 2,1-4",
+      "libro": "atti",
+      "cap": 2,
+      "v": "1-4"
+     },
+     {
+      "n": "L'assunzione di Maria al cielo",
+      "n_en": "The Assumption of Mary",
+      "rif": "Ap 12,1",
+      "libro": "ap",
+      "cap": 12,
+      "v": "1"
+     },
+     {
+      "n": "Maria incoronata regina del cielo e della terra",
+      "n_en": "The Coronation of Mary",
+      "rif": "Ap 12,1",
+      "libro": "ap",
+      "cap": 12,
+      "v": "1"
+     }
+    ]
+   }
+  ],
+  "nota": "Giorni tradizionali: gaudiosi lunedì e sabato, luminosi giovedì, dolorosi martedì e venerdì, gloriosi mercoledì e domenica.",
+  "nota_en": "Traditional days: Joyful on Monday and Saturday, Luminous on Thursday, Sorrowful on Tuesday and Friday, Glorious on Wednesday and Sunday."
+ }
+}

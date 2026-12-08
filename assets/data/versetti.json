@@ -1,0 +1,343 @@
+{
+"versetti": [
+{
+"libro": "gv",
+"cap": 3,
+"v": "16-17"
+},
+{
+"libro": "sal",
+"cap": 23,
+"v": "1-3",
+"da": "Il Signore"
+},
+{
+"libro": "mt",
+"cap": 5,
+"v": "3-10"
+},
+{
+"libro": "mt",
+"cap": 11,
+"v": "28-30"
+},
+{
+"libro": "mt",
+"cap": 18,
+"v": "20"
+},
+{
+"libro": "mt",
+"cap": 28,
+"v": "20"
+},
+{
+"libro": "gv",
+"cap": 14,
+"v": "6"
+},
+{
+"libro": "gv",
+"cap": 15,
+"v": "12-13"
+},
+{
+"libro": "gv",
+"cap": 8,
+"v": "12"
+},
+{
+"libro": "gv",
+"cap": 10,
+"v": "11"
+},
+{
+"libro": "gv",
+"cap": 11,
+"v": "25"
+},
+{
+"libro": "1cor",
+"cap": 13,
+"v": "4-7"
+},
+{
+"libro": "1cor",
+"cap": 13,
+"v": "13"
+},
+{
+"libro": "rm",
+"cap": 8,
+"v": "28"
+},
+{
+"libro": "rm",
+"cap": 8,
+"v": "38-39"
+},
+{
+"libro": "rm",
+"cap": 12,
+"v": "12"
+},
+{
+"libro": "fil",
+"cap": 4,
+"v": "4-5"
+},
+{
+"libro": "fil",
+"cap": 4,
+"v": "13"
+},
+{
+"libro": "gal",
+"cap": 5,
+"v": "22"
+},
+{
+"libro": "ef",
+"cap": 2,
+"v": "8"
+},
+{
+"libro": "1gv",
+"cap": 4,
+"v": "8"
+},
+{
+"libro": "1gv",
+"cap": 4,
+"v": "18"
+},
+{
+"libro": "gs",
+"cap": 1,
+"v": "9"
+},
+{
+"libro": "is",
+"cap": 40,
+"v": "31"
+},
+{
+"libro": "is",
+"cap": 41,
+"v": "10"
+},
+{
+"libro": "is",
+"cap": 43,
+"v": "1"
+},
+{
+"libro": "ger",
+"cap": 29,
+"v": "11"
+},
+{
+"libro": "pr",
+"cap": 3,
+"v": "5-6"
+},
+{
+"libro": "qo",
+"cap": 3,
+"v": "1"
+},
+{
+"libro": "sal",
+"cap": 27,
+"v": "1",
+"da": "Il Signore"
+},
+{
+"libro": "sal",
+"cap": 46,
+"v": "2"
+},
+{
+"libro": "sal",
+"cap": 119,
+"v": "105"
+},
+{
+"libro": "sal",
+"cap": 139,
+"v": "14"
+},
+{
+"libro": "sal",
+"cap": 34,
+"v": "9"
+},
+{
+"libro": "sal",
+"cap": 121,
+"v": "1-2",
+"da": "Alzo"
+},
+{
+"libro": "sal",
+"cap": 103,
+"v": "2-3"
+},
+{
+"libro": "lam",
+"cap": 3,
+"v": "22-23"
+},
+{
+"libro": "mt",
+"cap": 6,
+"v": "33"
+},
+{
+"libro": "mt",
+"cap": 7,
+"v": "7"
+},
+{
+"libro": "mt",
+"cap": 7,
+"v": "12"
+},
+{
+"libro": "mt",
+"cap": 22,
+"v": "37-39"
+},
+{
+"libro": "mt",
+"cap": 25,
+"v": "40"
+},
+{
+"libro": "mc",
+"cap": 10,
+"v": "27"
+},
+{
+"libro": "mc",
+"cap": 9,
+"v": "23"
+},
+{
+"libro": "lc",
+"cap": 1,
+"v": "37"
+},
+{
+"libro": "lc",
+"cap": 1,
+"v": "46-47"
+},
+{
+"libro": "lc",
+"cap": 6,
+"v": "31"
+},
+{
+"libro": "lc",
+"cap": 6,
+"v": "36"
+},
+{
+"libro": "lc",
+"cap": 15,
+"v": "7"
+},
+{
+"libro": "gv",
+"cap": 13,
+"v": "34"
+},
+{
+"libro": "gv",
+"cap": 16,
+"v": "33"
+},
+{
+"libro": "gv",
+"cap": 20,
+"v": "29"
+},
+{
+"libro": "2cor",
+"cap": 5,
+"v": "17"
+},
+{
+"libro": "2cor",
+"cap": 12,
+"v": "9"
+},
+{
+"libro": "col",
+"cap": 3,
+"v": "14"
+},
+{
+"libro": "1ts",
+"cap": 5,
+"v": "16-18"
+},
+{
+"libro": "eb",
+"cap": 11,
+"v": "1"
+},
+{
+"libro": "eb",
+"cap": 13,
+"v": "8"
+},
+{
+"libro": "gc",
+"cap": 1,
+"v": "22"
+},
+{
+"libro": "1pt",
+"cap": 5,
+"v": "7"
+},
+{
+"libro": "ap",
+"cap": 21,
+"v": "5"
+},
+{
+"libro": "dt",
+"cap": 31,
+"v": "6"
+},
+{
+"libro": "sof",
+"cap": 3,
+"v": "17"
+},
+{
+"libro": "rt",
+"cap": 1,
+"v": "16"
+},
+{
+"libro": "sap",
+"cap": 1,
+"v": "1"
+},
+{
+"libro": "mi",
+"cap": 6,
+"v": "8"
+},
+{
+"libro": "atti",
+"cap": 20,
+"v": "35"
+}
+],
+"nota": "Elenco dei versetti del giorno: uno al giorno, a rotazione. 'da' indica da dove iniziare il testo (salta il titolo del salmo)."
+}

@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Preghiere – Centro Chiesa</title>
+    <meta name="description" content="Le preghiere cristiane di ogni giorno (Padre nostro, Ave Maria, Credo, Angelo di Dio…) e una guida al Rosario con i misteri del giorno.">
+    <!-- SEO -->
+    <link rel="canonical" href="https://centro-chiesa.it/preghiere.html">
+    <meta property="og:site_name" content="Centro Chiesa">
+    <meta property="og:locale" content="it_IT">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Preghiere – Centro Chiesa">
+    <meta property="og:description" content="Le preghiere cristiane di ogni giorno (Padre nostro, Ave Maria, Credo, Angelo di Dio…) e una guida al Rosario con i misteri del giorno.">
+    <meta property="og:url" content="https://centro-chiesa.it/preghiere.html">
+    <meta property="og:image" content="https://centro-chiesa.it/assets/img/og-image.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="theme-color" content="#0f5fd6">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "Preghiere – Centro Chiesa", "url": "https://centro-chiesa.it/preghiere.html", "description": "Le preghiere cristiane di ogni giorno (Padre nostro, Ave Maria, Credo, Angelo di Dio…) e una guida al Rosario con i misteri del giorno.", "inLanguage": "it-IT", "isPartOf": {"@type": "WebSite", "name": "Centro Chiesa", "url": "https://centro-chiesa.it/"}, "breadcrumb": {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://centro-chiesa.it/"}, {"@type": "ListItem", "position": 2, "name": "Preghiere", "item": "https://centro-chiesa.it/preghiere.html"}]}}</script>
+    <!-- /SEO -->
+    <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+
+    <!-- Nuovi Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Lora:wght@400;500;600&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+    <!-- HEADER -->
+    <header>
+        <div class="header-container">
+            <div class="logo">
+                <a href="index.html" aria-label="Home page">
+                    <img src="assets/img/logo.svg" alt="">
+                    <span class="logo-text">Centro Chiesa</span>
+                </a>
+            </div>
+
+            <nav>
+                <ul>
+                    <li><a href="index.html" data-lang-key="nav_home">Home</a></li>
+                    <li id="bible-menu-container"><a href="bibbia.html" data-lang-key="nav_bible">Bibbia</a></li>
+                    <li><a href="giorno.html" data-lang-key="nav_today">Oggi</a></li>
+                    <li><a href="paramenti.html" data-lang-key="nav_vestments">Paramenti</a></li>
+                    <li><a href="chiesa.html" data-lang-key="nav_church">Chiesa</a></li>
+                    <li><a href="catechismo.html" data-lang-key="nav_catechism">Catechismo</a></li>
+                </ul>
+            </nav>
+
+            <div class="header-controls">
+                <button id="lang-it" onclick="setLanguage('it')" class="control-btn" aria-label="Italiano">IT</button>
+                <button id="lang-en" onclick="setLanguage('en')" class="control-btn" aria-label="Inglese">EN</button>
+                <button id="theme-toggle" class="control-btn" aria-label="Cambia tema"></button>
+                <button class="menu-toggle" aria-label="Apri/chiudi menu">
+                    <span class="menu-icon-line"></span>
+                    <span class="menu-icon-line"></span>
+                    <span class="menu-icon-line"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="section page-section">
+            <div class="container">
+                <div class="section-heading">
+                    <p class="eyebrow" data-lang-key="nav_prayers">Preghiere</p>
+                    <h1 class="page-title" data-lang-key="prayers_title">Le preghiere del cristiano</h1>
+                    <p data-lang-key="prayers_subtitle">Le preghiere di ogni giorno, quelle a Maria e una guida semplice per recitare il Rosario.</p>
+                </div>
+                <nav class="pill-nav" aria-label="Sezioni della pagina" id="prayer-nav"></nav>
+                <div id="prayer-list" aria-live="polite"><p>Caricamento…</p></div>
+                <section id="rosario" class="rosary" aria-labelledby="rosary-title">
+                    <h2 id="rosary-title" data-lang-key="rosary_title">Il Rosario</h2>
+                    <ol class="rosary-steps" id="rosary-steps"></ol>
+                    <div class="segmented rosary-tabs" id="rosary-tabs" role="tablist" aria-label="Misteri"></div>
+                    <p class="rosary-note" id="rosary-note"></p>
+                    <ol class="mystery-list" id="mystery-list"></ol>
+                </section>
+            </div>
+        </section>
+    </main>
+
+    <footer></footer>
+
+    <script src="assets/js/main.js"></script>
+    <script src="assets/js/bible-menu.js"></script>
+    <script src="assets/js/lang.js"></script>
+    <script src="assets/js/theme.js"></script>
+    <script src="assets/js/main.js"></script>
+    <script src="assets/js/bible-menu.js"></script>
+    <script src="assets/js/lang.js"></script>
+    <script src="assets/js/theme.js"></script>
+    <script src="assets/js/preghiere.js"></script>
+</body>
+</html>
