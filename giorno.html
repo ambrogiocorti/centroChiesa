@@ -53,7 +53,7 @@
             <div class="section-heading">
                 <p class="eyebrow">Liturgia del giorno</p>
                 <h1 data-lang-key="day_title" class="page-title">Cosa si celebra oggi</h1>
-                <p data-lang-key="day_subtitle">Santo del giorno, letture e Vangelo della Messa, tempo e colore liturgico.</p>
+                <p data-lang-key="day_subtitle">Santo del giorno, letture e Vangelo della Messa, tempo e colore liturgico, nel rito romano e ambrosiano.</p>
             </div>
 
             <div class="day-nav" role="group" aria-label="Scegli il giorno">
@@ -64,6 +64,11 @@
                 <button type="button" class="btn btn-secondary" id="day-today">Oggi</button>
             </div>
 
+            <div class="segmented day-rite" id="day-rite" role="group" aria-label="Rito">
+                <button type="button" data-rite="roman">Rito romano</button>
+                <button type="button" data-rite="ambrosian">Rito ambrosiano</button>
+            </div>
+
             <div id="day-summary" aria-live="polite"></div>
 
             <div class="day-layout">
@@ -71,7 +76,7 @@
                 <aside class="day-aside">
                     <div id="day-saint"></div>
                     <div class="tool-card" id="day-rites">
-                        <h3>Confronta i riti</h3>
+                        <h3>Nell'altro rito</h3>
                         <div id="rite-checkboxes" class="rite-list"></div>
                         <div id="day-results"></div>
                     </div>

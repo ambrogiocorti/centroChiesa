@@ -3,8 +3,8 @@
     'use strict';
     if (!window.Liturgy) return;
     var L = window.Liturgy, CC = window.CC;
-    var COLOR_KEYS = { bianco: 'white', rosso: 'red', verde: 'green', viola: 'violet', rosa: 'rose', nero: 'black', oro: 'gold', porpora: 'purple', azzurro: 'blue' };
-    var DIR = { roman: '', ambrosian: 'ambrosiano/', byzantine: 'bizantino/' };
+    var COLOR_KEYS = { bianco: 'white', rosso: 'red', verde: 'green', viola: 'violet', rosa: 'rose', nero: 'black', oro: 'gold' };
+    var DIR = { roman: '', ambrosian: 'ambrosiano/' };
     var data = null;
     function title(s) {
         if (!s || s !== s.toUpperCase()) return s;

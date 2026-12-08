@@ -80,11 +80,10 @@
             '</div>';
     }
 
-    // Rito scelto (romano, ambrosiano, bizantino): vale per tutto il sito
+    // Rito scelto (romano o ambrosiano): si cambia nelle pagine Oggi e Paramenti e resta salvato
     var RITE_LABELS = {
         roman: { it: 'Romano', en: 'Roman' },
-        ambrosian: { it: 'Ambrosiano', en: 'Ambrosian' },
-        byzantine: { it: 'Bizantino', en: 'Byzantine' }
+        ambrosian: { it: 'Ambrosiano', en: 'Ambrosian' }
     };
     function getRite() {
         var q = new URLSearchParams(location.search).get('rito');
@@ -92,41 +91,6 @@
         try { var s = localStorage.getItem('rite'); if (s && RITE_LABELS[s]) return s; } catch (e) { /* */ }
         return 'roman';
     }
-    function buildRiteSelect() {
-        var controls = document.querySelector('.header-controls');
-        if (!controls || document.getElementById('rite-select')) return;
-        var sel = document.createElement('select');
-        sel.id = 'rite-select';
-        sel.className = 'control-btn rite-select';
-        sel.setAttribute('aria-label', 'Rito');
-        sel.title = 'Rito liturgico';
-        function fill() {
-            var en = window.CC.lang() === 'en', cur = getRite();
-            sel.innerHTML = Object.keys(RITE_LABELS).map(function (k) {
-                return '<option value="' + k + '"' + (k === cur ? ' selected' : '') + '>' + (en ? 'Rite: ' : 'Rito: ') + RITE_LABELS[k][en ? 'en' : 'it'] + '</option>';
-            }).join('');
-        }
-        fill();
-        sel.addEventListener('change', function () { window.CC.setRite(sel.value); });
-        document.addEventListener('languagechange', fill);
-        // Su schermi stretti il selettore va nel menu, per non allargare l'intestazione
-        var mq = window.matchMedia('(max-width: 600px)');
-        function place() {
-            var ul = document.querySelector('#main-nav ul');
-            if (mq.matches && ul) {
-                var li = document.getElementById('rite-select-item') || document.createElement('li');
-                li.id = 'rite-select-item';
-                li.appendChild(sel);
-                ul.insertBefore(li, ul.firstChild);
-            } else {
-                controls.insertBefore(sel, controls.firstChild);
-                var old = document.getElementById('rite-select-item'); if (old) old.remove();
-            }
-        }
-        place();
-        if (mq.addEventListener) mq.addEventListener('change', place);
-    }
-
     function setupMobileMenu() {
         var toggle = document.querySelector('.menu-toggle');
         if (!toggle) return;
@@ -137,7 +101,7 @@
             toggle.setAttribute('aria-expanded', String(open));
         });
         document.addEventListener('click', function (e) {
-            if (e.target.closest && e.target.closest('nav a') && document.body.classList.contains('menu-open')) {
+            if (e.target.closest && e.target.closest('nav a') && !e.target.closest('.nav-dropdown-btn') && document.body.classList.contains('menu-open')) {
                 document.body.classList.remove('menu-open');
                 toggle.setAttribute('aria-expanded', 'false');
             }
@@ -202,7 +166,6 @@
     document.documentElement.setAttribute('data-rite', getRite());
 
     buildNav();
-    buildRiteSelect();
     buildFooter();
     setupMobileMenu();
     addSkipLink();

@@ -3,15 +3,14 @@
     'use strict';
     var CC = window.CC, L = window.Liturgy, esc = CC.escape;
     var input = document.getElementById('date-input');
-    var COLOR_KEYS = { bianco: 'white', rosso: 'red', verde: 'green', viola: 'violet', rosa: 'rose', nero: 'black', oro: 'gold', porpora: 'purple', azzurro: 'blue' };
+    var COLOR_KEYS = { bianco: 'white', rosso: 'red', verde: 'green', viola: 'violet', rosa: 'rose', nero: 'black', oro: 'gold' };
     var READING_TITLES = ['Prima Lettura', 'Salmo Responsoriale', 'Seconda Lettura', 'Acclamazione al Vangelo', 'Vangelo', 'Lettura', 'Sequenza',
         'Salmo', 'Epistola', 'Lettura vigiliare', 'Prokimenon', 'Apostolo', 'Alleluia'];
     // Dove si trovano le letture di ogni rito
-    var DATA_DIR = { roman: 'assets/data/liturgia/', ambrosian: 'assets/data/liturgia/ambrosiano/', byzantine: 'assets/data/liturgia/bizantino/' };
+    var DATA_DIR = { roman: 'assets/data/liturgia/', ambrosian: 'assets/data/liturgia/ambrosiano/' };
     var MASS_NAME = {
         roman: ['Letture della Messa', 'Readings of the Mass', 'Preghiere della Messa', 'Prayers of the Mass'],
-        ambrosian: ['Letture della Messa ambrosiana', 'Readings of the Ambrosian Mass', 'Preghiere della Messa', 'Prayers of the Mass'],
-        byzantine: ['Letture della Divina Liturgia', 'Readings of the Divine Liturgy', 'Altri testi', 'Other texts']
+        ambrosian: ['Letture della Messa ambrosiana', 'Readings of the Ambrosian Mass', 'Preghiere della Messa', 'Prayers of the Mass']
     };
     var indici = {};
     function rite() { return DATA_DIR[CC.rite()] ? CC.rite() : 'roman'; }
@@ -93,6 +92,7 @@
             r.innerHTML = html;
         } else {
             var other = rt !== 'roman' ? ' <a href="#" id="show-roman">' + (en() ? 'Show the Roman rite readings' : 'Mostra le letture del rito romano') + '</a>' : '';
+            if (rt === 'ambrosian') other += ' · <a href="https://www.chiesadimilano.it/letture-rito-ambrosiano" target="_blank" rel="noopener">' + (en() ? 'Ambrosian readings on chiesadimilano.it' : 'Letture ambrosiane su chiesadimilano.it') + '</a>';
             r.innerHTML = '<p class="notice">' + (en()
                 ? 'The readings of the ' + CC.riteLabel(rt) + ' rite for this day are not available yet. Season and colour are calculated automatically.'
                 : 'Le letture del rito ' + CC.riteLabel(rt).toLowerCase() + ' per questo giorno non sono ancora disponibili. Tempo e colore sono calcolati automaticamente.') + other + '</p>';
@@ -115,20 +115,14 @@
     }
 
     function renderRites(day) {
-        var box = document.getElementById('rite-checkboxes');
-        var checked = Array.prototype.map.call(box.querySelectorAll('input:checked'), function (i) { return i.value; });
-        var rt = rite();
-        if (!box.children.length || box.getAttribute('data-for') !== rt) checked = Object.keys(L.RITES).filter(function (k) { return k !== rt && k !== 'roman-tridentine'; });
-        box.setAttribute('data-for', rt);
-        box.innerHTML = Object.keys(L.RITES).filter(function (k) { return k !== rt; }).map(function (k) {
-            return '<label><input type="checkbox" value="' + k + '"' + (checked.indexOf(k) !== -1 ? ' checked' : '') + '> ' + esc(en() ? L.RITES[k].label_en : L.RITES[k].label) + '</label>';
-        }).join('');
-        document.getElementById('day-results').innerHTML = checked.filter(function (k) { return L.RITES[k]; }).map(function (k) {
-            var x = L.forDate(day, k);
-            return '<div class="rite-row"><span class="rite-swatch" style="background:' + x.colorInfo.hex + '"></span><div><strong>' +
-                esc(en() ? L.RITES[k].label_en : L.RITES[k].label) + '</strong><br>' + esc(x.season) + ' · ' + esc(en() ? x.colorInfo.en : x.colorInfo.it) +
-                (x.celebration ? '<br><small>' + esc(x.celebration) + '</small>' : '') + '</div></div>';
-        }).join('');
+        // Mostra in breve lo stesso giorno nell'altro rito
+        var other = rite() === 'roman' ? 'ambrosian' : 'roman';
+        var x = L.forDate(day, other);
+        document.getElementById('rite-checkboxes').innerHTML = '';
+        document.getElementById('day-results').innerHTML = '<div class="rite-row"><span class="rite-swatch" style="background:' + x.colorInfo.hex + '"></span><div><strong>' +
+            esc(en() ? L.RITES[other].label_en : L.RITES[other].label) + '</strong><br>' + esc(x.season) + ' · ' + esc(en() ? x.colorInfo.en : x.colorInfo.it) +
+            (x.celebration ? '<br><small>' + esc(x.celebration) + '</small>' : '') + '</div></div>' +
+            '<button type="button" class="btn btn-secondary" data-switch-rite="' + other + '" style="margin-top:0.6rem;width:100%">' + (en() ? 'Switch to this rite' : 'Passa a questo rito') + '</button>';
     }
 
     function index(rt) {
@@ -157,9 +151,18 @@
     document.getElementById('day-next').addEventListener('click', function () { shift(1); });
     document.getElementById('day-today').addEventListener('click', function () { setDate(L.todayIso()); });
     input.addEventListener('change', function () { setDate(input.value); });
-    document.getElementById('rite-checkboxes').addEventListener('change', function () { renderRites(input.value); });
+    document.getElementById('day-results').addEventListener('click', function (e) {
+        var b = e.target.closest('[data-switch-rite]'); if (b) CC.setRite(b.dataset.switchRite);
+    });
     document.addEventListener('languagechange', load);
-    document.addEventListener('ritechange', load);
+    document.addEventListener('ritechange', function () { markRite(); load(); });
+    function markRite() {
+        Array.prototype.forEach.call(document.querySelectorAll('#day-rite button'), function (b) { b.setAttribute('aria-pressed', String(b.dataset.rite === rite())); });
+    }
+    document.getElementById('day-rite').addEventListener('click', function (e) {
+        var b = e.target.closest('button[data-rite]'); if (b) CC.setRite(b.dataset.rite);
+    });
+    markRite();
 
     input.value = CC.param('data') || L.todayIso();
     load();
