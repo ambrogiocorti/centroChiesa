@@ -20,8 +20,23 @@
         { href: 'giorno.html', key: 'nav_today', label: 'Oggi' },
         { href: 'paramenti.html', key: 'nav_vestments', label: 'Paramenti' },
         { href: 'chiesa.html', key: 'nav_church', label: 'Chiesa', match: ['dettaglio-chiesa.html'] },
-        { href: 'catechismo.html', key: 'nav_catechism', label: 'Catechismo', match: ['lezione-catechismo.html'] }
+        { href: 'catechismo.html', key: 'nav_catechism', label: 'Catechismo', match: ['lezione-catechismo.html'] },
+        { href: 'preghiere.html', key: 'nav_prayers', label: 'Preghiere' }
     ];
+
+    // Pulsante di ricerca nell'header (porta a cerca.html)
+    function addSearchButton() {
+        var controls = document.querySelector('body > header .header-controls');
+        if (!controls || controls.querySelector('.search-btn')) return;
+        var a = document.createElement('a');
+        a.href = 'cerca.html';
+        a.className = 'control-btn search-btn';
+        a.setAttribute('aria-label', 'Cerca nel sito');
+        a.setAttribute('title', 'Cerca');
+        a.innerHTML = '<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M15.5 15.5 21 21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>';
+        if (currentPage() === 'cerca.html') a.setAttribute('aria-current', 'page');
+        controls.insertBefore(a, controls.firstChild);
+    }
 
     function currentPage() {
         var p = location.pathname.split('/').pop();
@@ -63,18 +78,23 @@
         footer.innerHTML =
             '<div class="container">' +
             '<div class="footer-grid">' +
-            '<div><h4 style="font-family:var(--font-heading);font-size:1.1rem;text-transform:none;letter-spacing:0;color:var(--text-color)">Centro Chiesa</h4>' +
+            '<div><h4 class="footer-brand">Centro Chiesa</h4>' +
             '<p data-lang-key="footer_about">La fede cattolica spiegata in modo semplice: Bibbia, liturgia, Chiesa e catechismo.</p></div>' +
             '<div><h4 data-lang-key="footer_discover">Scopri</h4><ul>' +
             '<li><a href="bibbia.html" data-lang-key="nav_bible">Bibbia</a></li>' +
             '<li><a href="giorno.html" data-lang-key="nav_today">Oggi</a></li>' +
-            '<li><a href="paramenti.html" data-lang-key="nav_vestments">Paramenti</a></li></ul></div>' +
+            '<li><a href="paramenti.html" data-lang-key="nav_vestments">Paramenti</a></li>' +
+            '<li><a href="preghiere.html" data-lang-key="nav_prayers">Preghiere</a></li>' +
+            '<li><a href="cerca.html" data-lang-key="search_eyebrow">Cerca</a></li></ul></div>' +
             '<div><h4 data-lang-key="footer_learn">Impara</h4><ul>' +
             '<li><a href="chiesa.html" data-lang-key="nav_church">Chiesa</a></li>' +
             '<li><a href="catechismo.html" data-lang-key="nav_catechism">Catechismo</a></li>' +
             '<li><a href="chiesa.html#glossario" data-lang-key="footer_glossary">Glossario</a></li></ul></div>' +
             '<div><h4 data-lang-key="footer_info">Info</h4><ul>' +
-            '<li><a href="index.html#contatti" data-lang-key="contact_title">Scrivici</a></li></ul></div>' +
+            '<li><a href="chi-siamo.html" data-lang-key="about_title">Chi siamo</a></li>' +
+            '<li><a href="chi-siamo.html#contatti" data-lang-key="contact_title">Scrivici</a></li>' +
+            '<li><a href="fonti.html" data-lang-key="sources_title">Fonti</a></li>' +
+            '<li><a href="privacy.html" data-lang-key="privacy_title">Privacy</a></li></ul></div>' +
             '</div>' +
             '<div class="footer-bottom"><p data-lang-key="footer_text">&copy; ' + year + ' Ambrogio Corti – Centro Chiesa</p></div>' +
             '</div>';
@@ -166,6 +186,7 @@
     document.documentElement.setAttribute('data-rite', getRite());
 
     buildNav();
+    addSearchButton();
     buildFooter();
     setupMobileMenu();
     addSkipLink();

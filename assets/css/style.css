@@ -196,6 +196,9 @@ nav a.active { color: var(--primary-color); background: var(--primary-soft-color
 @media (max-width: 420px) {
     .logo-text { font-size: 1.05rem; }
     .control-btn { min-width: 34px; height: 34px; padding: 0 8px; }
+    .header-controls { gap: 4px; }
+    /* Su schermi stretti resta solo il pulsante della lingua da attivare */
+    #lang-it.active, #lang-en.active { display: none; }
 }
 
 /* ---------- Footer ---------- */
@@ -624,3 +627,84 @@ button.contact-link:hover { background: var(--primary-hover-color); color: #fff;
 .intro-children a { display: block; padding: 0.8rem 1rem; border: 1px solid var(--border-color); border-radius: 10px; background: var(--surface-color); color: var(--text-color); }
 .intro-children a:hover { border-color: var(--primary-color); }
 .intro-children small { display: block; color: var(--text-secondary-color); }
+
+/* ---------- Classi che sostituiscono gli stili inline ---------- */
+.section-flush-top { padding-top: 0; }
+.eyebrow-tight { margin-bottom: 0.2rem; }
+.intro-page { padding-top: 96px; }
+.catechism-hero { background-image: linear-gradient(115deg, rgba(6, 42, 91, 0.92), rgba(15, 95, 214, 0.74)), url('https://images.unsplash.com/photo-1543002588-bfa74002ed7e?q=80&w=2070&auto=format&fit=crop'); }
+.footer-grid h4.footer-brand { font-family: var(--font-heading); font-size: 1.1rem; text-transform: none; letter-spacing: 0; color: var(--text-color); }
+.detail-page { margin-top: 40px; margin-bottom: 60px; }
+.back-row { margin-bottom: 24px; }
+.back-link { display: inline-flex; align-items: center; gap: 8px; font-weight: 600; font-size: 0.95rem; min-height: auto; padding: 8px 16px; }
+.detail-article { margin-top: 0; max-width: 900px; }
+.detail-header { text-align: left; padding-bottom: 1rem; }
+.detail-title { margin-bottom: 0; }
+.detail-body { margin-top: 28px; }
+.detail-curiosity { margin-top: 32px; border-left: 4px solid var(--primary-color); }
+.detail-curiosity h3 { color: var(--primary-color); display: flex; align-items: center; gap: 8px; margin-bottom: 12px; }
+.detail-curiosity p { margin-bottom: 0; font-style: italic; font-size: 1.05rem; }
+.detail-list-box { margin-top: 40px; }
+.detail-list-box h3 { font-family: var(--font-body); font-size: 1.15rem; font-weight: 700; border-bottom: 2px solid var(--border-color); padding-bottom: 8px; margin-bottom: 16px; }
+.detail-list-box ul { padding-left: 20px; color: var(--text-secondary-color); line-height: 1.8; }
+
+/* ---------- Pagine semplici (Chi siamo, Fonti, Privacy, Preghiere, Cerca) ---------- */
+.page-section { padding-top: 56px; }
+.prose { max-width: 780px; }
+.prose h2 { font-size: 1.35rem; margin: 2rem 0 0.6rem; }
+.prose p, .prose li { color: var(--text-secondary-color); line-height: 1.75; }
+.prose ul { padding-left: 1.2rem; margin-bottom: 1rem; }
+.prose li { margin-bottom: 0.4rem; }
+.prose a { color: var(--primary-color); text-decoration: underline; }
+.lead { font-size: 1.12rem; color: var(--text-color); }
+
+/* ---------- Versetto del giorno ---------- */
+.verse-of-the-day .eyebrow { margin-bottom: 0.6rem; }
+.verse-reference a { color: inherit; text-decoration: none; border-bottom: 1px solid currentColor; }
+.verse-reference a:hover { color: var(--primary-hover-color); }
+
+/* ---------- Preghiere ---------- */
+.pill-nav { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 2rem; }
+.pill-nav a { padding: 0.45rem 0.9rem; border: 1px solid var(--border-color); border-radius: 999px; background: var(--surface-color); color: var(--text-color); font-weight: 600; font-size: 0.92rem; text-decoration: none; }
+.pill-nav a:hover, .pill-nav a:focus-visible { border-color: var(--primary-color); color: var(--primary-color); }
+.prayer-group { margin-bottom: 2.5rem; scroll-margin-top: calc(var(--header-height) + 16px); }
+.prayer-group h2, .rosary h2 { font-size: 1.5rem; margin-bottom: 1rem; }
+.prayer-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 16px; }
+.prayer-card { scroll-margin-top: calc(var(--header-height) + 16px); }
+.prayer-card p { font-family: var(--font-heading); font-size: 1.05rem; line-height: 1.7; color: var(--text-color); margin-bottom: 0.6rem; }
+.prayer-card p.prayer-note { font-family: var(--font-body); font-size: 0.88rem; color: var(--text-secondary-color); margin: 0.8rem 0 0; padding-top: 0.6rem; border-top: 1px solid var(--border-color); }
+.rosary { scroll-margin-top: calc(var(--header-height) + 16px); padding: 1.5rem; border-radius: var(--border-radius); background: var(--bg-secondary-color); border: 1px solid var(--border-color); }
+.rosary-steps { padding-left: 1.3rem; margin-bottom: 1.5rem; }
+.rosary-steps li { margin-bottom: 0.5rem; color: var(--text-secondary-color); line-height: 1.6; }
+.rosary-tabs { grid-template-columns: repeat(4, 1fr); margin-bottom: 1rem; }
+.rosary-tabs button { font-size: 0.92rem; }
+.rosary-tabs button[aria-selected="true"] { background: var(--primary-color); color: #fff; }
+.rosary-note { font-size: 0.92rem; color: var(--text-secondary-color); }
+.mystery-list { padding-left: 1.3rem; }
+.mystery-list li { margin-bottom: 0.6rem; line-height: 1.6; }
+.mystery-list a { margin-left: 0.4rem; font-size: 0.9rem; color: var(--primary-color); }
+@media (max-width: 640px) {
+    .rosary-tabs { grid-template-columns: 1fr 1fr; }
+    .rosary-tabs button:nth-child(3) { border-left: 0; }
+    .rosary-tabs button:nth-child(n+3) { border-top: 1px solid var(--border-color); }
+}
+
+/* ---------- Ricerca ---------- */
+.search-btn { display: inline-flex; align-items: center; justify-content: center; color: var(--text-color); }
+.search-form { display: flex; gap: 10px; max-width: 720px; margin-bottom: 1rem; }
+.search-form input { flex: 1; min-width: 0; padding: 0.75rem 1rem; font: inherit; font-size: 1.05rem; color: var(--text-color); background: var(--surface-color); border: 1px solid var(--border-color); border-radius: 10px; }
+.search-form input:focus { outline: 2px solid var(--primary-color); outline-offset: 1px; }
+.home-search { margin: 1.5rem 0 0; }
+.search-status { color: var(--text-secondary-color); font-size: 0.95rem; }
+.search-group { margin: 1.8rem 0; }
+.search-group h2, .search-bible h2 { font-size: 1.25rem; margin-bottom: 0.8rem; }
+.search-group .count { font-family: var(--font-body); font-size: 0.85rem; color: var(--text-secondary-color); font-weight: 500; }
+.search-list { list-style: none; padding: 0; display: grid; gap: 10px; }
+.search-list li { padding: 0.8rem 1rem; background: var(--surface-color); border: 1px solid var(--border-color); border-radius: 10px; }
+.search-list a { font-weight: 600; color: var(--primary-color); }
+.search-list p { margin: 0.25rem 0 0; font-size: 0.92rem; color: var(--text-secondary-color); }
+.search-bible { margin-top: 2rem; }
+.search-verses { padding-left: 1.3rem; }
+.search-verses li { margin-bottom: 0.6rem; line-height: 1.6; color: var(--text-color); }
+.search-verses a { font-weight: 600; color: var(--primary-color); margin-right: 0.3rem; }
+mark { background: rgba(201, 162, 39, 0.3); color: inherit; padding: 0 1px; border-radius: 2px; }

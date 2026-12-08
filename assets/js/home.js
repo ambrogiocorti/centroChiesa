@@ -38,3 +38,35 @@
     document.addEventListener('languagechange', render);
     document.addEventListener('ritechange', load);
 })();
+
+/* Versetto del giorno: uno al giorno da assets/data/versetti.json, testo CEI dal file del capitolo */
+(function () {
+    'use strict';
+    var CC = window.CC, box = document.getElementById('verse-box');
+    if (!box || !CC) return;
+    var ref = null, libro = null;
+    function dayIndex(n) {
+        var now = new Date(), start = Date.UTC(now.getFullYear(), 0, 0);
+        var day = Math.floor((Date.UTC(now.getFullYear(), now.getMonth(), now.getDate()) - start) / 86400000);
+        return (day + now.getFullYear() * 7) % n;
+    }
+    function render(verses) {
+        var a = parseInt(ref.v, 10), z = parseInt(ref.v.split('-')[1] || ref.v, 10);
+        var text = verses.filter(function (x) { var n = parseInt(x.n, 10); return n >= a && n <= z; })
+            .map(function (x) { return x.t; }).join(' ');
+        if (ref.da && text.indexOf(ref.da) > 0) text = text.slice(text.indexOf(ref.da));
+        var name = libro ? CC.t(libro, 'nome') : ref.libro;
+        var cite = name + ' ' + ref.cap + (CC.lang() === 'en' ? ':' : ',') + ref.v;
+        box.querySelector('.verse-text').textContent = '«' + text.replace(/^"|"$/g, '') + '»';
+        var link = box.querySelector('.verse-reference');
+        link.innerHTML = '<a href="capitolo.html?libro=' + encodeURIComponent(ref.libro) + '&cap=' + ref.cap + '#v' + a + '">' + CC.escape(cite) + '</a>';
+    }
+    var verses = null;
+    Promise.all([CC.fetchJSON('assets/data/versetti.json'), CC.fetchJSON('assets/data/libri.json')]).then(function (r) {
+        var list = r[0].versetti;
+        ref = list[dayIndex(list.length)];
+        r[1].gruppi.forEach(function (g) { g.libri.forEach(function (b) { if (b.id === ref.libro) libro = b; }); });
+        return CC.fetchJSON('assets/data/bibbia/' + ref.libro + '-' + ref.cap + '.json');
+    }).then(function (d) { verses = d.versetti; render(verses); }).catch(function () { /* resta il versetto scritto nella pagina */ });
+    document.addEventListener('languagechange', function () { if (verses) render(verses); });
+})();

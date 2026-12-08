@@ -5,10 +5,21 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title data-lang-key="title">Centro Chiesa – La fede cattolica, chiara e vicina</title>
     <meta name="description" content="Centro Chiesa: la fede cattolica spiegata in modo semplice. Bibbia con commenti per i giovani, liturgia del giorno, colori e paramenti, struttura della Chiesa e catechismo.">
-    <meta property="og:title" content="Centro Chiesa">
-    <meta property="og:description" content="La fede cattolica, chiara e vicina: Bibbia, liturgia, Chiesa e catechismo.">
+    <!-- SEO -->
+    <link rel="canonical" href="https://centro-chiesa.it/">
+    <meta property="og:site_name" content="Centro Chiesa">
+    <meta property="og:locale" content="it_IT">
     <meta property="og:type" content="website">
+    <meta property="og:title" content="Centro Chiesa – La fede cattolica, chiara e vicina">
+    <meta property="og:description" content="Centro Chiesa: la fede cattolica spiegata in modo semplice. Bibbia con commenti per i giovani, liturgia del giorno, colori e paramenti, struttura della Chiesa e catechismo.">
     <meta property="og:url" content="https://centro-chiesa.it/">
+    <meta property="og:image" content="https://centro-chiesa.it/assets/img/og-image.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="theme-color" content="#0f5fd6">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "https://centro-chiesa.it/#website", "url": "https://centro-chiesa.it/", "name": "Centro Chiesa", "inLanguage": "it-IT", "description": "Centro Chiesa: la fede cattolica spiegata in modo semplice. Bibbia con commenti per i giovani, liturgia del giorno, colori e paramenti, struttura della Chiesa e catechismo.", "potentialAction": {"@type": "SearchAction", "target": "https://centro-chiesa.it/cerca.html?q={search_term_string}", "query-input": "required name=search_term_string"}}, {"@type": "Organization", "@id": "https://centro-chiesa.it/#organization", "name": "Centro Chiesa", "url": "https://centro-chiesa.it/", "logo": "https://centro-chiesa.it/assets/img/logo.svg"}]}</script>
+    <!-- /SEO -->
     <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
 
     <!-- Nuovi Font -->
@@ -66,17 +77,22 @@
                         <a class="btn btn-primary" href="bibbia.html" data-lang-key="hero_cta_bible">Apri la Bibbia</a>
                         <a class="btn btn-secondary" href="giorno.html" data-lang-key="hero_cta_today">Cosa si celebra oggi</a>
                     </div>
+                    <form class="search-form home-search" role="search" action="cerca.html">
+                        <label for="home-q" class="visually-hidden" data-lang-key="search_label">Cosa cerchi?</label>
+                        <input type="search" id="home-q" name="q" placeholder="Cerca nel sito…" data-lang-placeholder="search_placeholder_home">
+                        <button type="submit" class="btn btn-primary" data-lang-key="search_button">Cerca</button>
+                    </form>
                 </div>
             </div>
         </section>
 
         <!-- OGGI -->
-        <section id="oggi" class="section" style="padding-top:0">
+        <section id="oggi" class="section section-flush-top">
             <div class="container">
                 <div class="today-card" id="today-card" aria-live="polite">
                     <div class="today-swatch" id="today-swatch"></div>
                     <div>
-                        <p class="eyebrow" style="margin-bottom:0.2rem" data-lang-key="today_eyebrow">Oggi nella liturgia</p>
+                        <p class="eyebrow eyebrow-tight" data-lang-key="today_eyebrow">Oggi nella liturgia</p>
                         <h3 id="today-title">…</h3>
                         <p id="today-sub"></p>
                     </div>
@@ -93,10 +109,11 @@
                 </div>
                 <div class="sections-grid">
                     <a class="section-card" href="bibbia.html"><span class="card-icon" aria-hidden="true">📖</span><h3 data-lang-key="sec_bible_title">Bibbia</h3><p data-lang-key="sec_bible_text">Tutti i 73 libri, capitolo per capitolo, con commenti pensati per i giovani.</p><span class="card-link" data-lang-key="go">Vai</span></a>
-                    <a class="section-card" href="giorno.html"><span class="card-icon" aria-hidden="true">📅</span><h3 data-lang-key="sec_today_title">Oggi</h3><p data-lang-key="sec_today_text">Tempo liturgico e colore di qualsiasi giorno, in più riti.</p><span class="card-link" data-lang-key="go">Vai</span></a>
+                    <a class="section-card" href="giorno.html"><span class="card-icon" aria-hidden="true">📅</span><h3 data-lang-key="sec_today_title">Oggi</h3><p data-lang-key="sec_today_text">Santo, letture e colore di ogni giorno, nel rito romano e ambrosiano.</p><span class="card-link" data-lang-key="go">Vai</span></a>
                     <a class="section-card" href="paramenti.html"><span class="card-icon" aria-hidden="true">🎨</span><h3 data-lang-key="sec_vestments_title">Paramenti</h3><p data-lang-key="sec_vestments_text">Colori e vesti liturgiche: che cosa sono e che cosa significano.</p><span class="card-link" data-lang-key="go">Vai</span></a>
                     <a class="section-card" href="chiesa.html"><span class="card-icon" aria-hidden="true">⛪</span><h3 data-lang-key="sec_church_title">Chiesa</h3><p data-lang-key="sec_church_text">Gerarchia, luoghi, santi, documenti e storia spiegati con semplicità.</p><span class="card-link" data-lang-key="go">Vai</span></a>
                     <a class="section-card" href="catechismo.html"><span class="card-icon" aria-hidden="true">✝️</span><h3 data-lang-key="sec_catechism_title">Catechismo</h3><p data-lang-key="sec_catechism_text">Cammini di fede divisi per anni, con lezioni pronte da usare.</p><span class="card-link" data-lang-key="go">Vai</span></a>
+                    <a class="section-card" href="preghiere.html"><span class="card-icon" aria-hidden="true">🙏</span><h3 data-lang-key="nav_prayers">Preghiere</h3><p data-lang-key="sec_prayers_text">Le preghiere di ogni giorno e una guida al Rosario con i misteri di oggi.</p><span class="card-link" data-lang-key="go">Vai</span></a>
                 </div>
             </div>
         </section>
@@ -104,9 +121,10 @@
         <!-- VERSETTO -->
         <section id="verse" class="section">
             <div class="container">
-                <div class="verse-of-the-day">
-                    <p class="verse-text" data-lang-key="verse_text">"Dove sono due o tre riuniti nel mio nome, lì sono io in mezzo a loro."</p>
-                    <p class="verse-reference" data-lang-key="verse_reference">Matteo 18,20</p>
+                <div class="verse-of-the-day" id="verse-box">
+                    <p class="eyebrow" data-lang-key="verse_eyebrow">Versetto del giorno</p>
+                    <p class="verse-text">«Dove sono due o tre riuniti nel mio nome, lì sono io in mezzo a loro.»</p>
+                    <p class="verse-reference"><a href="capitolo.html?libro=mt&amp;cap=18#v20">Matteo 18,20</a></p>
                 </div>
             </div>
         </section>
