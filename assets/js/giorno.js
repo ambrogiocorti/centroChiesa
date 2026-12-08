@@ -5,7 +5,7 @@
     var input = document.getElementById('date-input');
     var COLOR_KEYS = { bianco: 'white', rosso: 'red', verde: 'green', viola: 'violet', rosa: 'rose', nero: 'black', oro: 'gold' };
     var READING_TITLES = ['Prima Lettura', 'Salmo Responsoriale', 'Seconda Lettura', 'Acclamazione al Vangelo', 'Vangelo', 'Lettura', 'Sequenza',
-        'Salmo', 'Epistola', 'Lettura vigiliare', 'Prokimenon', 'Apostolo', 'Alleluia'];
+        'Salmo', 'Epistola', 'Lettura vigiliare', 'Vangelo della risurrezione'];
     // Dove si trovano le letture di ogni rito
     var DATA_DIR = { roman: 'assets/data/liturgia/', ambrosian: 'assets/data/liturgia/ambrosiano/' };
     var MASS_NAME = {
@@ -104,7 +104,7 @@
         if (data && data.santo) {
             var st = data.santo;
             s.innerHTML = '<div class="tool-card saint-card"><p class="eyebrow">' + (en() ? 'Saint of the day' : 'Santo del giorno') + '</p>' +
-                '<h3>' + esc(st.nome) + '</h3>' + (st.grado ? '<p class="tag">' + esc(st.grado) + '</p>' : '') +
+                '<h3>' + esc(st.nome) + '</h3>' + (st.grado && rt === 'roman' ? '<p class="tag">' + esc(st.grado) + '</p>' : '') +
                 (st.martirologio ? '<p class="martyrology">' + esc(st.martirologio) + '</p><p class="sources">' + (en() ? 'From the Roman Martyrology' : 'Dal Martirologio Romano') + '</p>' : '') +
                 (st.altri && st.altri.length ? '<details><summary>' + (en() ? 'Other saints' : 'Altri santi') + ' (' + st.altri.length + ')</summary><ul>' +
                     st.altri.map(function (a) { return '<li>' + esc(a) + '</li>'; }).join('') + '</ul></details>' : '') + '</div>';

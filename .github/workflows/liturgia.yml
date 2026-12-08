@@ -19,6 +19,8 @@ jobs:
       - run: pip install beautifulsoup4
       - name: Scarica i prossimi 40 giorni
         run: python3 tools/importa_liturgia.py "$(date -u +%F)" 40
+      - name: Letture ambrosiane (chiesadimilano.it)
+        run: python3 tools/importa_ambrosiano.py "$(date -u +%F)" 40
       - name: Salva le modifiche
         run: |
           git config user.name "centro-chiesa-bot"
