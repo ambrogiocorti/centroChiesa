@@ -42,7 +42,7 @@ assets/
 Il sito segue il **rito romano** e il **rito ambrosiano**. Il rito si sceglie nelle pagine Oggi e Paramenti (o con `?rito=roman|ambrosian`), resta salvato nel browser e le pagine ascoltano l'evento `ritechange`.
 
 - `liturgy.js` calcola tempo, colore e celebrazione per i due riti. Il calendario ambrosiano (Avvento di sei domeniche, Quaresima dalla domenica, Settimana Autentica, tempi dopo Pentecoste, dopo il Martirio del Precursore e dopo la Dedicazione) è stato confrontato con il calendario delle letture della diocesi di Milano.
-- Letture: `assets/data/liturgia/` (romano) e `assets/data/liturgia/ambrosiano/` (da importare), ognuna con il proprio `indice.json`.
+- Letture: `assets/data/liturgia/` (romano) e `assets/data/liturgia/ambrosiano/`, ognuna con il proprio `indice.json`.
 - Paramenti: `assets/data/paramenti.json` (colori, figure, schede); la figura è disegnata in `assets/js/paramenti.js`.
 - Catechismo: ogni lezione può avere un campo `riti` con paragrafi per `roman` e `ambrosian`.
 
@@ -55,6 +55,7 @@ Il menu Bibbia (`bible-menu.js`) si apre al passaggio del mouse ed è a fisarmon
 - **Commento a un capitolo**: aggiungi una voce in `assets/data/commenti.json`, ad esempio `"mc-4": { "tema", "sintesi", "commento": [...], "domande": [...] }`.
 - **Testo biblico**: il testo CEI 2008 completo (1.328 capitoli, note escluse) è in `assets/data/bibbia/<libro>-<capitolo>.json`, pubblicato con l'autorizzazione della parrocchia. Si rigenera con `python3 tools/importa_cei.py [id libri]` (richiede `beautifulsoup4` e accesso a bibbiaedu.it; salta i capitoli già presenti). La dicitura di copyright è in `assets/data/bibbia/info.json`. I versetti assenti nei manoscritti più antichi (es. Mt 17,21) sono marcati `"omesso": true`.
 - **Liturgia del giorno**: `python3 tools/importa_liturgia.py [AAAA-MM-GG] [giorni]` scarica da chiesacattolica.it letture, orazioni e santo del giorno (predefinito: oggi e i 40 giorni successivi). La GitHub Action `.github/workflows/liturgia.yml` lo esegue ogni notte e fa il commit dei nuovi file. Le letture sono quelle del rito romano.
+- **Letture ambrosiane**: `python3 tools/importa_ambrosiano.py [AAAA-MM-GG] [giorni]` scarica da chiesadimilano.it (calendario «Letture rito ambrosiano») letture, salmo, epistola, Vangelo e, nei giorni con più Messe (vigilie, Natale), le altre Messe in `altre_messe`. Scrive in `assets/data/liturgia/ambrosiano/` e aggiorna `indice.json`. La stessa Action lo esegue ogni notte.
 - **Lezione di catechismo**: aggiungi un oggetto nell'array `lezioni` dell'anno in `assets/data/catechismo.json`.
 - **Scheda della Chiesa**: aggiungi una chiave in `assets/data/chiesa.json` e il link `dettaglio-chiesa.html?id=<chiave>` in `chiesa.html`.
 

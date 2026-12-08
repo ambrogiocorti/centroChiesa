@@ -165,6 +165,9 @@
             1225: ['Natale del Signore', 'white', 'Solennità'],
             101: ['Ottava del Natale nella Circoncisione del Signore', 'white', 'Solennità'],
             106: ['Epifania del Signore', 'white', 'Solennità'],
+            118: ['Cattedra di San Pietro, apostolo', 'white', 'Festa'],
+            125: ['Conversione di San Paolo, apostolo', 'white', 'Festa'],
+            1216: ['Commemorazione dell\'annuncio a San Giuseppe', 'violet', null],
             319: ['San Giuseppe, sposo della B. V. Maria', 'white', 'Solennità'],
             325: ['Annunciazione del Signore', 'white', 'Solennità'],
             624: ['Natività di San Giovanni il Precursore', 'white', 'Solennità'],
@@ -200,13 +203,16 @@
             var w = Math.floor(diffDays(date, advent1) / 7) + 1;
             var adv = ['', 'della venuta del Signore', 'dei figli del Regno', 'delle profezie adempiute', 'dell\'ingresso del Messia', 'del Precursore', 'dell\'Incarnazione o della divina maternità della B. V. Maria'];
             if (isSunday) { celebration = ORD[w] + ' Domenica di Avvento – ' + adv[w]; if (w === 6) color = 'white'; }
+            else if (md >= 1217 && md <= 1223) celebration = 'Feria prenatalizia «dell\'Accolto»';
         } else if (date >= christmas || date <= baptism) {
             season = 'Tempo di Natale'; color = 'white';
             if (same(date, baptism)) celebration = 'Battesimo del Signore';
         } else if (date > baptism && date < lent1) {
             season = 'Tempo dopo l\'Epifania'; color = 'green';
             if (isSunday) {
-                if (same(date, add(lent1, -7))) celebration = 'Ultima Domenica dopo l\'Epifania, detta «del perdono»';
+                var lastJan = add(d(y, 1, 31), -d(y, 1, 31).getUTCDay());
+                if (same(date, lastJan)) { celebration = 'Santa Famiglia di Gesù, Maria e Giuseppe'; color = 'white'; }
+                else if (same(date, add(lent1, -7))) celebration = 'Ultima Domenica dopo l\'Epifania, detta «del perdono»';
                 else if (same(date, add(lent1, -14))) celebration = 'Penultima Domenica dopo l\'Epifania, detta «della divina clemenza»';
                 else celebration = ORD[Math.floor(diffDays(date, baptism) / 7) + 1] + ' Domenica dopo l\'Epifania';
             }
