@@ -1,0 +1,28 @@
+{
+  "voci": [
+    {
+      "termine": "Diocesi",
+      "definizione": "Porzione del popolo di Dio affidata a un vescovo."
+    },
+    {
+      "termine": "Arcidiocesi",
+      "definizione": "Diocesi con particolare importanza storica o pastorale, guidata da un arcivescovo."
+    },
+    {
+      "termine": "Parrocchia",
+      "definizione": "Comunità locale affidata normalmente a un parroco."
+    },
+    {
+      "termine": "Rito",
+      "definizione": "Tradizione liturgica, teologica e disciplinare con cui una Chiesa celebra la fede."
+    },
+    {
+      "termine": "Sede vacante",
+      "definizione": "Periodo in cui una sede episcopale, o la Sede Apostolica, non ha ancora un titolare."
+    },
+    {
+      "termine": "Curia romana",
+      "definizione": "Organismi che aiutano il Papa nel governo della Chiesa universale."
+    }
+  ]
+}

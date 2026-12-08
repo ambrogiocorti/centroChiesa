@@ -53,6 +53,15 @@ Il sito si legge in tre riti: **romano**, **ambrosiano** e **bizantino** (Chiese
 - **Lezione di catechismo**: aggiungi un oggetto nell'array `lezioni` dell'anno in `assets/data/catechismo.json`.
 - **Scheda della Chiesa**: aggiungi una chiave in `assets/data/chiesa.json` e il link `dettaglio-chiesa.html?id=<chiave>` in `chiesa.html`.
 
+## Pannello di amministrazione
+
+Il sito si gestisce da **`/admin/`** (es. https://centro-chiesa.it/admin/), un pannello in stile WordPress: pagine (modifica visuale o HTML), media, percorsi e lezioni di catechismo, commenti ai capitoli, testo biblico, liturgia del giorno, schede della Chiesa, glossario e, per i casi particolari, modifica diretta dei file dati.
+
+- **Accesso**: con un token GitHub *fine-grained* limitato a questo repository, permesso *Contents: Read and write* (istruzioni nella pagina di accesso). Il token resta nel browser.
+- **Salvataggio**: ogni salvataggio è un commit su `main` tramite l'API di GitHub; GitHub Pages pubblica la modifica in circa un minuto. La cronologia dei commit è anche lo storico delle revisioni.
+- **Liturgia**: i giorni corretti a mano hanno `"manuale": true` e l'importazione notturna non li sovrascrive.
+- **Glossario**: le voci sono in `assets/data/glossario.json` (lette da `assets/js/glossario.js` nella pagina Chiesa).
+
 ## Sviluppo locale
 
 Le pagine caricano i dati con `fetch`, quindi serve un piccolo server:
