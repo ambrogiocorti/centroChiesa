@@ -148,8 +148,12 @@ def parse_santo(html):
 def import_day(day):
     d = day.strftime('%Y%m%d')
     path = os.path.join(OUT, day.isoformat() + '.json')
-    if os.path.exists(path) and (day - datetime.date.today()).days > 3:
-        return 'già presente'
+    if os.path.exists(path):
+        if (day - datetime.date.today()).days > 3:
+            return 'già presente'
+        with open(path, encoding='utf-8') as f:
+            if json.load(f).get('manuale'):
+                return 'modificato a mano dal pannello admin, non sovrascritto'
     data = {'data': day.isoformat()}
     data.update(parse_messa(fetch(MESSA.format(d=d))) or {})
     santo = parse_santo(fetch(SANTO.format(d=d)))

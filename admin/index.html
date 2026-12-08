@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex, nofollow">
+    <title>Bacheca ‹ Centro Chiesa — Amministrazione</title>
+    <link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="admin.css">
+</head>
+<body>
+    <div id="login" class="login" hidden>
+        <div class="login-box">
+            <img src="../assets/img/logo.svg" alt="" class="login-logo">
+            <h1>Centro Chiesa</h1>
+            <p class="login-sub">Pannello di amministrazione</p>
+            <form id="login-form">
+                <label for="token">Chiave di accesso GitHub</label>
+                <input id="token" type="password" autocomplete="current-password" placeholder="github_pat_…" required>
+                <label class="check"><input id="remember" type="checkbox" checked> Ricordami su questo computer</label>
+                <button class="button button-primary button-large" type="submit">Accedi</button>
+                <p id="login-error" class="notice notice-error" hidden></p>
+            </form>
+            <details class="login-help">
+                <summary>Come ottengo la chiave?</summary>
+                <ol>
+                    <li>Accedi a GitHub con l'account proprietario del sito.</li>
+                    <li>Apri <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">Nuovo token (fine-grained)</a>.</li>
+                    <li>Nome: <em>Admin Centro Chiesa</em>. Scadenza: quella che preferisci (es. 1 anno).</li>
+                    <li><strong>Repository access</strong>: <em>Only select repositories</em> → <code>centroChiesa</code>.</li>
+                    <li><strong>Permissions → Repository → Contents</strong>: <em>Read and write</em>.</li>
+                    <li>Genera il token, copialo e incollalo qui sopra.</li>
+                </ol>
+                <p>La chiave resta solo in questo browser. Ogni salvataggio diventa una modifica del sito, visibile online dopo circa un minuto.</p>
+            </details>
+        </div>
+    </div>
+
+    <div id="app" hidden>
+        <div id="adminbar">
+            <a href="#/bacheca" class="ab-brand"><img src="../assets/img/logo.svg" alt=""> Centro Chiesa</a>
+            <a href="../" target="_blank" rel="noopener" class="ab-item">↗ Visita il sito</a>
+            <span class="ab-spacer"></span>
+            <span id="ab-status" class="ab-item"></span>
+            <span id="ab-user" class="ab-item"></span>
+            <button id="logout" class="ab-item ab-button" type="button">Esci</button>
+        </div>
+        <div id="wrap">
+            <nav id="menu" aria-label="Menu amministrazione"></nav>
+            <main id="content" tabindex="-1"></main>
+        </div>
+    </div>
+    <div id="toast" role="status" aria-live="polite"></div>
+    <script src="admin.js"></script>
+</body>
+</html>
