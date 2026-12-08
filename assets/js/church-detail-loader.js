@@ -19,17 +19,19 @@
             curBox.hidden = true; listBox.hidden = true;
             return;
         }
-        document.title = item.titolo + ' – Centro Chiesa';
-        title.textContent = item.titolo;
-        var html = '<p class="breadcrumb"><a href="chiesa.html#mappa">' + (en ? 'Church' : 'Chiesa') + '</a> › ' + CC.escape(item.sezione) + '</p>';
-        html += item.descrizione.map(function (p) { return '<p>' + CC.escape(p) + '</p>'; }).join('');
+        var t = function (f) { return CC.t(item, f); };
+        document.title = t('titolo') + ' – Centro Chiesa';
+        title.textContent = t('titolo');
+        var html = '<p class="breadcrumb"><a href="chiesa.html#mappa">' + (en ? 'Church' : 'Chiesa') + '</a> › ' + CC.escape(t('sezione')) + '</p>';
+        html += t('descrizione').map(function (p) { return '<p>' + CC.escape(p) + '</p>'; }).join('');
         desc.innerHTML = html;
 
-        curBox.hidden = !item.curiosita;
-        document.getElementById('detail-curiosity').textContent = item.curiosita || '';
+        curBox.hidden = !t('curiosita');
+        document.getElementById('detail-curiosity').textContent = t('curiosita');
 
-        listBox.hidden = !(item.elenco && item.elenco.length);
-        document.getElementById('detail-list').innerHTML = (item.elenco || []).map(function (x) {
+        var elenco = t('elenco');
+        listBox.hidden = !(elenco && elenco.length);
+        document.getElementById('detail-list').innerHTML = (elenco || []).map(function (x) {
             return '<li>' + CC.escape(x) + '</li>';
         }).join('');
 
@@ -40,10 +42,10 @@
         if (item.correlati && item.correlati.length) {
             x += '<h3 style="margin-top:2.5rem">' + (en ? 'See also' : 'Vedi anche') + '</h3><div class="directory-links">' +
                 item.correlati.filter(function (r) { return db[r]; }).map(function (r) {
-                    return '<a href="dettaglio-chiesa.html?id=' + r + '">' + CC.escape(db[r].titolo) + '</a>';
+                    return '<a href="dettaglio-chiesa.html?id=' + r + '">' + CC.escape(CC.t(db[r], 'titolo')) + '</a>';
                 }).join('') + '</div>';
         }
-        if (item.fonti) x += '<div class="sources"><p><strong>' + (en ? 'Sources: ' : 'Fonti: ') + '</strong>' + CC.escape(item.fonti) + '</p></div>';
+        if (t('fonti')) x += '<div class="sources"><p><strong>' + (en ? 'Sources: ' : 'Fonti: ') + '</strong>' + CC.escape(t('fonti')) + '</p></div>';
         extra.innerHTML = x;
     }
 

@@ -20,7 +20,7 @@
 
     function render() {
         if (!data) return;
-        var libri = data[0], intro = data[1];
+        var libri = data[0], intro = en() && data[2] ? Object.assign({}, data[1], data[2]) : data[1];
         var id = CC.param('id') || 'bibbia';
         var f = find(libri, id);
         if (!f.kind || !intro[id]) {
@@ -37,8 +37,7 @@
         var title = f.kind === 'libro' ? t(f.obj) : t(f.obj);
         document.getElementById('intro-title').textContent = title;
         document.title = (en() ? 'Introduction: ' : 'Introduzione: ') + title + ' – Centro Chiesa';
-        document.getElementById('intro-text').innerHTML = intro[id].map(function (p) { return '<p>' + esc(p) + '</p>'; }).join('') +
-            (en() ? '<p class="sources">Introductions are in Italian.</p>' : '');
+        document.getElementById('intro-text').innerHTML = intro[id].map(function (p) { return '<p>' + esc(p) + '</p>'; }).join('');
 
         var more = '';
         if (f.kind === 'bibbia') {
@@ -61,7 +60,7 @@
         }
         document.getElementById('intro-more').innerHTML = more;
     }
-    Promise.all([CC.fetchJSON('assets/data/libri.json'), CC.fetchJSON('assets/data/introduzioni.json')]).then(function (d) { data = d; render(); })
+    Promise.all([CC.fetchJSON('assets/data/libri.json'), CC.fetchJSON('assets/data/introduzioni.json'), CC.fetchJSON('assets/data/introduzioni-en.json').catch(function () { return null; })]).then(function (d) { data = d; render(); })
         .catch(function () { document.getElementById('intro-text').innerHTML = '<p class="notice">Impossibile caricare l\'introduzione.</p>'; });
     document.addEventListener('languagechange', render);
 })();
