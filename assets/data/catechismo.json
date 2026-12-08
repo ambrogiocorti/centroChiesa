@@ -56,7 +56,20 @@
             "Intervista al parroco o a un volontario: che cosa fai in parrocchia?",
             "Disegno: la mia parrocchia e le persone che conosco."
           ],
-          "preghiera": "Gesù, grazie per la mia parrocchia,\nper i sacerdoti, i catechisti e i miei amici.\nFa' che siamo una vera famiglia. Amen."
+          "preghiera": "Gesù, grazie per la mia parrocchia,\nper i sacerdoti, i catechisti e i miei amici.\nFa' che siamo una vera famiglia. Amen.",
+          "riti": {
+            "ambrosian": [
+              "La Chiesa di Milano celebra con il rito ambrosiano, che prende il nome da sant'Ambrogio, vescovo di Milano nel IV secolo. È un rito della Chiesa latina, come quello romano, con un proprio calendario, un proprio Messale e un proprio Lezionario.",
+              "Si usa nella maggior parte della diocesi di Milano e in alcune zone vicine, anche in Svizzera."
+            ],
+            "byzantine": [
+              "La Chiesa cattolica non è solo latina: ci sono 23 Chiese orientali cattoliche, in piena comunione con il Papa, che celebrano con riti propri.",
+              "In Italia le comunità italo-albanesi (eparchie di Lungro e di Piana degli Albanesi, e il monastero di Grottaferrata) celebrano con il rito bizantino: la Divina Liturgia, le icone, il canto in greco, albanese e italiano."
+            ],
+            "roman": [
+              "La maggior parte dei cattolici del mondo celebra con il rito romano, la tradizione liturgica della Chiesa di Roma, che oggi segue il Messale riformato dopo il Concilio Vaticano II."
+            ]
+          }
         }
       ]
     },
@@ -82,7 +95,17 @@
             "Pensiamo a chi oggi \"non trova posto\" e scegliamo un piccolo gesto di aiuto.",
             "Impariamo un canto di Natale."
           ],
-          "preghiera": "Gesù bambino, sei venuto per stare con noi.\nFa' che il mio cuore sia una casa accogliente per te\ne per chi è solo. Amen."
+          "preghiera": "Gesù bambino, sei venuto per stare con noi.\nFa' che il mio cuore sia una casa accogliente per te\ne per chi è solo. Amen.",
+          "riti": {
+            "ambrosian": [
+              "Nel rito ambrosiano l'Avvento dura sei settimane: inizia la domenica dopo la festa di san Martino (11 novembre). È un tempo più lungo per prepararsi al Natale.",
+              "L'ultima domenica di Avvento è dedicata all'Incarnazione e alla Divina Maternità di Maria."
+            ],
+            "byzantine": [
+              "Nel rito bizantino il Natale è preceduto da quaranta giorni di digiuno, dal 15 novembre al 24 dicembre, chiamati digiuno della Natività.",
+              "Le due domeniche prima del Natale ricordano gli antenati di Gesù: la domenica dei Santi Progenitori e la domenica dei Santi Padri."
+            ]
+          }
         },
         {
           "id": "2-2",
@@ -176,7 +199,22 @@
             "Ogni bambino ha un compito alla Messa del gruppo: letture, offertorio, accoglienza.",
             "Diario della domenica: che cosa mi ha colpito nel Vangelo?"
           ],
-          "preghiera": "Resta con noi, Signore, perché si fa sera.\nFa' che ti riconosciamo quando spezzi il pane. Amen."
+          "preghiera": "Resta con noi, Signore, perché si fa sera.\nFa' che ti riconosciamo quando spezzi il pane. Amen.",
+          "riti": {
+            "roman": [
+              "Nella Messa romana la domenica si ascoltano tre letture (Antico Testamento, Salmo, Apostolo) e il Vangelo. Lo scambio della pace avviene prima della Comunione."
+            ],
+            "ambrosian": [
+              "Anche la Messa ambrosiana ha la Liturgia della Parola e la Liturgia eucaristica, ma con alcune differenze che si notano subito.",
+              "Le letture si chiamano Lettura, Salmo, Epistola e Vangelo. Lo scambio della pace si fa prima della presentazione dei doni, ricordando le parole di Gesù: «Se presenti la tua offerta all'altare e lì ti ricordi che tuo fratello ha qualcosa contro di te, va' prima a riconciliarti con lui». Il Credo si dice dopo la presentazione dei doni.",
+              "Alla fine, il diacono o il sacerdote congeda l'assemblea dicendo: «Procediamo in pace», e tutti rispondono: «Nel nome di Cristo»."
+            ],
+            "byzantine": [
+              "Nel rito bizantino la Messa si chiama Divina Liturgia: di solito si celebra quella di san Giovanni Crisostomo. L'altare è separato dalla navata dall'iconostasi, una parete di icone con tre porte.",
+              "La Liturgia della Parola inizia con il Piccolo Ingresso, quando il sacerdote porta in processione il libro dei Vangeli. Si leggono l'Apostolo e il Vangelo. Poi, nel Grande Ingresso, i doni del pane e del vino vengono portati all'altare mentre si canta l'Inno dei Cherubini.",
+              "Si usa pane lievitato e la Comunione si riceve sotto le due specie, con un cucchiaino. Anche i bambini piccoli ricevono la Comunione, fin dal Battesimo."
+            ]
+          }
         }
       ]
     },
@@ -202,7 +240,16 @@
             "Racconto di un testimone: un adulto della comunità racconta quando ha sentito il coraggio della fede.",
             "Mappa delle lingue: come si dice \"Gesù è risorto\" nelle lingue che conosciamo?"
           ],
-          "preghiera": "Vieni, Spirito Santo,\nriempi il mio cuore e accendi in me il fuoco del tuo amore. Amen."
+          "preghiera": "Vieni, Spirito Santo,\nriempi il mio cuore e accendi in me il fuoco del tuo amore. Amen.",
+          "riti": {
+            "ambrosian": [
+              "Nel rito ambrosiano, dopo Pentecoste il tempo prende nomi diversi: le domeniche dopo Pentecoste, poi le domeniche dopo il Martirio di san Giovanni il Precursore (fine agosto) e quelle dopo la Dedicazione del Duomo (ottobre)."
+            ],
+            "byzantine": [
+              "Nel rito bizantino la sera di Pentecoste si celebra il Vespro della Genuflessione: dopo cinquanta giorni di gioia pasquale, in cui non ci si inginocchia, la comunità torna a pregare in ginocchio invocando lo Spirito Santo.",
+              "La domenica dopo Pentecoste è dedicata a Tutti i Santi: i frutti dello Spirito nella vita della Chiesa."
+            ]
+          }
         },
         {
           "id": "4-2",

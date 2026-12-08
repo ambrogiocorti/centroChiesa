@@ -80,6 +80,53 @@
             '</div>';
     }
 
+    // Rito scelto (romano, ambrosiano, bizantino): vale per tutto il sito
+    var RITE_LABELS = {
+        roman: { it: 'Romano', en: 'Roman' },
+        ambrosian: { it: 'Ambrosiano', en: 'Ambrosian' },
+        byzantine: { it: 'Bizantino', en: 'Byzantine' }
+    };
+    function getRite() {
+        var q = new URLSearchParams(location.search).get('rito');
+        if (q && RITE_LABELS[q]) return q;
+        try { var s = localStorage.getItem('rite'); if (s && RITE_LABELS[s]) return s; } catch (e) { /* */ }
+        return 'roman';
+    }
+    function buildRiteSelect() {
+        var controls = document.querySelector('.header-controls');
+        if (!controls || document.getElementById('rite-select')) return;
+        var sel = document.createElement('select');
+        sel.id = 'rite-select';
+        sel.className = 'control-btn rite-select';
+        sel.setAttribute('aria-label', 'Rito');
+        sel.title = 'Rito liturgico';
+        function fill() {
+            var en = window.CC.lang() === 'en', cur = getRite();
+            sel.innerHTML = Object.keys(RITE_LABELS).map(function (k) {
+                return '<option value="' + k + '"' + (k === cur ? ' selected' : '') + '>' + (en ? 'Rite: ' : 'Rito: ') + RITE_LABELS[k][en ? 'en' : 'it'] + '</option>';
+            }).join('');
+        }
+        fill();
+        sel.addEventListener('change', function () { window.CC.setRite(sel.value); });
+        document.addEventListener('languagechange', fill);
+        // Su schermi stretti il selettore va nel menu, per non allargare l'intestazione
+        var mq = window.matchMedia('(max-width: 600px)');
+        function place() {
+            var ul = document.querySelector('#main-nav ul');
+            if (mq.matches && ul) {
+                var li = document.getElementById('rite-select-item') || document.createElement('li');
+                li.id = 'rite-select-item';
+                li.appendChild(sel);
+                ul.insertBefore(li, ul.firstChild);
+            } else {
+                controls.insertBefore(sel, controls.firstChild);
+                var old = document.getElementById('rite-select-item'); if (old) old.remove();
+            }
+        }
+        place();
+        if (mq.addEventListener) mq.addEventListener('change', place);
+    }
+
     function setupMobileMenu() {
         var toggle = document.querySelector('.menu-toggle');
         if (!toggle) return;
@@ -140,7 +187,22 @@
         });
     };
 
+    window.CC.RITE_LABELS = RITE_LABELS;
+    window.CC.rite = getRite;
+    window.CC.riteLabel = function (k) { var l = RITE_LABELS[k || getRite()]; return window.CC.lang() === 'en' ? l.en : l.it; };
+    window.CC.setRite = function (k) {
+        if (!RITE_LABELS[k]) return;
+        try { localStorage.setItem('rite', k); } catch (e) { /* */ }
+        var url = new URL(location.href);
+        if (url.searchParams.has('rito')) { url.searchParams.set('rito', k); history.replaceState(null, '', url); }
+        document.documentElement.setAttribute('data-rite', k);
+        var sel = document.getElementById('rite-select'); if (sel) sel.value = k;
+        document.dispatchEvent(new CustomEvent('ritechange', { detail: { rite: k } }));
+    };
+    document.documentElement.setAttribute('data-rite', getRite());
+
     buildNav();
+    buildRiteSelect();
     buildFooter();
     setupMobileMenu();
     addSkipLink();

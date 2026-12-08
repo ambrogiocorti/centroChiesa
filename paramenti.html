@@ -67,8 +67,7 @@
                                     <option value="roman">Rito romano (post-Vaticano II)</option>
                                     <option value="roman-tridentine">Rito romano antico (1962)</option>
                                     <option value="ambrosian">Rito ambrosiano</option>
-                                    <option value="byzantine">Rito bizantino (colori variabili)</option>
-                                    <option value="anglican">Anglicanesimo</option>
+                                    <option value="byzantine">Rito bizantino (Chiese italo-albanesi)</option>
                                 </select>
                             </label>
                         </div>
@@ -161,13 +160,18 @@
     black:  { it: 'Nero', en: 'Black', hex: '#1b1b1b', d: 'Il lutto e la preghiera per i defunti.', d_en: 'Mourning and prayer for the dead.',
               u: 'Dove è in uso, nelle Messe per i defunti; nel rito del 1962 anche il Venerdì Santo e il 2 novembre.', u_en: 'Where customary, at Masses for the dead; in the 1962 rite also on Good Friday and 2 November.' },
     gold:   { it: 'Oro', en: 'Gold', hex: '#d4b24d', d: 'Solennità e festa grande.', d_en: 'Solemnity and great celebration.',
-              u: 'Nei giorni più solenni può sostituire il bianco, il rosso o il verde.', u_en: 'On the most solemn days it may replace white, red or green.' }
+              u: 'Nei giorni più solenni può sostituire il bianco, il rosso o il verde. Nel rito bizantino è il colore delle domeniche e dei giorni ordinari.', u_en: 'On the most solemn days it may replace white, red or green. In the Byzantine rite it is the colour of ordinary Sundays and days.' },
+    purple: { it: 'Porpora', en: 'Purple', hex: '#6d1a36', d: 'Penitenza e regalità della Croce: le vesti scure dei giorni di digiuno.', d_en: 'Penance and the kingship of the Cross: the dark vestments of fasting days.',
+              u: 'Nel rito bizantino: Grande Quaresima, Grande Settimana, digiuno della Natività, feste della Santa Croce.', u_en: 'Byzantine rite: Great Lent, Holy Week, Nativity Fast, feasts of the Holy Cross.' },
+    blue:   { it: 'Azzurro', en: 'Blue', hex: '#3b6fc4', d: 'Il cielo e la purezza: il colore della Madre di Dio.', d_en: 'Heaven and purity: the colour of the Mother of God.',
+              u: 'Nel rito bizantino, in molte comunità, nelle feste della Madre di Dio.', u_en: 'Byzantine rite, in many communities, on feasts of the Mother of God.' }
   };
 
   var RITES = {
     roman: { colors: ['white', 'red', 'green', 'violet', 'rose', 'black', 'gold'], note: '' },
     'roman-tridentine': { colors: ['white', 'red', 'green', 'violet', 'rose', 'black', 'gold'], note: 'Nel rito del 1962 il nero è usato più spesso e il viola anche nel tempo di Settuagesima.' },
-    ambrosian: { colors: ['white', 'red', 'green', 'violet', 'black'], note: 'Il rito ambrosiano ha un proprio calendario (Avvento di sei settimane, Quaresima che inizia di domenica) e alcune differenze nell\'uso dei colori: le schede specifiche sono in preparazione.' }
+    ambrosian: { colors: ['white', 'red', 'green', 'violet', 'black'], note: 'Il rito ambrosiano ha un proprio calendario (Avvento di sei settimane, Quaresima che inizia di domenica) e alcune differenze nell\'uso dei colori. I paramenti sono quelli del rito romano, con qualche uso proprio: ad esempio il diacono porta la stola sopra la dalmatica.' },
+    byzantine: { colors: ['gold', 'white', 'purple', 'red', 'blue', 'green', 'black'], byz: true, note: 'Nella tradizione bizantina i colori non sono fissati da norme come nel rito romano: si distinguono soprattutto vesti chiare e festive e vesti scure per i digiuni. Le indicazioni sono l\'uso più diffuso nelle Chiese italo-albanesi.' }
   };
 
   // Paramenti (vesti liturgiche)
@@ -207,6 +211,29 @@
   }
   function pageUrl(v) { return 'https://commons.wikimedia.org/wiki/File:' + encodeURIComponent(v.img.replace(/ /g, '_')); }
 
+  // Paramenti del rito bizantino (nomi greci in uso nelle Chiese italo-albanesi)
+  var BYZ_VESTMENTS = [
+    { n: 'Sticario', n_en: 'Sticharion', colored: true, who: 'Vescovo, sacerdote, diacono',
+      d: 'Lunga tunica con maniche, corrispondente all\'alba: ricorda la veste battesimale e la purezza.', u: 'La prima veste che si indossa in ogni celebrazione; il diacono la porta come veste esterna.' },
+    { n: 'Orario', n_en: 'Orarion', colored: true, who: 'Diacono',
+      d: 'Lunga stola che il diacono porta sulla spalla sinistra e che solleva per invitare il popolo alla preghiera: richiama le ali degli angeli.', u: 'Nella Divina Liturgia e negli uffici, quando il diacono proclama le litanie.' },
+    { n: 'Epitrachilio', n_en: 'Epitrachelion', colored: true, who: 'Vescovo e sacerdote',
+      d: 'La stola del sacerdote, che scende davanti unita in un\'unica striscia: senza di essa il sacerdote non celebra alcun sacramento.', u: 'In ogni celebrazione sacramentale.' },
+    { n: 'Zoni', n_en: 'Zone (belt)', colored: true, who: 'Vescovo e sacerdote',
+      d: 'Cintura di stoffa che stringe sticario ed epitrachilio: segno della forza che viene da Dio.', u: 'Nella Divina Liturgia.' },
+    { n: 'Epimanichia', n_en: 'Epimanikia', colored: true, who: 'Vescovo, sacerdote, diacono',
+      d: 'Polsini ricamati che stringono le maniche: ricordano che le mani del ministro agiscono per la potenza di Dio.', u: 'Nella Divina Liturgia.' },
+    { n: 'Felonio', n_en: 'Phelonion', colored: true, who: 'Sacerdote',
+      d: 'Ampio mantello senza maniche, simile alla casula, che avvolge tutta la persona: è il manto di giustizia del sacerdote.', u: 'Nella Divina Liturgia e nelle celebrazioni solenni.' },
+    { n: 'Sakkos', n_en: 'Sakkos', colored: true, who: 'Vescovo',
+      d: 'Tunica corta con maniche ampie, propria del vescovo, che nel rito bizantino sostituisce il felonio.', u: 'Nella Divina Liturgia presieduta dal vescovo.' },
+    { n: 'Omoforio', n_en: 'Omophorion', colored: true, who: 'Vescovo',
+      d: 'Ampia stola posata sulle spalle del vescovo: rappresenta la pecora smarrita portata dal Buon Pastore.', u: 'Insegna propria del vescovo in ogni celebrazione.' },
+    { n: 'Mitra', n_en: 'Mitre', colored: false, fixed: ['Di norma dorata', 'Usually gold', '#d4b24d'], who: 'Vescovo',
+      d: 'Nel rito bizantino ha la forma di una corona tonda, decorata con icone: richiama la corona di spine e la regalità di Cristo.', u: 'Nelle celebrazioni presiedute dal vescovo.' }
+  ];
+  function currentVestments() { return RITES[select.value].byz ? BYZ_VESTMENTS : VESTMENTS; }
+
   var select = document.getElementById('ritual-select');
   var grid = document.getElementById('colors-grid');
   var list = document.getElementById('vestments-grid');
@@ -215,7 +242,8 @@
 
   // Il rito anglicano e bizantino non hanno ancora dati: si mostrano solo i riti completi
   Array.prototype.slice.call(select.options).forEach(function (o) { if (!RITES[o.value]) o.remove(); });
-  var r = window.CC.param('rito'); if (r && RITES[r]) select.value = r;
+  var r = window.CC.param('rito') || window.CC.rite(); if (r && RITES[r]) select.value = r;
+  document.addEventListener('ritechange', function (e) { if (RITES[e.detail.rite]) { select.value = e.detail.rite; renderColors(); renderVestments(); } });
 
   function renderColors() {
     var rite = RITES[select.value];
@@ -235,8 +263,8 @@
       '<span style="display:block;font-weight:400;margin-top:4px">' + esc(en() ? c.d_en : c.d) + '</span>' +
       '<span style="display:block;font-weight:400;margin-top:6px"><strong>' + (en() ? 'When: ' : 'Quando: ') + '</strong>' + esc(en() ? c.u_en : c.u) + '</span>' +
       (rite.note && !en() ? '<span class="notice" style="display:block;margin-top:10px">' + esc(rite.note) + '</span>' : '');
-    list.innerHTML = VESTMENTS.map(function (v, i) {
-      var swatch = v.colored ? c.hex : '#ffffff';
+    list.innerHTML = currentVestments().map(function (v, i) {
+      var swatch = v.colored ? c.hex : (v.fixed ? v.fixed[2] : '#ffffff');
       return '<button type="button" data-v="' + i + '" style="border:1px solid var(--border-color); border-radius:12px; background:var(--surface-color); cursor:pointer; display:grid; grid-template-columns:52px 1fr; align-items:center; gap:12px; padding:10px; text-align:left; color:var(--text-color);">' +
         '<span style="position:relative;width:52px;height:52px;border-radius:12px;background:' + swatch + ';border:1px solid var(--border-color);overflow:hidden;display:block">' +
           (v.img ? '<img src="' + imgUrl(v) + '" alt="" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block" onerror="this.remove()">' : '') +
@@ -250,7 +278,7 @@
     var c = COLORS[current];
     document.getElementById('popup-tag').textContent = en() ? 'Vestment' : 'Paramento';
     document.getElementById('popup-title').textContent = en() ? v.n_en : v.n;
-    document.getElementById('popup-color').textContent = v.colored ? (en() ? 'Colour of the day: ' + c.en : 'Colore del giorno: ' + c.it) : (en() ? 'Usually white' : 'Di norma bianco');
+    document.getElementById('popup-color').textContent = v.colored ? (en() ? 'Colour of the day: ' + c.en : 'Colore del giorno: ' + c.it) : (v.fixed ? v.fixed[en() ? 1 : 0] : (en() ? 'Usually white' : 'Di norma bianco'));
     document.getElementById('popup-description').textContent = v.d;
     document.getElementById('popup-uses').textContent = v.u + ' (' + v.who + ')';
     var im = document.getElementById('popup-image'), cr = document.getElementById('popup-credit');
@@ -271,9 +299,9 @@
     current = b.dataset.color; renderColors(); renderVestments();
   });
   list.addEventListener('click', function (e) {
-    var b = e.target.closest('button[data-v]'); if (b) openPopup(VESTMENTS[+b.dataset.v]);
+    var b = e.target.closest('button[data-v]'); if (b) openPopup(currentVestments()[+b.dataset.v]);
   });
-  select.addEventListener('change', function () { renderColors(); renderVestments(); });
+  select.addEventListener('change', function () { if (window.CC.RITE_LABELS[select.value]) window.CC.setRite(select.value); renderColors(); renderVestments(); });
   document.getElementById('popup-close').addEventListener('click', closePopup);
   document.getElementById('popup-ok').addEventListener('click', closePopup);
   document.getElementById('vestments-popup').addEventListener('click', function (e) { if (e.target.id === 'vestments-popup') closePopup(); });

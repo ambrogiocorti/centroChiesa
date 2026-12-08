@@ -523,3 +523,9 @@ button.contact-link:hover { background: var(--primary-hover-color); color: #fff;
 .rubric-line { font-size: 0.9rem; margin: 0 0 0.75rem; }
 .prayers-title { margin-top: 1.75rem; }
 .other-mass { margin-top: 1.5rem; padding: 1rem 1.1rem; border: 1px dashed var(--border-color); border-radius: 12px; }
+
+/* Selettore del rito */
+.rite-select { appearance: auto; font: inherit; font-size: 0.85rem; font-weight: 600; padding: 0 8px; height: 38px; cursor: pointer; max-width: 160px; }
+
+.rite-note { border-left: 4px solid var(--primary-color); padding-left: 1rem; }
+#rite-select-item .rite-select { width: 100%; max-width: none; height: 44px; font-size: 1rem; margin-bottom: 8px; }
