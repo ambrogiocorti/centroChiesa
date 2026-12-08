@@ -6,20 +6,22 @@
       "en": "White",
       "hex": "#f4f1e8",
       "d": "Gioia, luce e purezza: è il colore della risurrezione e della festa.",
-      "d_en": "Joy, light and purity: the colour of the resurrection and of feasts.",
+      "d_en": "Joy, light and purity: it is the colour of the resurrection and of celebration.",
       "u": "Tempo di Natale e di Pasqua, feste e memorie del Signore (non della Passione), della Beata Vergine Maria, degli angeli e dei santi non martiri, Tutti i Santi, San Giovanni Battista, San Giovanni evangelista, Cattedra di San Pietro, Conversione di San Paolo.",
-      "u_en": "Christmas and Easter seasons, feasts of the Lord (other than of the Passion), of Our Lady, of angels and non-martyr saints, All Saints, St John the Baptist, St John the Evangelist.",
-      "amb": "Si usa anche nella VI domenica di Avvento (dell'Incarnazione), nella Dedicazione del Duomo e nelle solennità di sant'Ambrogio e san Carlo."
+      "u_en": "Christmas and Easter Time, feasts and memorials of the Lord (except those of the Passion), of the Blessed Virgin Mary, of the angels and of saints who were not martyrs, All Saints, Saint John the Baptist, Saint John the Evangelist, the Chair of Saint Peter, the Conversion of Saint Paul.",
+      "amb": "Si usa anche nella VI domenica di Avvento (dell'Incarnazione), nella Dedicazione del Duomo e nelle solennità di sant'Ambrogio e san Carlo.",
+      "amb_en": "Also used on the 6th Sunday of Advent (of the Incarnation), at the Dedication of the Cathedral and on the solemnities of Saint Ambrose and Saint Charles."
     },
     "red": {
       "it": "Rosso",
       "en": "Red",
       "hex": "#c4161c",
       "d": "Il fuoco dello Spirito Santo e il sangue dei martiri: l'amore che si dona fino alla fine.",
-      "d_en": "The fire of the Holy Spirit and the blood of the martyrs.",
+      "d_en": "The fire of the Holy Spirit and the blood of the martyrs: love that gives itself to the very end.",
       "u": "Domenica delle Palme, Venerdì Santo, Pentecoste, celebrazioni della Passione del Signore e della Santa Croce, feste degli apostoli e degli evangelisti (non san Giovanni), dei martiri.",
-      "u_en": "Palm Sunday, Good Friday, Pentecost, celebrations of the Passion and of the Holy Cross, feasts of apostles, evangelists and martyrs.",
-      "amb": "Nel rito ambrosiano il rosso è molto più usato: in tutta la Settimana Autentica, nelle celebrazioni dell'Eucaristia (Giovedì Santo, Corpus Domini, Sacro Cuore) e nel tempo dopo Pentecoste e dopo il Martirio di san Giovanni il Precursore, dove il rito romano usa il verde."
+      "u_en": "Palm Sunday, Good Friday, Pentecost, celebrations of the Lord's Passion and of the Holy Cross, feasts of the apostles and evangelists (except Saint John), of the martyrs.",
+      "amb": "Nel rito ambrosiano il rosso è molto più usato: in tutta la Settimana Autentica, nelle celebrazioni dell'Eucaristia (Giovedì Santo, Corpus Domini, Sacro Cuore) e nel tempo dopo Pentecoste e dopo il Martirio di san Giovanni il Precursore, dove il rito romano usa il verde.",
+      "amb_en": "In the Ambrosian rite red is used much more: throughout Authentic Week (Holy Week), in celebrations of the Eucharist (Holy Thursday, Corpus Domini, Sacred Heart) and in the time after Pentecost and after the Martyrdom of Saint John the Forerunner, where the Roman rite uses green."
     },
     "green": {
       "it": "Verde",
@@ -29,7 +31,8 @@
       "d_en": "Hope and growth: Christian life maturing day by day.",
       "u": "Tempo ordinario.",
       "u_en": "Ordinary Time.",
-      "amb": "Nel rito ambrosiano: tempo dopo l'Epifania e tempo dopo la Dedicazione."
+      "amb": "Nel rito ambrosiano: tempo dopo l'Epifania e tempo dopo la Dedicazione.",
+      "amb_en": "In the Ambrosian rite: the time after Epiphany and the time after the Dedication."
     },
     "violet": {
       "it": "Viola",
@@ -38,18 +41,19 @@
       "d": "Attesa, conversione e penitenza.",
       "d_en": "Waiting, conversion and penance.",
       "u": "Avvento e Quaresima; si può usare nelle esequie e nelle Messe per i defunti.",
-      "u_en": "Advent and Lent; may be used at funerals and Masses for the dead.",
+      "u_en": "Advent and Lent; it may be used at funerals and Masses for the dead.",
       "amb": "Nel rito ambrosiano al posto del viola si usa il «morello», una tonalità scura che tende al bruno, in Avvento e in Quaresima.",
       "hex_amb": "#5b2a4a",
       "it_amb": "Morello",
-      "en_amb": "Morello (dark violet)"
+      "en_amb": "Morello (dark violet)",
+      "amb_en": "In the Ambrosian rite, instead of violet, «morello» is used in Advent and Lent: a dark shade tending towards brown."
     },
     "rose": {
       "it": "Rosa",
       "en": "Rose",
       "hex": "#f08db1",
       "d": "Una gioia che si affaccia nel mezzo dell'attesa: il viola che si schiarisce.",
-      "d_en": "Joy breaking through the waiting.",
+      "d_en": "A joy that peeks through in the middle of the waiting: violet growing lighter.",
       "u": "Facoltativo nella III domenica di Avvento (Gaudete) e nella IV di Quaresima (Laetare).",
       "u_en": "Optional on the 3rd Sunday of Advent (Gaudete) and 4th of Lent (Laetare)."
     },
@@ -61,7 +65,8 @@
       "d_en": "Christian mourning, lit by the hope of the resurrection.",
       "u": "Dove è in uso, nelle esequie e nelle Messe per i defunti.",
       "u_en": "Where customary, at funerals and Masses for the dead.",
-      "amb": "Nel rito ambrosiano si può usare anche nei giorni feriali di Quaresima, tranne il sabato."
+      "amb": "Nel rito ambrosiano si può usare anche nei giorni feriali di Quaresima, tranne il sabato.",
+      "amb_en": "In the Ambrosian rite it may also be used on weekdays of Lent, except Saturdays."
     },
     "gold": {
       "it": "Oro",
@@ -99,7 +104,8 @@
         "black",
         "gold"
       ],
-      "nota": "Il rito ambrosiano non usa il rosa. I paramenti sono quelli della Chiesa latina; una differenza visibile è che il diacono porta la stola sopra la dalmatica."
+      "nota": "Il rito ambrosiano non usa il rosa. I paramenti sono quelli della Chiesa latina; una differenza visibile è che il diacono porta la stola sopra la dalmatica.",
+      "nota_en": "The Ambrosian rite does not use rose. The vestments are those of the Latin Church; one visible difference is that the deacon wears the stole over the dalmatic."
     }
   },
   "figure": {
@@ -167,7 +173,11 @@
       "u": "Si indossa sotto gli altri paramenti in quasi tutte le celebrazioni.",
       "img": "Catholic priest vesting (La Ravoire Morrow - My Catholic Faith, 1949).png",
       "lic": "Pubblico dominio",
-      "w": 500
+      "w": 500,
+      "tipo_en": "Vestment",
+      "chi_en": "All ministers",
+      "d_en": "A long white garment reaching to the feet. It recalls the white garment of Baptism: whoever serves at the altar has «put on Christ».",
+      "u_en": "Worn under the other vestments in almost every celebration."
     },
     "amitto": {
       "n": "Amitto",
@@ -179,7 +189,11 @@
       "u": "Quando l'alba non copre completamente l'abito al collo.",
       "img": "Catholic Picture Dictionary (Pfeiffer) - Amice.jpg",
       "lic": "Pubblico dominio",
-      "w": 330
+      "w": 330,
+      "tipo_en": "Vestment",
+      "chi_en": "Priest and deacon",
+      "d_en": "A rectangular linen cloth placed over the shoulders and around the neck, under the alb. The vesting prayer calls it the «helmet of salvation».",
+      "u_en": "When the alb does not completely cover the clothing at the neck."
     },
     "cingolo": {
       "n": "Cingolo",
@@ -188,7 +202,11 @@
       "colorato": false,
       "chi": "Tutti i ministri",
       "d": "Cordone che stringe l'alba ai fianchi: richiama la purezza e la disponibilità a servire («i vostri fianchi siano cinti», Lc 12,35).",
-      "u": "Con l'alba, se la sua forma lo richiede."
+      "u": "Con l'alba, se la sua forma lo richiede.",
+      "tipo_en": "Vestment",
+      "chi_en": "All ministers",
+      "d_en": "A cord that ties the alb at the waist: it recalls purity and readiness to serve («let your waist be girded», Lk 12:35).",
+      "u_en": "With the alb, if its shape requires it."
     },
     "stola": {
       "n": "Stola",
@@ -200,7 +218,11 @@
       "u": "Nella Messa, nei sacramenti e nelle benedizioni.",
       "img": "Chasuble, Stole, and Alb worn by Monsignor John Prendergast, 1891-1913, silk brocade, gold thread, cotton, synthetic material - Saint Ignatius Church, San Francisco, CA - DSC02585.JPG",
       "lic": "CC0",
-      "w": 500
+      "w": 500,
+      "tipo_en": "Vestment",
+      "chi_en": "Bishop and priest",
+      "d_en": "A strip of cloth in the colour of the day, a sign of ordained ministry. Bishops and priests wear it around the neck, with the two ends hanging down in front.",
+      "u_en": "At Mass, in the sacraments and in blessings."
     },
     "stola-diacono": {
       "n": "Stola diaconale",
@@ -210,7 +232,12 @@
       "chi": "Diacono",
       "d": "Il diacono porta la stola di traverso, dalla spalla sinistra al fianco destro, dove è fissata.",
       "u": "Nella Messa e nelle celebrazioni in cui esercita il suo ministero.",
-      "amb": "Nel rito ambrosiano il diacono porta la stola sopra la dalmatica, in modo che sia ben visibile; nel rito romano la porta sotto."
+      "amb": "Nel rito ambrosiano il diacono porta la stola sopra la dalmatica, in modo che sia ben visibile; nel rito romano la porta sotto.",
+      "tipo_en": "Vestment",
+      "chi_en": "Deacon",
+      "d_en": "The deacon wears the stole diagonally, from the left shoulder to the right hip, where it is fastened.",
+      "u_en": "At Mass and in the celebrations in which he exercises his ministry.",
+      "amb_en": "In the Ambrosian rite the deacon wears the stole over the dalmatic, so that it is clearly visible; in the Roman rite he wears it underneath."
     },
     "casula": {
       "n": "Casula",
@@ -222,7 +249,11 @@
       "u": "Nella celebrazione della Messa.",
       "img": "Chasuble-saam 1916.6.21.jpg",
       "lic": "CC0",
-      "w": 500
+      "w": 500,
+      "tipo_en": "Vestment",
+      "chi_en": "Bishop and priest",
+      "d_en": "The garment proper to the one presiding at Mass, worn over the alb and stole. It envelops the whole person, like the charity that must «cover» everything (Col 3:14).",
+      "u_en": "In the celebration of Mass."
     },
     "dalmatica": {
       "n": "Dalmatica",
@@ -234,7 +265,11 @@
       "u": "Nella Messa e nelle celebrazioni solenni; nei giorni meno solenni si può omettere.",
       "img": "Dalmatic.jpg",
       "lic": "CC BY-SA 2.5",
-      "w": 330
+      "w": 330,
+      "tipo_en": "Vestment",
+      "chi_en": "Deacon",
+      "d_en": "A garment with short, wide sleeves, proper to the deacon, worn over the alb and stole. It is a sign of service and joy.",
+      "u_en": "At Mass and in solemn celebrations; on less solemn days it may be omitted."
     },
     "piviale": {
       "n": "Piviale",
@@ -246,7 +281,11 @@
       "u": "Nelle processioni, nella benedizione eucaristica, nella Liturgia delle Ore solenne, nei Battesimi e nei Matrimoni celebrati fuori della Messa.",
       "img": "Piviale dei pappagalli 01.jpg",
       "lic": "CC BY 2.5",
-      "w": 500
+      "w": 500,
+      "tipo_en": "Vestment",
+      "chi_en": "Bishop, priest, deacon",
+      "d_en": "A wide cloak open at the front, closed on the chest by a clasp. At the back it has an embroidered shield recalling the ancient hood.",
+      "u_en": "In processions, Eucharistic benediction, the solemn Liturgy of the Hours, and Baptisms and Weddings celebrated outside Mass."
     },
     "velo-omerale": {
       "n": "Velo omerale",
@@ -263,7 +302,11 @@
       "u": "Nella benedizione eucaristica, nelle processioni con il Santissimo e per portare l'Eucaristia all'altare della reposizione il Giovedì Santo.",
       "img": "Humeral veil Poland.jpg",
       "lic": "CC0",
-      "w": 500
+      "w": 500,
+      "tipo_en": "Vestment",
+      "chi_en": "Priest or deacon",
+      "d_en": "A long white veil laid over the shoulders, with which the hands are wrapped to carry the monstrance or ciborium: whoever wears it «disappears» behind Jesus.",
+      "u_en": "At Eucharistic benediction, in processions with the Blessed Sacrament and to carry the Eucharist to the altar of repose on Holy Thursday."
     },
     "mitra": {
       "n": "Mitra",
@@ -280,7 +323,11 @@
       "u": "Nelle celebrazioni presiedute dal vescovo, in alcuni momenti stabiliti: si toglie, per esempio, durante la preghiera eucaristica.",
       "img": "Catholic Picture Dictionary (Pfeiffer) - Mitre.jpg",
       "lic": "Pubblico dominio",
-      "w": 330
+      "w": 330,
+      "tipo_en": "Bishop's insignia",
+      "chi_en": "Bishop",
+      "d_en": "The bishop's headdress, with two points and two ribbons (lappets) at the back. It recalls his mission as shepherd and teacher.",
+      "u_en": "In celebrations presided over by the bishop, at certain set moments: it is removed, for example, during the Eucharistic Prayer."
     },
     "croce-pettorale": {
       "n": "Croce pettorale",
@@ -294,7 +341,11 @@
       ],
       "chi": "Vescovo",
       "d": "Croce portata sul petto, appesa a un cordone o a una catena: ricorda al vescovo che il suo servizio nasce dalla Croce di Cristo.",
-      "u": "Il vescovo la porta sempre, nelle celebrazioni e fuori."
+      "u": "Il vescovo la porta sempre, nelle celebrazioni e fuori.",
+      "tipo_en": "Bishop's insignia",
+      "chi_en": "Bishop",
+      "d_en": "A cross worn on the chest, hanging from a cord or chain: it reminds the bishop that his service is born from the Cross of Christ.",
+      "u_en": "The bishop always wears it, in celebrations and outside them."
     },
     "pastorale": {
       "n": "Pastorale",
@@ -308,7 +359,11 @@
       ],
       "chi": "Vescovo",
       "d": "Il bastone del pastore, ricurvo in cima: segno del compito del vescovo di guidare e custodire il gregge che gli è affidato.",
-      "u": "Nella sua diocesi, nelle celebrazioni solenni: nella processione, mentre ascolta il Vangelo, nell'omelia e nella benedizione finale."
+      "u": "Nella sua diocesi, nelle celebrazioni solenni: nella processione, mentre ascolta il Vangelo, nell'omelia e nella benedizione finale.",
+      "tipo_en": "Bishop's insignia",
+      "chi_en": "Bishop",
+      "d_en": "The shepherd's staff, curved at the top: a sign of the bishop's task of guiding and protecting the flock entrusted to him.",
+      "u_en": "In his diocese, in solemn celebrations: in the procession, while listening to the Gospel, during the homily and at the final blessing."
     },
     "anello": {
       "n": "Anello",
@@ -322,7 +377,11 @@
       ],
       "chi": "Vescovo",
       "d": "Segno della fedeltà del vescovo e del suo legame, come in un matrimonio, con la Chiesa a lui affidata.",
-      "u": "Il vescovo lo porta sempre."
+      "u": "Il vescovo lo porta sempre.",
+      "tipo_en": "Bishop's insignia",
+      "chi_en": "Bishop",
+      "d_en": "A sign of the bishop's faithfulness and of his bond, as in a marriage, with the Church entrusted to him.",
+      "u_en": "The bishop always wears it."
     },
     "ostensorio": {
       "n": "Ostensorio",
@@ -336,7 +395,11 @@
       ],
       "chi": "Sacerdote o diacono",
       "d": "Vaso sacro, spesso a forma di sole, in cui si mostra ai fedeli l'Ostia consacrata per l'adorazione.",
-      "u": "Nell'adorazione eucaristica, nella benedizione eucaristica e nella processione del Corpus Domini."
+      "u": "Nell'adorazione eucaristica, nella benedizione eucaristica e nella processione del Corpus Domini.",
+      "tipo_en": "Liturgical object",
+      "chi_en": "Priest or deacon",
+      "d_en": "A sacred vessel, often shaped like a sun, in which the consecrated Host is shown to the faithful for adoration.",
+      "u_en": "At Eucharistic adoration, Eucharistic benediction and the Corpus Domini procession."
     }
   }
 }
