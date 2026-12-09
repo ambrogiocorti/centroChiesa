@@ -235,6 +235,11 @@
     };
     document.documentElement.setAttribute('data-rite', getRite());
 
+    // Sito installabile come app e leggibile offline (sw.js)
+    if ('serviceWorker' in navigator && location.protocol === 'https:') {
+        window.addEventListener('load', function () { navigator.serviceWorker.register('sw.js').catch(function () {}); });
+    }
+
     buildNav();
     addSearchButton();
     buildFooter();

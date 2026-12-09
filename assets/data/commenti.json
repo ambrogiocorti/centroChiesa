@@ -1,132 +1,678 @@
 {
-  "gen-1": {
-    "tema": "La creazione",
-    "sintesi": "Il primo capitolo della Bibbia racconta in sei giorni la creazione del mondo: luce, cielo, terra, mari, piante, astri, animali e infine l'uomo e la donna, creati a immagine di Dio. Il settimo giorno Dio si riposa.",
-    "commento": [
-      "Questo racconto non vuole essere una lezione di scienza: è una poesia piena di fede. Il ritmo che si ripete (\"E Dio vide che era cosa buona\") ci dice una cosa semplice e grande: il mondo non è nato per caso o per sbaglio, ma da un atto d'amore.",
-      "L'uomo e la donna sono creati \"a immagine di Dio\". Significa che ogni persona, anche quella che ci sta antipatica, porta in sé qualcosa di Dio e ha una dignità che nessuno può togliere.",
-      "Anche il riposo del settimo giorno è un messaggio per noi: la vita non è solo fare e produrre. C'è bisogno di tempo per fermarsi, ringraziare e stare con chi amiamo."
-    ],
-    "domande": [
-      "Qual è la cosa del creato che ti fa più meravigliare?",
-      "Come cambierebbe il modo in cui tratti gli altri se ricordassi che sono \"immagine di Dio\"?",
-      "Quando ti prendi un vero momento di riposo durante la settimana?"
-    ],
-    "tema_en": "Creation",
-    "sintesi_en": "The first chapter of the Bible tells the creation of the world in six days: light, sky, earth, seas, plants, stars, animals and finally man and woman, created in the image of God. On the seventh day God rests.",
-    "commento_en": [
-      "This account is not meant to be a science lesson: it is a poem full of faith. The repeated rhythm (\"And God saw that it was good\") tells us something simple and great: the world did not come about by chance or by mistake, but from an act of love.",
-      "Man and woman are created \"in the image of God\". This means that every person, even someone we don't like, carries something of God within them and has a dignity that no one can take away.",
-      "The rest of the seventh day is also a message for us: life is not only about doing and producing. We need time to stop, give thanks and be with the people we love."
-    ],
-    "domande_en": [
-      "What part of creation amazes you the most?",
-      "How would the way you treat others change if you remembered that they are \"the image of God\"?",
-      "When do you take a real moment of rest during the week?"
-    ]
-  },
-  "sal-23": {
-    "tema": "Il Signore è il mio pastore",
-    "sintesi": "Uno dei salmi più conosciuti: chi prega si paragona a una pecora guidata da un pastore buono, che la porta a pascoli e acque tranquille e la accompagna anche nella valle oscura.",
-    "commento": [
-      "Il pastore, al tempo della Bibbia, non era una figura romantica: viveva con il gregge giorno e notte, lo difendeva dai lupi e cercava la pecora che si perdeva. Dire \"il Signore è il mio pastore\" significa fidarsi di qualcuno che non ci lascia soli.",
-      "Il salmo non promette una vita senza problemi: parla anche della \"valle oscura\". Ma dice che lì non si è soli. È una preghiera da tenere a mente nei momenti difficili, prima di un esame, in una delusione o in un lutto.",
-      "Gesù riprenderà questa immagine dicendo \"Io sono il buon pastore\" (Giovanni 10)."
-    ],
-    "domande": [
-      "Qual è oggi la tua \"valle oscura\"?",
-      "Chi sono le persone che, come un buon pastore, si prendono cura di te?",
-      "Prova a riscrivere il salmo con parole tue, partendo dalla tua giornata."
-    ],
-    "tema_en": "The Lord is my shepherd",
-    "sintesi_en": "One of the best-known psalms: the one praying compares himself to a sheep led by a good shepherd, who takes it to green pastures and still waters and stays with it even in the dark valley.",
-    "commento_en": [
-      "In Bible times the shepherd was not a romantic figure: he lived with the flock day and night, defended it from wolves and searched for the sheep that got lost. Saying \"the Lord is my shepherd\" means trusting someone who does not leave us alone.",
-      "The psalm does not promise a life without problems: it also speaks of the \"dark valley\". But it says that there we are not alone. It is a prayer to keep in mind in hard moments: before an exam, in a disappointment or in grief.",
-      "Jesus will take up this image when he says \"I am the good shepherd\" (John 10)."
-    ],
-    "domande_en": [
-      "What is your \"dark valley\" today?",
-      "Who are the people who, like a good shepherd, take care of you?",
-      "Try rewriting the psalm in your own words, starting from your day."
-    ]
-  },
-  "mt-5": {
-    "tema": "Le Beatitudini",
-    "sintesi": "Gesù sale sul monte e inizia il suo grande discorso con le Beatitudini: beati i poveri in spirito, quelli che piangono, i miti, chi ha fame e sete di giustizia, i misericordiosi, i puri di cuore, gli operatori di pace e i perseguitati. Poi parla del sale e della luce e insegna ad amare anche i nemici.",
-    "commento": [
-      "\"Beato\" vuol dire felice davvero, nel profondo. Gesù rovescia l'idea comune di felicità: non dice \"beati i più forti, i più ricchi, i più seguiti\", ma beati quelli che hanno un cuore libero, mite e capace di misericordia.",
-      "Essere \"sale della terra\" e \"luce del mondo\" significa che il cristiano non vive nascosto: con piccoli gesti dà sapore e chiarezza alla vita di chi gli sta intorno.",
-      "La richiesta più difficile arriva alla fine: amare i nemici e pregare per chi ci fa del male. Non vuol dire far finta di niente, ma non lasciare che l'odio abbia l'ultima parola."
-    ],
-    "domande": [
-      "Quale beatitudine senti più vicina a te? Quale ti sembra più difficile?",
-      "In quale situazione concreta puoi essere \"sale\" o \"luce\" questa settimana?",
-      "C'è una persona per cui fai fatica a pregare?"
-    ],
-    "tema_en": "The Beatitudes",
-    "sintesi_en": "Jesus goes up the mountain and begins his great sermon with the Beatitudes: blessed are the poor in spirit, those who mourn, the meek, those who hunger and thirst for righteousness, the merciful, the pure in heart, the peacemakers and the persecuted. Then he speaks of salt and light and teaches us to love even our enemies.",
-    "commento_en": [
-      "\"Blessed\" means truly happy, deep down. Jesus turns the usual idea of happiness upside down: he does not say \"blessed are the strongest, the richest, the most followed\", but blessed are those whose hearts are free, gentle and capable of mercy.",
-      "Being \"the salt of the earth\" and \"the light of the world\" means that Christians do not live hidden away: with small gestures they give flavour and clarity to the lives of the people around them.",
-      "The hardest request comes at the end: love your enemies and pray for those who hurt you. This does not mean pretending nothing happened, but not letting hatred have the last word."
-    ],
-    "domande_en": [
-      "Which beatitude feels closest to you? Which one seems hardest?",
-      "In what concrete situation can you be \"salt\" or \"light\" this week?",
-      "Is there someone you find it hard to pray for?"
-    ]
-  },
-  "lc-15": {
-    "tema": "Le parabole della misericordia",
-    "sintesi": "Gesù racconta tre parabole: la pecora smarrita, la moneta perduta e il padre misericordioso con i suoi due figli (detta anche del \"figliol prodigo\"). In tutte e tre qualcosa si perde, viene ritrovato e si fa festa.",
-    "commento": [
-      "Gesù racconta queste storie perché alcuni criticavano il fatto che mangiasse con i peccatori. La sua risposta è: Dio è così, cerca chi si è perso e fa festa quando lo ritrova.",
-      "Nella terza parabola il figlio minore spreca tutto e torna a casa preparando un discorso di scuse. Il padre non lo lascia nemmeno finire: gli corre incontro e lo abbraccia. Il perdono di Dio arriva prima delle nostre parole.",
-      "Non dimentichiamo il figlio maggiore, che resta fuori arrabbiato. A volte anche chi \"si comporta bene\" fa fatica ad accettare che Dio sia buono con tutti. La parabola finisce aperta: entrerà alla festa? La domanda è rivolta anche a noi."
-    ],
-    "domande": [
-      "Ti senti più simile al figlio minore o al figlio maggiore?",
-      "C'è qualcuno a cui puoi \"correre incontro\" per fare pace?",
-      "Che cosa ti dice di Dio l'immagine del padre che aspetta sulla strada?"
-    ],
-    "tema_en": "The parables of mercy",
-    "sintesi_en": "Jesus tells three parables: the lost sheep, the lost coin and the merciful father with his two sons (also called the parable of the \"prodigal son\"). In all three something is lost, is found again, and there is a celebration.",
-    "commento_en": [
-      "Jesus tells these stories because some people criticised him for eating with sinners. His answer is: this is what God is like, he looks for whoever is lost and celebrates when he finds them.",
-      "In the third parable the younger son wastes everything and comes home with an apology speech ready. The father does not even let him finish: he runs to meet him and hugs him. God's forgiveness comes before our words.",
-      "Let's not forget the elder son, who stays outside, angry. Sometimes even those who \"behave well\" find it hard to accept that God is good to everyone. The parable has an open ending: will he go in to the party? The question is for us too."
-    ],
-    "domande_en": [
-      "Do you feel more like the younger son or the elder son?",
-      "Is there someone you could \"run to meet\" to make peace?",
-      "What does the image of the father waiting on the road tell you about God?"
-    ]
-  },
-  "gv-15": {
-    "tema": "La vite e i tralci",
-    "sintesi": "Durante l'Ultima Cena Gesù si paragona a una vite e i discepoli ai tralci: chi rimane unito a lui porta frutto. Poi dà il comandamento dell'amore e chiama i discepoli \"amici\".",
-    "commento": [
-      "Un tralcio staccato dalla vite si secca in poco tempo. Gesù usa questa immagine per dire che la fede non è uno sforzo solitario: è un legame. La preghiera, la Messa e la Parola sono come la linfa che passa dalla vite ai rami.",
-      "\"Vi ho chiamato amici\": Gesù non vuole servitori che obbediscono per paura, ma amici che conoscono il suo cuore. L'amicizia con lui si vede nel modo in cui ci vogliamo bene tra noi.",
-      "La potatura di cui parla Gesù può far pensare alle fatiche: a volte togliere qualcosa di superfluo ci aiuta a crescere meglio."
-    ],
-    "domande": [
-      "Che cosa ti aiuta a \"rimanere unito\" a Gesù nella vita di tutti i giorni?",
-      "Quale \"frutto\" vorresti portare quest'anno?",
-      "C'è qualcosa di superfluo che potresti \"potare\" per vivere meglio?"
-    ],
-    "tema_en": "The vine and the branches",
-    "sintesi_en": "During the Last Supper Jesus compares himself to a vine and the disciples to its branches: whoever stays united to him bears fruit. Then he gives the commandment of love and calls the disciples \"friends\".",
-    "commento_en": [
-      "A branch cut off from the vine dries up quickly. Jesus uses this image to say that faith is not a lonely effort: it is a bond. Prayer, Mass and the Word are like the sap that flows from the vine into the branches.",
-      "\"I have called you friends\": Jesus does not want servants who obey out of fear, but friends who know his heart. Friendship with him shows in the way we love one another.",
-      "The pruning Jesus speaks about can make us think of hard times: sometimes removing something unnecessary helps us grow better."
-    ],
-    "domande_en": [
-      "What helps you \"remain united\" to Jesus in everyday life?",
-      "What \"fruit\" would you like to bear this year?",
-      "Is there something unnecessary you could \"prune\" to live better?"
-    ]
-  }
+    "gen-1": {
+        "tema": "La creazione",
+        "sintesi": "Il primo capitolo della Bibbia racconta in sei giorni la creazione del mondo: luce, cielo, terra, mari, piante, astri, animali e infine l'uomo e la donna, creati a immagine di Dio. Il settimo giorno Dio si riposa.",
+        "commento": [
+            "Questo racconto non vuole essere una lezione di scienza: è una poesia piena di fede. Il ritmo che si ripete (\"E Dio vide che era cosa buona\") ci dice una cosa semplice e grande: il mondo non è nato per caso o per sbaglio, ma da un atto d'amore.",
+            "L'uomo e la donna sono creati \"a immagine di Dio\". Significa che ogni persona, anche quella che ci sta antipatica, porta in sé qualcosa di Dio e ha una dignità che nessuno può togliere.",
+            "Anche il riposo del settimo giorno è un messaggio per noi: la vita non è solo fare e produrre. C'è bisogno di tempo per fermarsi, ringraziare e stare con chi amiamo."
+        ],
+        "domande": [
+            "Qual è la cosa del creato che ti fa più meravigliare?",
+            "Come cambierebbe il modo in cui tratti gli altri se ricordassi che sono \"immagine di Dio\"?",
+            "Quando ti prendi un vero momento di riposo durante la settimana?"
+        ],
+        "tema_en": "Creation",
+        "sintesi_en": "The first chapter of the Bible tells the creation of the world in six days: light, sky, earth, seas, plants, stars, animals and finally man and woman, created in the image of God. On the seventh day God rests.",
+        "commento_en": [
+            "This account is not meant to be a science lesson: it is a poem full of faith. The repeated rhythm (\"And God saw that it was good\") tells us something simple and great: the world did not come about by chance or by mistake, but from an act of love.",
+            "Man and woman are created \"in the image of God\". This means that every person, even someone we don't like, carries something of God within them and has a dignity that no one can take away.",
+            "The rest of the seventh day is also a message for us: life is not only about doing and producing. We need time to stop, give thanks and be with the people we love."
+        ],
+        "domande_en": [
+            "What part of creation amazes you the most?",
+            "How would the way you treat others change if you remembered that they are \"the image of God\"?",
+            "When do you take a real moment of rest during the week?"
+        ]
+    },
+    "sal-23": {
+        "tema": "Il Signore è il mio pastore",
+        "sintesi": "Uno dei salmi più conosciuti: chi prega si paragona a una pecora guidata da un pastore buono, che la porta a pascoli e acque tranquille e la accompagna anche nella valle oscura.",
+        "commento": [
+            "Il pastore, al tempo della Bibbia, non era una figura romantica: viveva con il gregge giorno e notte, lo difendeva dai lupi e cercava la pecora che si perdeva. Dire \"il Signore è il mio pastore\" significa fidarsi di qualcuno che non ci lascia soli.",
+            "Il salmo non promette una vita senza problemi: parla anche della \"valle oscura\". Ma dice che lì non si è soli. È una preghiera da tenere a mente nei momenti difficili, prima di un esame, in una delusione o in un lutto.",
+            "Gesù riprenderà questa immagine dicendo \"Io sono il buon pastore\" (Giovanni 10)."
+        ],
+        "domande": [
+            "Qual è oggi la tua \"valle oscura\"?",
+            "Chi sono le persone che, come un buon pastore, si prendono cura di te?",
+            "Prova a riscrivere il salmo con parole tue, partendo dalla tua giornata."
+        ],
+        "tema_en": "The Lord is my shepherd",
+        "sintesi_en": "One of the best-known psalms: the one praying compares himself to a sheep led by a good shepherd, who takes it to green pastures and still waters and stays with it even in the dark valley.",
+        "commento_en": [
+            "In Bible times the shepherd was not a romantic figure: he lived with the flock day and night, defended it from wolves and searched for the sheep that got lost. Saying \"the Lord is my shepherd\" means trusting someone who does not leave us alone.",
+            "The psalm does not promise a life without problems: it also speaks of the \"dark valley\". But it says that there we are not alone. It is a prayer to keep in mind in hard moments: before an exam, in a disappointment or in grief.",
+            "Jesus will take up this image when he says \"I am the good shepherd\" (John 10)."
+        ],
+        "domande_en": [
+            "What is your \"dark valley\" today?",
+            "Who are the people who, like a good shepherd, take care of you?",
+            "Try rewriting the psalm in your own words, starting from your day."
+        ]
+    },
+    "mt-5": {
+        "tema": "Le Beatitudini",
+        "sintesi": "Gesù sale sul monte e inizia il suo grande discorso con le Beatitudini: beati i poveri in spirito, quelli che piangono, i miti, chi ha fame e sete di giustizia, i misericordiosi, i puri di cuore, gli operatori di pace e i perseguitati. Poi parla del sale e della luce e insegna ad amare anche i nemici.",
+        "commento": [
+            "\"Beato\" vuol dire felice davvero, nel profondo. Gesù rovescia l'idea comune di felicità: non dice \"beati i più forti, i più ricchi, i più seguiti\", ma beati quelli che hanno un cuore libero, mite e capace di misericordia.",
+            "Essere \"sale della terra\" e \"luce del mondo\" significa che il cristiano non vive nascosto: con piccoli gesti dà sapore e chiarezza alla vita di chi gli sta intorno.",
+            "La richiesta più difficile arriva alla fine: amare i nemici e pregare per chi ci fa del male. Non vuol dire far finta di niente, ma non lasciare che l'odio abbia l'ultima parola."
+        ],
+        "domande": [
+            "Quale beatitudine senti più vicina a te? Quale ti sembra più difficile?",
+            "In quale situazione concreta puoi essere \"sale\" o \"luce\" questa settimana?",
+            "C'è una persona per cui fai fatica a pregare?"
+        ],
+        "tema_en": "The Beatitudes",
+        "sintesi_en": "Jesus goes up the mountain and begins his great sermon with the Beatitudes: blessed are the poor in spirit, those who mourn, the meek, those who hunger and thirst for righteousness, the merciful, the pure in heart, the peacemakers and the persecuted. Then he speaks of salt and light and teaches us to love even our enemies.",
+        "commento_en": [
+            "\"Blessed\" means truly happy, deep down. Jesus turns the usual idea of happiness upside down: he does not say \"blessed are the strongest, the richest, the most followed\", but blessed are those whose hearts are free, gentle and capable of mercy.",
+            "Being \"the salt of the earth\" and \"the light of the world\" means that Christians do not live hidden away: with small gestures they give flavour and clarity to the lives of the people around them.",
+            "The hardest request comes at the end: love your enemies and pray for those who hurt you. This does not mean pretending nothing happened, but not letting hatred have the last word."
+        ],
+        "domande_en": [
+            "Which beatitude feels closest to you? Which one seems hardest?",
+            "In what concrete situation can you be \"salt\" or \"light\" this week?",
+            "Is there someone you find it hard to pray for?"
+        ]
+    },
+    "lc-15": {
+        "tema": "Le parabole della misericordia",
+        "sintesi": "Gesù racconta tre parabole: la pecora smarrita, la moneta perduta e il padre misericordioso con i suoi due figli (detta anche del \"figliol prodigo\"). In tutte e tre qualcosa si perde, viene ritrovato e si fa festa.",
+        "commento": [
+            "Gesù racconta queste storie perché alcuni criticavano il fatto che mangiasse con i peccatori. La sua risposta è: Dio è così, cerca chi si è perso e fa festa quando lo ritrova.",
+            "Nella terza parabola il figlio minore spreca tutto e torna a casa preparando un discorso di scuse. Il padre non lo lascia nemmeno finire: gli corre incontro e lo abbraccia. Il perdono di Dio arriva prima delle nostre parole.",
+            "Non dimentichiamo il figlio maggiore, che resta fuori arrabbiato. A volte anche chi \"si comporta bene\" fa fatica ad accettare che Dio sia buono con tutti. La parabola finisce aperta: entrerà alla festa? La domanda è rivolta anche a noi."
+        ],
+        "domande": [
+            "Ti senti più simile al figlio minore o al figlio maggiore?",
+            "C'è qualcuno a cui puoi \"correre incontro\" per fare pace?",
+            "Che cosa ti dice di Dio l'immagine del padre che aspetta sulla strada?"
+        ],
+        "tema_en": "The parables of mercy",
+        "sintesi_en": "Jesus tells three parables: the lost sheep, the lost coin and the merciful father with his two sons (also called the parable of the \"prodigal son\"). In all three something is lost, is found again, and there is a celebration.",
+        "commento_en": [
+            "Jesus tells these stories because some people criticised him for eating with sinners. His answer is: this is what God is like, he looks for whoever is lost and celebrates when he finds them.",
+            "In the third parable the younger son wastes everything and comes home with an apology speech ready. The father does not even let him finish: he runs to meet him and hugs him. God's forgiveness comes before our words.",
+            "Let's not forget the elder son, who stays outside, angry. Sometimes even those who \"behave well\" find it hard to accept that God is good to everyone. The parable has an open ending: will he go in to the party? The question is for us too."
+        ],
+        "domande_en": [
+            "Do you feel more like the younger son or the elder son?",
+            "Is there someone you could \"run to meet\" to make peace?",
+            "What does the image of the father waiting on the road tell you about God?"
+        ]
+    },
+    "gv-15": {
+        "tema": "La vite e i tralci",
+        "sintesi": "Durante l'Ultima Cena Gesù si paragona a una vite e i discepoli ai tralci: chi rimane unito a lui porta frutto. Poi dà il comandamento dell'amore e chiama i discepoli \"amici\".",
+        "commento": [
+            "Un tralcio staccato dalla vite si secca in poco tempo. Gesù usa questa immagine per dire che la fede non è uno sforzo solitario: è un legame. La preghiera, la Messa e la Parola sono come la linfa che passa dalla vite ai rami.",
+            "\"Vi ho chiamato amici\": Gesù non vuole servitori che obbediscono per paura, ma amici che conoscono il suo cuore. L'amicizia con lui si vede nel modo in cui ci vogliamo bene tra noi.",
+            "La potatura di cui parla Gesù può far pensare alle fatiche: a volte togliere qualcosa di superfluo ci aiuta a crescere meglio."
+        ],
+        "domande": [
+            "Che cosa ti aiuta a \"rimanere unito\" a Gesù nella vita di tutti i giorni?",
+            "Quale \"frutto\" vorresti portare quest'anno?",
+            "C'è qualcosa di superfluo che potresti \"potare\" per vivere meglio?"
+        ],
+        "tema_en": "The vine and the branches",
+        "sintesi_en": "During the Last Supper Jesus compares himself to a vine and the disciples to its branches: whoever stays united to him bears fruit. Then he gives the commandment of love and calls the disciples \"friends\".",
+        "commento_en": [
+            "A branch cut off from the vine dries up quickly. Jesus uses this image to say that faith is not a lonely effort: it is a bond. Prayer, Mass and the Word are like the sap that flows from the vine into the branches.",
+            "\"I have called you friends\": Jesus does not want servants who obey out of fear, but friends who know his heart. Friendship with him shows in the way we love one another.",
+            "The pruning Jesus speaks about can make us think of hard times: sometimes removing something unnecessary helps us grow better."
+        ],
+        "domande_en": [
+            "What helps you \"remain united\" to Jesus in everyday life?",
+            "What \"fruit\" would you like to bear this year?",
+            "Is there something unnecessary you could \"prune\" to live better?"
+        ]
+    },
+    "gen-3": {
+        "tema": "La prima tentazione",
+        "sintesi": "Adamo ed Eva ascoltano il serpente, mangiano il frutto proibito e si nascondono da Dio. Il rapporto con Dio, tra loro e con il creato si incrina, ma Dio non li abbandona.",
+        "commento": [
+            "Il serpente non dice una bugia grossa: insinua un dubbio. «Davvero Dio ha detto…?». La tentazione inizia quando pensiamo che Dio voglia toglierci qualcosa invece di donarci la vita.",
+            "Dopo il peccato Adamo ed Eva si nascondono e si accusano a vicenda. Il male rompe la fiducia: con Dio, con gli altri, perfino con se stessi.",
+            "Ma la prima parola di Dio non è una condanna, è una domanda: «Dove sei?». Dio cerca l'uomo. E promette che un giorno il male sarà sconfitto: i cristiani vedono qui il primo annuncio di Gesù."
+        ],
+        "domande": [
+            "Quando ti capita di pensare che le regole di Dio ti tolgano la libertà?",
+            "Perché è così facile dare la colpa agli altri?",
+            "Se Dio ti chiedesse oggi «Dove sei?», che cosa risponderesti?"
+        ],
+        "tema_en": "The first temptation",
+        "sintesi_en": "Adam and Eve listen to the serpent, eat the forbidden fruit and hide from God. Their relationship with God, with each other and with creation is broken, but God does not abandon them.",
+        "commento_en": [
+            "The serpent does not tell a big lie: it plants a doubt. «Did God really say…?». Temptation begins when we think God wants to take something from us instead of giving us life.",
+            "After sinning, Adam and Eve hide and blame each other. Evil breaks trust: with God, with others, even with ourselves.",
+            "But God's first word is not a sentence, it is a question: «Where are you?». God looks for us. And he promises that one day evil will be defeated: Christians see here the first announcement of Jesus."
+        ],
+        "domande_en": [
+            "When do you feel that God's rules take away your freedom?",
+            "Why is it so easy to blame others?",
+            "If God asked you today «Where are you?», what would you answer?"
+        ]
+    },
+    "gen-12": {
+        "tema": "La chiamata di Abramo",
+        "sintesi": "Dio chiama Abram a lasciare la sua terra e partire verso un paese che gli indicherà, promettendogli una discendenza numerosa e una benedizione per tutti i popoli. Abram si fida e parte.",
+        "commento": [
+            "Abram ha 75 anni, una vita sistemata, nessuna mappa. Dio gli chiede di partire senza dirgli dove: la fede comincia così, fidandosi di qualcuno più che di un piano.",
+            "La promessa non è solo per lui: «In te si diranno benedette tutte le famiglie della terra». Quando Dio chiama qualcuno, lo fa sempre anche per gli altri.",
+            "Nel resto del capitolo Abram sbaglia, ha paura, dice mezze verità. Dio non sceglie persone perfette, ma persone disposte a camminare con lui."
+        ],
+        "domande": [
+            "Che cosa ti è difficile lasciare per seguire ciò che è giusto?",
+            "Ti fidi più dei piani o delle persone?",
+            "In che modo la tua vita può essere una benedizione per altri?"
+        ],
+        "tema_en": "The call of Abraham",
+        "sintesi_en": "God calls Abram to leave his land and set out for a country he will show him, promising him many descendants and a blessing for all peoples. Abram trusts and sets out.",
+        "commento_en": [
+            "Abram is 75, settled in life, with no map. God asks him to leave without telling him where: faith starts like this, trusting someone more than a plan.",
+            "The promise is not only for him: «All the families of the earth will be blessed in you». When God calls someone, it is always for others too.",
+            "Later in the chapter Abram makes mistakes, is afraid, tells half-truths. God does not choose perfect people, but people willing to walk with him."
+        ],
+        "domande_en": [
+            "What do you find hard to leave behind to follow what is right?",
+            "Do you trust plans more than people?",
+            "How can your life be a blessing for others?"
+        ]
+    },
+    "es-3": {
+        "tema": "Il roveto ardente",
+        "sintesi": "Mentre pascola il gregge, Mosè vede un roveto che brucia senza consumarsi. Dio gli parla, rivela il suo nome e lo manda a liberare il suo popolo schiavo in Egitto.",
+        "commento": [
+            "Mosè si avvicina per curiosità e Dio lo chiama per nome. Spesso Dio ci raggiunge nelle cose di tutti i giorni, se abbiamo occhi per vedere.",
+            "«Ho osservato la miseria del mio popolo, ho udito il suo grido». Dio non è lontano: vede chi soffre e decide di intervenire, e lo fa attraverso una persona.",
+            "Mosè si sente inadatto e trova mille scuse. Dio risponde: «Io sarò con te». Il suo nome, «Io sono», vuol dire proprio questo: un Dio che c'è, sempre."
+        ],
+        "domande": [
+            "Dove potrebbe esserci un «roveto ardente» nella tua giornata?",
+            "Di quale grido di aiuto ti accorgi intorno a te?",
+            "Quali scuse usi quando ti viene chiesto qualcosa di difficile?"
+        ],
+        "tema_en": "The burning bush",
+        "sintesi_en": "While tending the flock, Moses sees a bush that burns without being consumed. God speaks to him, reveals his name and sends him to free his people, enslaved in Egypt.",
+        "commento_en": [
+            "Moses comes closer out of curiosity and God calls him by name. God often reaches us in everyday things, if we have eyes to see.",
+            "«I have seen the misery of my people, I have heard their cry». God is not far away: he sees those who suffer and decides to act, and he does so through a person.",
+            "Moses feels unfit and finds a thousand excuses. God answers: «I will be with you». His name, «I am», means exactly this: a God who is there, always."
+        ],
+        "domande_en": [
+            "Where could there be a «burning bush» in your day?",
+            "What cries for help do you notice around you?",
+            "What excuses do you use when you are asked to do something difficult?"
+        ]
+    },
+    "es-20": {
+        "tema": "I dieci comandamenti",
+        "sintesi": "Sul monte Sinai Dio dona al popolo liberato le dieci parole: indicazioni per restare liberi, amando Dio e rispettando il prossimo.",
+        "commento": [
+            "Prima dei comandi c'è una frase importante: «Io sono il Signore tuo Dio che ti ho fatto uscire dalla schiavitù». I comandamenti non sono catene, ma la strada per non tornare schiavi.",
+            "I primi riguardano Dio: metterlo al primo posto, rispettare il suo nome, dedicargli un giorno. Gli altri riguardano le persone: famiglia, vita, fedeltà, verità, cose degli altri.",
+            "Gesù li riassumerà in due: amare Dio e amare il prossimo. Non sono un elenco da spuntare, ma un modo di vivere che rende felici e lascia vivere gli altri."
+        ],
+        "domande": [
+            "Quale comandamento ti sembra più attuale oggi?",
+            "Che cosa ti rende «schiavo» e ti toglie libertà?",
+            "Come vivi il giorno del Signore, la domenica?"
+        ],
+        "tema_en": "The Ten Commandments",
+        "sintesi_en": "On Mount Sinai God gives the freed people the ten words: directions for staying free, loving God and respecting our neighbour.",
+        "commento_en": [
+            "Before the commands comes an important sentence: «I am the Lord your God who brought you out of slavery». The commandments are not chains but the road to not becoming slaves again.",
+            "The first ones are about God: putting him first, respecting his name, giving him a day. The others are about people: family, life, faithfulness, truth, other people's belongings.",
+            "Jesus will sum them up in two: love God and love your neighbour. They are not a checklist but a way of living that makes us happy and lets others live."
+        ],
+        "domande_en": [
+            "Which commandment seems most relevant today?",
+            "What makes you a «slave» and takes away your freedom?",
+            "How do you live the Lord's day, Sunday?"
+        ]
+    },
+    "1sam-3": {
+        "tema": "Parla, Signore",
+        "sintesi": "Il giovane Samuele, che vive nel tempio, sente di notte una voce che lo chiama. Con l'aiuto del sacerdote Eli capisce che è Dio e risponde: «Parla, perché il tuo servo ti ascolta».",
+        "commento": [
+            "Samuele è un ragazzo e all'inizio non riconosce la voce di Dio: pensa che sia Eli. Non è strano non capire subito; la fede si impara con il tempo.",
+            "Eli, anziano e pieno di difetti, fa una cosa preziosa: aiuta Samuele a riconoscere Dio. Abbiamo tutti bisogno di qualcuno che ci accompagni: un genitore, un catechista, un amico.",
+            "La risposta di Samuele è una preghiera semplicissima che possiamo fare nostra: «Parla, Signore, ti ascolto». Pregare è anche, e soprattutto, ascoltare."
+        ],
+        "domande": [
+            "Chi ti ha aiutato a conoscere Dio?",
+            "Quanto spazio dai all'ascolto quando preghi?",
+            "In che modo Dio potrebbe parlarti oggi?"
+        ],
+        "tema_en": "Speak, Lord",
+        "sintesi_en": "Young Samuel, who lives in the temple, hears a voice calling him at night. With the help of the priest Eli he understands it is God and answers: «Speak, for your servant is listening».",
+        "commento_en": [
+            "Samuel is a boy and at first does not recognise God's voice: he thinks it is Eli. It is not strange not to understand straight away; faith is learned over time.",
+            "Eli, old and full of faults, does something precious: he helps Samuel recognise God. We all need someone to walk with us: a parent, a catechist, a friend.",
+            "Samuel's answer is a very simple prayer we can make our own: «Speak, Lord, I am listening». Praying is also, and above all, listening."
+        ],
+        "domande_en": [
+            "Who helped you get to know God?",
+            "How much room do you give to listening when you pray?",
+            "How might God speak to you today?"
+        ]
+    },
+    "1sam-17": {
+        "tema": "Davide e Golia",
+        "sintesi": "Il gigante filisteo Golia sfida l'esercito d'Israele e tutti hanno paura. Il giovane pastore Davide lo affronta con una fionda e cinque sassi, confidando in Dio, e vince.",
+        "commento": [
+            "Tutti guardano Golia e vedono quanto è grande. Davide guarda Dio e vede che è più grande. La paura dipende molto da dove fissiamo lo sguardo.",
+            "Davide rifiuta l'armatura del re: troppo pesante, non è sua. Dio non ci chiede di essere come gli altri, ma di usare i doni che abbiamo, anche se sembrano piccoli.",
+            "I «giganti» oggi possono essere un problema a scuola, una paura, un'ingiustizia. Questa storia non promette che vinceremo sempre, ma che non li affrontiamo da soli."
+        ],
+        "domande": [
+            "Qual è un «gigante» che devi affrontare?",
+            "Quali sono le tue «fionde», i doni che hai?",
+            "Hai mai provato a imitare qualcuno invece di essere te stesso?"
+        ],
+        "tema_en": "David and Goliath",
+        "sintesi_en": "The Philistine giant Goliath challenges Israel's army and everyone is afraid. The young shepherd David faces him with a sling and five stones, trusting in God, and wins.",
+        "commento_en": [
+            "Everyone looks at Goliath and sees how big he is. David looks at God and sees that he is bigger. Fear depends a lot on where we fix our gaze.",
+            "David refuses the king's armour: too heavy, not his. God does not ask us to be like others but to use the gifts we have, even if they seem small.",
+            "Today's «giants» can be a problem at school, a fear, an injustice. This story does not promise we will always win, but that we do not face them alone."
+        ],
+        "domande_en": [
+            "What «giant» do you have to face?",
+            "What are your «slings», the gifts you have?",
+            "Have you ever tried to imitate someone instead of being yourself?"
+        ]
+    },
+    "sal-1": {
+        "tema": "Le due strade",
+        "sintesi": "Il primo salmo apre il libro della preghiera con un'immagine: chi ama la Parola di Dio è come un albero piantato lungo un fiume, che dà frutto; chi segue il male è come la pula portata via dal vento.",
+        "commento": [
+            "Il salmo comincia con «Beato»: cioè felice. La Bibbia ci tiene alla nostra felicità e indica dove trovarla.",
+            "L'albero non fa sforzi per avere acqua: ha le radici nel posto giusto. Così chi ogni giorno si nutre della Parola di Dio diventa forte senza accorgersene.",
+            "Le due strade sono una scelta di ogni giorno: che compagnie frequento, che cosa ascolto, a che cosa penso. Non si diventa alberi in un giorno."
+        ],
+        "domande": [
+            "Dove hai messo le tue «radici»?",
+            "Quali compagnie ti aiutano a crescere e quali no?",
+            "Potresti leggere ogni giorno un versetto della Bibbia?"
+        ],
+        "tema_en": "The two ways",
+        "sintesi_en": "The first psalm opens the book of prayer with an image: whoever loves God's Word is like a tree planted by a river, bearing fruit; whoever follows evil is like chaff blown away by the wind.",
+        "commento_en": [
+            "The psalm begins with «Blessed»: that is, happy. The Bible cares about our happiness and shows where to find it.",
+            "The tree makes no effort to get water: its roots are in the right place. So whoever is fed by God's Word every day becomes strong without noticing.",
+            "The two ways are an everyday choice: who I spend time with, what I listen to, what I think about. Nobody becomes a tree in a day."
+        ],
+        "domande_en": [
+            "Where have you put your «roots»?",
+            "Which friends help you grow and which do not?",
+            "Could you read one verse of the Bible every day?"
+        ]
+    },
+    "sal-139": {
+        "tema": "Tu mi conosci",
+        "sintesi": "Il salmista si rende conto che Dio lo conosce fino in fondo: sa quando si siede e quando si alza, lo ha formato nel grembo della madre e non c'è luogo dove la sua presenza non arrivi.",
+        "commento": [
+            "Essere conosciuti fino in fondo può fare paura. Ma qui è il contrario: Dio conosce tutto di noi e ci ama lo stesso. Non dobbiamo recitare una parte davanti a lui.",
+            "«Ti lodo perché mi hai fatto come un prodigio». Prima di ogni giudizio, nostro o degli altri, c'è lo sguardo di Dio che dice: sei una meraviglia.",
+            "Non c'è buio, distanza o fallimento dove Dio non possa raggiungerci. È una preghiera da ricordare nei giorni in cui ci sentiamo soli o sbagliati."
+        ],
+        "domande": [
+            "Che cosa provi sapendo che Dio ti conosce davvero?",
+            "Riesci a guardarti come «un prodigio»?",
+            "C'è qualcuno a cui potresti far sentire che vale?"
+        ],
+        "tema_en": "You know me",
+        "sintesi_en": "The psalmist realises that God knows him through and through: he knows when he sits and when he rises, he formed him in his mother's womb, and there is no place his presence does not reach.",
+        "commento_en": [
+            "Being known completely can be frightening. But here it is the opposite: God knows everything about us and loves us anyway. We do not have to play a part in front of him.",
+            "«I praise you, for I am wonderfully made». Before any judgement, ours or other people's, there is God's gaze saying: you are a wonder.",
+            "There is no darkness, distance or failure where God cannot reach us. It is a prayer to remember on days when we feel alone or wrong."
+        ],
+        "domande_en": [
+            "How do you feel knowing that God really knows you?",
+            "Can you see yourself as «wonderfully made»?",
+            "Is there someone you could help feel valued?"
+        ]
+    },
+    "is-6": {
+        "tema": "Eccomi, manda me",
+        "sintesi": "Nel tempio il profeta Isaia vede la gloria di Dio, si sente indegno, viene purificato e, quando Dio chiede chi mandare, risponde: «Eccomi, manda me!».",
+        "commento": [
+            "Gli angeli cantano «Santo, santo, santo»: sono le parole che diciamo ogni domenica alla Messa, prima della consacrazione. Isaia ci insegna lo stupore davanti a Dio.",
+            "Isaia si sente «un uomo dalle labbra impure». Riconoscere i propri limiti non è un ostacolo: è il punto da cui Dio può ripartire.",
+            "Dio non obbliga: chiede «Chi manderò?». La risposta di Isaia è libera e coraggiosa. Anche oggi Dio cerca persone disponibili, non perfette."
+        ],
+        "domande": [
+            "Quando ti sei sentito pieno di stupore?",
+            "Che cosa significa per te «Eccomi»?",
+            "A quale servizio potresti dire di sì?"
+        ],
+        "tema_en": "Here I am, send me",
+        "sintesi_en": "In the temple the prophet Isaiah sees God's glory, feels unworthy, is purified and, when God asks whom he should send, answers: «Here I am, send me!».",
+        "commento_en": [
+            "The angels sing «Holy, holy, holy»: the words we say every Sunday at Mass before the consecration. Isaiah teaches us wonder before God.",
+            "Isaiah feels he is «a man of unclean lips». Recognising our limits is not an obstacle: it is the point from which God can start again.",
+            "God does not force: he asks «Whom shall I send?». Isaiah's answer is free and brave. Today too God looks for people who are willing, not perfect."
+        ],
+        "domande_en": [
+            "When have you been filled with wonder?",
+            "What does «Here I am» mean for you?",
+            "What service could you say yes to?"
+        ]
+    },
+    "ger-1": {
+        "tema": "Sono giovane",
+        "sintesi": "Dio chiama Geremia a essere profeta. Lui obietta: «Non so parlare, sono giovane». Dio risponde: «Non dire sono giovane… io sono con te».",
+        "commento": [
+            "Geremia usa la stessa scusa che useremmo noi: sono troppo giovane, non sono capace. Dio non gli dà ragione: l'età non è un limite per lui.",
+            "«Prima di formarti nel grembo ti conoscevo». La vocazione non è un incidente: Dio pensa a ciascuno da sempre, con un progetto preciso.",
+            "Dio tocca la bocca di Geremia e gli mette dentro le sue parole. Non dobbiamo inventare tutto noi: Dio dà la forza per ciò che chiede."
+        ],
+        "domande": [
+            "Ti è mai capitato di sentirti «troppo giovane» per qualcosa?",
+            "Che cosa pensi che Dio sogni per te?",
+            "Chi ti incoraggia quando ti senti incapace?"
+        ],
+        "tema_en": "I am too young",
+        "sintesi_en": "God calls Jeremiah to be a prophet. He objects: «I do not know how to speak, I am too young». God answers: «Do not say I am too young… I am with you».",
+        "commento_en": [
+            "Jeremiah uses the same excuse we would: I am too young, I cannot do it. God does not agree: age is no limit for him.",
+            "«Before I formed you in the womb I knew you». A vocation is not an accident: God has thought of each person from the start, with a precise plan.",
+            "God touches Jeremiah's mouth and puts his words in it. We do not have to invent everything ourselves: God gives the strength for what he asks."
+        ],
+        "domande_en": [
+            "Have you ever felt «too young» for something?",
+            "What do you think God dreams for you?",
+            "Who encourages you when you feel unable?"
+        ]
+    },
+    "mt-6": {
+        "tema": "Il Padre nostro",
+        "sintesi": "Nel discorso della montagna Gesù insegna a fare il bene senza mettersi in mostra, consegna la preghiera del Padre nostro e invita a non affannarsi: il Padre sa di che cosa abbiamo bisogno.",
+        "commento": [
+            "Gesù dice di pregare, digiunare e fare elemosina «nel segreto». Il bene non ha bisogno di like: Dio vede anche ciò che nessuno nota.",
+            "Il Padre nostro comincia con «Padre», non con una richiesta. Prima di tutto ricordiamo chi siamo: figli. Poi chiediamo il pane di oggi e il perdono, impegnandoci a perdonare.",
+            "«Guardate gli uccelli del cielo… i gigli del campo». Gesù non dice di non impegnarci, ma di non vivere nell'ansia. Prima il Regno di Dio, e il resto trova il suo posto."
+        ],
+        "domande": [
+            "Fai mai il bene sperando che qualcuno lo veda?",
+            "Quale frase del Padre nostro senti più tua?",
+            "Che cosa ti mette più ansia in questo periodo?"
+        ],
+        "tema_en": "The Our Father",
+        "sintesi_en": "In the Sermon on the Mount Jesus teaches us to do good without showing off, gives the prayer of the Our Father and invites us not to worry: the Father knows what we need.",
+        "commento_en": [
+            "Jesus tells us to pray, fast and give alms «in secret». Good does not need likes: God sees even what nobody notices.",
+            "The Our Father begins with «Father», not with a request. First of all we remember who we are: children. Then we ask for today's bread and for forgiveness, promising to forgive.",
+            "«Look at the birds of the air… the lilies of the field». Jesus does not say we should not make an effort, but that we should not live in anxiety. God's Kingdom first, and the rest finds its place."
+        ],
+        "domande_en": [
+            "Do you ever do good hoping someone will see?",
+            "Which line of the Our Father feels most yours?",
+            "What makes you most anxious at the moment?"
+        ]
+    },
+    "mt-25": {
+        "tema": "L'avete fatto a me",
+        "sintesi": "Gesù racconta il giudizio finale: il Re separa le persone come un pastore separa pecore e capre, e dice che ogni gesto fatto a chi ha fame, sete, è straniero, malato o in carcere è stato fatto a lui.",
+        "commento": [
+            "Alla fine della vita non ci verrà chiesto quante cose sapevamo, ma quanto abbiamo amato. Le domande dell'esame sono semplici e concrete.",
+            "Sia i giusti sia gli altri chiedono: «Quando ti abbiamo visto?». Gesù si nasconde nelle persone più piccole: il compagno escluso, l'anziano solo, chi arriva da lontano.",
+            "Le opere di misericordia non sono gesti eroici: un bicchiere d'acqua, una visita, un vestito. Ognuno può farle, ogni giorno."
+        ],
+        "domande": [
+            "Chi è il «più piccolo» vicino a te?",
+            "Quale opera di misericordia potresti fare questa settimana?",
+            "Che effetto ti fa pensare che Gesù si nasconda negli altri?"
+        ],
+        "tema_en": "You did it to me",
+        "sintesi_en": "Jesus describes the last judgement: the King separates people as a shepherd separates sheep from goats, and says that every action done for those who are hungry, thirsty, strangers, sick or in prison was done for him.",
+        "commento_en": [
+            "At the end of life we will not be asked how much we knew, but how much we loved. The exam questions are simple and concrete.",
+            "Both the righteous and the others ask: «When did we see you?». Jesus hides in the smallest people: the classmate left out, the lonely elderly person, someone who comes from far away.",
+            "The works of mercy are not heroic deeds: a glass of water, a visit, a piece of clothing. Anyone can do them, every day."
+        ],
+        "domande_en": [
+            "Who is «the least» near you?",
+            "What work of mercy could you do this week?",
+            "How do you feel thinking that Jesus hides in other people?"
+        ]
+    },
+    "mc-4": {
+        "tema": "Il seminatore",
+        "sintesi": "Gesù racconta la parabola del seminatore: il seme cade sulla strada, tra i sassi, tra le spine e sul terreno buono, dove dà molto frutto. Poi parla del granello di senape, piccolo ma capace di diventare un grande albero.",
+        "commento": [
+            "Il seminatore sembra sprecone: getta il seme ovunque, anche dove non crescerà. Dio è così: offre la sua Parola a tutti, senza fare calcoli.",
+            "I diversi terreni sono parti del nostro cuore: la distrazione, l'entusiasmo che dura poco, le preoccupazioni che soffocano. Ognuno di noi ha un po' di tutti questi terreni.",
+            "Il granello di senape ricorda che le cose di Dio iniziano piccole. Un gesto, una preghiera, una scelta: Dio sa farli crescere oltre ogni previsione."
+        ],
+        "domande": [
+            "Quale terreno ti somiglia di più in questo periodo?",
+            "Che cosa soffoca la Parola di Dio nella tua vita?",
+            "Quale piccolo seme potresti piantare oggi?"
+        ],
+        "tema_en": "The sower",
+        "sintesi_en": "Jesus tells the parable of the sower: the seed falls on the path, on rocky ground, among thorns and on good soil, where it bears much fruit. Then he speaks of the mustard seed, small but able to become a great tree.",
+        "commento_en": [
+            "The sower seems wasteful: he throws seed everywhere, even where it will not grow. God is like that: he offers his Word to everyone, without calculating.",
+            "The different soils are parts of our heart: distraction, enthusiasm that does not last, worries that choke. Each of us has a bit of all these soils.",
+            "The mustard seed reminds us that God's things start small. A gesture, a prayer, a choice: God can make them grow beyond all expectations."
+        ],
+        "domande_en": [
+            "Which soil is most like you at the moment?",
+            "What chokes God's Word in your life?",
+            "What small seed could you plant today?"
+        ]
+    },
+    "lc-2": {
+        "tema": "Il Natale di Gesù",
+        "sintesi": "Per un censimento Giuseppe e Maria vanno a Betlemme, dove nasce Gesù, deposto in una mangiatoia. Gli angeli lo annunciano ai pastori. Dodici anni dopo Gesù si ferma nel tempio, «nella casa del Padre».",
+        "commento": [
+            "Il Figlio di Dio nasce dove non c'è posto, tra gli ultimi. Il primo annuncio va ai pastori, gente semplice e poco considerata: Dio comincia dai piccoli.",
+            "«Maria custodiva tutte queste cose meditandole nel suo cuore». Non capisce tutto subito, ma conserva e riflette. È un buon modo di vivere la fede.",
+            "A dodici anni Gesù si perde e viene ritrovato nel tempio. Anche nella santa famiglia ci sono incomprensioni e preoccupazioni: Dio abita le famiglie vere, non quelle perfette."
+        ],
+        "domande": [
+            "Dove pensi che Gesù nascerebbe oggi?",
+            "Che cosa custodisci nel cuore in questo periodo?",
+            "Come vivi le incomprensioni in famiglia?"
+        ],
+        "tema_en": "The birth of Jesus",
+        "sintesi_en": "For a census Joseph and Mary go to Bethlehem, where Jesus is born and laid in a manger. Angels announce it to the shepherds. Twelve years later Jesus stays behind in the temple, «in his Father's house».",
+        "commento_en": [
+            "The Son of God is born where there is no room, among the least. The first announcement goes to shepherds, simple people of little account: God starts with the little ones.",
+            "«Mary treasured all these things, pondering them in her heart». She does not understand everything at once, but she keeps and reflects. It is a good way to live the faith.",
+            "At twelve Jesus gets lost and is found in the temple. Even in the holy family there are misunderstandings and worries: God lives in real families, not perfect ones."
+        ],
+        "domande_en": [
+            "Where do you think Jesus would be born today?",
+            "What are you keeping in your heart at the moment?",
+            "How do you deal with misunderstandings in your family?"
+        ]
+    },
+    "lc-10": {
+        "tema": "Il buon samaritano",
+        "sintesi": "Un dottore della legge chiede a Gesù chi è il suo prossimo. Gesù racconta di un uomo ferito sulla strada: un sacerdote e un levita passano oltre, un samaritano, straniero e disprezzato, si ferma e se ne prende cura. Poi Gesù è ospite di Marta e Maria.",
+        "commento": [
+            "La domanda era «Chi è il mio prossimo?». Gesù la rovescia: «Chi si è fatto prossimo?». Il prossimo non è una categoria da definire, è qualcuno di cui decido di prendermi cura.",
+            "Il samaritano «vide ed ebbe compassione». Vedere, fermarsi, toccare, pagare di persona: sono i passi concreti dell'amore. Gli altri due hanno visto, ma sono passati oltre.",
+            "Subito dopo Marta si affanna e Maria ascolta Gesù. Servire e ascoltare vanno insieme: senza ascolto il servizio diventa agitazione, senza servizio l'ascolto resta sterile."
+        ],
+        "domande": [
+            "Quando sei «passato oltre» davanti a qualcuno in difficoltà?",
+            "Chi è stato un buon samaritano per te?",
+            "Ti senti più Marta o più Maria?"
+        ],
+        "tema_en": "The Good Samaritan",
+        "sintesi_en": "A scholar of the law asks Jesus who his neighbour is. Jesus tells of a man wounded on the road: a priest and a Levite pass by, but a Samaritan, a despised foreigner, stops and takes care of him. Then Jesus is welcomed by Martha and Mary.",
+        "commento_en": [
+            "The question was «Who is my neighbour?». Jesus turns it round: «Who became a neighbour?». A neighbour is not a category to define but someone I decide to take care of.",
+            "The Samaritan «saw and was moved with compassion». Seeing, stopping, touching, paying personally: these are the concrete steps of love. The other two saw, but passed by.",
+            "Right after, Martha is busy and Mary listens to Jesus. Serving and listening go together: without listening, service becomes restlessness; without service, listening stays fruitless."
+        ],
+        "domande_en": [
+            "When have you «passed by» someone in difficulty?",
+            "Who has been a Good Samaritan to you?",
+            "Do you feel more like Martha or Mary?"
+        ]
+    },
+    "lc-24": {
+        "tema": "I discepoli di Emmaus",
+        "sintesi": "Il giorno di Pasqua due discepoli delusi tornano a casa. Gesù risorto cammina con loro senza farsi riconoscere, spiega le Scritture e lo riconoscono quando spezza il pane. Allora corrono a Gerusalemme.",
+        "commento": [
+            "I due camminano «con il volto triste»: speravano in Gesù e tutto sembra finito. Gesù non li rimprovera, si mette al loro passo e ascolta. Comincia sempre da dove siamo.",
+            "«Non ardeva il nostro cuore mentre ci spiegava le Scritture?». La Parola di Dio, spiegata e ascoltata insieme, riaccende la speranza.",
+            "Lo riconoscono allo spezzare del pane: è la Messa. La domenica ascoltiamo la Parola e riceviamo il Pane, come a Emmaus. E poi si riparte, per raccontarlo agli altri."
+        ],
+        "domande": [
+            "Che cosa ti ha deluso ultimamente?",
+            "Quando hai sentito il cuore «ardere»?",
+            "Che cosa può cambiare nel modo in cui vivi la Messa?"
+        ],
+        "tema_en": "The disciples of Emmaus",
+        "sintesi_en": "On Easter day two disappointed disciples are going home. The risen Jesus walks with them without being recognised, explains the Scriptures, and they recognise him when he breaks the bread. Then they run back to Jerusalem.",
+        "commento_en": [
+            "The two walk «looking sad»: they had hoped in Jesus and everything seems over. Jesus does not scold them; he walks at their pace and listens. He always starts from where we are.",
+            "«Were not our hearts burning while he explained the Scriptures?». God's Word, explained and listened to together, rekindles hope.",
+            "They recognise him in the breaking of the bread: it is the Mass. On Sunday we listen to the Word and receive the Bread, as at Emmaus. And then we set out again, to tell others."
+        ],
+        "domande_en": [
+            "What has disappointed you lately?",
+            "When have you felt your heart «burning»?",
+            "What could change in the way you live the Mass?"
+        ]
+    },
+    "gv-6": {
+        "tema": "Il pane della vita",
+        "sintesi": "Gesù sfama cinquemila persone partendo da cinque pani e due pesci offerti da un ragazzo. Poi spiega: «Io sono il pane della vita; chi viene a me non avrà fame».",
+        "commento": [
+            "Il miracolo parte da un ragazzo che mette a disposizione il suo poco. Gesù non crea dal nulla: moltiplica ciò che gli offriamo.",
+            "La folla vuole fare Gesù re perché ha riempito la pancia. Lui invece parla di una fame più profonda: di senso, di amore, di vita che non finisce.",
+            "«Chi mangia la mia carne ha la vita eterna». Molti se ne vanno, scandalizzati. Pietro resta: «Da chi andremo? Tu hai parole di vita eterna». L'Eucaristia è il dono di Gesù che si fa cibo per noi."
+        ],
+        "domande": [
+            "Quali «cinque pani» potresti offrire tu?",
+            "Di che cosa hai davvero fame?",
+            "Che cosa ti fa restare con Gesù quando è difficile?"
+        ],
+        "tema_en": "The bread of life",
+        "sintesi_en": "Jesus feeds five thousand people starting from five loaves and two fish offered by a boy. Then he explains: «I am the bread of life; whoever comes to me will never be hungry».",
+        "commento_en": [
+            "The miracle starts from a boy who offers the little he has. Jesus does not create from nothing: he multiplies what we offer him.",
+            "The crowd wants to make Jesus king because he filled their stomachs. He speaks instead of a deeper hunger: for meaning, for love, for a life that does not end.",
+            "«Whoever eats my flesh has eternal life». Many leave, shocked. Peter stays: «To whom shall we go? You have the words of eternal life». The Eucharist is Jesus' gift of himself as food for us."
+        ],
+        "domande_en": [
+            "What «five loaves» could you offer?",
+            "What are you really hungry for?",
+            "What keeps you with Jesus when it is hard?"
+        ]
+    },
+    "gv-20": {
+        "tema": "Il sepolcro vuoto",
+        "sintesi": "La mattina di Pasqua Maria Maddalena trova il sepolcro vuoto. Pietro e Giovanni corrono a vedere. Gesù risorto appare a Maria, poi agli apostoli e, otto giorni dopo, a Tommaso che dubitava.",
+        "commento": [
+            "Maria piange e non riconosce Gesù finché lui la chiama per nome: «Maria!». Il Risorto non è un'idea, è qualcuno che ci conosce personalmente.",
+            "Gesù entra a porte chiuse e dice: «Pace a voi». Poi dona lo Spirito e il potere di perdonare i peccati: è l'origine del sacramento della Riconciliazione.",
+            "Tommaso vuole vedere e toccare. Gesù non lo rimprovera, gli mostra le ferite. Il dubbio può diventare la strada verso una fede più forte: «Mio Signore e mio Dio!»."
+        ],
+        "domande": [
+            "Ti è mai capitato di sentirti chiamato per nome da Dio?",
+            "Che cosa ti fa dubitare?",
+            "Dove porti oggi la pace di Gesù?"
+        ],
+        "tema_en": "The empty tomb",
+        "sintesi_en": "On Easter morning Mary Magdalene finds the tomb empty. Peter and John run to see. The risen Jesus appears to Mary, then to the apostles and, eight days later, to Thomas, who doubted.",
+        "commento_en": [
+            "Mary weeps and does not recognise Jesus until he calls her by name: «Mary!». The Risen One is not an idea; he is someone who knows us personally.",
+            "Jesus comes in through locked doors and says: «Peace be with you». Then he gives the Spirit and the power to forgive sins: this is the origin of the sacrament of Reconciliation.",
+            "Thomas wants to see and touch. Jesus does not scold him; he shows him his wounds. Doubt can become the road to a stronger faith: «My Lord and my God!»."
+        ],
+        "domande_en": [
+            "Have you ever felt called by name by God?",
+            "What makes you doubt?",
+            "Where are you taking Jesus' peace today?"
+        ]
+    },
+    "atti-2": {
+        "tema": "Pentecoste",
+        "sintesi": "Cinquanta giorni dopo Pasqua lo Spirito Santo scende sugli apostoli come vento e lingue di fuoco. Pietro annuncia Gesù alla folla e circa tremila persone si fanno battezzare. Nasce la prima comunità cristiana.",
+        "commento": [
+            "Gli apostoli erano chiusi in casa per paura. Lo Spirito li spinge fuori: chi riceve lo Spirito non può tenersi la gioia per sé.",
+            "Ognuno sente parlare nella propria lingua. Lo Spirito non rende tutti uguali, ma permette di capirsi rispettando le differenze.",
+            "La prima comunità era «assidua nell'ascolto, nella comunione, nello spezzare il pane e nelle preghiere». Sono ancora oggi i quattro pilastri di ogni parrocchia e gruppo."
+        ],
+        "domande": [
+            "Che cosa ti «chiude in casa» per paura?",
+            "Come vivi le differenze nel tuo gruppo di amici?",
+            "Quale dei quattro pilastri manca di più nella tua vita?"
+        ],
+        "tema_en": "Pentecost",
+        "sintesi_en": "Fifty days after Easter the Holy Spirit comes down on the apostles like wind and tongues of fire. Peter proclaims Jesus to the crowd and about three thousand people are baptised. The first Christian community is born.",
+        "commento_en": [
+            "The apostles were shut indoors out of fear. The Spirit drives them out: whoever receives the Spirit cannot keep the joy to themselves.",
+            "Everyone hears them speaking in their own language. The Spirit does not make everyone the same but lets people understand each other while respecting their differences.",
+            "The first community «devoted themselves to the teaching, to fellowship, to the breaking of bread and to the prayers». These are still the four pillars of every parish and group."
+        ],
+        "domande_en": [
+            "What keeps you «shut indoors» out of fear?",
+            "How do you live with differences in your group of friends?",
+            "Which of the four pillars is most missing in your life?"
+        ]
+    },
+    "1cor-13": {
+        "tema": "L'inno alla carità",
+        "sintesi": "San Paolo scrive che senza amore anche i doni più straordinari non valgono nulla, e descrive com'è l'amore vero: paziente, benevolo, non invidioso, non cerca il proprio interesse, tutto sopporta.",
+        "commento": [
+            "Paolo scrive a una comunità divisa, dove ognuno si vantava dei propri doni. La sua risposta: puoi parlare tutte le lingue, ma se non ami sei solo rumore.",
+            "Prova a sostituire «la carità» con il tuo nome: «… è paziente, … non si vanta». È un ottimo esame di coscienza, e mostra quanto c'è ancora da crescere.",
+            "«La carità non avrà mai fine». Tutto il resto passa: anche la conoscenza, anche i successi. Resta solo l'amore che abbiamo dato e ricevuto."
+        ],
+        "domande": [
+            "Quale caratteristica dell'amore ti riesce più difficile?",
+            "Chi conosci che ama in questo modo?",
+            "Che cosa resterà davvero di questa tua giornata?"
+        ],
+        "tema_en": "The hymn to love",
+        "sintesi_en": "Saint Paul writes that without love even the most extraordinary gifts are worth nothing, and he describes what true love is like: patient, kind, not jealous, not self-seeking, bearing all things.",
+        "commento_en": [
+            "Paul writes to a divided community where everyone boasted of their own gifts. His answer: you can speak every language, but if you do not love you are just noise.",
+            "Try replacing «love» with your own name: «… is patient, … does not boast». It is an excellent examination of conscience, and it shows how much growing there is still to do.",
+            "«Love never ends». Everything else passes: knowledge, success. Only the love we have given and received remains."
+        ],
+        "domande_en": [
+            "Which quality of love do you find hardest?",
+            "Who do you know who loves like this?",
+            "What will really remain of your day today?"
+        ]
+    },
+    "ap-21": {
+        "tema": "Tutte le cose nuove",
+        "sintesi": "Alla fine della Bibbia Giovanni vede un cielo nuovo e una terra nuova: la Gerusalemme celeste scende da Dio, e Dio abita con gli uomini. Non ci sarà più morte, né lutto, né dolore.",
+        "commento": [
+            "Il libro dell'Apocalisse non è un libro di paura, ma di speranza. Le sue immagini difficili servono a dire una cosa semplice: il male non avrà l'ultima parola.",
+            "«Asciugherà ogni lacrima dai loro occhi». Dio non dimentica nessuna sofferenza: il futuro che promette è fatto di consolazione e di vita piena.",
+            "«Ecco, io faccio nuove tutte le cose». Non dice «farò», ma «faccio»: Dio è già al lavoro, anche oggi, anche nella nostra vita. La Bibbia finisce con una promessa e un invito: «Vieni, Signore Gesù!»."
+        ],
+        "domande": [
+            "Che cosa vorresti che Dio facesse nuovo nella tua vita?",
+            "Come immagini il paradiso?",
+            "Che cosa ti dà speranza quando le cose vanno male?"
+        ],
+        "tema_en": "All things new",
+        "sintesi_en": "At the end of the Bible John sees a new heaven and a new earth: the heavenly Jerusalem comes down from God, and God dwells with people. There will be no more death, mourning or pain.",
+        "commento_en": [
+            "The Book of Revelation is not a book of fear but of hope. Its difficult images say one simple thing: evil will not have the last word.",
+            "«He will wipe every tear from their eyes». God forgets no suffering: the future he promises is made of comfort and full life.",
+            "«See, I am making all things new». He does not say «I will make» but «I am making»: God is already at work, today, in our life too. The Bible ends with a promise and an invitation: «Come, Lord Jesus!»."
+        ],
+        "domande_en": [
+            "What would you like God to make new in your life?",
+            "How do you imagine heaven?",
+            "What gives you hope when things go badly?"
+        ]
+    }
 }
