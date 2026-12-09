@@ -444,6 +444,15 @@
     "mc-4": {
         "tema": "Il seminatore",
         "sintesi": "Gesù racconta la parabola del seminatore: il seme cade sulla strada, tra i sassi, tra le spine e sul terreno buono, dove dà molto frutto. Poi parla del granello di senape, piccolo ma capace di diventare un grande albero.",
+        "commento_bambini": [
+            "Gesù racconta di un contadino che lancia i semi dappertutto: sulla strada, tra i sassi, tra le spine e sulla terra buona. Solo nella terra buona il seme cresce e fa tanto frutto.",
+            "Il seme è la Parola di Dio, e la terra è il nostro cuore. Quando ascoltiamo Gesù con attenzione e cerchiamo di fare quello che dice, il nostro cuore diventa terra buona.",
+            "Poi Gesù parla del granello di senape: piccolissimo, ma diventa una pianta grande dove gli uccelli fanno il nido. Anche un piccolo gesto di bene può diventare qualcosa di grande!"
+        ],
+        "domande_bambini": [
+            "Che cosa puoi fare per avere un cuore come la \"terra buona\"?",
+            "Qual è un piccolo gesto di bene, come un granello di senape, che puoi fare oggi?"
+        ],
         "commento": [
             "Il seminatore sembra sprecone: getta il seme ovunque, anche dove non crescerà. Dio è così: offre la sua Parola a tutti, senza fare calcoli.",
             "I diversi terreni sono parti del nostro cuore: la distrazione, l'entusiasmo che dura poco, le preoccupazioni che soffocano. Ognuno di noi ha un po' di tutti questi terreni.",
@@ -453,6 +462,17 @@
             "Quale terreno ti somiglia di più in questo periodo?",
             "Che cosa soffoca la Parola di Dio nella tua vita?",
             "Quale piccolo seme potresti piantare oggi?"
+        ],
+        "commento_adulti": [
+            "Il capitolo raccoglie le parabole del Regno. Il seminatore che getta il seme su ogni terreno ci parla della prodigalità di Dio: la sua Parola è offerta a tutti, anche dove sembra sprecata. Chi annuncia il Vangelo è invitato a non selezionare in anticipo il terreno \"giusto\".",
+            "La spiegazione della parabola (vv. 13-20) è un esame di coscienza sulle diverse forme di ascolto: la Parola rubata subito, quella accolta con entusiasmo superficiale, quella soffocata dalle \"preoccupazioni del mondo, dalla seduzione della ricchezza e da tutte le altre passioni\". Per un adulto, spesso, il pericolo maggiore sono proprio le spine.",
+            "Il seme che cresce da solo, \"come, egli stesso non lo sa\" (v. 27), è una parabola di fiducia: l'opera di Dio non dipende dalla nostra ansia di controllo. Il granello di senape annuncia che il Regno ha inizi umili ma un destino grande.",
+            "Infine la tempesta sedata: \"Maestro, non t'importa che siamo perduti?\". È la preghiera di tanti credenti nelle prove. Gesù dorme, ma è nella barca. La domanda che rivolge ai discepoli, \"Non avete ancora fede?\", è rivolta anche alla Chiesa di ogni tempo."
+        ],
+        "domande_adulti": [
+            "Quali \"spine\" (preoccupazioni, ricchezze, passioni) soffocano oggi la Parola nella mia vita?",
+            "Riesco a seminare e poi a lasciare che sia Dio a far crescere, senza pretendere risultati immediati?",
+            "In quale tempesta mi sembra che Gesù \"dorma\"? Come posso rivolgermi a lui in quella situazione?"
         ],
         "tema_en": "The sower",
         "sintesi_en": "Jesus tells the parable of the sower: the seed falls on the path, on rocky ground, among thorns and on good soil, where it bears much fruit. Then he speaks of the mustard seed, small but able to become a great tree.",
@@ -673,6 +693,516 @@
             "What would you like God to make new in your life?",
             "How do you imagine heaven?",
             "What gives you hope when things go badly?"
+        ]
+    },
+    "mc-1": {
+        "tema": "L'inizio del Vangelo",
+        "sintesi": "Marco comincia subito: Giovanni Battista prepara la strada, Gesù viene battezzato nel Giordano e il Padre lo chiama \"Figlio amato\". Dopo le tentazioni nel deserto, Gesù annuncia che il Regno di Dio è vicino, chiama i primi quattro discepoli, libera un uomo da uno spirito impuro, guarisce la suocera di Pietro, molti malati e un lebbroso.",
+        "commento_bambini": [
+            "Il Vangelo di Marco corre veloce, come un bambino che non vede l'ora di raccontare una bella notizia. E la notizia è questa: Gesù è arrivato, e con lui Dio è vicinissimo a noi!",
+            "Quando Gesù viene battezzato, il cielo si apre e la voce del Padre dice: \"Tu sei il Figlio mio, l'amato\". Anche nel nostro Battesimo Dio ci ha detto la stessa cosa: sei mio figlio, ti voglio bene.",
+            "Gesù passa vicino al lago, vede alcuni pescatori e dice: \"Venite dietro a me\". Loro lasciano le reti e lo seguono. Gesù chiama anche te a essere suo amico, ogni giorno."
+        ],
+        "domande_bambini": [
+            "Sai in che giorno sei stato battezzato? Chiedilo ai tuoi genitori!",
+            "Che cosa vuol dire per te \"seguire Gesù\" a casa, a scuola o con gli amici?"
+        ],
+        "commento": [
+            "Marco non perde tempo con il Natale o con l'infanzia di Gesù: parte dal punto in cui tutto si accende. In un solo capitolo Gesù viene battezzato, attraversa la prova del deserto, comincia a predicare e già cambia la vita di molte persone.",
+            "Il primo annuncio di Gesù è: \"Convertitevi e credete nel Vangelo\". Convertirsi non significa diventare perfetti in un giorno, ma girarsi nella direzione giusta, cambiare il punto verso cui guardi. È un invito, non una minaccia.",
+            "I primi discepoli lasciano subito le reti. Non sanno ancora tutto di Gesù, ma si fidano. A volte la fede inizia così: non quando hai tutte le risposte, ma quando decidi che vale la pena seguire qualcuno."
+        ],
+        "domande": [
+            "C'è una \"rete\" che ti tiene fermo e che faresti fatica a lasciare?",
+            "In quale direzione senti di dover \"girare\" la tua vita in questo periodo?",
+            "Gesù si alza presto per pregare in un luogo deserto (v. 35). Tu hai un momento di silenzio nella tua giornata?"
+        ],
+        "commento_adulti": [
+            "Il primo versetto è un titolo per tutta l'opera: \"Inizio del vangelo di Gesù, Cristo, Figlio di Dio\". Il centurione sotto la croce (15,39) chiuderà il cerchio con la stessa confessione. Tutto il racconto di Marco è il cammino per arrivare a riconoscere chi è davvero Gesù.",
+            "Nel Battesimo al Giordano si manifesta la Trinità: il Figlio che entra nell'acqua solidale con i peccatori, lo Spirito che scende come colomba, la voce del Padre. Il Catechismo vede qui l'anticipo del nostro Battesimo, in cui diventiamo figli nel Figlio (CCC 535-537).",
+            "La giornata di Cafarnao (vv. 21-39) mostra lo stile del ministero di Gesù: parola autorevole, liberazione dal male, guarigione dei malati, e la preghiera nel silenzio prima dell'alba. Annuncio e cura delle persone non si separano mai.",
+            "Infine il lebbroso: Gesù \"ne ebbe compassione, tese la mano, lo toccò\". Toccare un lebbroso rendeva impuri; Gesù invece rende puro chi tocca. È una buona domanda per le nostre comunità: chi oggi è tenuto a distanza, e chi siamo disposti a toccare?"
+        ],
+        "domande_adulti": [
+            "Quali \"reti\" (lavoro, sicurezze, abitudini) rendono difficile la mia risposta alla chiamata del Signore?",
+            "Nella mia vita cristiana tengo insieme preghiera, annuncio e cura concreta di chi soffre?",
+            "Chi sono i \"lebbrosi\" del nostro tempo, e come posso farmi vicino a loro?"
+        ]
+    },
+    "mc-2": {
+        "tema": "Il paralitico e il perdono",
+        "sintesi": "A Cafarnao quattro amici calano un paralitico dal tetto davanti a Gesù, che gli perdona i peccati e lo guarisce. Gesù chiama Levi, il pubblicano, e mangia con i peccatori. Poi risponde alle critiche sul digiuno e sul sabato: \"Il sabato è stato fatto per l'uomo\".",
+        "commento_bambini": [
+            "Un uomo non riesce a camminare. I suoi quattro amici lo portano da Gesù, ma la casa è piena di gente. Allora salgono sul tetto, fanno un buco e lo calano giù! Che amici coraggiosi!",
+            "Gesù vede la fede degli amici e dice al paralitico: \"I tuoi peccati sono perdonati\". Poi lo fa anche alzare e camminare. Gesù guarisce il cuore e il corpo.",
+            "Anche noi possiamo essere come quei quattro amici: possiamo portare a Gesù chi è triste o in difficoltà, con la preghiera e con il nostro aiuto."
+        ],
+        "domande_bambini": [
+            "C'è un amico o una persona della tua famiglia che vorresti \"portare\" a Gesù nella preghiera?",
+            "Quando chiedi scusa e vieni perdonato, come ti senti?"
+        ],
+        "commento": [
+            "La scena del tetto è quasi comica: quattro ragazzi che smontano un tetto pur di arrivare a Gesù. Il paralitico non dice nulla, sono gli amici a crederci per lui. A volte la nostra fede regge anche quella di chi, in quel momento, non ce la fa.",
+            "Gesù chiama Levi, un esattore delle tasse che tutti consideravano un venduto. E poi va a cena a casa sua, con altri come lui. Alle critiche risponde: \"Non sono venuto a chiamare i giusti, ma i peccatori\". Nessuno è troppo lontano per essere chiamato.",
+            "Sul sabato Gesù ribalta la prospettiva: le regole servono la vita, non il contrario. Non è un \"liberi tutti\", ma un invito a chiedersi sempre a che cosa serve una regola e chi aiuta."
+        ],
+        "domande": [
+            "Hai degli amici che ti \"portano\" verso il bene? Tu lo fai per qualcuno?",
+            "Chi è il \"Levi\" della tua classe o del tuo gruppo, quello che tutti escludono?",
+            "Che posto ha la domenica nella tua settimana: un obbligo o un dono?"
+        ],
+        "commento_adulti": [
+            "Il primo gesto di Gesù verso il paralitico non è la guarigione, ma il perdono. Gli scribi hanno ragione su un punto: solo Dio può perdonare i peccati. Ed è proprio questo che Gesù rivendica per sé come \"Figlio dell'uomo\". La guarigione visibile è il segno di quella invisibile.",
+            "Qui ha radice il sacramento della Riconciliazione: Cristo ha voluto che la sua Chiesa continuasse a esercitare questo potere di perdono nel suo nome (CCC 1441-1442). Il perdono non è un'autoassoluzione interiore, ma una parola che riceviamo da un Altro.",
+            "La chiamata di Levi e il banchetto con i peccatori mostrano un Dio che non aspetta che l'uomo sia degno per sedersi a tavola con lui. Le immagini dello sposo, del vestito nuovo e degli otri nuovi dicono che con Gesù è arrivato qualcosa di radicalmente nuovo, che non si lascia rattoppare sul vecchio.",
+            "\"Il sabato è stato fatto per l'uomo\": la legge di Dio è per la vita e la libertà dell'uomo. Per i cristiani il giorno del Signore è la domenica, giorno della risurrezione, da custodire non come peso ma come spazio di gratuità, di Eucaristia e di relazioni."
+        ],
+        "domande_adulti": [
+            "Quando mi sono confessato l'ultima volta? Che cosa mi trattiene, se lo rimando?",
+            "La mia comunità somiglia di più alla tavola di Levi o al gruppo degli scribi che osservano e giudicano?",
+            "Come vivo la domenica in famiglia: giorno del Signore o semplice giorno libero?"
+        ]
+    },
+    "mc-3": {
+        "tema": "I Dodici e la nuova famiglia",
+        "sintesi": "Di sabato Gesù guarisce un uomo dalla mano paralizzata, e i farisei iniziano a progettare di ucciderlo. Le folle accorrono da ogni parte. Sul monte Gesù sceglie i Dodici \"perché stessero con lui\" e per mandarli a predicare. Gli scribi lo accusano di agire con il potere di Satana; Gesù risponde che un regno diviso non può reggersi. Alla fine indica chi è la sua vera famiglia: chi fa la volontà di Dio.",
+        "commento_bambini": [
+            "Gesù sale su un monte e chiama dodici amici speciali: sono gli Apostoli. Li sceglie prima di tutto \"perché stessero con lui\". Gesù vuole stare con i suoi amici!",
+            "Poi dice una cosa bellissima: chi fa la volontà di Dio è per lui come un fratello, una sorella, una mamma. Maria, sua madre, è la prima che ha detto sì a Dio con tutto il cuore.",
+            "Anche tu fai parte della famiglia di Gesù. Ogni volta che scegli il bene, gli assomigli un po' di più."
+        ],
+        "domande_bambini": [
+            "Sai dire il nome di qualcuno dei dodici Apostoli?",
+            "Che cosa puoi fare oggi per fare contento Dio?"
+        ],
+        "commento": [
+            "L'uomo con la mano paralizzata viene messo \"nel mezzo\". Gesù non lo guarisce di nascosto per evitare problemi: sceglie di esporsi per lui. È una scelta che gli costerà cara, perché da qui comincia il complotto contro di lui.",
+            "Gesù sceglie i Dodici \"perché stessero con lui e per mandarli\". Prima stare, poi andare. Non si può parlare di Gesù agli altri se non lo si frequenta: è come voler raccontare un amico che non si vede mai.",
+            "Quando gli dicono che fuori ci sono sua madre e i suoi parenti, Gesù allarga lo sguardo: la sua famiglia è chi fa la volontà di Dio. Non è un rifiuto di Maria, anzi: lei è proprio la prima ad aver fatto la volontà di Dio."
+        ],
+        "domande": [
+            "Nella tua settimana c'è più \"stare con Gesù\" o più \"fare cose per Gesù\"? Ci sono entrambi?",
+            "Ti è mai capitato di esporti per difendere qualcuno, anche a tuo svantaggio?",
+            "Che cosa significa per te sentirti parte della famiglia della Chiesa?"
+        ],
+        "commento_adulti": [
+            "La guarigione della mano paralizzata è il punto di svolta: \"I farisei uscirono subito con gli erodiani e tennero consiglio contro di lui per farlo morire\" (v. 6). Già al capitolo 3 la croce si profila all'orizzonte. Marco ci prepara a leggere tutto il Vangelo alla luce della Passione.",
+            "L'istituzione dei Dodici richiama le dodici tribù: Gesù raduna il nuovo Israele. La duplice finalità, \"stare con lui\" e \"essere mandati\", resta la forma di ogni vocazione cristiana. Il Catechismo vede nei Dodici il fondamento della Chiesa apostolica (CCC 551, 857).",
+            "Il peccato contro lo Spirito Santo (vv. 28-29) non è un peccato \"troppo grande\" per Dio, ma il rifiuto ostinato di accogliere la sua misericordia, chiamando male il bene. Come spiega il Catechismo, è un indurimento che chiude la porta al perdono (CCC 1864).",
+            "I \"fratelli\" di Gesù, nel linguaggio biblico, sono i suoi parenti stretti: la Chiesa professa la verginità perpetua di Maria (CCC 500). E Maria, \"beata perché ha creduto\", è il modello perfetto della nuova parentela fondata sull'ascolto e sull'obbedienza alla Parola."
+        ],
+        "domande_adulti": [
+            "Nel mio servizio in parrocchia o in famiglia, trovo il tempo per \"stare con lui\" prima di essere mandato?",
+            "Ci sono ambiti in cui ho smesso di chiedere perdono perché penso di non averne bisogno?",
+            "Come posso far sentire \"famiglia\" chi arriva nella nostra comunità da solo?"
+        ]
+    },
+    "mc-5": {
+        "tema": "La forza della fede",
+        "sintesi": "Nella regione dei Geraseni Gesù libera un uomo posseduto da una \"Legione\" di demoni, che entrano in un branco di porci. Tornato dall'altra parte del lago, guarisce una donna malata da dodici anni che gli tocca il mantello e riporta in vita la figlia di Giairo, una bambina di dodici anni: \"Talità kum\", \"Fanciulla, alzati!\".",
+        "commento_bambini": [
+            "Una donna è malata da tanto tempo. Pensa: \"Se riesco a toccare anche solo il mantello di Gesù, guarirò\". E così succede! Gesù si ferma, la cerca e le dice con dolcezza: \"La tua fede ti ha salvata\".",
+            "Poi Gesù va a casa di Giairo, dove una bambina di dodici anni è morta. Tutti piangono. Gesù la prende per mano e dice: \"Fanciulla, alzati!\". E lei si alza e cammina!",
+            "Gesù è più forte della malattia e perfino della morte. Quando hai paura, puoi dirglielo: lui ti prende per mano."
+        ],
+        "domande_bambini": [
+            "Di che cosa hai paura? Prova a dirlo a Gesù in una preghiera.",
+            "Chi conosci che è malato e per cui puoi pregare oggi?"
+        ],
+        "commento": [
+            "L'uomo di Gerasa vive tra i sepolcri, si ferisce da solo, nessuno riesce a tenerlo. È l'immagine di una vita distrutta dal male. Gesù lo incontra e gli restituisce sé stesso: alla fine è \"seduto, vestito e sano di mente\". Gesù non ha paura delle nostre parti più buie.",
+            "La donna malata aveva speso tutto per i medici, ed era anche esclusa perché considerata impura. Tocca Gesù di nascosto, ma lui vuole guardarla in faccia. Non gli basta guarirla: vuole incontrarla.",
+            "Davanti alla notizia che la bambina è morta, Gesù dice a Giairo: \"Non temere, soltanto abbi fede\". È una frase da tenere a mente quando tutto sembra finito. La fede non elimina la paura, ma le impedisce di avere l'ultima parola."
+        ],
+        "domande": [
+            "C'è qualcosa che ti fa sentire \"tra i sepolcri\", isolato dagli altri?",
+            "Ti è mai successo di toccare Gesù \"di nascosto\", senza che nessuno lo sapesse? Che cosa è successo dopo?",
+            "In quale situazione oggi hai bisogno di sentirti dire: \"Non temere, soltanto abbi fede\"?"
+        ],
+        "commento_adulti": [
+            "I tre episodi del capitolo mostrano il potere di Gesù su tre forze che l'uomo non domina: il male demoniaco, la malattia cronica, la morte. Marco li costruisce in crescendo, e al centro mette la fede come porta attraverso cui la potenza di Dio raggiunge l'uomo.",
+            "La reazione dei Geraseni è sorprendente: invece di gioire per l'uomo liberato, pregano Gesù di andarsene. Il danno economico dei porci pesa più della persona salvata. È una tentazione sempre attuale: preferire la tranquillità dei nostri interessi alla presenza scomoda di Dio. L'uomo guarito, invece, diventa il primo annunciatore tra i pagani della Decapoli.",
+            "Il racconto \"a sandwich\" (Giairo, la donna, Giairo) lega le due donne con il numero dodici: dodici anni di malattia, dodici anni di vita. Entrambe sono impure secondo la Legge (sangue, cadavere), e Gesù le tocca e le rialza. L'uso del verbo \"alzarsi\" anticipa la risurrezione.",
+            "\"Talità kum\": Marco conserva le parole aramaiche di Gesù, come un ricordo prezioso. Per una famiglia che affronta la malattia o il lutto di un figlio, questo testo non promette che ogni prova finisca come quella di Giairo, ma annuncia che la morte non è più l'ultima parola per chi è in Cristo (CCC 994)."
+        ],
+        "domande_adulti": [
+            "Ci sono \"porci\" (interessi, comodità) che mi fanno preferire che Gesù resti lontano da certe zone della mia vita?",
+            "Ho mai fatto esperienza di una fede che mi ha rimesso in piedi dopo un lungo periodo di fatica?",
+            "Come posso accompagnare chi vive un lutto senza parole vuote, ma con la speranza della risurrezione?"
+        ]
+    },
+    "mc-6": {
+        "tema": "Pani per tutti",
+        "sintesi": "A Nazaret Gesù è rifiutato dai suoi compaesani. Manda i Dodici in missione, a due a due, senza nulla. Erode fa uccidere Giovanni Battista. Gesù, mosso a compassione per la folla \"come pecore senza pastore\", moltiplica cinque pani e due pesci per cinquemila uomini, poi cammina sulle acque verso i discepoli in difficoltà.",
+        "commento_bambini": [
+            "Tanta gente ha seguito Gesù fino in un luogo deserto, ed è ora di mangiare. Ma ci sono solo cinque pani e due pesci! Gesù li prende, ringrazia Dio, li spezza e li dà ai discepoli da distribuire. E tutti mangiano, e ne avanzano dodici ceste!",
+            "Gesù ha usato quel poco che c'era. Anche quello che hai tu, anche se ti sembra poco, nelle mani di Gesù può diventare tanto per gli altri.",
+            "Alla Messa, il sacerdote prende il pane, ringrazia e lo spezza, proprio come Gesù. Lì Gesù dà sé stesso a tutti noi."
+        ],
+        "domande_bambini": [
+            "Che cosa hai tu che potresti condividere con gli altri?",
+            "Hai notato a Messa il momento in cui il sacerdote spezza il pane?"
+        ],
+        "commento": [
+            "A Nazaret, quelli che conoscono Gesù da sempre non riescono a credere in lui: \"Non è il falegname?\". Succede anche a noi: è difficile vedere qualcosa di grande in ciò che ci è familiare, e a volte anche in noi stessi.",
+            "Gesù manda i Dodici senza pane, senza sacca, senza soldi. Non perché la preparazione non conti, ma perché il centro della missione è la fiducia, non l'equipaggiamento. E li manda a due a due: nessuno annuncia il Vangelo da solo.",
+            "Davanti alla folla affamata i discepoli dicono: \"Congedali\". Gesù risponde: \"Voi stessi date loro da mangiare\". Davanti ai problemi del mondo è facile pensare che tocchi a qualcun altro. Gesù invece chiede: che cosa hai? Portamelo."
+        ],
+        "domande": [
+            "Ti è capitato di non essere preso sul serio proprio da chi ti conosce meglio?",
+            "Qual è il tuo \"cinque pani e due pesci\": un talento, del tempo, una capacità che potresti mettere a disposizione?",
+            "Con chi potresti \"andare a due a due\" per fare del bene nel tuo ambiente?"
+        ],
+        "commento_adulti": [
+            "Il rifiuto di Nazaret mostra che la familiarità può diventare un ostacolo alla fede: \"Non poteva compiere lì nessun prodigio\". Non perché il suo potere fosse limitato, ma perché i miracoli in Marco sono sempre dentro una relazione di fede, non spettacoli da imporre. Riguardo ai \"fratelli\" citati (v. 3), la tradizione della Chiesa li intende come parenti di Gesù (CCC 500).",
+            "La morte del Battista, raccontata tra l'invio e il ritorno dei Dodici, non è una parentesi: dice ai discepoli quale può essere il prezzo della fedeltà alla verità. Erode è il ritratto dell'uomo che ascolta volentieri il profeta ma, per non perdere la faccia davanti agli invitati, sacrifica la coscienza.",
+            "La moltiplicazione dei pani si apre con lo sguardo di Gesù: \"ebbe compassione di loro, perché erano come pecore che non hanno pastore, e si mise a insegnare loro molte cose\". Prima nutre con la Parola, poi con il pane. I gesti (prese, benedisse, spezzò, diede) sono quelli dell'Ultima Cena: la Chiesa ha sempre letto qui una prefigurazione dell'Eucaristia (CCC 1335).",
+            "Gesù che cammina sulle acque mentre i discepoli \"si affaticano a remare\" è un'immagine della Chiesa nella notte della storia. \"Coraggio, sono io, non abbiate paura\": l'espressione \"Io sono\" richiama il nome stesso di Dio rivelato a Mosè."
+        ],
+        "domande_adulti": [
+            "Rischio di non riconoscere Dio in persone e situazioni che considero \"troppo note\"?",
+            "Davanti alle necessità della mia comunità, mi trovo più spesso a dire \"congedali\" o \"ecco quello che abbiamo\"?",
+            "Come vivo l'Eucaristia: come pane che mi nutre per poi diventare io stesso pane per altri?"
+        ]
+    },
+    "mc-7": {
+        "tema": "Il cuore puro",
+        "sintesi": "I farisei criticano i discepoli che mangiano senza lavarsi le mani secondo la tradizione. Gesù insegna che ciò che rende impuro l'uomo non è il cibo, ma il male che esce dal cuore. In territorio pagano esaudisce la preghiera di una donna siro-fenicia per la figlia e guarisce un sordomuto dicendo: \"Effatà\", \"Apriti!\".",
+        "commento_bambini": [
+            "Alcune persone sono preoccupate perché i discepoli non si sono lavati le mani nel modo giusto prima di mangiare. Gesù spiega che la cosa più importante è avere il cuore pulito: senza cattiverie, bugie o invidie.",
+            "Poi Gesù incontra un uomo che non sente e non parla. Gli tocca le orecchie e la lingua e dice: \"Effatà\", cioè \"Apriti!\". E l'uomo comincia a sentire e a parlare.",
+            "Anche nel tuo Battesimo il sacerdote ha fatto questo gesto, perché tu potessi ascoltare la Parola di Dio e lodarlo con la tua voce."
+        ],
+        "domande_bambini": [
+            "Che cosa vuol dire per te avere un \"cuore pulito\"?",
+            "Quando ascolti con attenzione qualcuno che ti parla, come si sente quella persona?"
+        ],
+        "commento": [
+            "Gesù non è contro le tradizioni, ma contro una religione tutta esteriore. Si può essere impeccabili nelle apparenze e avere il cuore pieno di invidia o di arroganza. Gesù sposta l'attenzione da fuori a dentro.",
+            "La lista del versetto 21 è concreta: cattivi pensieri, furti, falsità, invidia, superbia. Sono cose che non arrivano da fuori, ma nascono in noi. Per cambiare il mondo, la rivoluzione comincia dal cuore.",
+            "La donna siro-fenicia è straniera, pagana, eppure non si arrende: \"Anche i cagnolini mangiano le briciole\". La sua tenacia e la sua umiltà colpiscono Gesù. Chi insiste nella preghiera con fiducia non è mai di troppo."
+        ],
+        "domande": [
+            "C'è una differenza tra come appari agli altri, anche sui social, e come sei dentro?",
+            "Quale dei mali elencati al versetto 21 senti più vicino a te in questo periodo?",
+            "Hai mai pregato con insistenza per qualcuno a cui tieni?"
+        ],
+        "commento_adulti": [
+            "La disputa sulle mani lavate non riguarda l'igiene, ma la purità rituale. Gesù cita Isaia: \"Questo popolo mi onora con le labbra, ma il suo cuore è lontano da me\". Il rischio di sostituire il comandamento di Dio con tradizioni umane, come nel caso del \"korbàn\", riguarda anche noi, quando le forme diventano un modo per evitare la sostanza della carità.",
+            "\"Dichiarava così puri tutti gli alimenti\" (v. 19): Marco annota la portata di questa parola per le prime comunità, fatte di ebrei e pagani. La vera purità è quella del cuore, sede delle scelte morali, come insegnano le Beatitudini (CCC 2517-2519).",
+            "L'incontro con la donna siro-fenicia segna l'apertura della salvezza ai pagani. La risposta apparentemente dura di Gesù (\"i figli\" prima, cioè Israele) fa emergere una fede umile e tenace, che riconosce la priorità di Israele senza sentirsi esclusa. È uno dei pochi casi in cui Gesù sembra \"lasciarsi convincere\".",
+            "Nella guarigione del sordomuto Gesù prende l'uomo in disparte, usa gesti corporei, alza gli occhi al cielo, sospira. La Chiesa ha conservato il rito dell'\"Effatà\" nel Battesimo: è Cristo che apre le nostre orecchie alla Parola e la nostra bocca alla professione di fede."
+        ],
+        "domande_adulti": [
+            "Ci sono tradizioni o abitudini religiose che vivo in modo formale, senza che il cuore partecipi?",
+            "Sono capace di riconoscere la fede in chi viene da lontano o da un'altra cultura?",
+            "Su che cosa oggi sono \"sordo\": verso Dio, verso il coniuge, i figli, i colleghi?"
+        ]
+    },
+    "mc-8": {
+        "tema": "Tu sei il Cristo",
+        "sintesi": "Gesù sfama quattromila persone con sette pani. I farisei chiedono un segno, i discepoli non capiscono ancora. A Betsàida guarisce un cieco in due tempi. Sulla strada di Cesarea di Filippo chiede: \"Voi chi dite che io sia?\". Pietro risponde: \"Tu sei il Cristo\". Gesù annuncia per la prima volta la sua passione e risurrezione, e insegna che chi vuole seguirlo deve prendere la propria croce.",
+        "commento_bambini": [
+            "Un giorno Gesù chiede ai suoi amici: \"La gente chi dice che io sia?\". E poi: \"E voi chi dite che io sia?\". Pietro risponde: \"Tu sei il Cristo!\", cioè il Salvatore mandato da Dio.",
+            "Gesù spiega che dovrà soffrire, morire e poi risorgere. Pietro non vuole: non gli piace l'idea che il suo amico soffra. Ma Gesù sa che il suo amore arriva fino in fondo.",
+            "Seguire Gesù a volte vuol dire fare cose difficili: perdonare, aiutare quando siamo stanchi, dire la verità. Gesù non ci lascia soli in queste fatiche."
+        ],
+        "domande_bambini": [
+            "Se Gesù chiedesse a te \"Chi sono io per te?\", che cosa risponderesti?",
+            "Qual è una cosa difficile ma buona che puoi fare questa settimana?"
+        ],
+        "commento": [
+            "\"La gente chi dice che io sia?\" è una domanda facile: basta riportare l'opinione degli altri. La seconda, \"Ma voi chi dite che io sia?\", è quella che conta. Nessuno può rispondere al posto tuo: né i genitori, né il catechista, né gli amici.",
+            "Pietro dà la risposta giusta e un minuto dopo sbaglia tutto. Ha capito chi è Gesù, ma non che tipo di Messia sarà. Si aspetta un vincitore, Gesù parla di croce. Anche noi a volte vogliamo un Dio che risolva tutto, e facciamo fatica ad accettare la sua strada.",
+            "\"Chi vuole salvare la propria vita la perderà\": sembra un controsenso. Ma pensa a chi ami davvero: per un amico, per la tua famiglia, \"perdi\" tempo, energie, comodità, eppure è proprio lì che senti di vivere sul serio."
+        ],
+        "domande": [
+            "Chi è Gesù per te oggi, con parole tue, non con quelle del catechismo?",
+            "In che cosa assomigli a Pietro, che capisce e poi si spaventa?",
+            "Per che cosa o per chi saresti disposto a \"perdere\" qualcosa di tuo?"
+        ],
+        "commento_adulti": [
+            "Siamo al centro geografico e teologico del Vangelo di Marco. Fin qui la domanda era \"Chi è costui?\"; ora la risposta di Pietro, \"Tu sei il Cristo\", apre la seconda parte del libro, tutta orientata verso Gerusalemme e la croce.",
+            "Non è un caso che la confessione di Pietro sia preceduta dalla guarigione graduale del cieco di Betsàida: prima vede \"gli uomini come alberi che camminano\", poi vede chiaramente. È il ritratto dei discepoli, e il nostro: vediamo qualcosa, ma abbiamo bisogno di un secondo tocco per vedere bene.",
+            "Il primo annuncio della passione introduce il \"bisogna\" (dei) del disegno di Dio: il Figlio dell'uomo deve soffrire. Il rimprovero a Pietro (\"Va' dietro a me, Satana\") è durissimo perché Pietro ripropone la tentazione del deserto: un messianismo di potere, senza croce. \"Dietro a me\" è anche il posto del discepolo: seguire, non precedere.",
+            "Le condizioni della sequela (rinnegare sé stessi, prendere la croce, seguire) non sono un invito al dolorismo, ma alla logica del dono. Il Catechismo ricorda che Cristo associa i suoi discepoli al suo sacrificio redentore (CCC 618). \"Che cosa giova all'uomo guadagnare il mondo intero e perdere la propria vita?\": una domanda che interpella in modo speciale l'età adulta, tempo di carriera, beni e sicurezze."
+        ],
+        "domande_adulti": [
+            "La mia immagine di Gesù assomiglia di più al Messia vittorioso che voleva Pietro o al Figlio dell'uomo che si dona?",
+            "Su che cosa avrei bisogno di un \"secondo tocco\" per vedere più chiaramente?",
+            "Che cosa sto \"guadagnando\" che rischia di farmi perdere la vita vera?"
+        ]
+    },
+    "mc-9": {
+        "tema": "La Trasfigurazione",
+        "sintesi": "Sul monte alto Gesù si trasfigura davanti a Pietro, Giacomo e Giovanni; appaiono Elia e Mosè e la voce del Padre dice: \"Questi è il Figlio mio, l'amato: ascoltatelo!\". Scesi dal monte, Gesù libera un ragazzo epilettico dopo che il padre grida: \"Credo; aiuta la mia incredulità!\". Annuncia di nuovo la passione, mentre i discepoli discutono su chi sia il più grande. Gesù mette un bambino in mezzo a loro.",
+        "commento_bambini": [
+            "Gesù porta tre amici su un monte e lì diventa luminoso, con vesti bianchissime. Una voce dal cielo dice: \"Questi è il Figlio mio, l'amato: ascoltatelo!\". È Dio Padre che parla.",
+            "Poco dopo, i discepoli litigano per sapere chi è il più importante. Allora Gesù prende un bambino, lo mette in mezzo e lo abbraccia. Dice che chi accoglie un bambino accoglie lui.",
+            "Per Gesù i bambini sono importantissimi! E il più grande non è chi comanda, ma chi aiuta gli altri."
+        ],
+        "domande_bambini": [
+            "Come puoi \"ascoltare\" Gesù? (Pensa alla Messa, alla preghiera, al Vangelo...)",
+            "Ti è mai capitato di voler essere il primo? Come potresti invece aiutare un compagno?"
+        ],
+        "commento": [
+            "Sul monte i discepoli vedono per un attimo la gloria di Gesù. Pietro vorrebbe restare lì per sempre e costruire tre tende. Ma bisogna scendere: la luce del monte serve per affrontare la strada di tutti i giorni, non per scappare.",
+            "Il padre del ragazzo malato dice una delle preghiere più sincere della Bibbia: \"Credo; aiuta la mia incredulità!\". Fede e dubbio possono convivere. Non serve fingere di essere sicuri: si può pregare anche con i propri dubbi.",
+            "Gesù parla della sua croce e i discepoli discutono su chi sia il più grande. Sembrano su due pianeti diversi. Gesù non li sgrida, ma rovescia la classifica: \"Se uno vuole essere il primo, sia l'ultimo di tutti e il servitore di tutti\"."
+        ],
+        "domande": [
+            "Hai vissuto un \"momento sul monte\", un ritiro, un campo, una preghiera, in cui hai sentito Dio vicino? Che cosa ne hai portato a valle?",
+            "Quali sono i tuoi dubbi di fede? Hai mai provato a dirli a Dio nella preghiera?",
+            "Nel tuo gruppo di amici, chi è \"il più grande\"? Che cosa direbbe Gesù di quella classifica?"
+        ],
+        "commento_adulti": [
+            "La Trasfigurazione, sei giorni dopo il primo annuncio della passione, è un anticipo della risurrezione donato ai discepoli per sostenerli nello scandalo della croce. Mosè ed Elia, la Legge e i Profeti, rendono testimonianza a Gesù. La voce del Padre riprende quella del Battesimo e aggiunge un imperativo: \"Ascoltatelo!\" (CCC 554-556).",
+            "Il padre del ragazzo epilettico rappresenta il credente adulto: provato da anni di sofferenza, deluso dai discepoli che non sono riusciti a guarire il figlio, eppure capace di una preghiera povera e vera. Gesù risponde che quel genere di demoni si scaccia \"con la preghiera\": la Chiesa non può contare solo sulle proprie capacità.",
+            "Il secondo annuncio della passione cade nel vuoto. I discepoli \"avevano paura di interrogarlo\". Quante volte anche nella vita adulta evitiamo di fare a Dio le domande che ci fanno paura?",
+            "Il bambino messo \"in mezzo\" è un segno potente: in quella società il bambino non contava. Gesù si identifica con lui. Seguono parole severe sullo scandalo dei piccoli (v. 42), che oggi la Chiesa sente con particolare dolore e responsabilità, e l'invito a tagliare con decisione ciò che porta al peccato."
+        ],
+        "domande_adulti": [
+            "Quali momenti di \"luce\" ricordo nella mia vita di fede, e come mi sostengono nei momenti bui?",
+            "Riesco a pregare con sincerità anche il mio dubbio: \"Aiuta la mia incredulità\"?",
+            "Nella mia famiglia e nella mia comunità i più piccoli e fragili stanno davvero \"in mezzo\"?"
+        ]
+    },
+    "mc-10": {
+        "tema": "Il cammino verso Gerusalemme",
+        "sintesi": "Gesù insegna sul matrimonio: \"L'uomo non divida quello che Dio ha congiunto\". Accoglie i bambini e li benedice. Un uomo ricco gli chiede come avere la vita eterna, ma se ne va triste perché non riesce a lasciare i suoi beni. Gesù annuncia per la terza volta la passione; Giacomo e Giovanni chiedono i primi posti e Gesù insegna che è venuto per servire. A Gerico guarisce il cieco Bartimeo, che lo segue lungo la strada.",
+        "commento_bambini": [
+            "Alcune mamme e papà portano i loro bambini a Gesù perché li benedica. I discepoli vogliono mandarli via, ma Gesù si arrabbia e dice: \"Lasciate che i bambini vengano a me!\". Poi li abbraccia e li benedice.",
+            "Un uomo ricco chiede a Gesù come vivere per sempre con Dio. Gesù lo guarda con amore e lo invita a dare i suoi beni ai poveri e a seguirlo. Ma l'uomo se ne va triste: non riesce a staccarsi dalle sue cose.",
+            "Un cieco di nome Bartimeo grida: \"Gesù, abbi pietà di me!\". Gesù lo chiama e gli ridà la vista. E Bartimeo lo segue felice."
+        ],
+        "domande_bambini": [
+            "Ci sono giocattoli o cose a cui sei così attaccato che non riusciresti a prestarle?",
+            "Anche tu puoi chiamare Gesù come Bartimeo. Che cosa vorresti chiedergli?"
+        ],
+        "commento": [
+            "Il giovane ricco è una figura che ci somiglia: è bravo, rispetta i comandamenti, cerca qualcosa di più. E Gesù \"fissò lo sguardo su di lui, lo amò\". Prima di ogni richiesta c'è uno sguardo d'amore. Ma lui se ne va triste, perché ha troppe cose a cui tiene.",
+            "Giacomo e Giovanni chiedono i posti migliori. Gesù spiega che tra i suoi \"chi vuole diventare grande sarà vostro servitore\". Lui stesso è venuto \"non per farsi servire, ma per servire e dare la propria vita\". È il contrario della logica dei like e della popolarità.",
+            "Bartimeo è seduto a mendicare ai bordi della strada. Quando Gesù lo chiama, getta via il mantello, l'unica cosa che ha, balza in piedi e va da lui. Alla fine \"lo seguiva lungo la strada\". Da fermo al margine a discepolo in cammino."
+        ],
+        "domande": [
+            "Che cosa ti renderebbe \"triste\" lasciare, se Gesù te lo chiedesse?",
+            "In quale ambiente (famiglia, scuola, sport) potresti scegliere di servire invece di farti servire?",
+            "Se Gesù ti chiedesse come a Bartimeo \"Che cosa vuoi che io faccia per te?\", che cosa risponderesti?"
+        ],
+        "commento_adulti": [
+            "Interrogato sul divorzio, Gesù risale \"al principio della creazione\": l'uomo e la donna, una sola carne. Mosè aveva concesso il ripudio \"per la durezza del vostro cuore\", ma il disegno originario di Dio è l'unione indissolubile. La Chiesa custodisce questo insegnamento (CCC 1614-1615) e insieme è chiamata ad accompagnare con misericordia le famiglie ferite.",
+            "L'incontro con l'uomo ricco è uno dei testi più forti sul rapporto con i beni. \"Una cosa sola ti manca\": non un comandamento in più, ma la libertà di seguire Gesù. \"Quanto è difficile, per quelli che possiedono ricchezze, entrare nel regno di Dio!\". Alla sorpresa dei discepoli Gesù risponde: \"Impossibile agli uomini, ma non a Dio\". La conversione del cuore dalla ricchezza è opera della grazia.",
+            "Il terzo annuncio della passione è il più dettagliato, e subito dopo Giacomo e Giovanni chiedono posti d'onore. Gesù parla del \"calice\" e del \"battesimo\" della sua morte, e definisce la sua missione con una frase che riassume il Vangelo: \"dare la propria vita in riscatto per molti\" (v. 45).",
+            "Bartimeo è il discepolo modello, l'ultimo guarito prima di Gerusalemme: grida nonostante chi lo zittisce, lascia il mantello, riacquista la vista e segue Gesù \"lungo la strada\", proprio quella che porta alla croce."
+        ],
+        "domande_adulti": [
+            "Come vivo la fedeltà nel matrimonio o nella mia vocazione, e come sostengo chi in queste promesse fa fatica?",
+            "Che rapporto ho con il denaro? Che cosa mi \"manca\" per essere davvero libero?",
+            "Nel mio lavoro e nelle mie responsabilità, il potere è per me uno strumento di servizio?"
+        ]
+    },
+    "mc-11": {
+        "tema": "L'ingresso a Gerusalemme",
+        "sintesi": "Gesù entra a Gerusalemme su un puledro d'asino, accolto dalla folla con mantelli e rami: \"Osanna! Benedetto colui che viene nel nome del Signore!\". Maledice un fico senza frutti, scaccia i venditori dal tempio dicendo che deve essere \"casa di preghiera per tutte le nazioni\", insegna la forza della fede e del perdono nella preghiera. Le autorità gli chiedono con quale autorità agisce.",
+        "commento_bambini": [
+            "Gesù arriva a Gerusalemme seduto su un asinello. La gente è felicissima: stende i mantelli sulla strada, agita rami verdi e canta: \"Osanna! Benedetto colui che viene nel nome del Signore!\".",
+            "Gesù non arriva su un cavallo come un re potente, ma su un asinello, umile e mite. Ricordiamo questo giorno nella Domenica delle Palme, quando portiamo i rami di ulivo.",
+            "Poi Gesù va nel tempio e dice che è \"casa di preghiera\". Anche la nostra chiesa è un posto speciale per parlare con Dio."
+        ],
+        "domande_bambini": [
+            "Hai mai partecipato alla processione delle Palme? Che cosa ricordi?",
+            "Come ti comporti quando entri in chiesa? Che cosa potresti dire a Gesù la prossima volta?"
+        ],
+        "commento": [
+            "Gesù sceglie un asino, non un cavallo da guerra. È un messaggio chiaro: il suo regno non si impone con la forza. La folla lo acclama, ma pochi giorni dopo un'altra folla griderà \"Crocifiggilo!\". Gli applausi della gente cambiano in fretta.",
+            "Nel tempio Gesù rovescia i tavoli dei cambiavalute. Non è un attacco di rabbia, ma un gesto profetico: il luogo dell'incontro con Dio era diventato un mercato. Anche il nostro cuore è un tempio: che cosa lo affolla al punto da non lasciare spazio a Dio?",
+            "Sulla preghiera Gesù dice due cose: abbiate fiducia, e perdonate. Non si può pregare bene con il rancore nel cuore. Il perdono non è un premio per chi se lo merita, ma una porta che apre anche a noi il perdono di Dio."
+        ],
+        "domande": [
+            "Ti è capitato di passare dall'entusiasmo per qualcuno alla critica nel giro di pochi giorni?",
+            "Che cosa \"affolla\" il tempio del tuo cuore in questo periodo?",
+            "C'è una persona che fai fatica a perdonare? Prova ad affidarla a Dio nella preghiera."
+        ],
+        "commento_adulti": [
+            "L'ingresso messianico a Gerusalemme realizza la profezia di Zaccaria (Zc 9,9): un re giusto e umile che cavalca un asino. Gesù accetta di essere acclamato come Messia, ma in modo che smentisca le attese politiche. La liturgia della Domenica delle Palme ci fa ripetere ogni anno quell'\"Osanna\", e il Sanctus della Messa lo riprende.",
+            "Il fico sterile e la purificazione del tempio sono intrecciati da Marco: il fico, pieno di foglie ma senza frutti, è immagine di una religiosità apparente. Il giorno dopo i discepoli lo trovano seccato dalle radici. Il giudizio di Gesù riguarda un culto che non produce frutti di giustizia e di accoglienza.",
+            "\"La mia casa sarà chiamata casa di preghiera per tutte le nazioni\" (Is 56,7): il commercio si svolgeva nel cortile dei Gentili, l'unico spazio in cui i pagani potevano pregare. Gesù rivendica quello spazio per loro. È un monito per le nostre chiese: sono accoglienti per chi è lontano?",
+            "L'insegnamento sulla preghiera unisce fede e perdono: \"Quando vi mettete a pregare, se avete qualcosa contro qualcuno, perdonate\". Nel Padre Nostro chiediamo di essere perdonati \"come\" perdoniamo (CCC 2840-2845)."
+        ],
+        "domande_adulti": [
+            "La mia fede porta frutti concreti o rischia di avere \"solo foglie\"?",
+            "Le nostre celebrazioni e i nostri ambienti parrocchiali sono \"casa di preghiera per tutti\", anche per chi non è di casa?",
+            "Quale rancore mi impedisce oggi di pregare con il cuore libero?"
+        ]
+    },
+    "mc-12": {
+        "tema": "Il comandamento più grande",
+        "sintesi": "Gesù racconta la parabola dei vignaioli omicidi, che uccidono perfino il figlio del padrone. Risponde alle domande trabocchetto: sul tributo a Cesare (\"Rendete a Cesare quello che è di Cesare e a Dio quello che è di Dio\") e sulla risurrezione. A uno scriba indica il comandamento più grande: amare Dio con tutto il cuore e il prossimo come sé stessi. Infine loda la vedova povera che dona due monetine, \"tutto quanto aveva per vivere\".",
+        "commento_bambini": [
+            "Un uomo chiede a Gesù qual è il comandamento più importante. Gesù risponde: ama Dio con tutto il cuore e ama il prossimo come te stesso. Sono due comandamenti che vanno sempre insieme!",
+            "Nel tempio Gesù guarda le persone che mettono le offerte. I ricchi danno tante monete. Poi arriva una vedova povera che mette solo due monetine. Gesù dice che lei ha dato più di tutti, perché ha dato tutto quello che aveva.",
+            "Per Dio non conta quanto è grande il regalo, ma quanto amore c'è dentro."
+        ],
+        "domande_bambini": [
+            "Chi è il \"prossimo\" che puoi amare oggi? (Un fratello, un compagno, un nonno...)",
+            "Come puoi donare qualcosa con tanto amore, anche se è piccolo?"
+        ],
+        "commento": [
+            "Gesù riceve domande-trappola: qualunque risposta sembra sbagliata. Sulla moneta di Cesare non scappa e non si schiera: rimette ogni cosa al suo posto. Le tasse sono di Cesare, ma tu, che porti l'immagine di Dio, appartieni a Dio.",
+            "Lo scriba fa una domanda sincera e Gesù gli risponde con due frasi della Scrittura: ama Dio, ama il prossimo. Mette insieme ciò che spesso separiamo. Chi dice di amare Dio ma ignora gli altri non ha capito, e lo stesso vale al contrario.",
+            "La vedova è l'ultima persona che Gesù indica prima della passione. Nessuno la nota, ma Gesù sì. Lei dà tutto, come Gesù sta per fare. Il valore di un gesto non si misura dalla visibilità."
+        ],
+        "domande": [
+            "Che cosa vuol dire per te \"rendere a Dio quello che è di Dio\"?",
+            "Nella tua vita è più facile amare Dio o amare il prossimo?",
+            "Ti è capitato di fare qualcosa di buono che nessuno ha visto? Come ti sei sentito?"
+        ],
+        "commento_adulti": [
+            "La parabola dei vignaioli è un riassunto della storia della salvezza: Dio manda profeti al suo popolo e, da ultimo, \"il figlio amato\". Gesù si presenta come il Figlio rifiutato e annuncia la sua morte e la sua vittoria con il Salmo 118: \"La pietra che i costruttori hanno scartato è diventata la pietra d'angolo\".",
+            "Sul tributo, la risposta di Gesù fonda la distinzione tra l'ordine politico e quello di Dio, senza separarli del tutto: il cristiano è un buon cittadino (CCC 2238-2240), ma nessun potere può pretendere ciò che spetta solo a Dio, cioè la coscienza e la persona, fatta a sua immagine.",
+            "Ai sadducei, che negano la risurrezione, Gesù risponde che la vita risorta non è una semplice prosecuzione di quella terrena, e che Dio \"non è Dio dei morti, ma dei viventi\". Nel duplice comandamento dell'amore, poi, Gesù riassume la Legge (CCC 2055). Lo scriba che lo comprende \"non è lontano dal regno di Dio\": capire non basta, bisogna entrarci.",
+            "Il contrasto tra gli scribi che amano i primi posti e \"divorano le case delle vedove\" e la vedova povera che dona tutto è una lezione per chi ha responsabilità nella Chiesa e nella società. La vedova, che dà la sua vita intera, è immagine di Cristo che sta per donarsi."
+        ],
+        "domande_adulti": [
+            "Come vivo il mio impegno di cittadino alla luce della fede, senza confondere i piani né separarli del tutto?",
+            "Credo davvero nella risurrezione della carne? Come cambia il mio modo di vivere e di affrontare la morte?",
+            "Il mio dare (tempo, denaro, attenzione) è \"del superfluo\" o tocca anche ciò che mi serve per vivere?"
+        ]
+    },
+    "mc-13": {
+        "tema": "Vegliate!",
+        "sintesi": "Uscendo dal tempio, Gesù ne annuncia la distruzione. Sul monte degli Ulivi parla ai discepoli dei tempi difficili che verranno: guerre, persecuzioni, falsi profeti, e infine la venuta del Figlio dell'uomo con grande potenza e gloria. Nessuno conosce il giorno e l'ora: per questo bisogna vegliare.",
+        "commento_bambini": [
+            "Gesù dice ai suoi amici che un giorno tornerà nella gloria. Nessuno sa quando, solo Dio Padre lo sa.",
+            "Allora Gesù racconta di un padrone che parte e affida la casa ai suoi servi, chiedendo al portiere di vegliare. Vegliare vuol dire stare attenti, essere pronti, fare bene il proprio compito.",
+            "Non dobbiamo avere paura: Gesù torna per noi, perché ci vuole bene. Possiamo prepararci ogni giorno vivendo come suoi amici."
+        ],
+        "domande_bambini": [
+            "Come ti prepari quando aspetti una persona cara che viene a trovarti?",
+            "Che cosa puoi fare ogni giorno per essere \"pronto\" ad accogliere Gesù?"
+        ],
+        "commento": [
+            "Questo capitolo parla di guerre, terremoti, persecuzioni: sembra un film catastrofico. Ma Gesù non lo dice per spaventare, anzi ripete: \"Non allarmatevi\", \"Badate che nessuno vi inganni\". Vuole che i discepoli non si lascino travolgere dalla paura.",
+            "\"Del cielo e della terra, nessuno sa il giorno e l'ora\". Chi pretende di sapere la data della fine del mondo, o ti spaventa per manipolarti, non viene da Gesù. Il cristiano non vive con l'ansia della fine, ma con la speranza di un incontro.",
+            "\"Vegliate\" è la parola chiave. Non significa stare svegli la notte, ma vivere sveglio, consapevole: non lasciarsi trascinare, non rimandare sempre il bene a domani."
+        ],
+        "domande": [
+            "Le notizie brutte che vedi ogni giorno ti fanno paura? Come le guardi alla luce della fede?",
+            "In quale ambito della tua vita ti senti un po' \"addormentato\"?",
+            "Che cosa vorresti che Gesù trovasse in te, se tornasse oggi?"
+        ],
+        "commento_adulti": [
+            "Il discorso escatologico di Marco intreccia due piani: la distruzione del tempio di Gerusalemme (avvenuta nel 70 d.C.) e la fine dei tempi. Il linguaggio è quello apocalittico dei profeti, fatto di immagini cosmiche. Il centro però non è la catastrofe, ma la venuta del Figlio dell'uomo che raduna i suoi eletti.",
+            "Gesù mette in guardia da due tentazioni: lasciarsi sedurre da falsi messia che dicono \"Sono io\", e lasciarsi paralizzare dalla paura. Alle persecuzioni risponde con una promessa: \"Non siete voi a parlare, ma lo Spirito Santo\". La Chiesa attraversa la storia con la certezza della vittoria finale di Cristo (CCC 675-677).",
+            "La parabola del fico che mette le foglie invita a leggere i segni dei tempi. Ma subito dopo Gesù dice che neppure il Figlio, nella sua missione, rivela il giorno e l'ora. La vigilanza cristiana non consiste nel fare calcoli, ma nella fedeltà quotidiana al compito che il Signore ci ha affidato.",
+            "Il capitolo si chiude con un appello universale: \"Quello che dico a voi lo dico a tutti: vegliate!\". È il tono dell'Avvento, che ogni anno ci educa ad attendere il Signore che viene."
+        ],
+        "domande_adulti": [
+            "Come vivo la speranza cristiana davanti alle crisi del nostro tempo: con ansia, con indifferenza o con fiducia attiva?",
+            "Quale compito mi ha affidato il Signore \"partendo\" (famiglia, lavoro, comunità), e come lo sto custodendo?",
+            "Ci sono \"falsi messia\", ideologie o promesse facili, che rischiano di sedurmi?"
+        ]
+    },
+    "mc-14": {
+        "tema": "L'Ultima Cena e il Getsemani",
+        "sintesi": "Due giorni prima della Pasqua i capi cercano di arrestare Gesù. A Betània una donna gli versa sul capo un profumo prezioso. Giuda si accorda per tradirlo. Durante la cena pasquale Gesù prende il pane e il calice: \"Questo è il mio corpo... Questo è il mio sangue dell'alleanza\". Nel Getsemani prega nell'angoscia: \"Non ciò che voglio io, ma ciò che vuoi tu\". Viene arrestato, i discepoli fuggono, il Sinedrio lo condanna e Pietro lo rinnega tre volte.",
+        "commento_bambini": [
+            "La sera prima di morire Gesù fa una cena speciale con i suoi amici. Prende il pane e dice: \"Questo è il mio corpo\". Poi prende il calice del vino e dice: \"Questo è il mio sangue\". Da allora, in ogni Messa, Gesù si dona a noi nell'Eucaristia.",
+            "Poi va in un giardino a pregare. È triste e ha paura, ma si fida del Padre: \"Non quello che voglio io, ma quello che vuoi tu\".",
+            "Pietro dice tre volte di non conoscere Gesù, perché ha paura. Poi piange, pentito. Gesù lo perdonerà: anche quando sbagliamo, possiamo sempre tornare da lui."
+        ],
+        "domande_bambini": [
+            "Che cosa succede di speciale alla Messa quando il sacerdote prende il pane?",
+            "Quando hai paura o sei triste, ti ricordi di pregare come Gesù?"
+        ],
+        "commento": [
+            "Una donna rompe un vaso di profumo carissimo e lo versa su Gesù. Alcuni la criticano: \"Che spreco!\". Gesù la difende: \"Ha compiuto un'azione buona verso di me\". L'amore vero a volte sembra esagerato a chi guarda dall'esterno.",
+            "Nell'Ultima Cena Gesù non fa un discorso sull'amore: dà sé stesso. \"Prendete, questo è il mio corpo\". Ogni volta che andiamo a Messa siamo invitati a quella stessa tavola. Non è un ricordo, è lui presente.",
+            "Nel Getsemani Gesù è \"triste fino alla morte\" e chiede agli amici di vegliare con lui, ma loro si addormentano. Poi tutti scappano, e Pietro, che aveva giurato fedeltà, lo rinnega. Il Vangelo non nasconde le debolezze dei discepoli: ci dice che Gesù ama anche chi lo delude."
+        ],
+        "domande": [
+            "C'è un gesto d'amore \"esagerato\" che vorresti fare per qualcuno?",
+            "Che cosa significa per te ricevere la Comunione?",
+            "Quando ti è capitato di \"rinnegare\" la tua fede o i tuoi valori per paura del giudizio degli altri?"
+        ],
+        "commento_adulti": [
+            "L'unzione di Betània apre il racconto della Passione con un gesto di amore gratuito: la donna, senza saperlo, unge Gesù \"in anticipo per la sepoltura\". Il suo gesto sarà raccontato \"in tutto il mondo\", mentre quello di Giuda, che segue subito, è il tradimento per denaro. Marco mette di fronte le due risposte possibili davanti a Gesù.",
+            "L'istituzione dell'Eucaristia avviene nel contesto della cena pasquale: Gesù dà un senso nuovo alla Pasqua di Israele. Il pane spezzato e il \"sangue dell'alleanza, versato per molti\" esprimono il dono della sua vita. La Chiesa crede che nell'Eucaristia Cristo è presente realmente, veramente e sostanzialmente (CCC 1374), e che il sacrificio della croce si rende presente sull'altare (CCC 1366).",
+            "Il Getsemani mostra la piena umanità di Gesù: angoscia, paura, desiderio che \"passi\" il calice. Gesù si rivolge al Padre con la parola dell'intimità familiare, \"Abbà\". La sua obbedienza non è rassegnazione, ma fiducia filiale. È il modello della preghiera nelle ore più dure della vita (CCC 612, 2605).",
+            "Il processo davanti al Sinedrio contiene la rivelazione più esplicita: alla domanda \"Sei tu il Cristo, il Figlio del Benedetto?\" Gesù risponde: \"Io sono\". Nello stesso momento, nel cortile, Pietro dice \"Non conosco quest'uomo\". Il pianto di Pietro è l'inizio della sua conversione: la Chiesa è fondata su un uomo perdonato."
+        ],
+        "domande_adulti": [
+            "Come partecipo all'Eucaristia: per abitudine o come incontro con Cristo che si dona per me?",
+            "Nei miei \"Getsemani\" (malattia, lutto, crisi), riesco a dire: \"Non ciò che voglio io, ma ciò che vuoi tu\"?",
+            "So lasciarmi perdonare come Pietro, senza chiudermi nel rimorso come Giuda?"
+        ]
+    },
+    "mc-15": {
+        "tema": "La croce",
+        "sintesi": "Gesù è consegnato a Pilato, che, pur riconoscendolo innocente, lo condanna su pressione della folla e libera Barabba. I soldati lo deridono, lo coronano di spine e lo crocifiggono sul Golgota. Simone di Cirene porta la croce. Gesù grida: \"Dio mio, Dio mio, perché mi hai abbandonato?\" e muore. Il centurione dice: \"Davvero quest'uomo era Figlio di Dio!\". Giuseppe d'Arimatea lo depone nel sepolcro, mentre alcune donne guardano.",
+        "commento_bambini": [
+            "Gesù viene condannato anche se non ha fatto niente di male. I soldati lo prendono in giro e gli mettono una corona di spine. Un uomo di nome Simone lo aiuta a portare la croce.",
+            "Gesù muore in croce per amore di tutti noi. Un soldato romano lo guarda e capisce: \"Davvero quest'uomo era Figlio di Dio!\".",
+            "La croce che vediamo in chiesa e che teniamo nelle case ci ricorda quanto Gesù ci ama. E sappiamo che la storia non finisce lì: tra poco arriverà la Pasqua!"
+        ],
+        "domande_bambini": [
+            "Come Simone di Cirene, come puoi aiutare qualcuno che fa fatica?",
+            "Quando fai il segno della croce, pensa a quanto ti vuole bene Gesù. Lo fai prima di pregare?"
+        ],
+        "commento": [
+            "Pilato sa che Gesù è innocente, ma ha paura della folla e \"volendo dare soddisfazione alla folla\" lo condanna. È il ritratto di chi sa cosa è giusto ma non ha il coraggio di sceglierlo. Succede anche oggi, quando seguiamo il gruppo per non restare soli.",
+            "Simone di Cirene torna dai campi e si ritrova costretto a portare la croce di un condannato. Non l'ha scelto, eppure il Vangelo ricorda il suo nome e quello dei suoi figli. Aiutare qualcuno a portare il proprio peso, anche quando capita per caso, è stare accanto a Gesù.",
+            "Gesù grida: \"Dio mio, perché mi hai abbandonato?\". Sono le prime parole del Salmo 22, che finisce con la fiducia. Gesù ha attraversato anche il silenzio di Dio, e così nessuno di noi, nei momenti più bui, è davvero solo."
+        ],
+        "domande": [
+            "Ti sei mai comportato come Pilato, facendo una scelta sbagliata per non andare contro il gruppo?",
+            "Chi è il \"Simone di Cirene\" che ti ha aiutato a portare un peso? Per chi potresti esserlo tu?",
+            "Che cosa ti dice il fatto che Gesù abbia gridato il suo dolore a Dio?"
+        ],
+        "commento_adulti": [
+            "Il processo davanti a Pilato mostra tutti i meccanismi dell'ingiustizia: invidia dei capi, folla manipolata, un'autorità che per convenienza politica consegna un innocente. Barabba, il cui nome significa \"figlio del padre\", viene liberato al posto del vero Figlio del Padre: il colpevole liberato al posto dell'innocente è un'immagine della redenzione.",
+            "La derisione regale dei soldati (porpora, corona, \"Salve, re dei Giudei!\") dice la verità senza saperlo: Gesù è davvero re, ma regna dalla croce. La scritta sulla croce, i passanti, i capi e perfino i crocifissi con lui lo sfidano a \"salvare sé stesso\". Ma proprio non salvando sé stesso salva gli altri.",
+            "Il grido di abbandono, con le parole del Salmo 22, esprime la solidarietà del Figlio con l'uomo nella lontananza da Dio causata dal peccato (CCC 603). Alla sua morte il velo del tempio si squarcia: l'accesso a Dio è aperto a tutti. E il primo a professare la fede piena è un pagano, il centurione: \"Davvero quest'uomo era Figlio di Dio!\". Il Vangelo, iniziato con quel titolo (1,1), raggiunge il suo culmine.",
+            "Mentre i discepoli sono fuggiti, restano le donne, \"che lo seguivano e lo servivano\", e Giuseppe d'Arimatea che \"con coraggio\" chiede il corpo. Fedeltà silenziosa e coraggio pubblico: due forme di discepolato preziose nell'ora della prova."
+        ],
+        "domande_adulti": [
+            "In quali situazioni, al lavoro o nella vita sociale, rischio di \"dare soddisfazione alla folla\" contro la mia coscienza?",
+            "Riesco a riconoscere il volto di Cristo crocifisso in chi oggi soffre ingiustamente?",
+            "Come posso essere, come le donne e Giuseppe d'Arimatea, una presenza fedele accanto a chi vive il suo venerdì santo?"
+        ]
+    },
+    "mc-16": {
+        "tema": "È risorto!",
+        "sintesi": "All'alba del primo giorno della settimana Maria di Màgdala, Maria madre di Giacomo e Salome vanno al sepolcro con gli aromi. Trovano la pietra rotolata via e un giovane vestito di bianco che annuncia: \"È risorto, non è qui\". Il finale del Vangelo racconta le apparizioni del Risorto, l'invio dei discepoli in tutto il mondo e l'ascensione al cielo.",
+        "commento_bambini": [
+            "La domenica mattina presto, alcune donne vanno al sepolcro di Gesù. Si chiedono: \"Chi ci farà rotolare via la pietra?\". Ma quando arrivano, la pietra è già spostata!",
+            "Un giovane vestito di bianco dice loro: \"Non abbiate paura! Gesù è risorto, non è qui!\". Gesù è vivo! Questa è la notizia più bella di tutte.",
+            "Poi Gesù dice ai suoi amici: \"Andate in tutto il mondo e annunciate il Vangelo\". Anche tu puoi raccontare a qualcuno che Gesù è vivo e ci vuole bene."
+        ],
+        "domande_bambini": [
+            "Perché la domenica è un giorno speciale per i cristiani?",
+            "A chi vorresti raccontare che Gesù è risorto?"
+        ],
+        "commento": [
+            "Le donne vanno al sepolcro con un problema: \"Chi ci farà rotolare via la pietra?\". Quando arrivano, il problema è già risolto. Quante volte ci tormentiamo per pietre che Dio ha già spostato!",
+            "\"Cercate Gesù Nazareno, il crocifisso. È risorto, non è qui\". Gesù non va cercato tra le cose morte. È vivo, e ci precede: \"Vi precede in Galilea\", cioè nella vita di tutti i giorni, dove tutto era cominciato.",
+            "Il Vangelo si chiude con un invio: \"Andate in tutto il mondo\". I discepoli che erano scappati diventano testimoni coraggiosi. Non perché siano diventati perfetti, ma perché hanno incontrato il Risorto. La fede non è un segreto da tenere per sé."
+        ],
+        "domande": [
+            "Qual è la \"pietra\" che ti preoccupa e che forse Dio ha già cominciato a spostare?",
+            "Dove potresti incontrare Gesù vivo nella tua \"Galilea\", nella tua vita di ogni giorno?",
+            "Che cosa vorrebbe dire per te essere testimone della risurrezione tra i tuoi amici?"
+        ],
+        "commento_adulti": [
+            "Il racconto della tomba vuota è sobrio: nessuna descrizione della risurrezione, solo un sepolcro aperto, un messaggero e un annuncio. \"È risorto\" è al passivo: è il Padre che lo ha risuscitato. Il crocifisso e il risorto sono la stessa persona, con il nome e la storia di Gesù di Nazaret (CCC 638-640).",
+            "Il finale originale (v. 8) si chiude con lo spavento e il silenzio delle donne. È un finale aperto che coinvolge il lettore: ora tocca a noi rispondere all'annuncio. Il finale più lungo (vv. 9-20), che la Chiesa riconosce come Scrittura ispirata e canonica, racconta le apparizioni, l'incredulità dei discepoli rimproverata da Gesù, il mandato missionario e l'ascensione.",
+            "Il mandato \"Andate in tutto il mondo e proclamate il Vangelo a ogni creatura\" è unito al Battesimo: \"Chi crederà e sarà battezzato sarà salvato\". La missione nasce dalla Pasqua e la Chiesa esiste per evangelizzare (CCC 849).",
+            "\"Il Signore agiva insieme con loro e confermava la Parola con i segni\": l'ultimo versetto descrive la Chiesa di ogni tempo. Il Signore, seduto alla destra di Dio, non è assente: lavora con i suoi. È una consolazione per chi, nella famiglia o nella parrocchia, sente il peso di un annuncio che sembra non portare frutto."
+        ],
+        "domande_adulti": [
+            "La risurrezione di Cristo è per me un fatto che cambia la vita o solo una verità da professare la domenica?",
+            "Dove è la mia \"Galilea\", il luogo quotidiano in cui il Risorto mi precede?",
+            "Come posso essere missionario nel mio ambiente senza imporre, ma testimoniando con la vita?"
         ]
     }
 }
