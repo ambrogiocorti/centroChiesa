@@ -11,7 +11,8 @@ d'uso.
 Sono esclusi da questa riserva e restano soggetti ai rispettivi diritti:
 - i testi biblici, liturgici e catechistici citati, che appartengono ai
   rispettivi titolari dei diritti o sono di pubblico dominio;
-- i font Google Fonts, distribuiti con la propria licenza.
+- i caratteri Inter e Lora (cartella assets/fonts), distribuiti con licenza
+  SIL Open Font License 1.1.
 
 Per richieste di permesso: corti.ambro@gmail.com
 

@@ -2,12 +2,13 @@
    - Pagine e risorse del sito: subito dalla cache, aggiornate in background.
    - Dati (assets/data/…): prima dalla rete, dalla cache se si è offline.
    Cambiare VERSION a ogni modifica importante di HTML/CSS/JS. */
-var VERSION = 'cc-v1';
+var VERSION = 'cc-v2';
 var SHELL = [
     './', 'index.html', 'bibbia.html', 'capitolo.html', 'introduzione.html', 'giorno.html', 'calendario.html', 'ore.html',
     'paramenti.html', 'preghiere.html', 'chiesa.html', 'dettaglio-chiesa.html', 'glossario.html', 'catechismo.html',
     'lezione-catechismo.html', 'cerca.html', 'chi-siamo.html', 'fonti.html', 'privacy.html',
-    'assets/css/style.css', 'assets/img/logo.svg', 'assets/img/favicon.svg',
+    'assets/css/style.css', 'assets/fonts/fonts.css', 'assets/fonts/inter-latin-wght-normal.woff2', 'assets/fonts/lora-latin-wght-normal.woff2',
+    'assets/img/logo.svg', 'assets/img/favicon.svg',
     'assets/js/main.js', 'assets/js/bible-menu.js', 'assets/js/lang.js', 'assets/js/lang-pages-en.js', 'assets/js/theme.js',
     'assets/js/liturgy.js', 'assets/js/liturgy-en.js', 'assets/js/scripture.js',
     'assets/data/libri.json', 'assets/data/preghiere.json', 'assets/data/glossario.json'

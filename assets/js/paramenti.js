@@ -238,7 +238,7 @@
             im.onerror = function () { im.hidden = true; cr.hidden = true; };
             im.alt = (en() ? 'Photo: ' : 'Foto: ') + (en() ? v.n_en : v.n);
             im.src = commonsUrl(v);
-            cr.innerHTML = (en() ? 'Photo: ' : 'Foto: ') + '<a href="https://commons.wikimedia.org/wiki/File:' + encodeURIComponent(v.img.replace(/ /g, '_')) + '" target="_blank" rel="noopener">Wikimedia Commons</a> · ' + esc(en() && v.lic === 'Pubblico dominio' ? 'Public domain' : v.lic);
+            cr.innerHTML = (en() ? 'Photo: ' : 'Foto: ') + (v.aut ? esc(v.aut) + ', ' : '') + '<a href="https://commons.wikimedia.org/wiki/File:' + encodeURIComponent(v.img.replace(/ /g, '_')) + '" target="_blank" rel="noopener">Wikimedia Commons</a> · ' + esc(en() && v.lic === 'Pubblico dominio' ? 'Public domain' : v.lic);
         }
         document.getElementById('vestments-popup').hidden = false;
         document.getElementById('popup-close').focus();

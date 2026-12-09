@@ -808,3 +808,21 @@ a.cal-cell:hover { border-color: var(--primary-color); color: var(--text-color);
     header, footer, .day-nav, .day-rite, .hours-bar, .skip-link { display: none !important; }
     .hours-text { box-shadow: none; border: 0; max-width: none; padding: 0; }
 }
+
+/* ---------- Modulo di contatto ---------- */
+.contact-form { display: grid; gap: 1rem; margin-top: 1.25rem; padding: 1.5rem; border: 1px solid var(--border-color); border-radius: 16px; background: var(--surface-color); }
+.contact-form[hidden] { display: none; }
+.contact-form .form-row { display: grid; gap: 0.35rem; }
+.contact-form label { font-weight: 600; color: var(--text-color); }
+.contact-form input[type="text"], .contact-form input[type="email"], .contact-form textarea {
+    width: 100%; padding: 12px 14px; border-radius: 12px; font: inherit; font-size: 1rem;
+    border: 1px solid var(--border-color); background: var(--bg-color); color: var(--text-color);
+}
+.contact-form textarea { resize: vertical; min-height: 140px; }
+.contact-form input:focus, .contact-form textarea:focus { outline: 2px solid var(--primary-color); outline-offset: 1px; border-color: var(--primary-color); }
+.contact-form .form-check { display: flex; gap: 0.6rem; align-items: flex-start; }
+.contact-form .form-check input { margin-top: 0.35rem; width: 18px; height: 18px; accent-color: var(--primary-color); }
+.contact-form .form-check label { font-weight: 400; color: var(--text-secondary-color); }
+.contact-form .btn { justify-self: start; border: 0; cursor: pointer; }
+.form-honey { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; }
+.form-ok { padding: 1rem 1.25rem; border-radius: 12px; border: 1px solid var(--primary-color); color: var(--text-color) !important; }
