@@ -40,12 +40,10 @@
 
         <nav>
                 <ul>
-                    <li><a href="index.html" data-lang-key="nav_home">Home</a></li>
                     <li id="bible-menu-container"><a href="bibbia.html" data-lang-key="nav_bible">Bibbia</a></li>
-                    <li><a href="giorno.html" data-lang-key="nav_today">Oggi</a></li>
-                    <li><a href="paramenti.html" data-lang-key="nav_vestments">Paramenti</a></li>
-                    <li><a href="chiesa.html" data-lang-key="nav_church">Chiesa</a></li>
-                    <li><a href="catechismo.html" data-lang-key="nav_catechism">Catechismo</a></li>
+                    <li><a href="giorno.html" data-lang-key="nav_liturgy">Liturgia</a></li>
+                    <li><a href="preghiere.html" data-lang-key="nav_prayers">Preghiere</a></li>
+                    <li><a href="chiesa.html" data-lang-key="nav_faith">Fede</a></li>
                 </ul>
             </nav>
 
@@ -63,14 +61,18 @@
 </header>
 
 <main>
-    <section class="section day-page">
+    <section class="church-hero page-hero">
         <div class="container">
-            <div class="section-heading">
+            <div class="church-hero-content">
                 <p class="eyebrow">Liturgia del giorno</p>
                 <h1 data-lang-key="day_title" class="page-title">Cosa si celebra oggi</h1>
                 <p data-lang-key="day_subtitle">Santo del giorno, letture e Vangelo della Messa, tempo e colore liturgico, nel rito romano e ambrosiano.</p>
             </div>
+        </div>
+    </section>
 
+    <section class="section day-page">
+        <div class="container">
             <div class="day-nav" role="group" aria-label="Scegli il giorno">
                 <button type="button" class="btn btn-secondary" id="day-prev" aria-label="Giorno precedente">←</button>
                 <label for="date-input" class="visually-hidden">Data</label>

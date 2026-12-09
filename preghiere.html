@@ -42,12 +42,10 @@
 
             <nav>
                 <ul>
-                    <li><a href="index.html" data-lang-key="nav_home">Home</a></li>
                     <li id="bible-menu-container"><a href="bibbia.html" data-lang-key="nav_bible">Bibbia</a></li>
-                    <li><a href="giorno.html" data-lang-key="nav_today">Oggi</a></li>
-                    <li><a href="paramenti.html" data-lang-key="nav_vestments">Paramenti</a></li>
-                    <li><a href="chiesa.html" data-lang-key="nav_church">Chiesa</a></li>
-                    <li><a href="catechismo.html" data-lang-key="nav_catechism">Catechismo</a></li>
+                    <li><a href="giorno.html" data-lang-key="nav_liturgy">Liturgia</a></li>
+                    <li><a href="preghiere.html" data-lang-key="nav_prayers">Preghiere</a></li>
+                    <li><a href="chiesa.html" data-lang-key="nav_faith">Fede</a></li>
                 </ul>
             </nav>
 
@@ -65,13 +63,18 @@
     </header>
 
     <main>
-        <section class="section page-section">
+        <section class="church-hero page-hero">
+        <div class="container">
+            <div class="church-hero-content">
+                <p class="eyebrow" data-lang-key="nav_prayers">Preghiere</p>
+                <h1 class="page-title" data-lang-key="prayers_title">Le preghiere del cristiano</h1>
+                <p data-lang-key="prayers_subtitle">Le preghiere di ogni giorno, quelle a Maria e una guida semplice per recitare il Rosario.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="section page-section">
             <div class="container">
-                <div class="section-heading">
-                    <p class="eyebrow" data-lang-key="nav_prayers">Preghiere</p>
-                    <h1 class="page-title" data-lang-key="prayers_title">Le preghiere del cristiano</h1>
-                    <p data-lang-key="prayers_subtitle">Le preghiere di ogni giorno, quelle a Maria e una guida semplice per recitare il Rosario.</p>
-                </div>
                 <nav class="pill-nav" aria-label="Sezioni della pagina" id="prayer-nav"></nav>
                 <div id="prayer-list" aria-live="polite"><p>Caricamento…</p></div>
                 <section id="rosario" class="rosary" aria-labelledby="rosary-title">
@@ -90,10 +93,6 @@
     <script src="assets/js/main.js"></script>
     <script src="assets/js/bible-menu.js"></script>
     <script src="assets/js/lang-pages-en.js"></script>
-    <script src="assets/js/lang.js"></script>
-    <script src="assets/js/theme.js"></script>
-    <script src="assets/js/main.js"></script>
-    <script src="assets/js/bible-menu.js"></script>
     <script src="assets/js/lang.js"></script>
     <script src="assets/js/theme.js"></script>
     <script src="assets/js/preghiere.js"></script>

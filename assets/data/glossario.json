@@ -35,6 +35,348 @@
       "definizione": "Organismi che aiutano il Papa nel governo della Chiesa universale.",
       "termine_en": "Roman Curia",
       "definizione_en": "The bodies that help the Pope govern the universal Church."
+    },
+    {
+      "termine": "Altare",
+      "definizione": "La mensa su cui si celebra l'Eucaristia: rappresenta Cristo stesso ed è il centro della chiesa.",
+      "termine_en": "Altar",
+      "definizione_en": "The table on which the Eucharist is celebrated: it represents Christ himself and is the centre of the church."
+    },
+    {
+      "termine": "Ambone",
+      "definizione": "Il luogo, spesso rialzato, da cui si proclama la Parola di Dio durante la Messa.",
+      "termine_en": "Ambo",
+      "definizione_en": "The place, often raised, from which the Word of God is proclaimed during Mass."
+    },
+    {
+      "termine": "Ambrosiano (rito)",
+      "definizione": "Il rito proprio della Chiesa di Milano, che prende nome da sant'Ambrogio; ha un calendario e alcune preghiere diverse dal rito romano.",
+      "termine_en": "Ambrosian rite",
+      "definizione_en": "The rite proper to the Church of Milan, named after Saint Ambrose; its calendar and some prayers differ from the Roman rite."
+    },
+    {
+      "termine": "Amen",
+      "definizione": "Parola ebraica che significa «è così, è vero»: con essa si dice sì a Dio e alla preghiera.",
+      "termine_en": "Amen",
+      "definizione_en": "A Hebrew word meaning «so it is, it is true»: with it we say yes to God and to the prayer."
+    },
+    {
+      "termine": "Apostolo",
+      "definizione": "«Inviato»: uno dei Dodici scelti da Gesù per annunciare il Vangelo; anche Paolo è chiamato apostolo.",
+      "termine_en": "Apostle",
+      "definizione_en": "«One who is sent»: one of the Twelve chosen by Jesus to proclaim the Gospel; Paul too is called an apostle."
+    },
+    {
+      "termine": "Avvento",
+      "definizione": "Le settimane che preparano al Natale: tempo di attesa e di speranza (quattro settimane nel rito romano, sei nel rito ambrosiano).",
+      "termine_en": "Advent",
+      "definizione_en": "The weeks of preparation for Christmas: a time of waiting and hope (four weeks in the Roman rite, six in the Ambrosian rite)."
+    },
+    {
+      "termine": "Alleluia",
+      "definizione": "Acclamazione ebraica che significa «lodate il Signore»; si canta prima del Vangelo, tranne in Quaresima.",
+      "termine_en": "Alleluia",
+      "definizione_en": "A Hebrew acclamation meaning «praise the Lord»; it is sung before the Gospel, except in Lent."
+    },
+    {
+      "termine": "Battesimo",
+      "definizione": "Il primo sacramento: rende figli di Dio, cancella il peccato originale e fa entrare nella Chiesa.",
+      "termine_en": "Baptism",
+      "definizione_en": "The first sacrament: it makes us children of God, takes away original sin and brings us into the Church."
+    },
+    {
+      "termine": "Beato",
+      "definizione": "Una persona che la Chiesa riconosce in cielo e propone come esempio, in attesa dell'eventuale canonizzazione.",
+      "termine_en": "Blessed",
+      "definizione_en": "A person the Church recognises as being in heaven and proposes as an example, before possible canonisation."
+    },
+    {
+      "termine": "Breviario",
+      "definizione": "Il libro che contiene la Liturgia delle Ore, la preghiera quotidiana della Chiesa.",
+      "termine_en": "Breviary",
+      "definizione_en": "The book containing the Liturgy of the Hours, the daily prayer of the Church."
+    },
+    {
+      "termine": "Canonizzazione",
+      "definizione": "L'atto con cui il Papa dichiara santa una persona e la iscrive nell'elenco (canone) dei santi.",
+      "termine_en": "Canonisation",
+      "definizione_en": "The act by which the Pope declares a person a saint and enters them in the list (canon) of saints."
+    },
+    {
+      "termine": "Catechismo",
+      "definizione": "L'insegnamento della fede in modo ordinato; anche il libro che lo raccoglie, come il Catechismo della Chiesa Cattolica.",
+      "termine_en": "Catechism",
+      "definizione_en": "The orderly teaching of the faith; also the book that contains it, such as the Catechism of the Catholic Church."
+    },
+    {
+      "termine": "Comunione",
+      "definizione": "Ricevere il Corpo di Cristo nell'Eucaristia; più in generale, l'unione di tutti i credenti con Dio e tra loro.",
+      "termine_en": "Communion",
+      "definizione_en": "Receiving the Body of Christ in the Eucharist; more broadly, the union of all believers with God and with one another."
+    },
+    {
+      "termine": "Confermazione (Cresima)",
+      "definizione": "Il sacramento che dona la forza dello Spirito Santo per testimoniare la fede.",
+      "termine_en": "Confirmation",
+      "definizione_en": "The sacrament that gives the strength of the Holy Spirit to bear witness to the faith."
+    },
+    {
+      "termine": "Concilio",
+      "definizione": "L'assemblea dei vescovi di tutto il mondo riuniti con il Papa per decidere su questioni di fede e di vita della Chiesa.",
+      "termine_en": "Council",
+      "definizione_en": "The assembly of the bishops of the whole world gathered with the Pope to decide on matters of faith and Church life."
+    },
+    {
+      "termine": "Credo",
+      "definizione": "La professione di fede che riassume ciò in cui crediamo; si recita alla Messa la domenica.",
+      "termine_en": "Creed",
+      "definizione_en": "The profession of faith summing up what we believe; it is said at Mass on Sundays."
+    },
+    {
+      "termine": "Diacono",
+      "definizione": "Chi riceve il primo grado del sacramento dell'Ordine: serve la carità, proclama il Vangelo e aiuta nella liturgia.",
+      "termine_en": "Deacon",
+      "definizione_en": "One who receives the first degree of Holy Orders: he serves in charity, proclaims the Gospel and assists in the liturgy."
+    },
+    {
+      "termine": "Dogma",
+      "definizione": "Una verità di fede che la Chiesa insegna in modo definitivo come rivelata da Dio.",
+      "termine_en": "Dogma",
+      "definizione_en": "A truth of faith that the Church teaches definitively as revealed by God."
+    },
+    {
+      "termine": "Enciclica",
+      "definizione": "Lettera del Papa indirizzata a tutta la Chiesa, e spesso a tutte le persone di buona volontà.",
+      "termine_en": "Encyclical",
+      "definizione_en": "A letter from the Pope addressed to the whole Church, and often to all people of good will."
+    },
+    {
+      "termine": "Eucaristia",
+      "definizione": "«Rendimento di grazie»: il sacramento del Corpo e Sangue di Cristo, celebrato nella Messa.",
+      "termine_en": "Eucharist",
+      "definizione_en": "«Thanksgiving»: the sacrament of the Body and Blood of Christ, celebrated at Mass."
+    },
+    {
+      "termine": "Evangelista",
+      "definizione": "Uno dei quattro autori dei Vangeli: Matteo, Marco, Luca e Giovanni.",
+      "termine_en": "Evangelist",
+      "definizione_en": "One of the four authors of the Gospels: Matthew, Mark, Luke and John."
+    },
+    {
+      "termine": "Grazia",
+      "definizione": "Il dono gratuito di Dio che ci rende suoi amici e ci aiuta a vivere da figli.",
+      "termine_en": "Grace",
+      "definizione_en": "God's free gift that makes us his friends and helps us to live as his children."
+    },
+    {
+      "termine": "Lezionario",
+      "definizione": "Il libro che contiene le letture bibliche della Messa, distribuite lungo l'anno liturgico.",
+      "termine_en": "Lectionary",
+      "definizione_en": "The book containing the Bible readings for Mass, spread across the liturgical year."
+    },
+    {
+      "termine": "Liturgia",
+      "definizione": "La preghiera pubblica e ufficiale della Chiesa: la Messa, i sacramenti e la Liturgia delle Ore.",
+      "termine_en": "Liturgy",
+      "definizione_en": "The public and official prayer of the Church: Mass, the sacraments and the Liturgy of the Hours."
+    },
+    {
+      "termine": "Liturgia delle Ore",
+      "definizione": "La preghiera della Chiesa che santifica le ore del giorno: Lodi al mattino, Vespri alla sera, Compieta prima di dormire.",
+      "termine_en": "Liturgy of the Hours",
+      "definizione_en": "The prayer of the Church that sanctifies the hours of the day: Morning Prayer, Evening Prayer and Night Prayer before sleep."
+    },
+    {
+      "termine": "Lodi",
+      "definizione": "La preghiera del mattino della Liturgia delle Ore.",
+      "termine_en": "Lauds (Morning Prayer)",
+      "definizione_en": "The morning prayer of the Liturgy of the Hours."
+    },
+    {
+      "termine": "Martire",
+      "definizione": "«Testimone»: chi ha dato la vita per non rinnegare la fede in Cristo.",
+      "termine_en": "Martyr",
+      "definizione_en": "«Witness»: one who gave their life rather than deny faith in Christ."
+    },
+    {
+      "termine": "Messa",
+      "definizione": "La celebrazione dell'Eucaristia, in cui la comunità ascolta la Parola e fa memoria della morte e risurrezione di Gesù.",
+      "termine_en": "Mass",
+      "definizione_en": "The celebration of the Eucharist, in which the community listens to the Word and remembers the death and resurrection of Jesus."
+    },
+    {
+      "termine": "Messale",
+      "definizione": "Il libro che contiene le preghiere della Messa, usato dal sacerdote all'altare.",
+      "termine_en": "Missal",
+      "definizione_en": "The book containing the prayers of the Mass, used by the priest at the altar."
+    },
+    {
+      "termine": "Oratorio",
+      "definizione": "Ambiente parrocchiale dove i ragazzi si incontrano per giocare, crescere e pregare insieme.",
+      "termine_en": "Oratory (youth centre)",
+      "definizione_en": "A parish setting where young people meet to play, grow and pray together."
+    },
+    {
+      "termine": "Omelia",
+      "definizione": "La spiegazione delle letture fatta dal sacerdote o dal diacono durante la Messa.",
+      "termine_en": "Homily",
+      "definizione_en": "The explanation of the readings given by the priest or deacon during Mass."
+    },
+    {
+      "termine": "Ordine sacro",
+      "definizione": "Il sacramento con cui vengono ordinati diaconi, presbiteri e vescovi per servire la Chiesa.",
+      "termine_en": "Holy Orders",
+      "definizione_en": "The sacrament by which deacons, priests and bishops are ordained to serve the Church."
+    },
+    {
+      "termine": "Parabola",
+      "definizione": "Breve racconto usato da Gesù per spiegare il Regno di Dio con immagini della vita di tutti i giorni.",
+      "termine_en": "Parable",
+      "definizione_en": "A short story used by Jesus to explain the Kingdom of God with images from everyday life."
+    },
+    {
+      "termine": "Pasqua",
+      "definizione": "La festa più importante: la risurrezione di Gesù, celebrata la domenica dopo il primo plenilunio di primavera.",
+      "termine_en": "Easter",
+      "definizione_en": "The greatest feast: the resurrection of Jesus, celebrated on the Sunday after the first full moon of spring."
+    },
+    {
+      "termine": "Pentecoste",
+      "definizione": "Cinquanta giorni dopo Pasqua: lo Spirito Santo scende sugli apostoli ed è come il compleanno della Chiesa.",
+      "termine_en": "Pentecost",
+      "definizione_en": "Fifty days after Easter: the Holy Spirit comes down on the apostles; it is like the Church's birthday."
+    },
+    {
+      "termine": "Peccato",
+      "definizione": "Una scelta libera che si allontana dall'amore di Dio e del prossimo.",
+      "termine_en": "Sin",
+      "definizione_en": "A free choice that turns away from the love of God and of our neighbour."
+    },
+    {
+      "termine": "Presbitero",
+      "definizione": "Il sacerdote: collabora con il vescovo, celebra la Messa e i sacramenti, guida una comunità.",
+      "termine_en": "Presbyter (priest)",
+      "definizione_en": "The priest: he works with the bishop, celebrates Mass and the sacraments and leads a community."
+    },
+    {
+      "termine": "Profeta",
+      "definizione": "Chi parla a nome di Dio, richiamando il popolo alla fedeltà e annunciando la speranza.",
+      "termine_en": "Prophet",
+      "definizione_en": "One who speaks in God's name, calling the people back to faithfulness and proclaiming hope."
+    },
+    {
+      "termine": "Quaresima",
+      "definizione": "I quaranta giorni prima della Pasqua: tempo di preghiera, digiuno e carità.",
+      "termine_en": "Lent",
+      "definizione_en": "The forty days before Easter: a time of prayer, fasting and charity."
+    },
+    {
+      "termine": "Riconciliazione (Confessione)",
+      "definizione": "Il sacramento in cui Dio perdona i peccati attraverso il sacerdote.",
+      "termine_en": "Reconciliation (Confession)",
+      "definizione_en": "The sacrament in which God forgives sins through the priest."
+    },
+    {
+      "termine": "Rosario",
+      "definizione": "Preghiera a Maria che ripercorre la vita di Gesù meditando i misteri, recitando Padre nostro e Ave Maria.",
+      "termine_en": "Rosary",
+      "definizione_en": "A prayer to Mary that goes over the life of Jesus by meditating on the mysteries, saying the Our Father and the Hail Mary."
+    },
+    {
+      "termine": "Sacramento",
+      "definizione": "Segno visibile, istituito da Cristo, che dona la grazia di Dio. I sacramenti sono sette.",
+      "termine_en": "Sacrament",
+      "definizione_en": "A visible sign, instituted by Christ, that gives God's grace. There are seven sacraments."
+    },
+    {
+      "termine": "Sacrestia",
+      "definizione": "La stanza accanto alla chiesa dove si custodiscono i paramenti e ci si prepara alla celebrazione.",
+      "termine_en": "Sacristy",
+      "definizione_en": "The room next to the church where vestments are kept and the celebration is prepared."
+    },
+    {
+      "termine": "Salmo",
+      "definizione": "Preghiera poetica della Bibbia; il libro dei Salmi ne raccoglie 150 ed è la base della Liturgia delle Ore.",
+      "termine_en": "Psalm",
+      "definizione_en": "A poetic prayer of the Bible; the Book of Psalms contains 150 and is the basis of the Liturgy of the Hours."
+    },
+    {
+      "termine": "Santo",
+      "definizione": "Chi ha vissuto il Vangelo in modo esemplare e che la Chiesa riconosce in paradiso con Dio.",
+      "termine_en": "Saint",
+      "definizione_en": "One who lived the Gospel in an exemplary way and whom the Church recognises as being in heaven with God."
+    },
+    {
+      "termine": "Solennità",
+      "definizione": "Il grado più alto delle celebrazioni liturgiche, come Natale, Pasqua o l'Immacolata.",
+      "termine_en": "Solemnity",
+      "definizione_en": "The highest rank of liturgical celebration, such as Christmas, Easter or the Immaculate Conception."
+    },
+    {
+      "termine": "Tabernacolo",
+      "definizione": "Il luogo dove si conserva l'Eucaristia; la lampada accesa accanto indica la presenza di Gesù.",
+      "termine_en": "Tabernacle",
+      "definizione_en": "The place where the Eucharist is kept; the lamp burning beside it shows that Jesus is present."
+    },
+    {
+      "termine": "Tempo ordinario",
+      "definizione": "Il periodo dell'anno liturgico fuori dai tempi forti, in cui si segue la vita pubblica di Gesù; il colore è il verde.",
+      "termine_en": "Ordinary Time",
+      "definizione_en": "The part of the liturgical year outside the major seasons, in which we follow Jesus' public life; the colour is green."
+    },
+    {
+      "termine": "Trinità",
+      "definizione": "Il mistero di un solo Dio in tre Persone: Padre, Figlio e Spirito Santo.",
+      "termine_en": "Trinity",
+      "definizione_en": "The mystery of one God in three Persons: Father, Son and Holy Spirit."
+    },
+    {
+      "termine": "Vangelo",
+      "definizione": "«Buona notizia»: l'annuncio di Gesù; anche ciascuno dei quattro libri che raccontano la sua vita.",
+      "termine_en": "Gospel",
+      "definizione_en": "«Good news»: the proclamation of Jesus; also each of the four books that tell his life."
+    },
+    {
+      "termine": "Vespri",
+      "definizione": "La preghiera della sera della Liturgia delle Ore.",
+      "termine_en": "Vespers (Evening Prayer)",
+      "definizione_en": "The evening prayer of the Liturgy of the Hours."
+    },
+    {
+      "termine": "Vocazione",
+      "definizione": "La chiamata di Dio a ciascuno: al matrimonio, al sacerdozio, alla vita consacrata, a un servizio.",
+      "termine_en": "Vocation",
+      "definizione_en": "God's call to each person: to marriage, the priesthood, consecrated life or a service."
+    },
+    {
+      "termine": "Compieta",
+      "definizione": "La preghiera prima del riposo notturno, l'ultima della Liturgia delle Ore.",
+      "termine_en": "Compline (Night Prayer)",
+      "definizione_en": "The prayer before going to sleep, the last of the Liturgy of the Hours."
+    },
+    {
+      "termine": "Unzione degli infermi",
+      "definizione": "Il sacramento che dona conforto e forza a chi è gravemente malato o anziano.",
+      "termine_en": "Anointing of the Sick",
+      "definizione_en": "The sacrament that gives comfort and strength to those who are seriously ill or elderly."
+    },
+    {
+      "termine": "Matrimonio",
+      "definizione": "Il sacramento con cui un uomo e una donna si promettono amore fedele per tutta la vita davanti a Dio.",
+      "termine_en": "Matrimony",
+      "definizione_en": "The sacrament by which a man and a woman promise each other faithful love for life before God."
+    },
+    {
+      "termine": "Navata",
+      "definizione": "La parte centrale della chiesa dove si siedono i fedeli.",
+      "termine_en": "Nave",
+      "definizione_en": "The central part of the church where the faithful sit."
+    },
+    {
+      "termine": "Presbiterio",
+      "definizione": "La zona della chiesa attorno all'altare, riservata a chi celebra.",
+      "termine_en": "Sanctuary (presbytery)",
+      "definizione_en": "The area of the church around the altar, reserved for those who celebrate."
     }
   ]
 }

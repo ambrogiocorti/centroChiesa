@@ -14,14 +14,24 @@
         document.documentElement.setAttribute('data-theme', saved || (prefersDark ? 'dark' : 'light'));
     } catch (e) { /* storage non disponibile */ }
 
+    // Menu principale: 4 voci con sottomenu (la voce Bibbia è costruita da bible-menu.js)
     var NAV_ITEMS = [
-        { href: 'index.html', key: 'nav_home', label: 'Home' },
         { id: 'bible-menu-container' },
-        { href: 'giorno.html', key: 'nav_today', label: 'Oggi' },
-        { href: 'paramenti.html', key: 'nav_vestments', label: 'Paramenti' },
-        { href: 'chiesa.html', key: 'nav_church', label: 'Chiesa', match: ['dettaglio-chiesa.html'] },
-        { href: 'catechismo.html', key: 'nav_catechism', label: 'Catechismo', match: ['lezione-catechismo.html'] },
-        { href: 'preghiere.html', key: 'nav_prayers', label: 'Preghiere' }
+        { key: 'nav_liturgy', label: 'Liturgia', href: 'giorno.html', children: [
+            { href: 'giorno.html', key: 'nav_today_long', label: 'Oggi nella liturgia' },
+            { href: 'ore.html', key: 'footer_hours', label: 'Liturgia delle Ore' },
+            { href: 'calendario.html', key: 'nav_calendar', label: 'Calendario liturgico' },
+            { href: 'paramenti.html', key: 'nav_vestments_long', label: 'Paramenti e colori' }
+        ] },
+        { key: 'nav_prayers', label: 'Preghiere', href: 'preghiere.html', children: [
+            { href: 'preghiere.html', key: 'nav_prayers_daily', label: 'Preghiere quotidiane' },
+            { href: 'preghiere.html#rosario', key: 'rosary_title', label: 'Il Rosario' }
+        ] },
+        { key: 'nav_faith', label: 'Fede', href: 'chiesa.html', children: [
+            { href: 'chiesa.html', key: 'nav_church_long', label: 'La Chiesa', match: ['dettaglio-chiesa.html'] },
+            { href: 'catechismo.html', key: 'nav_catechism', label: 'Catechismo', match: ['lezione-catechismo.html'] },
+            { href: 'glossario.html', key: 'footer_glossary', label: 'Glossario' }
+        ] }
     ];
 
     // Pulsante di ricerca nell'header (porta a cerca.html)
@@ -43,6 +53,11 @@
         return p === '' ? 'index.html' : p;
     }
 
+    function isCurrent(item, page) {
+        var base = item.href.split('#')[0];
+        return !item.href.includes('#') && (page === base || (item.match && item.match.indexOf(page) !== -1));
+    }
+
     function buildNav() {
         var nav = document.querySelector('body > header nav');
         if (!nav) return;
@@ -50,25 +65,60 @@
         var ul = document.createElement('ul');
         NAV_ITEMS.forEach(function (item) {
             var li = document.createElement('li');
-            if (item.id) {
-                li.id = item.id;
-            } else {
+            if (item.id) { li.id = item.id; ul.appendChild(li); return; }
+            li.className = 'nav-dropdown nav-group';
+            var active = item.children.some(function (c) { return isCurrent(c, page); });
+            var btn = document.createElement('a');
+            btn.href = item.href;
+            btn.className = 'nav-dropdown-btn' + (active ? ' active' : '');
+            btn.setAttribute('aria-haspopup', 'true');
+            btn.setAttribute('aria-expanded', 'false');
+            btn.innerHTML = '<span data-lang-key="' + item.key + '">' + item.label + '</span> <span class="caret" aria-hidden="true">▾</span>';
+            li.appendChild(btn);
+            var menu = document.createElement('div');
+            menu.className = 'nav-dropdown-menu';
+            item.children.forEach(function (c) {
                 var a = document.createElement('a');
-                a.href = item.href;
-                a.setAttribute('data-lang-key', item.key);
-                a.textContent = item.label;
-                if (page === item.href || (item.match && item.match.indexOf(page) !== -1)) {
-                    a.classList.add('active');
-                    a.setAttribute('aria-current', 'page');
-                }
-                li.appendChild(a);
-            }
+                a.href = c.href;
+                a.setAttribute('data-lang-key', c.key);
+                a.textContent = c.label;
+                if (isCurrent(c, page)) { a.classList.add('active'); a.setAttribute('aria-current', 'page'); }
+                menu.appendChild(a);
+            });
+            li.appendChild(menu);
+            setupDropdown(li, btn);
             ul.appendChild(li);
         });
         nav.innerHTML = '';
         nav.setAttribute('aria-label', 'Navigazione principale');
         nav.id = 'main-nav';
         nav.appendChild(ul);
+    }
+
+    // Sottomenu: si apre al passaggio del mouse su desktop, al tocco su telefono (a fisarmonica)
+    var hoverable = window.matchMedia('(hover: hover) and (min-width: 961px)');
+    function setupDropdown(li, btn) {
+        var timer = null;
+        function setOpen(open) {
+            if (open) document.querySelectorAll('.nav-group.open').forEach(function (o) { if (o !== li) { o.classList.remove('open'); o.firstChild.setAttribute('aria-expanded', 'false'); } });
+            li.classList.toggle('open', open);
+            btn.setAttribute('aria-expanded', String(open));
+        }
+        li.addEventListener('mouseenter', function () { if (hoverable.matches) { clearTimeout(timer); setOpen(true); } });
+        li.addEventListener('mouseleave', function () { if (hoverable.matches) timer = setTimeout(function () { setOpen(false); }, 250); });
+        btn.addEventListener('click', function (e) {
+            if (hoverable.matches) return; // su desktop il clic apre la pagina principale della sezione
+            e.preventDefault();
+            setOpen(!li.classList.contains('open'));
+        });
+        btn.addEventListener('keydown', function (e) {
+            if (e.key === 'ArrowDown') { e.preventDefault(); setOpen(true); var f = li.querySelector('.nav-dropdown-menu a'); if (f) f.focus(); }
+        });
+        li.addEventListener('focusout', function () {
+            setTimeout(function () { if (hoverable.matches && !li.contains(document.activeElement)) setOpen(false); }, 0);
+        });
+        document.addEventListener('click', function (e) { if (!li.contains(e.target) && hoverable.matches) setOpen(false); });
+        document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && li.classList.contains('open')) { setOpen(false); btn.focus(); } });
     }
 
     function buildFooter() {
