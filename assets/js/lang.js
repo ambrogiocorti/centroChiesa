@@ -10,7 +10,9 @@
     var EN = {
         title: 'Centro Chiesa – The Catholic faith, clear and close',
         nav_home: 'Home', nav_bible: 'Bible', nav_today: 'Today', nav_vestments: 'Vestments',
-        nav_church: 'Church', nav_catechism: 'Catechism', nav_prayers: 'Prayers', nav_hours: 'Breviary', footer_hours: 'Liturgy of the Hours',
+        nav_church: 'Church', nav_catechism: 'Catechism', nav_prayers: 'Prayers',
+        nav_liturgy: 'Liturgy', nav_faith: 'Faith', nav_today_long: 'Today in the liturgy', nav_calendar: 'Liturgical calendar', nav_vestments_long: 'Vestments and colours', nav_prayers_daily: 'Everyday prayers', nav_church_long: 'The Church', footer_hours: 'Liturgy of the Hours',
+        nav_hours: 'Breviary',
         hours_title: 'Liturgy of the Hours', hours_card_title: 'Liturgy of the Hours', hours_card_text: 'Morning, Evening, Night Prayer and the other hours of this day.', hours_card_cta: 'Pray the Hours', hours_subtitle: 'Office of Readings, Morning, Daytime, Evening and Night Prayer for every day, in the Roman and Ambrosian rites (texts in Italian).',
         sec_prayers_text: 'Everyday prayers and a guide to the Rosary with today\'s mysteries.',
         verse_eyebrow: 'Verse of the day',
@@ -46,6 +48,7 @@
         contact_title: 'Write to us', contact_subtitle: 'For questions, suggestions or reflections, you can contact us here.',
 
         footer_about: 'The Catholic faith explained simply: Bible, liturgy, Church and catechism.',
+        glossary_eyebrow: "Words of faith", glossary_subtitle: "The words you hear at Mass, in catechism and when reading the Bible, explained simply.", glossary_filter_label: "Search for a word", glossary_filter_ph: "Search for a word…", resume_eyebrow: "Pick up where you left off", resume_cta: "Continue reading", contact_subtitle_home: "Questions, suggestions or a mistake to report? You will find how to contact us on the About us page.", contact_cta: "Contact us", sec_hours_text: "Morning Prayer, Evening Prayer, Night Prayer and the other hours: the prayer of the Church for every day.", sec_calendar_text: "The whole month at a glance: seasons, feasts, saints and colours.", hours_card_title: "Liturgy of the Hours", day_today: "Today", cal_subtitle: "The whole month at a glance: season, feasts, saints and liturgical colour of every day.", cal_note: "Season and colour are calculated by the site; saints and the titles of celebrations come from official sources, when available. Tap a day to open its readings and prayers.",
         footer_discover: 'Discover', footer_learn: 'Learn', footer_info: 'Info', footer_glossary: 'Glossary',
 
         commentary_title: 'Commentary for young people', commentary_loading: 'Commentary not yet available.',

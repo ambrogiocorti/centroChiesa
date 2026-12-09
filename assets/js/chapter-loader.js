@@ -25,6 +25,20 @@
         return list;
     }
 
+    // Versetti evidenziati: capitolo.html?libro=gen&cap=3&hl=9-15,20 (link dalle letture del giorno)
+    function highlight() {
+        var hl = CC.param('hl'), first = null;
+        if (hl) hl.split(',').forEach(function (part) {
+            var r = part.split('-'), a = parseInt(r[0], 10), z = parseInt(r[1] || r[0], 10);
+            for (var n = a; n <= z; n++) {
+                var el = document.getElementById('v' + n);
+                if (el) { el.classList.add('verse-hl'); if (!first) first = el; }
+            }
+        });
+        var target = location.hash ? document.getElementById(location.hash.slice(1)) : first;
+        if (target) setTimeout(function () { target.scrollIntoView({ block: 'center' }); }, 50);
+    }
+
     function chapterUrl(id, c) { return 'capitolo.html?libro=' + encodeURIComponent(id) + '&cap=' + c; }
 
     function render() {
@@ -42,8 +56,26 @@
         titleEl.textContent = label;
         document.title = label + ' – Centro Chiesa';
 
-        var html = '<p class="breadcrumb"><a href="bibbia.html">' + (en ? 'Bible' : 'Bibbia') + '</a> › ' +
-            CC.escape(CC.t(data.found.group, 'nome')) + ' › ' + CC.escape(name) + '</p>';
+        var bc = document.getElementById('chapter-breadcrumb');
+        var bcHtml = '<a href="bibbia.html">' + (en ? 'Bible' : 'Bibbia') + '</a> › ' +
+            '<a href="introduzione.html?id=' + encodeURIComponent(data.found.group.id) + '">' + CC.escape(CC.t(data.found.group, 'nome')) + '</a> › ' +
+            '<a href="introduzione.html?id=' + encodeURIComponent(b.id) + '">' + CC.escape(name) + '</a>';
+        var html = '';
+        if (bc) bc.innerHTML = bcHtml; else html = '<p class="breadcrumb">' + bcHtml + '</p>';
+        // Ultimo capitolo letto, per "Riprendi da dove eri" in Home e nella pagina Bibbia
+        try { localStorage.setItem('lastRead', JSON.stringify({ libro: b.id, cap: cap, t: Date.now() })); } catch (e) { /* */ }
+
+        // Navigazione tra capitoli
+        var books = allBooks(data.libri);
+        var idx = books.indexOf(b);
+        var prev = cap > 1 ? chapterUrl(b.id, cap - 1) : (idx > 0 ? chapterUrl(books[idx - 1].id, books[idx - 1].capitoli) : null);
+        var next = cap < b.capitoli ? chapterUrl(b.id, cap + 1) : (idx < books.length - 1 ? chapterUrl(books[idx + 1].id, 1) : null);
+        var navHtml = '<nav class="chapter-nav" aria-label="' + (en ? 'Chapters' : 'Capitoli') + '">' +
+            (prev ? '<a class="btn btn-secondary" href="' + prev + '">← ' + (en ? 'Previous' : 'Precedente') + '</a>' : '<span></span>') +
+            '<a class="btn btn-secondary" href="bibbia.html#libro-' + b.id + '">' + (en ? 'All chapters' : 'Tutti i capitoli') + '</a>' +
+            (next ? '<a class="btn btn-secondary" href="' + next + '">' + (en ? 'Next' : 'Successivo') + ' →</a>' : '<span></span>') +
+            '</nav>';
+        html += navHtml.replace('class="chapter-nav"', 'class="chapter-nav chapter-nav-top"');
 
         var c = data.commento;
         if (c) {
@@ -68,17 +100,9 @@
             (en ? 'Read ' : 'Leggi ') + CC.escape(label) + (en ? ' on BibbiaEDU' : ' su BibbiaEDU') + ' ↗</a>' +
             '<p>' + (en ? 'Official text of the Italian Bishops\' Conference (CEI 2008), on bibbiaedu.it.' : 'Testo ufficiale della Conferenza Episcopale Italiana (CEI 2008), su bibbiaedu.it.') + '</p></div>';
 
-        // Navigazione tra capitoli
-        var books = allBooks(data.libri);
-        var idx = books.indexOf(b);
-        var prev = cap > 1 ? chapterUrl(b.id, cap - 1) : (idx > 0 ? chapterUrl(books[idx - 1].id, books[idx - 1].capitoli) : null);
-        var next = cap < b.capitoli ? chapterUrl(b.id, cap + 1) : (idx < books.length - 1 ? chapterUrl(books[idx + 1].id, 1) : null);
-        html += '<nav class="chapter-nav" aria-label="' + (en ? 'Chapters' : 'Capitoli') + '">' +
-            (prev ? '<a class="btn btn-secondary" href="' + prev + '">← ' + (en ? 'Previous' : 'Precedente') + '</a>' : '<span></span>') +
-            '<a class="btn btn-secondary" href="bibbia.html#libro-' + b.id + '">' + (en ? 'All chapters' : 'Tutti i capitoli') + '</a>' +
-            (next ? '<a class="btn btn-secondary" href="' + next + '">' + (en ? 'Next' : 'Successivo') + ' →</a>' : '<span></span>') +
-            '</nav>';
+        html += navHtml;
         textEl.innerHTML = html;
+        highlight();
 
         if (c) {
             var ch = CC.t(c, 'commento').map(function (p) { return '<p>' + CC.escape(p) + '</p>'; }).join('');

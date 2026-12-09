@@ -4,7 +4,8 @@
   "titolo": "Il Papa",
   "descrizione": [
    "Il Papa è il vescovo di Roma e il successore dell'apostolo Pietro. Per i cattolici è il segno visibile dell'unità di tutta la Chiesa: insieme ai vescovi custodisce la fede e guida il popolo di Dio.",
-   "Viene eletto dai cardinali riuniti in conclave e resta in carica a vita, salvo rinuncia, come ha fatto Benedetto XVI nel 2013. Dall'8 maggio 2025 il Papa è Leone XIV (Robert Francis Prevost), primo Papa nato negli Stati Uniti."
+   "Viene eletto dai cardinali riuniti in conclave e resta in carica a vita, salvo rinuncia, come ha fatto Benedetto XVI nel 2013. Dall'8 maggio 2025 il Papa è Leone XIV (Robert Francis Prevost), primo Papa nato negli Stati Uniti.",
+   "Il Papa non è un capo politico ma un pastore: il suo compito principale è «confermare i fratelli nella fede», come Gesù chiese a Pietro (Lc 22,32). Lo fa predicando, scrivendo documenti, visitando le Chiese nel mondo e incontrando ogni settimana i fedeli in piazza San Pietro."
   ],
   "curiosita": "Tra i titoli del Papa c'è \"Servo dei servi di Dio\": un'espressione usata già da san Gregorio Magno per ricordare che l'autorità nella Chiesa è un servizio.",
   "elenco": [
@@ -16,7 +17,6 @@
   ],
   "correlati": [
    "conclaves",
-   "sede-vacante",
    "cardinals",
    "curia"
   ],
@@ -25,7 +25,8 @@
   "titolo_en": "The Pope",
   "descrizione_en": [
    "The Pope is the Bishop of Rome and the successor of the Apostle Peter. For Catholics he is the visible sign of the unity of the whole Church: together with the bishops he guards the faith and guides the people of God.",
-   "He is elected by the cardinals gathered in conclave and remains in office for life, unless he resigns, as Benedict XVI did in 2013. Since 8 May 2025 the Pope has been Leo XIV (Robert Francis Prevost), the first Pope born in the United States."
+   "He is elected by the cardinals gathered in conclave and remains in office for life, unless he resigns, as Benedict XVI did in 2013. Since 8 May 2025 the Pope has been Leo XIV (Robert Francis Prevost), the first Pope born in the United States.",
+   "The Pope is not a political leader but a shepherd: his main task is to «strengthen his brothers in the faith», as Jesus asked Peter (Lk 22:32). He does so by preaching, writing documents, visiting the Churches around the world and meeting the faithful in Saint Peter's Square every week."
   ],
   "curiosita_en": "Among the Pope's titles is \"Servant of the servants of God\": an expression already used by Saint Gregory the Great to recall that authority in the Church is a service.",
   "elenco_en": [
@@ -42,7 +43,8 @@
   "titolo": "I Cardinali",
   "descrizione": [
    "I cardinali sono i più stretti collaboratori del Papa. Insieme formano il Collegio cardinalizio, che lo consiglia nelle questioni più importanti e, quando la sede di Pietro è vacante, elegge il nuovo Papa.",
-   "Solo i cardinali che non hanno ancora compiuto 80 anni entrano in conclave e votano. Molti guidano grandi diocesi del mondo, altri lavorano nella Curia romana."
+   "Solo i cardinali che non hanno ancora compiuto 80 anni entrano in conclave e votano. Molti guidano grandi diocesi del mondo, altri lavorano nella Curia romana.",
+   "Il colore rosso dei cardinali ricorda che devono essere pronti a servire la Chiesa «fino all'effusione del sangue». Oggi i cardinali vengono da tutti i continenti: un segno che la Chiesa è davvero universale."
   ],
   "curiosita": "Il colore rosso dell'abito dei cardinali ricorda che devono essere pronti a servire la Chiesa fino a dare la vita, \"fino all'effusione del sangue\".",
   "elenco": [
@@ -61,7 +63,8 @@
   "titolo_en": "The Cardinals",
   "descrizione_en": [
    "The cardinals are the Pope's closest collaborators. Together they form the College of Cardinals, which advises him on the most important matters and, when the See of Peter is vacant, elects the new Pope.",
-   "Only cardinals who have not yet turned 80 enter the conclave and vote. Many lead large dioceses around the world, others work in the Roman Curia."
+   "Only cardinals who have not yet turned 80 enter the conclave and vote. Many lead large dioceses around the world, others work in the Roman Curia.",
+   "The red worn by cardinals recalls that they must be ready to serve the Church «even to the shedding of blood». Today cardinals come from every continent: a sign that the Church is truly universal."
   ],
   "curiosita_en": "The red colour of the cardinals' robes recalls that they must be ready to serve the Church even to the point of giving their lives, \"even to the shedding of blood\".",
   "elenco_en": [
@@ -72,76 +75,13 @@
   ],
   "fonti_en": "Code of Canon Law, cann. 349-359"
  },
- "patriarchs": {
-  "sezione": "Persone · Gerarchia",
-  "titolo": "I Patriarchi",
-  "descrizione": [
-   "Il patriarca è il vescovo che guida una delle Chiese più antiche, nate nei primi secoli del cristianesimo. Nelle Chiese cattoliche orientali il patriarca, insieme al suo sinodo, ha un'autorità ampia sulla propria Chiesa.",
-   "Nella Chiesa latina il titolo di patriarca è invece soprattutto onorifico e legato alla storia di alcune sedi."
-  ],
-  "curiosita": "In Italia c'è un patriarca: il patriarca di Venezia. Tre patriarchi di Venezia nel Novecento sono diventati Papa: Pio X, Giovanni XXIII e Giovanni Paolo I.",
-  "elenco": [
-   "Patriarcato maronita (Libano)",
-   "Patriarcato copto cattolico di Alessandria",
-   "Patriarcato melchita greco-cattolico",
-   "Patriarcato caldeo di Babilonia (Iraq)",
-   "Patriarcati latini: Venezia, Lisbona, Gerusalemme, Indie Orientali"
-  ],
-  "correlati": [
-   "majorarchbishops",
-   "dioceses-rites"
-  ],
-  "sezione_en": "People · Hierarchy",
-  "titolo_en": "The Patriarchs",
-  "descrizione_en": [
-   "A patriarch is the bishop who leads one of the most ancient Churches, born in the first centuries of Christianity. In the Eastern Catholic Churches the patriarch, together with his synod, has broad authority over his own Church.",
-   "In the Latin Church, instead, the title of patriarch is mainly honorary and linked to the history of certain sees."
-  ],
-  "curiosita_en": "There is a patriarch in Italy: the Patriarch of Venice. Three Patriarchs of Venice in the twentieth century became Pope: Pius X, John XXIII and John Paul I.",
-  "elenco_en": [
-   "Maronite Patriarchate (Lebanon)",
-   "Coptic Catholic Patriarchate of Alexandria",
-   "Melkite Greek Catholic Patriarchate",
-   "Chaldean Patriarchate of Babylon (Iraq)",
-   "Latin patriarchates: Venice, Lisbon, Jerusalem, East Indies"
-  ]
- },
- "majorarchbishops": {
-  "sezione": "Persone · Gerarchia",
-  "titolo": "Gli Arcivescovi maggiori",
-  "descrizione": [
-   "L'arcivescovo maggiore guida una Chiesa cattolica orientale che ha un'organizzazione simile a un patriarcato, ma senza il titolo di patriarca. Ha quasi le stesse responsabilità di un patriarca nei confronti della sua Chiesa."
-  ],
-  "curiosita": "La Chiesa greco-cattolica ucraina, guidata da un arcivescovo maggiore, è la più grande tra le Chiese cattoliche orientali.",
-  "elenco": [
-   "Chiesa greco-cattolica ucraina",
-   "Chiesa siro-malabarese (India)",
-   "Chiesa siro-malankarese (India)",
-   "Chiesa greco-cattolica romena"
-  ],
-  "correlati": [
-   "patriarchs",
-   "dioceses-rites"
-  ],
-  "sezione_en": "People · Hierarchy",
-  "titolo_en": "Major Archbishops",
-  "descrizione_en": [
-   "A major archbishop leads an Eastern Catholic Church organised much like a patriarchate, but without the title of patriarch. He has almost the same responsibilities as a patriarch towards his Church."
-  ],
-  "curiosita_en": "The Ukrainian Greek Catholic Church, led by a major archbishop, is the largest of the Eastern Catholic Churches.",
-  "elenco_en": [
-   "Ukrainian Greek Catholic Church",
-   "Syro-Malabar Church (India)",
-   "Syro-Malankara Church (India)",
-   "Romanian Greek Catholic Church"
-  ]
- },
  "prelates": {
   "sezione": "Persone · Gerarchia",
   "titolo": "Arcivescovi e vescovi",
   "descrizione": [
    "Il vescovo è il successore degli apostoli: guida una diocesi, ordina sacerdoti e diaconi, insegna la fede e celebra i sacramenti. Un arcivescovo guida un'arcidiocesi, spesso a capo di una provincia ecclesiastica con altre diocesi vicine.",
-   "Ci sono anche vescovi ausiliari, che aiutano il vescovo di una grande diocesi, e vescovi coadiutori, che gli succederanno."
+   "Ci sono anche vescovi ausiliari, che aiutano il vescovo di una grande diocesi, e vescovi coadiutori, che gli succederanno.",
+   "Il vescovo è il pastore della Chiesa locale: è lui che celebra la Cresima, consacra gli oli santi il Giovedì Santo e ordina i nuovi preti. Quando un vescovo compie 75 anni presenta al Papa la rinuncia, e il Papa decide quando accettarla."
   ],
   "curiosita": "Al compimento dei 75 anni ogni vescovo diocesano presenta al Papa la rinuncia al proprio incarico.",
   "elenco": [
@@ -151,16 +91,15 @@
    "Ogni cinque anni circa va a Roma per la visita \"ad limina\""
   ],
   "correlati": [
-   "cathedrals",
-   "mottos",
-   "bishops-conferences"
+   "cathedrals"
   ],
   "fonti": "Codice di Diritto Canonico, cann. 375-411",
   "sezione_en": "People · Hierarchy",
   "titolo_en": "Archbishops and bishops",
   "descrizione_en": [
    "A bishop is a successor of the apostles: he leads a diocese, ordains priests and deacons, teaches the faith and celebrates the sacraments. An archbishop leads an archdiocese, often at the head of an ecclesiastical province with other neighbouring dioceses.",
-   "There are also auxiliary bishops, who help the bishop of a large diocese, and coadjutor bishops, who will succeed him."
+   "There are also auxiliary bishops, who help the bishop of a large diocese, and coadjutor bishops, who will succeed him.",
+   "The bishop is the shepherd of the local Church: he celebrates Confirmation, consecrates the holy oils on Holy Thursday and ordains new priests. When a bishop turns 75 he offers his resignation to the Pope, who decides when to accept it."
   ],
   "curiosita_en": "On turning 75, every diocesan bishop submits his resignation from office to the Pope.",
   "elenco_en": [
@@ -171,42 +110,13 @@
   ],
   "fonti_en": "Code of Canon Law, cann. 375-411"
  },
- "mottos": {
-  "sezione": "Persone · Gerarchia",
-  "titolo": "Motti episcopali",
-  "descrizione": [
-   "Quando diventa vescovo, il sacerdote sceglie un motto: una breve frase, spesso in latino e tratta dalla Bibbia o dai Padri della Chiesa, che riassume il suo programma di vita. Il motto compare nello stemma insieme ai simboli scelti."
-  ],
-  "curiosita": "Il motto di Leone XIV è \"In Illo uno unum\" (\"In Colui che è uno, siamo uno\"), una frase di sant'Agostino.",
-  "elenco": [
-   "Giovanni Paolo II: \"Totus tuus\"",
-   "Benedetto XVI: \"Cooperatores veritatis\"",
-   "Francesco: \"Miserando atque eligendo\"",
-   "Leone XIV: \"In Illo uno unum\""
-  ],
-  "correlati": [
-   "prelates",
-   "pope"
-  ],
-  "sezione_en": "People · Hierarchy",
-  "titolo_en": "Episcopal mottos",
-  "descrizione_en": [
-   "When he becomes a bishop, a priest chooses a motto: a short phrase, often in Latin and taken from the Bible or the Fathers of the Church, that sums up his programme of life. The motto appears on his coat of arms together with the symbols he has chosen."
-  ],
-  "curiosita_en": "Leo XIV's motto is \"In Illo uno unum\" (\"In the One, we are one\"), a phrase of Saint Augustine.",
-  "elenco_en": [
-   "John Paul II: \"Totus tuus\"",
-   "Benedict XVI: \"Cooperatores veritatis\"",
-   "Francis: \"Miserando atque eligendo\"",
-   "Leo XIV: \"In Illo uno unum\""
-  ]
- },
  "saints": {
   "sezione": "Persone · Santi e liturgia",
   "titolo": "I Santi",
   "descrizione": [
    "I santi sono uomini e donne che hanno vissuto il Vangelo in modo esemplare e che la Chiesa riconosce in paradiso con Dio. Sono modelli da imitare e amici a cui chiedere preghiere.",
-   "Il cammino verso la canonizzazione passa per alcune tappe: Servo di Dio, Venerabile, Beato e infine Santo. Di norma servono miracoli riconosciuti dopo un attento esame."
+   "Il cammino verso la canonizzazione passa per alcune tappe: Servo di Dio, Venerabile, Beato e infine Santo. Di norma servono miracoli riconosciuti dopo un attento esame.",
+   "Santi non si nasce: si diventa giorno dopo giorno, cercando di amare Dio e il prossimo nelle cose di tutti i giorni. Per questo la Chiesa parla di «santi della porta accanto»: genitori, nonni, amici che vivono il Vangelo senza far rumore. Ogni giorno dell'anno ricorda uno o più santi, che puoi trovare nella pagina Oggi."
   ],
   "curiosita": "Il 1° novembre la Chiesa festeggia Tutti i Santi: non solo quelli famosi, ma tutte le persone sante che non conosciamo per nome.",
   "elenco": [
@@ -216,17 +126,15 @@
    "San Carlo Acutis e san Pier Giorgio Frassati, canonizzati nel 2025"
   ],
   "correlati": [
-   "beati",
-   "doctors",
-   "martyrology",
-   "calendar"
+   "doctors"
   ],
   "fonti": "Catechismo della Chiesa Cattolica, nn. 828, 956-957",
   "sezione_en": "People · Saints and liturgy",
   "titolo_en": "The Saints",
   "descrizione_en": [
    "Saints are men and women who lived the Gospel in an exemplary way and whom the Church recognises as being in heaven with God. They are models to imitate and friends to ask for prayers.",
-   "The path to canonisation goes through several stages: Servant of God, Venerable, Blessed and finally Saint. As a rule, miracles recognised after careful examination are required."
+   "The path to canonisation goes through several stages: Servant of God, Venerable, Blessed and finally Saint. As a rule, miracles recognised after careful examination are required.",
+   "Nobody is born a saint: we become saints day by day, trying to love God and our neighbour in everyday life. That is why the Church speaks of «saints next door»: parents, grandparents and friends who live the Gospel quietly. Every day of the year remembers one or more saints, whom you can find on the Today page."
   ],
   "curiosita_en": "On 1 November the Church celebrates All Saints: not only the famous ones, but all the holy people we do not know by name.",
   "elenco_en": [
@@ -237,41 +145,12 @@
   ],
   "fonti_en": "Catechism of the Catholic Church, nos. 828, 956-957"
  },
- "beati": {
-  "sezione": "Persone · Santi e liturgia",
-  "titolo": "I Beati",
-  "descrizione": [
-   "Il beato è una persona di cui la Chiesa ha riconosciuto le virtù eroiche o il martirio, e che può essere venerata pubblicamente, di solito in una diocesi, in un Paese o in una famiglia religiosa. La beatificazione è il passo che precede la canonizzazione."
-  ],
-  "curiosita": "Per beatificare un martire non serve un miracolo: basta riconoscere che è stato ucciso in odio alla fede.",
-  "elenco": [
-   "Beata Chiara \"Luce\" Badano, giovane di Sassello",
-   "Beato Pino Puglisi, sacerdote ucciso dalla mafia",
-   "Beato Rosario Livatino, magistrato",
-   "Beati martiri di molte epoche e Paesi"
-  ],
-  "correlati": [
-   "saints",
-   "martyrology"
-  ],
-  "sezione_en": "People · Saints and liturgy",
-  "titolo_en": "The Blessed",
-  "descrizione_en": [
-   "A Blessed is a person whose heroic virtues or martyrdom the Church has recognised, and who may be venerated publicly, usually in a diocese, a country or a religious family. Beatification is the step that comes before canonisation."
-  ],
-  "curiosita_en": "No miracle is needed to beatify a martyr: it is enough to recognise that he or she was killed out of hatred for the faith.",
-  "elenco_en": [
-   "Blessed Chiara \"Luce\" Badano, a young woman from Sassello",
-   "Blessed Pino Puglisi, a priest killed by the Mafia",
-   "Blessed Rosario Livatino, a magistrate",
-   "Blessed martyrs of many ages and countries"
-  ]
- },
  "doctors": {
   "sezione": "Persone · Santi e liturgia",
   "titolo": "I Dottori della Chiesa",
   "descrizione": [
-   "Dottore della Chiesa è un titolo che il Papa conferisce a santi che hanno dato un contributo particolarmente profondo alla comprensione della fede con i loro scritti e il loro insegnamento."
+   "Dottore della Chiesa è un titolo che il Papa conferisce a santi che hanno dato un contributo particolarmente profondo alla comprensione della fede con i loro scritti e il loro insegnamento.",
+   "Oggi i Dottori della Chiesa sono 38. Tra loro ci sono vescovi, monaci, religiose e anche una giovane suora morta a 24 anni, santa Teresa di Lisieux: per capire Dio non servono solo grandi studi, ma un cuore che si lascia insegnare."
   ],
   "curiosita": "Tra i Dottori della Chiesa ci sono quattro donne: Teresa d'Avila, Caterina da Siena, Teresa di Lisieux e Ildegarda di Bingen. L'ultimo dottore proclamato è san John Henry Newman (2025).",
   "elenco": [
@@ -288,7 +167,8 @@
   "sezione_en": "People · Saints and liturgy",
   "titolo_en": "The Doctors of the Church",
   "descrizione_en": [
-   "Doctor of the Church is a title the Pope confers on saints who, through their writings and teaching, have made a particularly deep contribution to the understanding of the faith."
+   "Doctor of the Church is a title the Pope confers on saints who, through their writings and teaching, have made a particularly deep contribution to the understanding of the faith.",
+   "Today there are 38 Doctors of the Church. Among them are bishops, monks, religious sisters and even a young nun who died at 24, Saint Thérèse of Lisieux: to understand God you need not only great learning but a heart willing to be taught."
   ],
   "curiosita_en": "There are four women among the Doctors of the Church: Teresa of Ávila, Catherine of Siena, Thérèse of Lisieux and Hildegard of Bingen. The most recently proclaimed doctor is Saint John Henry Newman (2025).",
   "elenco_en": [
@@ -299,204 +179,12 @@
    "Saint Irenaeus of Lyon, \"doctor of unity\""
   ]
  },
- "calendar": {
-  "sezione": "Persone · Santi e liturgia",
-  "titolo": "Il Calendario liturgico",
-  "descrizione": [
-   "L'anno liturgico è il modo in cui la Chiesa ripercorre durante l'anno tutta la vita di Gesù. Inizia con l'Avvento e prosegue con Natale, Tempo ordinario, Quaresima, Triduo pasquale e Tempo di Pasqua, fino alla Pentecoste.",
-   "Ogni tempo ha un colore e un clima propri: attesa, gioia, conversione, festa. Nei giorni dell'anno si ricordano anche i santi."
-  ],
-  "curiosita": "La data di Pasqua cambia ogni anno: è la domenica dopo il primo plenilunio di primavera, e da essa dipendono Quaresima, Ascensione e Pentecoste.",
-  "elenco": [
-   "Avvento: attesa del Natale (viola)",
-   "Natale: Dio si fa uomo (bianco)",
-   "Quaresima: conversione (viola)",
-   "Pasqua: risurrezione (bianco)",
-   "Tempo ordinario: crescere nella fede (verde)"
-  ],
-  "correlati": [
-   "celebrations",
-   "commemorations",
-   "martyrology"
-  ],
-  "sezione_en": "People · Saints and liturgy",
-  "titolo_en": "The liturgical calendar",
-  "descrizione_en": [
-   "The liturgical year is the way the Church goes through the whole life of Jesus over the course of a year. It begins with Advent and continues with Christmas, Ordinary Time, Lent, the Easter Triduum and Easter Time, up to Pentecost.",
-   "Each season has its own colour and mood: waiting, joy, conversion, celebration. The saints are also remembered on the days of the year."
-  ],
-  "curiosita_en": "The date of Easter changes every year: it is the Sunday after the first full moon of spring, and Lent, the Ascension and Pentecost all depend on it.",
-  "elenco_en": [
-   "Advent: waiting for Christmas (violet)",
-   "Christmas: God becomes man (white)",
-   "Lent: conversion (violet)",
-   "Easter: resurrection (white)",
-   "Ordinary Time: growing in faith (green)"
-  ]
- },
- "martyrology": {
-  "sezione": "Persone · Santi e liturgia",
-  "titolo": "Il Martirologio romano",
-  "descrizione": [
-   "Il Martirologio romano è il libro liturgico che elenca, giorno per giorno, i santi e i beati ricordati dalla Chiesa, con una breve notizia su ciascuno. Nonostante il nome, non contiene solo martiri."
-  ],
-  "curiosita": "In molti monasteri si legge ogni giorno l'elenco dei santi del giorno seguente, così da prepararsi a ricordarli.",
-  "elenco": [
-   "Contiene migliaia di santi e beati",
-   "Organizzato secondo i giorni del calendario",
-   "Edizione rinnovata dopo il Concilio Vaticano II",
-   "Viene aggiornato con le nuove canonizzazioni"
-  ],
-  "correlati": [
-   "saints",
-   "calendar"
-  ],
-  "sezione_en": "People · Saints and liturgy",
-  "titolo_en": "The Roman Martyrology",
-  "descrizione_en": [
-   "The Roman Martyrology is the liturgical book that lists, day by day, the saints and blessed remembered by the Church, with a short note on each. Despite its name, it does not contain only martyrs."
-  ],
-  "curiosita_en": "In many monasteries the list of the next day's saints is read every day, so as to prepare to remember them.",
-  "elenco_en": [
-   "It contains thousands of saints and blessed",
-   "Arranged according to the days of the calendar",
-   "A renewed edition after the Second Vatican Council",
-   "It is updated with new canonisations"
-  ]
- },
- "countries": {
-  "sezione": "Luoghi · Territori ecclesiali",
-  "titolo": "La Chiesa nei Paesi",
-  "descrizione": [
-   "La Chiesa cattolica è presente in quasi tutti i Paesi del mondo, con forme diverse: diocesi stabili dove la fede è radicata da secoli, territori di missione dove la comunità è giovane o piccola.",
-   "La Santa Sede intrattiene relazioni diplomatiche con la grande maggioranza degli Stati."
-  ],
-  "curiosita": "Il Paese con il maggior numero di cattolici è il Brasile.",
-  "elenco": [
-   "Europa: le Chiese di più antica tradizione",
-   "America Latina: la maggior parte dei cattolici del mondo",
-   "Africa: la Chiesa che cresce più rapidamente",
-   "Asia: comunità spesso minoritarie ma vivaci"
-  ],
-  "correlati": [
-   "statistics",
-   "dioceses-continents",
-   "nunciatures"
-  ],
-  "sezione_en": "Places · Church territories",
-  "titolo_en": "The Church around the world",
-  "descrizione_en": [
-   "The Catholic Church is present in almost every country in the world, in different forms: established dioceses where the faith has been rooted for centuries, mission territories where the community is young or small.",
-   "The Holy See maintains diplomatic relations with the great majority of States."
-  ],
-  "curiosita_en": "The country with the largest number of Catholics is Brazil.",
-  "elenco_en": [
-   "Europe: the Churches of the most ancient tradition",
-   "Latin America: most of the world's Catholics",
-   "Africa: the fastest-growing Church",
-   "Asia: communities that are often minorities but lively"
-  ]
- },
- "statistics": {
-  "sezione": "Luoghi · Territori ecclesiali",
-  "titolo": "Le Statistiche",
-  "descrizione": [
-   "Ogni anno la Santa Sede pubblica dati sulla Chiesa nel mondo: numero di battezzati, vescovi, sacerdoti, religiosi, catechisti, parrocchie e istituzioni educative e caritative.",
-   "Secondo i dati più recenti i cattolici sono circa 1,4 miliardi, quasi un abitante della Terra su sei."
-  ],
-  "curiosita": "Nel mondo i catechisti sono milioni: molti più dei sacerdoti. In tante zone di missione sono loro a tenere viva la comunità.",
-  "elenco": [
-   "Annuario Pontificio",
-   "Annuarium Statisticum Ecclesiae",
-   "Dati di parrocchie, scuole, ospedali e opere di carità"
-  ],
-  "correlati": [
-   "countries",
-   "dioceses-continents"
-  ],
-  "fonti": "Annuarium Statisticum Ecclesiae (Ufficio centrale di statistica della Chiesa)",
-  "sezione_en": "Places · Church territories",
-  "titolo_en": "Statistics",
-  "descrizione_en": [
-   "Every year the Holy See publishes data on the Church in the world: the number of baptised Catholics, bishops, priests, religious, catechists, parishes and educational and charitable institutions.",
-   "According to the latest data there are about 1.4 billion Catholics, almost one in six people on Earth."
-  ],
-  "curiosita_en": "There are millions of catechists in the world: many more than priests. In many mission areas they are the ones who keep the community alive.",
-  "elenco_en": [
-   "Pontifical Yearbook (Annuario Pontificio)",
-   "Annuarium Statisticum Ecclesiae",
-   "Data on parishes, schools, hospitals and charitable works"
-  ],
-  "fonti_en": "Annuarium Statisticum Ecclesiae (Central Office of Church Statistics)"
- },
- "dioceses-continents": {
-  "sezione": "Luoghi · Territori ecclesiali",
-  "titolo": "Diocesi per continente",
-  "descrizione": [
-   "La Chiesa è organizzata in circoscrizioni territoriali, per la maggior parte diocesi. In tutto il mondo sono oltre tremila, distribuite in tutti i continenti."
-  ],
-  "curiosita": "L'Italia, con più di 200 diocesi, è uno dei Paesi con il numero più alto di diocesi, perché molte risalgono ai primi secoli quando quasi ogni città aveva il suo vescovo.",
-  "elenco": [
-   "Africa",
-   "America",
-   "Asia",
-   "Europa",
-   "Oceania"
-  ],
-  "correlati": [
-   "dioceses-names",
-   "dioceses-types",
-   "countries"
-  ],
-  "sezione_en": "Places · Church territories",
-  "titolo_en": "Dioceses by continent",
-  "descrizione_en": [
-   "The Church is organised into territorial circumscriptions, most of which are dioceses. There are more than three thousand worldwide, spread across all the continents."
-  ],
-  "curiosita_en": "Italy, with more than 200 dioceses, is one of the countries with the highest number of dioceses, because many date back to the first centuries, when almost every city had its own bishop.",
-  "elenco_en": [
-   "Africa",
-   "America",
-   "Asia",
-   "Europe",
-   "Oceania"
-  ]
- },
- "dioceses-names": {
-  "sezione": "Luoghi · Territori ecclesiali",
-  "titolo": "Diocesi per nome",
-  "descrizione": [
-   "Una diocesi prende di solito il nome della città in cui si trova la cattedrale, sede del vescovo. Quando due antiche diocesi vengono unite, il nome può essere doppio o triplo."
-  ],
-  "curiosita": "Alcune diocesi hanno nomi molto lunghi perché ricordano più sedi antiche unite insieme nel tempo.",
-  "elenco": [
-   "Arcidiocesi di Milano",
-   "Diocesi di Roma",
-   "Arcidiocesi di Napoli",
-   "Diocesi con nomi doppi, frutto di unioni"
-  ],
-  "correlati": [
-   "dioceses-types",
-   "diocese-changes"
-  ],
-  "sezione_en": "Places · Church territories",
-  "titolo_en": "Dioceses by name",
-  "descrizione_en": [
-   "A diocese usually takes the name of the city where its cathedral, the bishop's seat, is located. When two ancient dioceses are united, the name may become double or triple."
-  ],
-  "curiosita_en": "Some dioceses have very long names because they recall several ancient sees united over time.",
-  "elenco_en": [
-   "Archdiocese of Milan",
-   "Diocese of Rome",
-   "Archdiocese of Naples",
-   "Dioceses with double names, the result of unions"
-  ]
- },
  "dioceses-types": {
   "sezione": "Luoghi · Territori ecclesiali",
   "titolo": "Tipi di diocesi",
   "descrizione": [
-   "Non tutte le circoscrizioni della Chiesa sono uguali. Accanto alle diocesi esistono forme pensate per situazioni particolari: territori di missione, militari, fedeli di un rito diverso, comunità senza un territorio definito."
+   "Non tutte le circoscrizioni della Chiesa sono uguali. Accanto alle diocesi esistono forme pensate per situazioni particolari: territori di missione, militari, fedeli di un rito diverso, comunità senza un territorio definito.",
+   "La forma più comune resta la diocesi, guidata da un vescovo e divisa in parrocchie. In Italia le diocesi sono più di 220. La diocesi di Milano, una delle più grandi al mondo, segue il rito ambrosiano, mentre quasi tutte le altre seguono il rito romano."
   ],
   "curiosita": "L'ordinariato militare si occupa della cura pastorale di soldati e famiglie, ovunque si trovino.",
   "elenco": [
@@ -506,15 +194,13 @@
    "Ordinariato militare e ordinariato personale",
    "Eparchia ed esarcato (Chiese orientali)"
   ],
-  "correlati": [
-   "dioceses-rites",
-   "dioceses-continents"
-  ],
+  "correlati": [],
   "fonti": "Codice di Diritto Canonico, cann. 368-374",
   "sezione_en": "Places · Church territories",
   "titolo_en": "Types of dioceses",
   "descrizione_en": [
-   "Not all of the Church's circumscriptions are the same. Alongside dioceses there are forms designed for particular situations: mission territories, the military, faithful of a different rite, communities without a defined territory."
+   "Not all of the Church's circumscriptions are the same. Alongside dioceses there are forms designed for particular situations: mission territories, the military, faithful of a different rite, communities without a defined territory.",
+   "The most common form is still the diocese, led by a bishop and divided into parishes. Italy has more than 220 dioceses. The diocese of Milan, one of the largest in the world, follows the Ambrosian rite, while almost all the others follow the Roman rite."
   ],
   "curiosita_en": "The military ordinariate provides pastoral care for soldiers and their families, wherever they are.",
   "elenco_en": [
@@ -526,106 +212,12 @@
   ],
   "fonti_en": "Code of Canon Law, cann. 368-374"
  },
- "dioceses-rites": {
-  "sezione": "Luoghi · Territori ecclesiali",
-  "titolo": "Diocesi per rito",
-  "descrizione": [
-   "La Chiesa cattolica è una comunione di 24 Chiese: la Chiesa latina e 23 Chiese cattoliche orientali. Tutte condividono la stessa fede e sono in comunione con il Papa, ma celebrano con tradizioni liturgiche diverse.",
-   "Anche nella Chiesa latina esistono riti particolari, come il rito ambrosiano a Milano."
-  ],
-  "curiosita": "Il rito ambrosiano prende il nome da sant'Ambrogio e ha, ad esempio, un Avvento di sei settimane invece di quattro.",
-  "elenco": [
-   "Tradizione bizantina",
-   "Tradizione alessandrina (copti, etiopi)",
-   "Tradizione antiochena (maroniti, siri, siro-malankaresi)",
-   "Tradizione armena",
-   "Tradizione caldea (caldei, siro-malabaresi)"
-  ],
-  "correlati": [
-   "patriarchs",
-   "majorarchbishops",
-   "dioceses-types"
-  ],
-  "sezione_en": "Places · Church territories",
-  "titolo_en": "Dioceses by rite",
-  "descrizione_en": [
-   "The Catholic Church is a communion of 24 Churches: the Latin Church and 23 Eastern Catholic Churches. They all share the same faith and are in communion with the Pope, but they celebrate with different liturgical traditions.",
-   "Within the Latin Church there are also particular rites, such as the Ambrosian rite in Milan."
-  ],
-  "curiosita_en": "The Ambrosian rite takes its name from Saint Ambrose and has, for example, an Advent of six weeks instead of four.",
-  "elenco_en": [
-   "Byzantine tradition",
-   "Alexandrian tradition (Copts, Ethiopians)",
-   "Antiochene tradition (Maronites, Syrians, Syro-Malankarese)",
-   "Armenian tradition",
-   "Chaldean tradition (Chaldeans, Syro-Malabarese)"
-  ]
- },
- "vacant-sees": {
-  "sezione": "Luoghi · Territori ecclesiali",
-  "titolo": "Sedi vacanti",
-  "descrizione": [
-   "Una diocesi è \"vacante\" quando non ha un vescovo: per la morte del vescovo, per l'accettazione della sua rinuncia o per il suo trasferimento in un'altra sede. In attesa del nuovo vescovo la diocesi è guidata da un amministratore."
-  ],
-  "curiosita": "L'amministratore diocesano viene eletto entro otto giorni dal collegio dei consultori, un gruppo di sacerdoti della diocesi.",
-  "elenco": [
-   "Morte del vescovo",
-   "Rinuncia accettata dal Papa",
-   "Trasferimento ad altra sede",
-   "Nomina di un amministratore"
-  ],
-  "correlati": [
-   "sede-vacante",
-   "prelates"
-  ],
-  "fonti": "Codice di Diritto Canonico, cann. 416-430",
-  "sezione_en": "Places · Church territories",
-  "titolo_en": "Vacant sees",
-  "descrizione_en": [
-   "A diocese is \"vacant\" when it has no bishop: because of the bishop's death, the acceptance of his resignation or his transfer to another see. While waiting for the new bishop, the diocese is led by an administrator."
-  ],
-  "curiosita_en": "The diocesan administrator is elected within eight days by the college of consultors, a group of priests of the diocese.",
-  "elenco_en": [
-   "Death of the bishop",
-   "Resignation accepted by the Pope",
-   "Transfer to another see",
-   "Appointment of an administrator"
-  ],
-  "fonti_en": "Code of Canon Law, cann. 416-430"
- },
- "titular-sees": {
-  "sezione": "Luoghi · Territori ecclesiali",
-  "titolo": "Sedi titolari",
-  "descrizione": [
-   "Le sedi titolari sono antiche diocesi che oggi non esistono più come comunità organizzate, spesso in Nord Africa o in Medio Oriente. Il loro nome viene assegnato ai vescovi che non guidano una diocesi, come i vescovi ausiliari, i nunzi o chi lavora nella Curia."
-  ],
-  "curiosita": "In questo modo la memoria di Chiese antichissime, scomparse da secoli, continua a vivere nel titolo di un vescovo di oggi.",
-  "elenco": [
-   "Vescovi ausiliari",
-   "Nunzi apostolici",
-   "Vescovi della Curia romana"
-  ],
-  "correlati": [
-   "prelates",
-   "nunciatures"
-  ],
-  "sezione_en": "Places · Church territories",
-  "titolo_en": "Titular sees",
-  "descrizione_en": [
-   "Titular sees are ancient dioceses that no longer exist as organised communities, often in North Africa or the Middle East. Their names are assigned to bishops who do not lead a diocese, such as auxiliary bishops, nuncios or those who work in the Curia."
-  ],
-  "curiosita_en": "In this way the memory of very ancient Churches, which disappeared centuries ago, lives on in the title of a bishop today.",
-  "elenco_en": [
-   "Auxiliary bishops",
-   "Apostolic nuncios",
-   "Bishops of the Roman Curia"
-  ]
- },
  "cathedrals": {
   "sezione": "Luoghi · Chiese e istituzioni",
   "titolo": "Le Cattedrali",
   "descrizione": [
-   "La cattedrale è la chiesa principale di una diocesi: lì si trova la cattedra, il seggio del vescovo, segno del suo compito di insegnare e guidare. Per questo è considerata la chiesa madre di tutte le parrocchie della diocesi."
+   "La cattedrale è la chiesa principale di una diocesi: lì si trova la cattedra, il seggio del vescovo, segno del suo compito di insegnare e guidare. Per questo è considerata la chiesa madre di tutte le parrocchie della diocesi.",
+   "Ogni anno la Chiesa celebra l'anniversario della dedicazione della cattedrale: è la festa della «casa» di tutta la diocesi. La cattedrale del Papa non è San Pietro, come molti pensano, ma San Giovanni in Laterano."
   ],
   "curiosita": "La cattedrale di Roma non è San Pietro, ma San Giovanni in Laterano, chiamata \"madre e capo di tutte le chiese di Roma e del mondo\".",
   "elenco": [
@@ -642,7 +234,8 @@
   "sezione_en": "Places · Churches and institutions",
   "titolo_en": "Cathedrals",
   "descrizione_en": [
-   "The cathedral is the main church of a diocese: it holds the cathedra, the bishop's chair, a sign of his task of teaching and guiding. For this reason it is considered the mother church of all the parishes of the diocese."
+   "The cathedral is the main church of a diocese: it holds the cathedra, the bishop's chair, a sign of his task of teaching and guiding. For this reason it is considered the mother church of all the parishes of the diocese.",
+   "Every year the Church celebrates the anniversary of the dedication of the cathedral: it is the feast of the «home» of the whole diocese. The Pope's cathedral is not Saint Peter's, as many think, but Saint John Lateran."
   ],
   "curiosita_en": "The cathedral of Rome is not Saint Peter's, but Saint John Lateran, called \"mother and head of all the churches of Rome and of the world\".",
   "elenco_en": [
@@ -656,7 +249,8 @@
   "sezione": "Luoghi · Chiese e istituzioni",
   "titolo": "Le Basiliche",
   "descrizione": [
-   "Basilica è un titolo d'onore che il Papa concede a chiese importanti per storia, arte o vita spirituale. Le quattro basiliche maggiori si trovano a Roma; tutte le altre sono basiliche minori."
+   "Basilica è un titolo d'onore che il Papa concede a chiese importanti per storia, arte o vita spirituale. Le quattro basiliche maggiori si trovano a Roma; tutte le altre sono basiliche minori.",
+   "Nelle basiliche si riconoscono spesso due segni: l'ombrellino a strisce gialle e rosse (il conopeo) e il campanello (il tintinnabulum), che ricordano il legame con il Papa. Visitare una basilica è un modo per sentirsi parte della Chiesa intera."
   ],
   "curiosita": "Ogni basilica può esporre due simboli: l'ombrellino a strisce gialle e rosse (conopeo) e il tintinnabulo, un campanello montato su un'asta.",
   "elenco": [
@@ -674,7 +268,8 @@
   "sezione_en": "Places · Churches and institutions",
   "titolo_en": "Basilicas",
   "descrizione_en": [
-   "Basilica is a title of honour that the Pope grants to churches that are important for their history, art or spiritual life. The four major basilicas are in Rome; all the others are minor basilicas."
+   "Basilica is a title of honour that the Pope grants to churches that are important for their history, art or spiritual life. The four major basilicas are in Rome; all the others are minor basilicas.",
+   "In basilicas two signs are often visible: the yellow-and-red striped umbrella (the conopaeum) and the small bell (the tintinnabulum), which recall the link with the Pope. Visiting a basilica is a way to feel part of the whole Church."
   ],
   "curiosita_en": "Every basilica may display two symbols: the yellow and red striped umbrella (conopaeum) and the tintinnabulum, a small bell mounted on a pole.",
   "elenco_en": [
@@ -689,7 +284,8 @@
   "sezione": "Luoghi · Chiese e istituzioni",
   "titolo": "I Santuari",
   "descrizione": [
-   "Il santuario è una chiesa o un luogo sacro verso cui i fedeli vanno in pellegrinaggio, spesso legato a un'apparizione, a un santo o a una storia di fede particolare. Alcuni santuari sono riconosciuti come nazionali o internazionali."
+   "Il santuario è una chiesa o un luogo sacro verso cui i fedeli vanno in pellegrinaggio, spesso legato a un'apparizione, a un santo o a una storia di fede particolare. Alcuni santuari sono riconosciuti come nazionali o internazionali.",
+   "Andare in pellegrinaggio significa mettersi in cammino: lasciare per un po' la vita di tutti i giorni per incontrare Dio, pregare e affidargli le proprie domande. Molti giovani lo fanno a piedi, per esempio lungo il Cammino di Santiago o la Via Francigena."
   ],
   "curiosita": "La Santa Casa di Loreto, secondo la tradizione, è la casa di Nazareth in cui visse Maria.",
   "elenco": [
@@ -701,14 +297,14 @@
    "Guadalupe (Messico)"
   ],
   "correlati": [
-   "basilicas",
-   "celebrations"
+   "basilicas"
   ],
   "fonti": "Codice di Diritto Canonico, cann. 1230-1234",
   "sezione_en": "Places · Churches and institutions",
   "titolo_en": "Shrines",
   "descrizione_en": [
-   "A shrine is a church or holy place to which the faithful go on pilgrimage, often linked to an apparition, a saint or a particular story of faith. Some shrines are recognised as national or international."
+   "A shrine is a church or holy place to which the faithful go on pilgrimage, often linked to an apparition, a saint or a particular story of faith. Some shrines are recognised as national or international.",
+   "Going on pilgrimage means setting out on a journey: leaving everyday life for a while to meet God, pray and entrust him with our questions. Many young people do it on foot, for example along the Way of Saint James or the Via Francigena."
   ],
   "curiosita_en": "According to tradition, the Holy House of Loreto is the house in Nazareth where Mary lived.",
   "elenco_en": [
@@ -721,44 +317,13 @@
   ],
   "fonti_en": "Code of Canon Law, cann. 1230-1234"
  },
- "world-heritage": {
-  "sezione": "Luoghi · Chiese e istituzioni",
-  "titolo": "Chiese patrimonio dell'umanità",
-  "descrizione": [
-   "Molte chiese, monasteri e interi complessi religiosi sono iscritti nella lista del Patrimonio mondiale UNESCO per il loro valore artistico, storico e culturale."
-  ],
-  "curiosita": "L'intera Città del Vaticano è patrimonio UNESCO: è l'unico caso di uno Stato interamente iscritto nella lista.",
-  "elenco": [
-   "Città del Vaticano",
-   "Basilica di San Francesco ad Assisi",
-   "Santa Maria delle Grazie a Milano, con il Cenacolo di Leonardo",
-   "Cattedrale di Monreale",
-   "Cattedrale di Chartres (Francia)"
-  ],
-  "correlati": [
-   "basilicas",
-   "cathedrals"
-  ],
-  "sezione_en": "Places · Churches and institutions",
-  "titolo_en": "Churches that are World Heritage Sites",
-  "descrizione_en": [
-   "Many churches, monasteries and entire religious complexes are on the UNESCO World Heritage List for their artistic, historical and cultural value."
-  ],
-  "curiosita_en": "The whole of Vatican City is a UNESCO site: it is the only case of an entire State being on the list.",
-  "elenco_en": [
-   "Vatican City",
-   "Basilica of Saint Francis in Assisi",
-   "Santa Maria delle Grazie in Milan, with Leonardo's Last Supper",
-   "Monreale Cathedral",
-   "Chartres Cathedral (France)"
-  ]
- },
  "rome": {
   "sezione": "Luoghi · Chiese e istituzioni",
   "titolo": "Roma",
   "descrizione": [
    "Roma è la città in cui gli apostoli Pietro e Paolo hanno dato la vita per Cristo. Per questo il vescovo di Roma, il Papa, ha un ruolo unico nella Chiesa.",
-   "Nel cuore di Roma si trova la Città del Vaticano, il più piccolo Stato sovrano del mondo, nato con i Patti Lateranensi del 1929."
+   "Nel cuore di Roma si trova la Città del Vaticano, il più piccolo Stato sovrano del mondo, nato con i Patti Lateranensi del 1929.",
+   "Ogni 25 anni il Papa indice un Giubileo, un anno santo in cui milioni di pellegrini vengono a Roma e attraversano le Porte Sante delle basiliche. L'ultimo Giubileo ordinario si è svolto nel 2025, con il tema «Pellegrini di speranza»."
   ],
   "curiosita": "La Città del Vaticano misura meno di mezzo chilometro quadrato: si può attraversare a piedi in pochi minuti.",
   "elenco": [
@@ -776,7 +341,8 @@
   "titolo_en": "Rome",
   "descrizione_en": [
    "Rome is the city where the apostles Peter and Paul gave their lives for Christ. For this reason the Bishop of Rome, the Pope, has a unique role in the Church.",
-   "In the heart of Rome lies Vatican City, the smallest sovereign State in the world, created by the Lateran Pacts of 1929."
+   "In the heart of Rome lies Vatican City, the smallest sovereign State in the world, created by the Lateran Pacts of 1929.",
+   "Every 25 years the Pope proclaims a Jubilee, a holy year in which millions of pilgrims come to Rome and pass through the Holy Doors of the basilicas. The last ordinary Jubilee took place in 2025, with the theme «Pilgrims of hope»."
   ],
   "curiosita_en": "Vatican City measures less than half a square kilometre: you can cross it on foot in a few minutes.",
   "elenco_en": [
@@ -790,7 +356,8 @@
   "sezione": "Luoghi · Chiese e istituzioni",
   "titolo": "La Curia romana",
   "descrizione": [
-   "La Curia romana è l'insieme degli uffici che aiutano il Papa a guidare la Chiesa universale. Dal 2022, con la costituzione apostolica Praedicate Evangelium, è organizzata in Segreteria di Stato, Dicasteri e altri organismi."
+   "La Curia romana è l'insieme degli uffici che aiutano il Papa a guidare la Chiesa universale. Dal 2022, con la costituzione apostolica Praedicate Evangelium, è organizzata in Segreteria di Stato, Dicasteri e altri organismi.",
+   "I dicasteri sono un po' come i ministeri di un governo, ma il loro scopo è servire l'annuncio del Vangelo. Per la prima volta, con Praedicate Evangelium, anche laici e laiche possono guidare un dicastero."
   ],
   "curiosita": "Il Dicastero per l'Evangelizzazione è presieduto direttamente dal Papa, per sottolineare che annunciare il Vangelo è il primo compito della Chiesa.",
   "elenco": [
@@ -809,7 +376,8 @@
   "sezione_en": "Places · Churches and institutions",
   "titolo_en": "The Roman Curia",
   "descrizione_en": [
-   "The Roman Curia is the group of offices that help the Pope lead the universal Church. Since 2022, with the apostolic constitution Praedicate Evangelium, it has been organised into the Secretariat of State, Dicasteries and other bodies."
+   "The Roman Curia is the group of offices that help the Pope lead the universal Church. Since 2022, with the apostolic constitution Praedicate Evangelium, it has been organised into the Secretariat of State, Dicasteries and other bodies.",
+   "The dicasteries are a little like the ministries of a government, but their purpose is to serve the proclamation of the Gospel. For the first time, with Praedicate Evangelium, lay men and women can also lead a dicastery."
   ],
   "curiosita_en": "The Dicastery for Evangelization is headed directly by the Pope, to underline that proclaiming the Gospel is the Church's first task.",
   "elenco_en": [
@@ -821,43 +389,12 @@
   ],
   "fonti_en": "Apostolic constitution Praedicate Evangelium (2022)"
  },
- "organizations": {
-  "sezione": "Luoghi · Chiese e istituzioni",
-  "titolo": "Organizzazioni",
-  "descrizione": [
-   "Nella Chiesa vivono tantissime realtà associative: movimenti, associazioni di laici, organismi di carità, accademie e istituzioni educative. Sono modi diversi di vivere il Vangelo insieme e di servire la società."
-  ],
-  "curiosita": "La Caritas è presente in quasi tutte le diocesi e coordina l'aiuto a poveri, migranti e persone in difficoltà.",
-  "elenco": [
-   "Caritas",
-   "Azione Cattolica",
-   "Scout cattolici (AGESCI in Italia)",
-   "Comunità di Sant'Egidio",
-   "Movimento dei Focolari"
-  ],
-  "correlati": [
-   "religious-orders",
-   "bishops-conferences"
-  ],
-  "sezione_en": "Places · Churches and institutions",
-  "titolo_en": "Organisations",
-  "descrizione_en": [
-   "A great many groups live within the Church: movements, lay associations, charitable bodies, academies and educational institutions. They are different ways of living the Gospel together and serving society."
-  ],
-  "curiosita_en": "Caritas is present in almost every diocese and coordinates help for the poor, migrants and people in difficulty.",
-  "elenco_en": [
-   "Caritas",
-   "Catholic Action",
-   "Catholic Scouts (AGESCI in Italy)",
-   "Community of Sant'Egidio",
-   "Focolare Movement"
-  ]
- },
  "religious-orders": {
   "sezione": "Luoghi · Chiese e istituzioni",
   "titolo": "Ordini religiosi",
   "descrizione": [
-   "Gli ordini e le congregazioni religiose riuniscono uomini e donne che si consacrano a Dio con i voti di povertà, castità e obbedienza e vivono in comunità secondo una regola. Ogni famiglia religiosa ha un carisma particolare: preghiera, educazione, missione, cura dei malati."
+   "Gli ordini e le congregazioni religiose riuniscono uomini e donne che si consacrano a Dio con i voti di povertà, castità e obbedienza e vivono in comunità secondo una regola. Ogni famiglia religiosa ha un carisma particolare: preghiera, educazione, missione, cura dei malati.",
+   "Oltre agli ordini antichi esistono tante congregazioni più recenti, nate per rispondere a un bisogno concreto: le scuole per i poveri, gli ospedali, le missioni. Accanto a loro ci sono i movimenti e le associazioni di laici, come l'Azione Cattolica o lo scoutismo cattolico."
   ],
   "curiosita": "Papa Leone XIV appartiene all'Ordine di Sant'Agostino: è stato anche priore generale degli Agostiniani.",
   "elenco": [
@@ -869,14 +406,14 @@
    "Agostiniani"
   ],
   "correlati": [
-   "organizations",
    "saints"
   ],
   "fonti": "Codice di Diritto Canonico, cann. 573-746",
   "sezione_en": "Places · Churches and institutions",
   "titolo_en": "Religious orders",
   "descrizione_en": [
-   "Religious orders and congregations bring together men and women who consecrate themselves to God with the vows of poverty, chastity and obedience and live in community according to a rule. Each religious family has a particular charism: prayer, education, mission, care of the sick."
+   "Religious orders and congregations bring together men and women who consecrate themselves to God with the vows of poverty, chastity and obedience and live in community according to a rule. Each religious family has a particular charism: prayer, education, mission, care of the sick.",
+   "Besides the ancient orders there are many more recent congregations, founded to meet a concrete need: schools for the poor, hospitals, missions. Alongside them there are lay movements and associations, such as Catholic Action or Catholic scouting."
   ],
   "curiosita_en": "Pope Leo XIV belongs to the Order of Saint Augustine: he was also Prior General of the Augustinians.",
   "elenco_en": [
@@ -889,73 +426,12 @@
   ],
   "fonti_en": "Code of Canon Law, cann. 573-746"
  },
- "bishops-conferences": {
-  "sezione": "Luoghi · Chiese e istituzioni",
-  "titolo": "Conferenze episcopali",
-  "descrizione": [
-   "La conferenza episcopale riunisce i vescovi di una nazione (o di un territorio) per affrontare insieme le questioni pastorali comuni: catechesi, liturgia, carità, formazione."
-  ],
-  "curiosita": "La Conferenza Episcopale Italiana (CEI) cura anche la traduzione ufficiale italiana della Bibbia e dei libri liturgici.",
-  "elenco": [
-   "CEI – Conferenza Episcopale Italiana",
-   "CCEE – Consiglio delle Conferenze Episcopali d'Europa",
-   "CELAM – America Latina e Caraibi",
-   "SECAM – Africa e Madagascar"
-  ],
-  "correlati": [
-   "prelates",
-   "organizations"
-  ],
-  "fonti": "Codice di Diritto Canonico, cann. 447-459",
-  "sezione_en": "Places · Churches and institutions",
-  "titolo_en": "Bishops' conferences",
-  "descrizione_en": [
-   "A bishops' conference brings together the bishops of a nation (or territory) to face common pastoral questions together: catechesis, liturgy, charity, formation."
-  ],
-  "curiosita_en": "The Italian Bishops' Conference (CEI) also looks after the official Italian translation of the Bible and of the liturgical books.",
-  "elenco_en": [
-   "CEI – Italian Bishops' Conference",
-   "CCEE – Council of the Bishops' Conferences of Europe",
-   "CELAM – Latin America and the Caribbean",
-   "SECAM – Africa and Madagascar"
-  ],
-  "fonti_en": "Code of Canon Law, cann. 447-459"
- },
- "nunciatures": {
-  "sezione": "Luoghi · Chiese e istituzioni",
-  "titolo": "Nunziature apostoliche",
-  "descrizione": [
-   "Il nunzio apostolico è l'ambasciatore della Santa Sede presso uno Stato e il rappresentante del Papa presso la Chiesa di quel Paese. La nunziatura è la sua sede, l'equivalente di un'ambasciata."
-  ],
-  "curiosita": "In molti Paesi di tradizione cattolica il nunzio è per consuetudine il decano del corpo diplomatico.",
-  "elenco": [
-   "Rappresenta il Papa presso lo Stato",
-   "Sostiene i vescovi locali",
-   "Partecipa alla scelta dei nuovi vescovi",
-   "È di solito un arcivescovo titolare"
-  ],
-  "correlati": [
-   "countries",
-   "titular-sees"
-  ],
-  "sezione_en": "Places · Churches and institutions",
-  "titolo_en": "Apostolic nunciatures",
-  "descrizione_en": [
-   "The apostolic nuncio is the Holy See's ambassador to a State and the Pope's representative to the Church in that country. The nunciature is his seat, the equivalent of an embassy."
-  ],
-  "curiosita_en": "In many countries with a Catholic tradition the nuncio is, by custom, the dean of the diplomatic corps.",
-  "elenco_en": [
-   "He represents the Pope to the State",
-   "He supports the local bishops",
-   "He takes part in choosing new bishops",
-   "He is usually a titular archbishop"
-  ]
- },
  "documents": {
   "sezione": "Cose · Documenti",
   "titolo": "Documenti della Chiesa",
   "descrizione": [
-   "Il Papa e gli organismi della Chiesa pubblicano documenti di diverso tipo e importanza. Conoscerne i nomi aiuta a capire che peso hanno."
+   "Il Papa e gli organismi della Chiesa pubblicano documenti di diverso tipo e importanza. Conoscerne i nomi aiuta a capire che peso hanno.",
+   "I documenti prendono il nome dalle prime parole del testo latino: Laudato si' significa «Lodato sii», le prime parole del Cantico delle creature di san Francesco. Molti documenti recenti sono scritti in modo semplice e si possono leggere sul sito vatican.va."
   ],
   "curiosita": "I documenti prendono il nome dalle loro prime parole in latino: per esempio \"Laudato si'\" viene dal Cantico delle creature di san Francesco.",
   "elenco": [
@@ -973,7 +449,8 @@
   "sezione_en": "Things · Documents",
   "titolo_en": "Church documents",
   "descrizione_en": [
-   "The Pope and the bodies of the Church publish documents of different kinds and importance. Knowing their names helps to understand how much weight they carry."
+   "The Pope and the bodies of the Church publish documents of different kinds and importance. Knowing their names helps to understand how much weight they carry.",
+   "Documents take their name from the first words of the Latin text: Laudato si' means «Praise be to you», the first words of Saint Francis's Canticle of the Creatures. Many recent documents are written simply and can be read on vatican.va."
   ],
   "curiosita_en": "Documents take their names from their first words in Latin: for example \"Laudato si'\" comes from Saint Francis's Canticle of the Creatures.",
   "elenco_en": [
@@ -985,195 +462,13 @@
   ],
   "fonti_en": "vatican.va – Documents of the Popes"
  },
- "recent-appointments": {
-  "sezione": "Cose · Eventi",
-  "titolo": "Nomine recenti",
-  "descrizione": [
-   "Ogni giorno la Sala Stampa della Santa Sede pubblica il Bollettino con le nomine decise dal Papa: nuovi vescovi, nunzi, responsabili della Curia, oltre alle rinunce accettate.",
-   "In una prossima versione di Centro Chiesa questa pagina potrà mostrare le nomine più recenti."
-  ],
-  "curiosita": "Le nomine vengono rese note di norma a mezzogiorno, ora di Roma.",
-  "elenco": [
-   "Nomine di vescovi diocesani e ausiliari",
-   "Rinunce per raggiunti limiti di età",
-   "Nomine di nunzi apostolici",
-   "Incarichi nella Curia romana"
-  ],
-  "correlati": [
-   "prelates",
-   "diocese-changes"
-  ],
-  "fonti": "Bollettino della Sala Stampa della Santa Sede",
-  "sezione_en": "Things · Events",
-  "titolo_en": "Recent appointments",
-  "descrizione_en": [
-   "Every day the Holy See Press Office publishes the Bulletin with the appointments decided by the Pope: new bishops, nuncios, heads of Curia offices, as well as accepted resignations.",
-   "In a future version of Centro Chiesa this page will be able to show the latest appointments."
-  ],
-  "curiosita_en": "Appointments are usually announced at noon, Rome time.",
-  "elenco_en": [
-   "Appointments of diocesan and auxiliary bishops",
-   "Resignations on reaching the age limit",
-   "Appointments of apostolic nuncios",
-   "Posts in the Roman Curia"
-  ],
-  "fonti_en": "Bulletin of the Holy See Press Office"
- },
- "papal-audiences": {
-  "sezione": "Cose · Eventi",
-  "titolo": "Udienze papali",
-  "descrizione": [
-   "Il Papa incontra regolarmente i fedeli. L'appuntamento più conosciuto è l'udienza generale del mercoledì, con una catechesi su un tema scelto per un ciclo di incontri.",
-   "La domenica a mezzogiorno il Papa recita l'Angelus (nel tempo di Pasqua il Regina Caeli) dalla finestra del Palazzo Apostolico."
-  ],
-  "curiosita": "I biglietti per l'udienza generale sono gratuiti e si richiedono alla Prefettura della Casa Pontificia.",
-  "elenco": [
-   "Udienza generale del mercoledì",
-   "Angelus della domenica",
-   "Udienze a gruppi e associazioni",
-   "Visite e viaggi apostolici"
-  ],
-  "correlati": [
-   "pope",
-   "rome"
-  ],
-  "sezione_en": "Things · Events",
-  "titolo_en": "Papal audiences",
-  "descrizione_en": [
-   "The Pope meets the faithful regularly. The best-known occasion is the Wednesday general audience, with a catechesis on a theme chosen for a cycle of meetings.",
-   "On Sundays at noon the Pope prays the Angelus (in Easter Time, the Regina Caeli) from the window of the Apostolic Palace."
-  ],
-  "curiosita_en": "Tickets for the general audience are free and can be requested from the Prefecture of the Papal Household.",
-  "elenco_en": [
-   "Wednesday general audience",
-   "Sunday Angelus",
-   "Audiences for groups and associations",
-   "Apostolic visits and journeys"
-  ]
- },
- "necrology": {
-  "sezione": "Cose · Eventi",
-  "titolo": "Necrologio",
-  "descrizione": [
-   "La Chiesa ricorda nella preghiera i vescovi, i cardinali e tutti i fedeli defunti. Il necrologio raccoglie le notizie su chi ha concluso la propria vita terrena dopo aver servito la Chiesa."
-  ],
-  "curiosita": "Il 2 novembre si celebra la Commemorazione di tutti i fedeli defunti: è un giorno di preghiera per tutti, non solo per i nostri cari.",
-  "elenco": [
-   "Preghiera di suffragio",
-   "Messe per i defunti",
-   "Commemorazione dei defunti (2 novembre)"
-  ],
-  "correlati": [
-   "commemorations",
-   "cardinals"
-  ],
-  "sezione_en": "Things · Events",
-  "titolo_en": "Necrology",
-  "descrizione_en": [
-   "The Church remembers in prayer the bishops, cardinals and all the faithful departed. The necrology gathers news about those who have ended their earthly life after serving the Church."
-  ],
-  "curiosita_en": "On 2 November the Commemoration of All the Faithful Departed is celebrated: it is a day of prayer for everyone, not only for our loved ones.",
-  "elenco_en": [
-   "Prayer of suffrage",
-   "Masses for the dead",
-   "Commemoration of the Faithful Departed (2 November)"
-  ]
- },
- "diocese-changes": {
-  "sezione": "Cose · Eventi",
-  "titolo": "Cambiamenti delle diocesi",
-  "descrizione": [
-   "Le diocesi non sono immutabili: il Papa può erigerne di nuove, unirne due o più, cambiarne i confini o il nome per rispondere ai bisogni pastorali e ai cambiamenti della popolazione."
-  ],
-  "curiosita": "In Italia negli ultimi anni diverse diocesi sono state affidate a un unico vescovo (\"in persona episcopi\"), restando però distinte.",
-  "elenco": [
-   "Erezione di una nuova diocesi",
-   "Unione di diocesi",
-   "Modifica dei confini",
-   "Elevazione ad arcidiocesi"
-  ],
-  "correlati": [
-   "dioceses-names",
-   "recent-appointments"
-  ],
-  "sezione_en": "Things · Events",
-  "titolo_en": "Changes to dioceses",
-  "descrizione_en": [
-   "Dioceses are not unchangeable: the Pope can erect new ones, unite two or more, change their boundaries or their name to meet pastoral needs and changes in the population."
-  ],
-  "curiosita_en": "In Italy in recent years several dioceses have been entrusted to a single bishop (\"in persona episcopi\"), while remaining distinct.",
-  "elenco_en": [
-   "Erection of a new diocese",
-   "Union of dioceses",
-   "Change of boundaries",
-   "Elevation to archdiocese"
-  ]
- },
- "celebrations": {
-  "sezione": "Cose · Eventi",
-  "titolo": "Celebrazioni",
-  "descrizione": [
-   "Nel calendario della Chiesa le celebrazioni hanno gradi diversi: solennità, feste e memorie. Le solennità sono i giorni più importanti, come Natale, Pasqua o l'Assunzione di Maria."
-  ],
-  "curiosita": "In Italia alcune solennità sono anche giorni di precetto: i fedeli sono chiamati a partecipare alla Messa come la domenica.",
-  "elenco": [
-   "Solennità: es. Natale, Pasqua, Pentecoste, Tutti i Santi",
-   "Feste: es. Presentazione del Signore, santi apostoli",
-   "Memorie obbligatorie e facoltative",
-   "Domenica: la festa primordiale dei cristiani"
-  ],
-  "correlati": [
-   "calendar",
-   "commemorations"
-  ],
-  "sezione_en": "Things · Events",
-  "titolo_en": "Celebrations",
-  "descrizione_en": [
-   "In the Church's calendar, celebrations have different ranks: solemnities, feasts and memorials. Solemnities are the most important days, such as Christmas, Easter or the Assumption of Mary."
-  ],
-  "curiosita_en": "In Italy some solemnities are also holy days of obligation: the faithful are called to take part in Mass as on Sunday.",
-  "elenco_en": [
-   "Solemnities: e.g. Christmas, Easter, Pentecost, All Saints",
-   "Feasts: e.g. the Presentation of the Lord, the holy apostles",
-   "Obligatory and optional memorials",
-   "Sunday: the primordial feast day of Christians"
-  ]
- },
- "commemorations": {
-  "sezione": "Cose · Eventi",
-  "titolo": "Commemorazioni",
-  "descrizione": [
-   "Le memorie sono il grado più semplice di celebrazione dei santi. Alcune sono obbligatorie, altre facoltative: il sacerdote può scegliere se celebrarle. In certi tempi forti, come la Quaresima, le memorie diventano commemorazioni."
-  ],
-  "curiosita": "Ogni giorno dell'anno, nel Martirologio romano, si ricordano molti santi, anche se nella Messa se ne celebra al massimo uno.",
-  "elenco": [
-   "Memoria obbligatoria",
-   "Memoria facoltativa",
-   "Commemorazione dei fedeli defunti"
-  ],
-  "correlati": [
-   "calendar",
-   "martyrology",
-   "necrology"
-  ],
-  "sezione_en": "Things · Events",
-  "titolo_en": "Commemorations",
-  "descrizione_en": [
-   "Memorials are the simplest rank of celebration of the saints. Some are obligatory, others optional: the priest can choose whether to celebrate them. In certain strong seasons, such as Lent, memorials become commemorations."
-  ],
-  "curiosita_en": "Every day of the year many saints are remembered in the Roman Martyrology, even though at most one is celebrated at Mass.",
-  "elenco_en": [
-   "Obligatory memorial",
-   "Optional memorial",
-   "Commemoration of the faithful departed"
-  ]
- },
  "conclaves": {
   "sezione": "Cose · Eventi",
   "titolo": "I Conclavi",
   "descrizione": [
    "Il conclave è la riunione dei cardinali elettori che, alla morte o alla rinuncia di un Papa, eleggono il successore. Si svolge nella Cappella Sistina, in assoluta riservatezza: \"conclave\" significa infatti \"chiuso a chiave\".",
-   "Per essere eletto, un candidato deve ottenere i due terzi dei voti."
+   "Per essere eletto, un candidato deve ottenere i due terzi dei voti.",
+   "Durante il conclave le schede delle votazioni vengono bruciate: se il fumo che esce dal comignolo della Cappella Sistina è nero, il Papa non è ancora stato eletto; se è bianco, la Chiesa ha un nuovo Papa. Il cardinale protodiacono lo annuncia dalla loggia con le parole «Habemus Papam»."
   ],
   "curiosita": "Dopo ogni votazione le schede vengono bruciate: il fumo nero indica che il Papa non è ancora stato eletto, il fumo bianco annuncia l'\"Habemus Papam\".",
   "elenco": [
@@ -1181,19 +476,20 @@
    "Votazioni nella Cappella Sistina",
    "Maggioranza dei due terzi",
    "Annuncio dalla loggia di San Pietro",
-   "Conclave del 2025: eletto Leone XIV"
+   "Conclave del 2025: eletto Leone XIV",
+   "Sede vacante: il periodo tra un Papa e l'altro"
   ],
   "correlati": [
    "pope",
-   "cardinals",
-   "sede-vacante"
+   "cardinals"
   ],
   "fonti": "Costituzione apostolica Universi Dominici Gregis (1996)",
   "sezione_en": "Things · Events",
   "titolo_en": "Conclaves",
   "descrizione_en": [
    "The conclave is the meeting of the cardinal electors who, on the death or resignation of a Pope, elect his successor. It takes place in the Sistine Chapel, in complete secrecy: \"conclave\" in fact means \"locked with a key\".",
-   "To be elected, a candidate must obtain two thirds of the votes."
+   "To be elected, a candidate must obtain two thirds of the votes.",
+   "During the conclave the ballots are burned: if the smoke from the chimney of the Sistine Chapel is black, the Pope has not yet been elected; if it is white, the Church has a new Pope. The cardinal protodeacon announces it from the loggia with the words «Habemus Papam»."
   ],
   "curiosita_en": "After each vote the ballots are burned: black smoke means the Pope has not yet been elected, white smoke announces \"Habemus Papam\".",
   "elenco_en": [
@@ -1201,43 +497,81 @@
    "Voting in the Sistine Chapel",
    "Two-thirds majority",
    "Announcement from the loggia of Saint Peter's",
-   "Conclave of 2025: Leo XIV elected"
+   "Conclave of 2025: Leo XIV elected",
+   "Sede vacante: the time between one Pope and the next"
   ],
   "fonti_en": "Apostolic constitution Universi Dominici Gregis (1996)"
  },
- "sede-vacante": {
-  "sezione": "Cose · Eventi",
-  "titolo": "Sede vacante",
+ "parishes": {
+  "sezione": "Luoghi · Vita della Chiesa",
+  "titolo": "La Parrocchia",
   "descrizione": [
-   "Si parla di sede vacante quando la sede di Pietro, cioè il ruolo di Papa, è senza titolare, dopo la morte o la rinuncia del Pontefice. In questo periodo il Collegio dei cardinali si occupa solo degli affari ordinari e urgenti, in attesa del conclave.",
-   "Il Camerlengo amministra i beni della Santa Sede fino all'elezione del nuovo Papa."
+   "La parrocchia è la comunità cristiana più vicina a ciascuno: le famiglie di un quartiere o di un paese che si riuniscono attorno a una chiesa, guidate da un parroco a nome del vescovo.",
+   "In parrocchia si celebrano i sacramenti, si fa catechismo, ci si incontra all'oratorio e ci si prende cura di chi è nel bisogno, per esempio con la Caritas. È il luogo dove la fede diventa vita di tutti i giorni."
   ],
-  "curiosita": "Durante la sede vacante lo stemma pontificio è sostituito da un ombrellone a strisce rosse e gialle con due chiavi incrociate.",
+  "curiosita": "La parola «parrocchia» viene dal greco paroikía, che significa «abitare vicino»: i cristiani sono vicini di casa che camminano insieme.",
   "elenco": [
-   "Morte o rinuncia del Papa",
-   "Ruolo del Camerlengo",
-   "Congregazioni dei cardinali",
-   "Inizio del conclave"
+   "Il parroco e i suoi collaboratori (vicari, diaconi)",
+   "Il consiglio pastorale, dove anche i laici aiutano a decidere",
+   "L'oratorio, casa dei ragazzi",
+   "Catechismo, gruppi giovani, coro, Caritas"
   ],
   "correlati": [
-   "conclaves",
-   "pope",
-   "vacant-sees"
+   "prelates",
+   "dioceses-types",
+   "cathedrals"
   ],
-  "fonti": "Costituzione apostolica Universi Dominici Gregis (1996)",
-  "sezione_en": "Things · Events",
-  "titolo_en": "Sede vacante",
+  "fonti": "Codice di Diritto Canonico, cann. 515-552",
+  "sezione_en": "Places · Church life",
+  "titolo_en": "The Parish",
   "descrizione_en": [
-   "We speak of \"sede vacante\" (vacant see) when the See of Peter, that is the office of Pope, has no holder, after the death or resignation of the Pontiff. During this period the College of Cardinals deals only with ordinary and urgent matters, while awaiting the conclave.",
-   "The Camerlengo administers the goods of the Holy See until the new Pope is elected."
+   "The parish is the Christian community closest to each of us: the families of a neighbourhood or village who gather around a church, led by a parish priest on behalf of the bishop.",
+   "In the parish the sacraments are celebrated, catechism is taught, young people meet at the oratory and those in need are cared for, for example through Caritas. It is where faith becomes everyday life."
   ],
-  "curiosita_en": "During the sede vacante the papal coat of arms is replaced by a red and yellow striped umbrella with two crossed keys.",
+  "curiosita_en": "The word «parish» comes from the Greek paroikía, meaning «living nearby»: Christians are neighbours who walk together.",
   "elenco_en": [
-   "Death or resignation of the Pope",
-   "Role of the Camerlengo",
-   "General congregations of the cardinals",
-   "Start of the conclave"
+   "The parish priest and his helpers (curates, deacons)",
+   "The pastoral council, where lay people also help decide",
+   "The oratory, a home for young people",
+   "Catechism, youth groups, choir, Caritas"
   ],
-  "fonti_en": "Apostolic constitution Universi Dominici Gregis (1996)"
+  "fonti_en": "Code of Canon Law, cann. 515-552"
+ },
+ "councils": {
+  "sezione": "Storia · Documenti ed eventi",
+  "titolo": "I Concili",
+  "descrizione": [
+   "Un concilio ecumenico è l'assemblea di tutti i vescovi del mondo riuniti con il Papa per prendere decisioni importanti sulla fede e sulla vita della Chiesa.",
+   "Nella storia ce ne sono stati 21. Il primo, a Nicea nel 325, scrisse una parte del Credo che recitiamo ancora oggi alla Messa; l'ultimo, il Concilio Vaticano II (1962-1965), ha rinnovato la liturgia, introducendo le lingue di ogni popolo, e ha invitato la Chiesa al dialogo con il mondo."
+  ],
+  "curiosita": "Nel 2025 la Chiesa ha ricordato i 1700 anni del Concilio di Nicea, che unisce ancora oggi cattolici, ortodossi e molti protestanti nella stessa professione di fede.",
+  "elenco": [
+   "Nicea (325): Gesù è vero Dio",
+   "Costantinopoli (381): lo Spirito Santo",
+   "Efeso (431): Maria Madre di Dio",
+   "Trento (1545-1563)",
+   "Vaticano II (1962-1965)"
+  ],
+  "correlati": [
+   "documents",
+   "pope",
+   "prelates"
+  ],
+  "fonti": "Catechismo della Chiesa Cattolica, n. 884",
+  "sezione_en": "History · Documents and events",
+  "titolo_en": "The Councils",
+  "descrizione_en": [
+   "An ecumenical council is the assembly of all the bishops of the world gathered with the Pope to take important decisions about the faith and the life of the Church.",
+   "There have been 21 in history. The first, at Nicaea in 325, wrote part of the Creed we still say at Mass; the last, the Second Vatican Council (1962-1965), renewed the liturgy, introducing the languages of every people, and invited the Church to dialogue with the world."
+  ],
+  "curiosita_en": "In 2025 the Church marked 1700 years since the Council of Nicaea, which still unites Catholics, Orthodox and many Protestants in the same profession of faith.",
+  "elenco_en": [
+   "Nicaea (325): Jesus is true God",
+   "Constantinople (381): the Holy Spirit",
+   "Ephesus (431): Mary Mother of God",
+   "Trent (1545-1563)",
+   "Vatican II (1962-1965)"
+  ],
+  "fonti_en": "Catechism of the Catholic Church, no. 884"
  }
 }

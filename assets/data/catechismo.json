@@ -1,488 +1,860 @@
 {
-  "anni": [
-    {
-      "id": "1",
-      "nome": "Primo anno",
-      "eta": "7-8 anni",
-      "tema": "Dio è Padre e ci ama",
-      "descrizione": "Il primo passo: scoprire che Dio ha creato il mondo con amore, che ci conosce per nome e che siamo parte di una grande famiglia, la Chiesa.",
-      "lezioni": [
+    "anni": [
         {
-          "id": "1-1",
-          "titolo": "Dio crea il mondo per amore",
-          "sintesi": "Scopriamo la bellezza del creato e impariamo a dire grazie.",
-          "obiettivo": "Riconoscere il creato come un dono di Dio e imparare a ringraziare.",
-          "parola": "Genesi 1",
-          "racconto": [
-            "All'inizio non c'era niente. Dio, che è amore, ha voluto che esistessero la luce, il cielo, il mare, le piante, gli animali e infine l'uomo e la donna.",
-            "Ogni volta che creava qualcosa, Dio guardava e diceva: \"È cosa buona!\". Anche ognuno di noi è voluto e amato da Dio."
-          ],
-          "attivita": [
-            "Passeggiata o foto: ogni bambino sceglie una cosa bella del creato e racconta perché gli piace.",
-            "Cartellone dei sette giorni: disegniamo insieme ciò che Dio crea in ogni giorno.",
-            "Un \"grazie\" a turno: ognuno dice grazie a Dio per una cosa concreta."
-          ],
-          "preghiera": "Grazie, Signore, per il sole e per la pioggia,\nper gli animali, per le piante e per i miei amici.\nGrazie perché hai creato anche me. Amen.",
-          "titolo_en": "God creates the world out of love",
-          "sintesi_en": "We discover the beauty of creation and learn to say thank you.",
-          "obiettivo_en": "To recognise creation as a gift from God and learn to give thanks.",
-          "parola_en": "Genesis 1",
-          "racconto_en": [
-            "In the beginning there was nothing. God, who is love, wanted light, sky, sea, plants, animals and finally man and woman to exist.",
-            "Every time he created something, God looked at it and said: \"It is good!\". Each one of us, too, is wanted and loved by God."
-          ],
-          "attivita_en": [
-            "A walk or photos: each child chooses something beautiful in creation and says why they like it.",
-            "Poster of the seven days: together we draw what God creates on each day.",
-            "A \"thank you\" in turn: everyone thanks God for something concrete."
-          ],
-          "preghiera_en": "Thank you, Lord, for the sun and for the rain,\nfor the animals, for the plants and for my friends.\nThank you for creating me too. Amen."
-        },
-        {
-          "id": "1-2",
-          "titolo": "Dio mi conosce per nome",
-          "sintesi": "Ognuno è unico e prezioso agli occhi di Dio.",
-          "obiettivo": "Capire che Dio conosce e ama ciascuno personalmente.",
-          "parola": "Isaia 43,1-4 · Salmo 139",
-          "racconto": [
-            "Il profeta Isaia dice a nome di Dio: \"Ti ho chiamato per nome, tu mi appartieni\". Il nostro nome è importante: è il modo con cui chi ci vuole bene ci chiama.",
-            "Nel Battesimo siamo stati chiamati per nome e siamo diventati figli di Dio."
-          ],
-          "attivita": [
-            "Scopriamo il significato del nostro nome e chi ce lo ha scelto.",
-            "Ognuno scrive il proprio nome su un cuore di carta da appendere nel cartellone del gruppo.",
-            "Chiediamo a casa la data del nostro Battesimo e portiamo una foto."
-          ],
-          "preghiera": "Signore, tu conosci il mio nome\ne mi vuoi bene così come sono.\nAiutami a voler bene anche agli altri. Amen.",
-          "titolo_en": "God knows me by name",
-          "sintesi_en": "Everyone is unique and precious in God's eyes.",
-          "obiettivo_en": "To understand that God knows and loves each person personally.",
-          "parola_en": "Isaiah 43:1-4 · Psalm 139",
-          "racconto_en": [
-            "The prophet Isaiah says in God's name: \"I have called you by your name, you are mine\". Our name is important: it is how the people who love us call us.",
-            "In Baptism we were called by name and became children of God."
-          ],
-          "attivita_en": [
-            "Let's find out what our name means and who chose it for us.",
-            "Everyone writes their name on a paper heart to hang on the group poster.",
-            "Let's ask at home for the date of our Baptism and bring a photo."
-          ],
-          "preghiera_en": "Lord, you know my name\nand you love me just as I am.\nHelp me to love others too. Amen."
-        },
-        {
-          "id": "1-3",
-          "titolo": "La Chiesa, la famiglia di Dio",
-          "sintesi": "La comunità che si riunisce nel nome di Gesù.",
-          "obiettivo": "Conoscere la propria parrocchia e le persone che la animano.",
-          "parola": "Atti 2,42-47",
-          "racconto": [
-            "I primi cristiani stavano insieme, ascoltavano gli apostoli, pregavano, condividevano il pane e aiutavano chi era nel bisogno.",
-            "La Chiesa non è solo un edificio: siamo noi, la comunità che si ritrova ogni domenica intorno a Gesù."
-          ],
-          "attivita": [
-            "Visita guidata della chiesa parrocchiale: altare, ambone, fonte battesimale, tabernacolo.",
-            "Intervista al parroco o a un volontario: che cosa fai in parrocchia?",
-            "Disegno: la mia parrocchia e le persone che conosco."
-          ],
-          "preghiera": "Gesù, grazie per la mia parrocchia,\nper i sacerdoti, i catechisti e i miei amici.\nFa' che siamo una vera famiglia. Amen.",
-          "riti": {
-            "ambrosian": [
-              "La Chiesa di Milano celebra con il rito ambrosiano, che prende il nome da sant'Ambrogio, vescovo di Milano nel IV secolo. È un rito della Chiesa latina, come quello romano, con un proprio calendario, un proprio Messale e un proprio Lezionario.",
-              "Si usa nella maggior parte della diocesi di Milano e in alcune zone vicine, anche in Svizzera."
+            "id": "1",
+            "nome": "Primo anno",
+            "eta": "7-8 anni",
+            "tema": "Dio è Padre e ci ama",
+            "descrizione": "Il primo passo: scoprire che Dio ha creato il mondo con amore, che ci conosce per nome e che siamo parte di una grande famiglia, la Chiesa.",
+            "lezioni": [
+                {
+                    "id": "1-1",
+                    "titolo": "Dio crea il mondo per amore",
+                    "sintesi": "Scopriamo la bellezza del creato e impariamo a dire grazie.",
+                    "obiettivo": "Riconoscere il creato come un dono di Dio e imparare a ringraziare.",
+                    "parola": "Genesi 1",
+                    "racconto": [
+                        "All'inizio non c'era niente. Dio, che è amore, ha voluto che esistessero la luce, il cielo, il mare, le piante, gli animali e infine l'uomo e la donna.",
+                        "Ogni volta che creava qualcosa, Dio guardava e diceva: \"È cosa buona!\". Anche ognuno di noi è voluto e amato da Dio."
+                    ],
+                    "attivita": [
+                        "Passeggiata o foto: ogni bambino sceglie una cosa bella del creato e racconta perché gli piace.",
+                        "Cartellone dei sette giorni: disegniamo insieme ciò che Dio crea in ogni giorno.",
+                        "Un \"grazie\" a turno: ognuno dice grazie a Dio per una cosa concreta."
+                    ],
+                    "preghiera": "Grazie, Signore, per il sole e per la pioggia,\nper gli animali, per le piante e per i miei amici.\nGrazie perché hai creato anche me. Amen.",
+                    "titolo_en": "God creates the world out of love",
+                    "sintesi_en": "We discover the beauty of creation and learn to say thank you.",
+                    "obiettivo_en": "To recognise creation as a gift from God and learn to give thanks.",
+                    "parola_en": "Genesis 1",
+                    "racconto_en": [
+                        "In the beginning there was nothing. God, who is love, wanted light, sky, sea, plants, animals and finally man and woman to exist.",
+                        "Every time he created something, God looked at it and said: \"It is good!\". Each one of us, too, is wanted and loved by God."
+                    ],
+                    "attivita_en": [
+                        "A walk or photos: each child chooses something beautiful in creation and says why they like it.",
+                        "Poster of the seven days: together we draw what God creates on each day.",
+                        "A \"thank you\" in turn: everyone thanks God for something concrete."
+                    ],
+                    "preghiera_en": "Thank you, Lord, for the sun and for the rain,\nfor the animals, for the plants and for my friends.\nThank you for creating me too. Amen."
+                },
+                {
+                    "id": "1-2",
+                    "titolo": "Dio mi conosce per nome",
+                    "sintesi": "Ognuno è unico e prezioso agli occhi di Dio.",
+                    "obiettivo": "Capire che Dio conosce e ama ciascuno personalmente.",
+                    "parola": "Isaia 43,1-4 · Salmo 139",
+                    "racconto": [
+                        "Il profeta Isaia dice a nome di Dio: \"Ti ho chiamato per nome, tu mi appartieni\". Il nostro nome è importante: è il modo con cui chi ci vuole bene ci chiama.",
+                        "Nel Battesimo siamo stati chiamati per nome e siamo diventati figli di Dio."
+                    ],
+                    "attivita": [
+                        "Scopriamo il significato del nostro nome e chi ce lo ha scelto.",
+                        "Ognuno scrive il proprio nome su un cuore di carta da appendere nel cartellone del gruppo.",
+                        "Chiediamo a casa la data del nostro Battesimo e portiamo una foto."
+                    ],
+                    "preghiera": "Signore, tu conosci il mio nome\ne mi vuoi bene così come sono.\nAiutami a voler bene anche agli altri. Amen.",
+                    "titolo_en": "God knows me by name",
+                    "sintesi_en": "Everyone is unique and precious in God's eyes.",
+                    "obiettivo_en": "To understand that God knows and loves each person personally.",
+                    "parola_en": "Isaiah 43:1-4 · Psalm 139",
+                    "racconto_en": [
+                        "The prophet Isaiah says in God's name: \"I have called you by your name, you are mine\". Our name is important: it is how the people who love us call us.",
+                        "In Baptism we were called by name and became children of God."
+                    ],
+                    "attivita_en": [
+                        "Let's find out what our name means and who chose it for us.",
+                        "Everyone writes their name on a paper heart to hang on the group poster.",
+                        "Let's ask at home for the date of our Baptism and bring a photo."
+                    ],
+                    "preghiera_en": "Lord, you know my name\nand you love me just as I am.\nHelp me to love others too. Amen."
+                },
+                {
+                    "id": "1-3",
+                    "titolo": "La Chiesa, la famiglia di Dio",
+                    "sintesi": "La comunità che si riunisce nel nome di Gesù.",
+                    "obiettivo": "Conoscere la propria parrocchia e le persone che la animano.",
+                    "parola": "Atti 2,42-47",
+                    "racconto": [
+                        "I primi cristiani stavano insieme, ascoltavano gli apostoli, pregavano, condividevano il pane e aiutavano chi era nel bisogno.",
+                        "La Chiesa non è solo un edificio: siamo noi, la comunità che si ritrova ogni domenica intorno a Gesù."
+                    ],
+                    "attivita": [
+                        "Visita guidata della chiesa parrocchiale: altare, ambone, fonte battesimale, tabernacolo.",
+                        "Intervista al parroco o a un volontario: che cosa fai in parrocchia?",
+                        "Disegno: la mia parrocchia e le persone che conosco."
+                    ],
+                    "preghiera": "Gesù, grazie per la mia parrocchia,\nper i sacerdoti, i catechisti e i miei amici.\nFa' che siamo una vera famiglia. Amen.",
+                    "riti": {
+                        "ambrosian": [
+                            "La Chiesa di Milano celebra con il rito ambrosiano, che prende il nome da sant'Ambrogio, vescovo di Milano nel IV secolo. È un rito della Chiesa latina, come quello romano, con un proprio calendario, un proprio Messale e un proprio Lezionario.",
+                            "Si usa nella maggior parte della diocesi di Milano e in alcune zone vicine, anche in Svizzera."
+                        ],
+                        "roman": [
+                            "La maggior parte dei cattolici del mondo celebra con il rito romano, la tradizione liturgica della Chiesa di Roma, che oggi segue il Messale riformato dopo il Concilio Vaticano II."
+                        ]
+                    },
+                    "titolo_en": "The Church, God's family",
+                    "sintesi_en": "The community that gathers in the name of Jesus.",
+                    "obiettivo_en": "To get to know your own parish and the people who bring it to life.",
+                    "parola_en": "Acts 2:42-47",
+                    "racconto_en": [
+                        "The first Christians stayed together, listened to the apostles, prayed, shared bread and helped those in need.",
+                        "The Church is not just a building: it is us, the community that gathers around Jesus every Sunday."
+                    ],
+                    "attivita_en": [
+                        "Guided visit of the parish church: altar, ambo, baptismal font, tabernacle.",
+                        "Interview with the parish priest or a volunteer: what do you do in the parish?",
+                        "Drawing: my parish and the people I know."
+                    ],
+                    "preghiera_en": "Jesus, thank you for my parish,\nfor the priests, the catechists and my friends.\nMake us a true family. Amen.",
+                    "riti_en": {
+                        "ambrosian": [
+                            "The Church of Milan celebrates with the Ambrosian rite, named after Saint Ambrose, bishop of Milan in the 4th century. It is a rite of the Latin Church, like the Roman rite, with its own calendar, its own Missal and its own Lectionary.",
+                            "It is used in most of the diocese of Milan and in some nearby areas, including parts of Switzerland."
+                        ],
+                        "roman": [
+                            "Most Catholics in the world celebrate with the Roman rite, the liturgical tradition of the Church of Rome, which today follows the Missal reformed after the Second Vatican Council."
+                        ]
+                    }
+                },
+                {
+                    "id": "1-4",
+                    "titolo": "Noè e l'arcobaleno",
+                    "sintesi": "Dio salva Noè e fa un'alleanza con tutti i viventi.",
+                    "obiettivo": "Scoprire che Dio è fedele e mantiene le sue promesse.",
+                    "parola": "Genesi 6-9 (in sintesi) · Genesi 9,12-17",
+                    "racconto": [
+                        "Un tempo gli uomini avevano dimenticato Dio e la terra era piena di cattiveria. Noè invece era buono: Dio gli chiese di costruire una grande arca per salvare la sua famiglia e gli animali.",
+                        "Dopo il diluvio Dio mise l'arcobaleno nel cielo e disse: «Questo è il segno della mia alleanza con voi». Ogni volta che vediamo l'arcobaleno possiamo ricordare che Dio non ci abbandona mai."
+                    ],
+                    "attivita": [
+                        "Costruiamo un'arca di cartone e ogni bambino aggiunge un animale disegnato.",
+                        "Disegniamo un arcobaleno: su ogni colore scriviamo una promessa che possiamo mantenere (aiutare, dire grazie, pregare…).",
+                        "Gioco del «mi fido»: a coppie, uno guida l'altro a occhi chiusi."
+                    ],
+                    "preghiera": "Signore, tu sei fedele e non ti dimentichi di noi.\nQuando vedo l'arcobaleno\nmi ricordo che mi vuoi bene.\nAiutami a mantenere le mie promesse. Amen.",
+                    "titolo_en": "Noah and the rainbow",
+                    "sintesi_en": "God saves Noah and makes a covenant with every living creature.",
+                    "obiettivo_en": "To discover that God is faithful and keeps his promises.",
+                    "parola_en": "Genesis 6-9 (summary) · Genesis 9:12-17",
+                    "racconto_en": [
+                        "Once people had forgotten God and the earth was full of wickedness. Noah, however, was good: God asked him to build a great ark to save his family and the animals.",
+                        "After the flood God put the rainbow in the sky and said: «This is the sign of my covenant with you». Every time we see a rainbow we can remember that God never abandons us."
+                    ],
+                    "attivita_en": [
+                        "Let's build a cardboard ark and each child adds a drawn animal.",
+                        "Let's draw a rainbow: on each colour we write a promise we can keep (helping, saying thank you, praying…).",
+                        "«Trust me» game: in pairs, one leads the other with eyes closed."
+                    ],
+                    "preghiera_en": "Lord, you are faithful and you do not forget us.\nWhen I see the rainbow\nI remember that you love me.\nHelp me keep my promises. Amen."
+                },
+                {
+                    "id": "1-5",
+                    "titolo": "Maria dice sì",
+                    "sintesi": "L'angelo Gabriele annuncia a Maria che sarà la mamma di Gesù.",
+                    "obiettivo": "Conoscere Maria come la mamma di Gesù e nostra, che si fida di Dio.",
+                    "parola": "Luca 1,26-38",
+                    "racconto": [
+                        "A Nazaret viveva una ragazza di nome Maria. Un giorno l'angelo Gabriele le portò un messaggio di Dio: «Rallegrati, piena di grazia! Avrai un figlio e lo chiamerai Gesù».",
+                        "Maria non capiva tutto, ma si fidava di Dio e rispose: «Eccomi, avvenga per me secondo la tua parola». Con il suo sì Gesù è venuto nel mondo. Maria è anche la nostra mamma del cielo."
+                    ],
+                    "attivita": [
+                        "Impariamo insieme l'Ave Maria, una frase alla volta, con i gesti.",
+                        "Ogni bambino scrive o disegna un «sì» che può dire a Dio questa settimana.",
+                        "Prepariamo un piccolo angolo con un'immagine di Maria e un fiore."
+                    ],
+                    "preghiera": "Ave Maria, piena di grazia, il Signore è con te.\nTu sei benedetta fra le donne\ne benedetto è il frutto del tuo seno, Gesù.\nSanta Maria, Madre di Dio,\nprega per noi peccatori,\nadesso e nell'ora della nostra morte. Amen.",
+                    "titolo_en": "Mary says yes",
+                    "sintesi_en": "The angel Gabriel announces to Mary that she will be the mother of Jesus.",
+                    "obiettivo_en": "To know Mary as Jesus' mother and ours, who trusts in God.",
+                    "parola_en": "Luke 1:26-38",
+                    "racconto_en": [
+                        "In Nazareth there lived a young woman called Mary. One day the angel Gabriel brought her a message from God: «Rejoice, full of grace! You will have a son and you will call him Jesus».",
+                        "Mary did not understand everything, but she trusted God and answered: «Here I am, let it be done to me according to your word». Through her yes Jesus came into the world. Mary is also our mother in heaven."
+                    ],
+                    "attivita_en": [
+                        "Let's learn the Hail Mary together, one line at a time, with gestures.",
+                        "Each child writes or draws a «yes» they can say to God this week.",
+                        "Let's prepare a small corner with a picture of Mary and a flower."
+                    ],
+                    "preghiera_en": "Hail Mary, full of grace, the Lord is with you.\nBlessed are you among women,\nand blessed is the fruit of your womb, Jesus.\nHoly Mary, Mother of God,\npray for us sinners,\nnow and at the hour of our death. Amen."
+                },
+                {
+                    "id": "1-6",
+                    "titolo": "Parlare con Dio: la preghiera",
+                    "sintesi": "Gesù ci insegna a chiamare Dio «Padre» e a parlargli ogni giorno.",
+                    "obiettivo": "Imparare che pregare è parlare con Dio come con un amico, e conoscere il Padre nostro.",
+                    "parola": "Matteo 6,5-13",
+                    "racconto": [
+                        "Gli amici di Gesù lo vedevano spesso pregare, da solo, al mattino presto o di notte. Un giorno gli chiesero: «Insegnaci a pregare».",
+                        "Gesù insegnò loro il Padre nostro. Pregare non vuol dire usare tante parole difficili: basta parlare con Dio con il cuore, ringraziare, chiedere scusa, chiedere aiuto per noi e per gli altri."
+                    ],
+                    "attivita": [
+                        "Costruiamo il «dado della preghiera»: su ogni faccia un'idea (grazie, scusa, per favore, per la mia famiglia, per un amico, lode).",
+                        "Impariamo il segno della croce e il Padre nostro con i gesti.",
+                        "Ogni bambino decide un momento della giornata per una breve preghiera (al risveglio, prima di mangiare, prima di dormire)."
+                    ],
+                    "preghiera": "Padre nostro, che sei nei cieli,\nsia santificato il tuo nome,\nvenga il tuo regno,\nsia fatta la tua volontà,\ncome in cielo così in terra.\nDacci oggi il nostro pane quotidiano,\ne rimetti a noi i nostri debiti\ncome anche noi li rimettiamo ai nostri debitori,\ne non abbandonarci alla tentazione,\nma liberaci dal male. Amen.",
+                    "titolo_en": "Talking with God: prayer",
+                    "sintesi_en": "Jesus teaches us to call God «Father» and to talk to him every day.",
+                    "obiettivo_en": "To learn that praying is talking with God as with a friend, and to know the Our Father.",
+                    "parola_en": "Matthew 6:5-13",
+                    "racconto_en": [
+                        "Jesus' friends often saw him praying, alone, early in the morning or at night. One day they asked him: «Teach us to pray».",
+                        "Jesus taught them the Our Father. Praying does not mean using lots of difficult words: it is enough to talk to God from the heart, to say thank you, sorry, and ask for help for ourselves and others."
+                    ],
+                    "attivita_en": [
+                        "Let's make the «prayer dice»: on each face an idea (thank you, sorry, please, for my family, for a friend, praise).",
+                        "Let's learn the sign of the cross and the Our Father with gestures.",
+                        "Each child chooses a moment of the day for a short prayer (on waking, before meals, before sleeping)."
+                    ],
+                    "preghiera_en": "Our Father, who art in heaven,\nhallowed be thy name;\nthy kingdom come,\nthy will be done\non earth as it is in heaven.\nGive us this day our daily bread,\nand forgive us our trespasses,\nas we forgive those who trespass against us;\nand lead us not into temptation,\nbut deliver us from evil. Amen."
+                }
             ],
-            "roman": [
-              "La maggior parte dei cattolici del mondo celebra con il rito romano, la tradizione liturgica della Chiesa di Roma, che oggi segue il Messale riformato dopo il Concilio Vaticano II."
-            ]
-          },
-          "titolo_en": "The Church, God's family",
-          "sintesi_en": "The community that gathers in the name of Jesus.",
-          "obiettivo_en": "To get to know your own parish and the people who bring it to life.",
-          "parola_en": "Acts 2:42-47",
-          "racconto_en": [
-            "The first Christians stayed together, listened to the apostles, prayed, shared bread and helped those in need.",
-            "The Church is not just a building: it is us, the community that gathers around Jesus every Sunday."
-          ],
-          "attivita_en": [
-            "Guided visit of the parish church: altar, ambo, baptismal font, tabernacle.",
-            "Interview with the parish priest or a volunteer: what do you do in the parish?",
-            "Drawing: my parish and the people I know."
-          ],
-          "preghiera_en": "Jesus, thank you for my parish,\nfor the priests, the catechists and my friends.\nMake us a true family. Amen.",
-          "riti_en": {
-            "ambrosian": [
-              "The Church of Milan celebrates with the Ambrosian rite, named after Saint Ambrose, bishop of Milan in the 4th century. It is a rite of the Latin Church, like the Roman rite, with its own calendar, its own Missal and its own Lectionary.",
-              "It is used in most of the diocese of Milan and in some nearby areas, including parts of Switzerland."
+            "nome_en": "First year",
+            "eta_en": "Ages 7-8",
+            "tema_en": "God is Father and loves us",
+            "descrizione_en": "The first step: discovering that God created the world with love, that he knows us by name and that we are part of a great family, the Church."
+        },
+        {
+            "id": "2",
+            "nome": "Secondo anno",
+            "eta": "8-9 anni",
+            "tema": "Gesù, amico e maestro",
+            "descrizione": "Conosciamo Gesù attraverso i Vangeli: la sua nascita, le sue parole e i suoi gesti. Ci prepariamo al sacramento della Riconciliazione.",
+            "lezioni": [
+                {
+                    "id": "2-1",
+                    "titolo": "Gesù nasce a Betlemme",
+                    "sintesi": "Dio si fa piccolo e viene ad abitare in mezzo a noi.",
+                    "obiettivo": "Comprendere il significato del Natale oltre i regali.",
+                    "parola": "Luca 2,1-20",
+                    "racconto": [
+                        "Maria e Giuseppe arrivano a Betlemme e non trovano posto. Gesù nasce in una mangiatoia e i primi a sapere la notizia sono i pastori, persone semplici.",
+                        "Dio non sceglie un palazzo: sceglie la povertà per essere vicino a tutti."
+                    ],
+                    "attivita": [
+                        "Costruiamo il presepe del gruppo dando un ruolo a ogni personaggio.",
+                        "Pensiamo a chi oggi \"non trova posto\" e scegliamo un piccolo gesto di aiuto.",
+                        "Impariamo un canto di Natale."
+                    ],
+                    "preghiera": "Gesù bambino, sei venuto per stare con noi.\nFa' che il mio cuore sia una casa accogliente per te\ne per chi è solo. Amen.",
+                    "riti": {
+                        "ambrosian": [
+                            "Nel rito ambrosiano l'Avvento dura sei settimane: inizia la domenica dopo la festa di san Martino (11 novembre). È un tempo più lungo per prepararsi al Natale.",
+                            "L'ultima domenica di Avvento è dedicata all'Incarnazione e alla Divina Maternità di Maria."
+                        ]
+                    },
+                    "titolo_en": "Jesus is born in Bethlehem",
+                    "sintesi_en": "God makes himself small and comes to live among us.",
+                    "obiettivo_en": "To understand the meaning of Christmas beyond the presents.",
+                    "parola_en": "Luke 2:1-20",
+                    "racconto_en": [
+                        "Mary and Joseph arrive in Bethlehem and find no room. Jesus is born in a manger, and the first to hear the news are the shepherds, simple people.",
+                        "God does not choose a palace: he chooses poverty in order to be close to everyone."
+                    ],
+                    "attivita_en": [
+                        "Let's build the group's nativity scene, giving a role to each character.",
+                        "Let's think about who today \"finds no room\" and choose a small act of help.",
+                        "Let's learn a Christmas carol."
+                    ],
+                    "preghiera_en": "Baby Jesus, you came to be with us.\nMake my heart a welcoming home for you\nand for those who are alone. Amen.",
+                    "riti_en": {
+                        "ambrosian": [
+                            "In the Ambrosian rite Advent lasts six weeks: it begins on the Sunday after the feast of Saint Martin (11 November). It is a longer time to prepare for Christmas.",
+                            "The last Sunday of Advent is dedicated to the Incarnation and the Divine Motherhood of Mary."
+                        ]
+                    }
+                },
+                {
+                    "id": "2-2",
+                    "titolo": "Gesù chiama gli amici",
+                    "sintesi": "La chiamata dei primi discepoli sul lago di Galilea.",
+                    "obiettivo": "Scoprire che seguire Gesù è una risposta libera a un invito.",
+                    "parola": "Marco 1,16-20",
+                    "racconto": [
+                        "Gesù cammina lungo il lago e vede alcuni pescatori: Simone, Andrea, Giacomo e Giovanni. Dice loro: \"Venite dietro a me\". Loro lasciano le reti e lo seguono.",
+                        "Gesù chiama persone normali, con i loro pregi e difetti. Anche oggi chiama ciascuno di noi."
+                    ],
+                    "attivita": [
+                        "Gioco del \"seguimi\": a turno un bambino guida il gruppo e gli altri seguono.",
+                        "Conosciamo i nomi dei dodici apostoli.",
+                        "Scriviamo: che cosa vorrei lasciare per seguire meglio Gesù?"
+                    ],
+                    "preghiera": "Gesù, tu mi chiami a seguirti.\nDammi il coraggio di dirti di sì ogni giorno. Amen.",
+                    "titolo_en": "Jesus calls his friends",
+                    "sintesi_en": "The call of the first disciples by the Sea of Galilee.",
+                    "obiettivo_en": "To discover that following Jesus is a free answer to an invitation.",
+                    "parola_en": "Mark 1:16-20",
+                    "racconto_en": [
+                        "Jesus walks along the lake and sees some fishermen: Simon, Andrew, James and John. He says to them: \"Come, follow me\". They leave their nets and follow him.",
+                        "Jesus calls ordinary people, with their strengths and weaknesses. Today, too, he calls each one of us."
+                    ],
+                    "attivita_en": [
+                        "\"Follow me\" game: in turn, one child leads the group and the others follow.",
+                        "Let's learn the names of the twelve apostles.",
+                        "Let's write: what would I like to leave behind to follow Jesus better?"
+                    ],
+                    "preghiera_en": "Jesus, you call me to follow you.\nGive me the courage to say yes to you every day. Amen."
+                },
+                {
+                    "id": "2-3",
+                    "titolo": "Il Padre che perdona",
+                    "sintesi": "La parabola del padre misericordioso e il dono del perdono.",
+                    "obiettivo": "Prepararsi alla prima Confessione scoprendo il volto misericordioso di Dio.",
+                    "parola": "Luca 15,11-32",
+                    "racconto": [
+                        "Un figlio lascia la casa del padre, spreca tutto e si ritrova solo. Decide di tornare. Il padre lo vede da lontano, gli corre incontro e fa festa.",
+                        "Così è Dio con noi: quando sbagliamo e torniamo da lui, ci aspetta a braccia aperte. Nel sacramento della Riconciliazione riceviamo questo abbraccio."
+                    ],
+                    "attivita": [
+                        "Leggiamo la parabola a più voci (narratore, padre, figlio minore, figlio maggiore).",
+                        "Esame di coscienza guidato con domande semplici sui rapporti con Dio, con gli altri e con se stessi.",
+                        "Impariamo l'atto di dolore."
+                    ],
+                    "preghiera": "Padre buono, a volte mi allontano da te.\nGrazie perché mi aspetti sempre\ne mi abbracci quando ritorno. Amen.",
+                    "titolo_en": "The Father who forgives",
+                    "sintesi_en": "The parable of the merciful father and the gift of forgiveness.",
+                    "obiettivo_en": "To prepare for first Confession by discovering God's merciful face.",
+                    "parola_en": "Luke 15:11-32",
+                    "racconto_en": [
+                        "A son leaves his father's house, wastes everything and finds himself alone. He decides to go back. The father sees him from far away, runs to meet him and throws a party.",
+                        "This is how God is with us: when we do wrong and come back to him, he waits for us with open arms. In the sacrament of Reconciliation we receive this embrace."
+                    ],
+                    "attivita_en": [
+                        "Let's read the parable with several voices (narrator, father, younger son, elder son).",
+                        "A guided examination of conscience with simple questions about our relationship with God, with others and with ourselves.",
+                        "Let's learn the Act of Contrition."
+                    ],
+                    "preghiera_en": "Good Father, sometimes I drift away from you.\nThank you for always waiting for me\nand for hugging me when I come back. Amen."
+                },
+                {
+                    "id": "2-4",
+                    "titolo": "Gesù guarisce",
+                    "sintesi": "Gesù si prende cura dei malati e di chi è escluso.",
+                    "obiettivo": "Scoprire che Gesù ha a cuore chi soffre e ci invita a fare lo stesso.",
+                    "parola": "Marco 2,1-12",
+                    "racconto": [
+                        "Un giorno a Cafarnao c'era così tanta gente intorno a Gesù che nessuno riusciva più a entrare nella casa. Quattro amici portarono un uomo paralizzato su una barella.",
+                        "Non potendo passare dalla porta, salirono sul tetto, lo aprirono e calarono l'amico davanti a Gesù. Gesù vide la loro fede, perdonò i peccati di quell'uomo e lo guarì: «Alzati e cammina!»."
+                    ],
+                    "attivita": [
+                        "Mimiamo la storia: chi fa la folla, chi gli amici, chi il paralitico.",
+                        "Pensiamo a una persona malata o sola che conosciamo e prepariamo per lei un biglietto o un disegno.",
+                        "Gioco della barella: a squadre, portare insieme un pallone su un telo senza farlo cadere."
+                    ],
+                    "preghiera": "Gesù, tu guarisci e consoli.\nTi affido le persone malate che conosco.\nFa' che io sia un buon amico\ncome quei quattro che portarono il loro amico da te. Amen.",
+                    "titolo_en": "Jesus heals",
+                    "sintesi_en": "Jesus takes care of the sick and of those left out.",
+                    "obiettivo_en": "To discover that Jesus cares for those who suffer and invites us to do the same.",
+                    "parola_en": "Mark 2:1-12",
+                    "racconto_en": [
+                        "One day in Capernaum there were so many people around Jesus that nobody could get into the house. Four friends carried a paralysed man on a stretcher.",
+                        "Unable to get through the door, they climbed onto the roof, opened it and lowered their friend in front of Jesus. Jesus saw their faith, forgave the man's sins and healed him: «Get up and walk!»."
+                    ],
+                    "attivita_en": [
+                        "Let's act out the story: some are the crowd, some the friends, one the paralysed man.",
+                        "Let's think of a sick or lonely person we know and prepare a card or drawing for them.",
+                        "Stretcher game: in teams, carry a ball together on a sheet without dropping it."
+                    ],
+                    "preghiera_en": "Jesus, you heal and comfort.\nI entrust to you the sick people I know.\nHelp me to be a good friend\nlike those four who brought their friend to you. Amen."
+                },
+                {
+                    "id": "2-5",
+                    "titolo": "Il buon samaritano",
+                    "sintesi": "Gesù ci insegna chi è il nostro prossimo.",
+                    "obiettivo": "Capire che amare il prossimo significa fermarsi e aiutare chi è nel bisogno, chiunque sia.",
+                    "parola": "Luca 10,25-37",
+                    "racconto": [
+                        "Un uomo scendeva da Gerusalemme a Gerico quando i briganti lo assalirono e lo lasciarono mezzo morto. Passarono un sacerdote e un levita: lo videro, ma andarono oltre.",
+                        "Poi passò un samaritano, uno straniero che non era amato da quella gente. Lui si fermò, gli curò le ferite, lo portò in una locanda e pagò per lui. Gesù disse: «Va' e anche tu fa' così»."
+                    ],
+                    "attivita": [
+                        "Raccontiamo la storia con i burattini o le sagome di carta.",
+                        "Elenchiamo insieme situazioni concrete in cui possiamo essere «buoni samaritani» a scuola, a casa, all'oratorio.",
+                        "Questa settimana ognuno sceglie un gesto di aiuto da fare senza che nessuno glielo chieda."
+                    ],
+                    "preghiera": "Signore Gesù, apri i miei occhi\nper vedere chi ha bisogno di aiuto.\nDammi un cuore buono e coraggioso\nper fermarmi e non passare oltre. Amen.",
+                    "titolo_en": "The Good Samaritan",
+                    "sintesi_en": "Jesus teaches us who our neighbour is.",
+                    "obiettivo_en": "To understand that loving our neighbour means stopping and helping those in need, whoever they are.",
+                    "parola_en": "Luke 10:25-37",
+                    "racconto_en": [
+                        "A man was going down from Jerusalem to Jericho when robbers attacked him and left him half dead. A priest and a Levite passed by: they saw him, but they went on.",
+                        "Then a Samaritan came by, a foreigner who was not liked by those people. He stopped, cared for the man's wounds, took him to an inn and paid for him. Jesus said: «Go and do the same»."
+                    ],
+                    "attivita_en": [
+                        "Let's tell the story with puppets or paper figures.",
+                        "Together let's list concrete situations where we can be «good Samaritans» at school, at home, at the parish youth centre.",
+                        "This week each child chooses a helping gesture to do without being asked."
+                    ],
+                    "preghiera_en": "Lord Jesus, open my eyes\nto see who needs help.\nGive me a good and brave heart\nto stop and not pass by. Amen."
+                },
+                {
+                    "id": "2-6",
+                    "titolo": "La Settimana Santa",
+                    "sintesi": "Gesù entra a Gerusalemme, muore in croce e risorge.",
+                    "obiettivo": "Conoscere i giorni più importanti della vita di Gesù e il significato della Pasqua.",
+                    "parola": "Marco 11,1-11 · Marco 16,1-8",
+                    "racconto": [
+                        "La domenica delle Palme Gesù entrò a Gerusalemme su un asinello e la gente lo accolse con rami di ulivo gridando «Osanna!». Pochi giorni dopo fu arrestato, condannato e morì sulla croce, perdonando chi lo uccideva.",
+                        "Ma la domenica mattina alcune donne andarono al sepolcro e lo trovarono vuoto. Un angelo disse: «Non è qui, è risorto!». La Pasqua è la festa più grande: l'amore di Gesù è più forte della morte."
+                    ],
+                    "attivita": [
+                        "Costruiamo una linea del tempo della Settimana Santa con disegni per ogni giorno.",
+                        "Prepariamo un ramo d'ulivo di carta da portare a casa.",
+                        "Coloriamo una croce che poi diventa fiorita, segno della risurrezione."
+                    ],
+                    "preghiera": "Gesù, tu hai dato la vita per noi\ne sei risorto.\nGrazie per il tuo amore più forte di ogni male.\nFa' che io viva nella gioia della Pasqua. Amen.",
+                    "titolo_en": "Holy Week",
+                    "sintesi_en": "Jesus enters Jerusalem, dies on the cross and rises again.",
+                    "obiettivo_en": "To know the most important days of Jesus' life and the meaning of Easter.",
+                    "parola_en": "Mark 11:1-11 · Mark 16:1-8",
+                    "racconto_en": [
+                        "On Palm Sunday Jesus entered Jerusalem on a donkey and the people welcomed him with olive branches, shouting «Hosanna!». A few days later he was arrested, condemned and died on the cross, forgiving those who killed him.",
+                        "But on Sunday morning some women went to the tomb and found it empty. An angel said: «He is not here, he has risen!». Easter is the greatest feast: Jesus' love is stronger than death."
+                    ],
+                    "attivita_en": [
+                        "Let's make a Holy Week timeline with a drawing for each day.",
+                        "Let's prepare a paper olive branch to take home.",
+                        "Let's colour a cross that then blossoms with flowers, a sign of the resurrection."
+                    ],
+                    "preghiera_en": "Jesus, you gave your life for us\nand you are risen.\nThank you for your love, stronger than any evil.\nHelp me live in the joy of Easter. Amen."
+                }
             ],
-            "roman": [
-              "Most Catholics in the world celebrate with the Roman rite, the liturgical tradition of the Church of Rome, which today follows the Missal reformed after the Second Vatican Council."
-            ]
-          }
-        }
-      ],
-      "nome_en": "First year",
-      "eta_en": "Ages 7-8",
-      "tema_en": "God is Father and loves us",
-      "descrizione_en": "The first step: discovering that God created the world with love, that he knows us by name and that we are part of a great family, the Church."
-    },
-    {
-      "id": "2",
-      "nome": "Secondo anno",
-      "eta": "8-9 anni",
-      "tema": "Gesù, amico e maestro",
-      "descrizione": "Conosciamo Gesù attraverso i Vangeli: la sua nascita, le sue parole e i suoi gesti. Ci prepariamo al sacramento della Riconciliazione.",
-      "lezioni": [
-        {
-          "id": "2-1",
-          "titolo": "Gesù nasce a Betlemme",
-          "sintesi": "Dio si fa piccolo e viene ad abitare in mezzo a noi.",
-          "obiettivo": "Comprendere il significato del Natale oltre i regali.",
-          "parola": "Luca 2,1-20",
-          "racconto": [
-            "Maria e Giuseppe arrivano a Betlemme e non trovano posto. Gesù nasce in una mangiatoia e i primi a sapere la notizia sono i pastori, persone semplici.",
-            "Dio non sceglie un palazzo: sceglie la povertà per essere vicino a tutti."
-          ],
-          "attivita": [
-            "Costruiamo il presepe del gruppo dando un ruolo a ogni personaggio.",
-            "Pensiamo a chi oggi \"non trova posto\" e scegliamo un piccolo gesto di aiuto.",
-            "Impariamo un canto di Natale."
-          ],
-          "preghiera": "Gesù bambino, sei venuto per stare con noi.\nFa' che il mio cuore sia una casa accogliente per te\ne per chi è solo. Amen.",
-          "riti": {
-            "ambrosian": [
-              "Nel rito ambrosiano l'Avvento dura sei settimane: inizia la domenica dopo la festa di san Martino (11 novembre). È un tempo più lungo per prepararsi al Natale.",
-              "L'ultima domenica di Avvento è dedicata all'Incarnazione e alla Divina Maternità di Maria."
-            ]
-          },
-          "titolo_en": "Jesus is born in Bethlehem",
-          "sintesi_en": "God makes himself small and comes to live among us.",
-          "obiettivo_en": "To understand the meaning of Christmas beyond the presents.",
-          "parola_en": "Luke 2:1-20",
-          "racconto_en": [
-            "Mary and Joseph arrive in Bethlehem and find no room. Jesus is born in a manger, and the first to hear the news are the shepherds, simple people.",
-            "God does not choose a palace: he chooses poverty in order to be close to everyone."
-          ],
-          "attivita_en": [
-            "Let's build the group's nativity scene, giving a role to each character.",
-            "Let's think about who today \"finds no room\" and choose a small act of help.",
-            "Let's learn a Christmas carol."
-          ],
-          "preghiera_en": "Baby Jesus, you came to be with us.\nMake my heart a welcoming home for you\nand for those who are alone. Amen.",
-          "riti_en": {
-            "ambrosian": [
-              "In the Ambrosian rite Advent lasts six weeks: it begins on the Sunday after the feast of Saint Martin (11 November). It is a longer time to prepare for Christmas.",
-              "The last Sunday of Advent is dedicated to the Incarnation and the Divine Motherhood of Mary."
-            ]
-          }
+            "nome_en": "Second year",
+            "eta_en": "Ages 8-9",
+            "tema_en": "Jesus, friend and teacher",
+            "descrizione_en": "We get to know Jesus through the Gospels: his birth, his words and his actions. We prepare for the sacrament of Reconciliation."
         },
         {
-          "id": "2-2",
-          "titolo": "Gesù chiama gli amici",
-          "sintesi": "La chiamata dei primi discepoli sul lago di Galilea.",
-          "obiettivo": "Scoprire che seguire Gesù è una risposta libera a un invito.",
-          "parola": "Marco 1,16-20",
-          "racconto": [
-            "Gesù cammina lungo il lago e vede alcuni pescatori: Simone, Andrea, Giacomo e Giovanni. Dice loro: \"Venite dietro a me\". Loro lasciano le reti e lo seguono.",
-            "Gesù chiama persone normali, con i loro pregi e difetti. Anche oggi chiama ciascuno di noi."
-          ],
-          "attivita": [
-            "Gioco del \"seguimi\": a turno un bambino guida il gruppo e gli altri seguono.",
-            "Conosciamo i nomi dei dodici apostoli.",
-            "Scriviamo: che cosa vorrei lasciare per seguire meglio Gesù?"
-          ],
-          "preghiera": "Gesù, tu mi chiami a seguirti.\nDammi il coraggio di dirti di sì ogni giorno. Amen.",
-          "titolo_en": "Jesus calls his friends",
-          "sintesi_en": "The call of the first disciples by the Sea of Galilee.",
-          "obiettivo_en": "To discover that following Jesus is a free answer to an invitation.",
-          "parola_en": "Mark 1:16-20",
-          "racconto_en": [
-            "Jesus walks along the lake and sees some fishermen: Simon, Andrew, James and John. He says to them: \"Come, follow me\". They leave their nets and follow him.",
-            "Jesus calls ordinary people, with their strengths and weaknesses. Today, too, he calls each one of us."
-          ],
-          "attivita_en": [
-            "\"Follow me\" game: in turn, one child leads the group and the others follow.",
-            "Let's learn the names of the twelve apostles.",
-            "Let's write: what would I like to leave behind to follow Jesus better?"
-          ],
-          "preghiera_en": "Jesus, you call me to follow you.\nGive me the courage to say yes to you every day. Amen."
-        },
-        {
-          "id": "2-3",
-          "titolo": "Il Padre che perdona",
-          "sintesi": "La parabola del padre misericordioso e il dono del perdono.",
-          "obiettivo": "Prepararsi alla prima Confessione scoprendo il volto misericordioso di Dio.",
-          "parola": "Luca 15,11-32",
-          "racconto": [
-            "Un figlio lascia la casa del padre, spreca tutto e si ritrova solo. Decide di tornare. Il padre lo vede da lontano, gli corre incontro e fa festa.",
-            "Così è Dio con noi: quando sbagliamo e torniamo da lui, ci aspetta a braccia aperte. Nel sacramento della Riconciliazione riceviamo questo abbraccio."
-          ],
-          "attivita": [
-            "Leggiamo la parabola a più voci (narratore, padre, figlio minore, figlio maggiore).",
-            "Esame di coscienza guidato con domande semplici sui rapporti con Dio, con gli altri e con se stessi.",
-            "Impariamo l'atto di dolore."
-          ],
-          "preghiera": "Padre buono, a volte mi allontano da te.\nGrazie perché mi aspetti sempre\ne mi abbracci quando ritorno. Amen.",
-          "titolo_en": "The Father who forgives",
-          "sintesi_en": "The parable of the merciful father and the gift of forgiveness.",
-          "obiettivo_en": "To prepare for first Confession by discovering God's merciful face.",
-          "parola_en": "Luke 15:11-32",
-          "racconto_en": [
-            "A son leaves his father's house, wastes everything and finds himself alone. He decides to go back. The father sees him from far away, runs to meet him and throws a party.",
-            "This is how God is with us: when we do wrong and come back to him, he waits for us with open arms. In the sacrament of Reconciliation we receive this embrace."
-          ],
-          "attivita_en": [
-            "Let's read the parable with several voices (narrator, father, younger son, elder son).",
-            "A guided examination of conscience with simple questions about our relationship with God, with others and with ourselves.",
-            "Let's learn the Act of Contrition."
-          ],
-          "preghiera_en": "Good Father, sometimes I drift away from you.\nThank you for always waiting for me\nand for hugging me when I come back. Amen."
-        }
-      ],
-      "nome_en": "Second year",
-      "eta_en": "Ages 8-9",
-      "tema_en": "Jesus, friend and teacher",
-      "descrizione_en": "We get to know Jesus through the Gospels: his birth, his words and his actions. We prepare for the sacrament of Reconciliation."
-    },
-    {
-      "id": "3",
-      "nome": "Terzo anno",
-      "eta": "9-10 anni",
-      "tema": "L'Eucaristia, Gesù pane di vita",
-      "descrizione": "L'anno della preparazione alla Messa di Prima Comunione: scopriamo le parti della Messa e il significato del pane spezzato.",
-      "lezioni": [
-        {
-          "id": "3-1",
-          "titolo": "La moltiplicazione dei pani",
-          "sintesi": "Cinque pani e due pesci condivisi bastano per una folla.",
-          "obiettivo": "Collegare la condivisione al dono dell'Eucaristia.",
-          "parola": "Giovanni 6,1-15",
-          "racconto": [
-            "Una grande folla segue Gesù. Un ragazzo ha solo cinque pani e due pesci. Gesù li prende, rende grazie e li distribuisce: tutti mangiano e avanza ancora.",
-            "Il poco messo nelle mani di Gesù diventa abbondanza."
-          ],
-          "attivita": [
-            "Che cosa posso mettere io nelle mani di Gesù? Scriviamolo su un pane di cartoncino.",
-            "Raccolta di alimenti per la Caritas parrocchiale.",
-            "Confronto: dove nella Messa il sacerdote \"rende grazie\"?"
-          ],
-          "preghiera": "Gesù, ti offro il mio poco:\nil mio tempo, i miei talenti, il mio sorriso.\nMoltiplicali tu per il bene di tutti. Amen.",
-          "titolo_en": "The multiplication of the loaves",
-          "sintesi_en": "Five loaves and two fish, shared, are enough for a crowd.",
-          "obiettivo_en": "To connect sharing with the gift of the Eucharist.",
-          "parola_en": "John 6:1-15",
-          "racconto_en": [
-            "A great crowd follows Jesus. A boy has only five loaves and two fish. Jesus takes them, gives thanks and hands them out: everyone eats and there is food left over.",
-            "The little we put into Jesus' hands becomes abundance."
-          ],
-          "attivita_en": [
-            "What can I put into Jesus' hands? Let's write it on a cardboard loaf.",
-            "Food collection for the parish Caritas.",
-            "Discussion: where in the Mass does the priest \"give thanks\"?"
-          ],
-          "preghiera_en": "Jesus, I offer you my little:\nmy time, my talents, my smile.\nMultiply them for the good of all. Amen."
-        },
-        {
-          "id": "3-2",
-          "titolo": "L'Ultima Cena",
-          "sintesi": "Gesù dona se stesso nel pane e nel vino.",
-          "obiettivo": "Comprendere il significato dell'Eucaristia istituita da Gesù.",
-          "parola": "Luca 22,14-20",
-          "racconto": [
-            "La sera prima di morire, Gesù cena con i suoi amici. Prende il pane e dice: \"Questo è il mio corpo, dato per voi\". Poi il calice: \"Questo è il mio sangue\".",
-            "Gesù chiede: \"Fate questo in memoria di me\". Ogni Messa rende presente quel dono di amore."
-          ],
-          "attivita": [
-            "Osserviamo da vicino calice, patena e pane azzimo con l'aiuto del sacrestano.",
-            "Mettiamo in ordine le parti della Messa su cartellini.",
-            "Prepariamo insieme le preghiere dei fedeli per la domenica."
-          ],
-          "preghiera": "Signore Gesù, nel pane spezzato\nti doni tutto a noi.\nInsegnami ad amare come tu ami. Amen.",
-          "titolo_en": "The Last Supper",
-          "sintesi_en": "Jesus gives himself in the bread and wine.",
-          "obiettivo_en": "To understand the meaning of the Eucharist instituted by Jesus.",
-          "parola_en": "Luke 22:14-20",
-          "racconto_en": [
-            "On the evening before he died, Jesus has supper with his friends. He takes the bread and says: \"This is my body, given for you\". Then the cup: \"This is my blood\".",
-            "Jesus asks: \"Do this in memory of me\". Every Mass makes that gift of love present."
-          ],
-          "attivita_en": [
-            "Let's look closely at the chalice, paten and unleavened bread with the help of the sacristan.",
-            "Let's put the parts of the Mass in order on cards.",
-            "Let's prepare the prayers of the faithful for Sunday together."
-          ],
-          "preghiera_en": "Lord Jesus, in the broken bread\nyou give yourself completely to us.\nTeach me to love as you love. Amen."
-        },
-        {
-          "id": "3-3",
-          "titolo": "La Messa, festa della comunità",
-          "sintesi": "Le due grandi parti della Messa: Parola ed Eucaristia.",
-          "obiettivo": "Partecipare alla Messa domenicale con consapevolezza.",
-          "parola": "Luca 24,13-35 (i discepoli di Emmaus)",
-          "racconto": [
-            "Due discepoli tristi camminano verso Emmaus. Un viandante spiega loro le Scritture e, quando spezza il pane, lo riconoscono: è Gesù risorto.",
-            "Anche la Messa ha queste due parti: la Liturgia della Parola, in cui ascoltiamo, e la Liturgia eucaristica, in cui riconosciamo Gesù nel pane."
-          ],
-          "attivita": [
-            "Gioco a squadre sulle risposte della Messa (\"Rendiamo grazie a Dio\", \"Lode a te, o Cristo\"...).",
-            "Ogni bambino ha un compito alla Messa del gruppo: letture, offertorio, accoglienza.",
-            "Diario della domenica: che cosa mi ha colpito nel Vangelo?"
-          ],
-          "preghiera": "Resta con noi, Signore, perché si fa sera.\nFa' che ti riconosciamo quando spezzi il pane. Amen.",
-          "riti": {
-            "roman": [
-              "Nella Messa romana la domenica si ascoltano tre letture (Antico Testamento, Salmo, Apostolo) e il Vangelo. Lo scambio della pace avviene prima della Comunione."
+            "id": "3",
+            "nome": "Terzo anno",
+            "eta": "9-10 anni",
+            "tema": "L'Eucaristia, Gesù pane di vita",
+            "descrizione": "L'anno della preparazione alla Messa di Prima Comunione: scopriamo le parti della Messa e il significato del pane spezzato.",
+            "lezioni": [
+                {
+                    "id": "3-1",
+                    "titolo": "La moltiplicazione dei pani",
+                    "sintesi": "Cinque pani e due pesci condivisi bastano per una folla.",
+                    "obiettivo": "Collegare la condivisione al dono dell'Eucaristia.",
+                    "parola": "Giovanni 6,1-15",
+                    "racconto": [
+                        "Una grande folla segue Gesù. Un ragazzo ha solo cinque pani e due pesci. Gesù li prende, rende grazie e li distribuisce: tutti mangiano e avanza ancora.",
+                        "Il poco messo nelle mani di Gesù diventa abbondanza."
+                    ],
+                    "attivita": [
+                        "Che cosa posso mettere io nelle mani di Gesù? Scriviamolo su un pane di cartoncino.",
+                        "Raccolta di alimenti per la Caritas parrocchiale.",
+                        "Confronto: dove nella Messa il sacerdote \"rende grazie\"?"
+                    ],
+                    "preghiera": "Gesù, ti offro il mio poco:\nil mio tempo, i miei talenti, il mio sorriso.\nMoltiplicali tu per il bene di tutti. Amen.",
+                    "titolo_en": "The multiplication of the loaves",
+                    "sintesi_en": "Five loaves and two fish, shared, are enough for a crowd.",
+                    "obiettivo_en": "To connect sharing with the gift of the Eucharist.",
+                    "parola_en": "John 6:1-15",
+                    "racconto_en": [
+                        "A great crowd follows Jesus. A boy has only five loaves and two fish. Jesus takes them, gives thanks and hands them out: everyone eats and there is food left over.",
+                        "The little we put into Jesus' hands becomes abundance."
+                    ],
+                    "attivita_en": [
+                        "What can I put into Jesus' hands? Let's write it on a cardboard loaf.",
+                        "Food collection for the parish Caritas.",
+                        "Discussion: where in the Mass does the priest \"give thanks\"?"
+                    ],
+                    "preghiera_en": "Jesus, I offer you my little:\nmy time, my talents, my smile.\nMultiply them for the good of all. Amen."
+                },
+                {
+                    "id": "3-2",
+                    "titolo": "L'Ultima Cena",
+                    "sintesi": "Gesù dona se stesso nel pane e nel vino.",
+                    "obiettivo": "Comprendere il significato dell'Eucaristia istituita da Gesù.",
+                    "parola": "Luca 22,14-20",
+                    "racconto": [
+                        "La sera prima di morire, Gesù cena con i suoi amici. Prende il pane e dice: \"Questo è il mio corpo, dato per voi\". Poi il calice: \"Questo è il mio sangue\".",
+                        "Gesù chiede: \"Fate questo in memoria di me\". Ogni Messa rende presente quel dono di amore."
+                    ],
+                    "attivita": [
+                        "Osserviamo da vicino calice, patena e pane azzimo con l'aiuto del sacrestano.",
+                        "Mettiamo in ordine le parti della Messa su cartellini.",
+                        "Prepariamo insieme le preghiere dei fedeli per la domenica."
+                    ],
+                    "preghiera": "Signore Gesù, nel pane spezzato\nti doni tutto a noi.\nInsegnami ad amare come tu ami. Amen.",
+                    "titolo_en": "The Last Supper",
+                    "sintesi_en": "Jesus gives himself in the bread and wine.",
+                    "obiettivo_en": "To understand the meaning of the Eucharist instituted by Jesus.",
+                    "parola_en": "Luke 22:14-20",
+                    "racconto_en": [
+                        "On the evening before he died, Jesus has supper with his friends. He takes the bread and says: \"This is my body, given for you\". Then the cup: \"This is my blood\".",
+                        "Jesus asks: \"Do this in memory of me\". Every Mass makes that gift of love present."
+                    ],
+                    "attivita_en": [
+                        "Let's look closely at the chalice, paten and unleavened bread with the help of the sacristan.",
+                        "Let's put the parts of the Mass in order on cards.",
+                        "Let's prepare the prayers of the faithful for Sunday together."
+                    ],
+                    "preghiera_en": "Lord Jesus, in the broken bread\nyou give yourself completely to us.\nTeach me to love as you love. Amen."
+                },
+                {
+                    "id": "3-3",
+                    "titolo": "La Messa, festa della comunità",
+                    "sintesi": "Le due grandi parti della Messa: Parola ed Eucaristia.",
+                    "obiettivo": "Partecipare alla Messa domenicale con consapevolezza.",
+                    "parola": "Luca 24,13-35 (i discepoli di Emmaus)",
+                    "racconto": [
+                        "Due discepoli tristi camminano verso Emmaus. Un viandante spiega loro le Scritture e, quando spezza il pane, lo riconoscono: è Gesù risorto.",
+                        "Anche la Messa ha queste due parti: la Liturgia della Parola, in cui ascoltiamo, e la Liturgia eucaristica, in cui riconosciamo Gesù nel pane."
+                    ],
+                    "attivita": [
+                        "Gioco a squadre sulle risposte della Messa (\"Rendiamo grazie a Dio\", \"Lode a te, o Cristo\"...).",
+                        "Ogni bambino ha un compito alla Messa del gruppo: letture, offertorio, accoglienza.",
+                        "Diario della domenica: che cosa mi ha colpito nel Vangelo?"
+                    ],
+                    "preghiera": "Resta con noi, Signore, perché si fa sera.\nFa' che ti riconosciamo quando spezzi il pane. Amen.",
+                    "riti": {
+                        "roman": [
+                            "Nella Messa romana la domenica si ascoltano tre letture (Antico Testamento, Salmo, Apostolo) e il Vangelo. Lo scambio della pace avviene prima della Comunione."
+                        ],
+                        "ambrosian": [
+                            "Anche la Messa ambrosiana ha la Liturgia della Parola e la Liturgia eucaristica, ma con alcune differenze che si notano subito.",
+                            "Le letture si chiamano Lettura, Salmo, Epistola e Vangelo. Lo scambio della pace si fa prima della presentazione dei doni, ricordando le parole di Gesù: «Se presenti la tua offerta all'altare e lì ti ricordi che tuo fratello ha qualcosa contro di te, va' prima a riconciliarti con lui». Il Credo si dice dopo la presentazione dei doni.",
+                            "Alla fine, il diacono o il sacerdote congeda l'assemblea dicendo: «Procediamo in pace», e tutti rispondono: «Nel nome di Cristo»."
+                        ]
+                    },
+                    "titolo_en": "The Mass, the community's celebration",
+                    "sintesi_en": "The two great parts of the Mass: the Word and the Eucharist.",
+                    "obiettivo_en": "To take part in Sunday Mass with awareness.",
+                    "parola_en": "Luke 24:13-35 (the disciples of Emmaus)",
+                    "racconto_en": [
+                        "Two sad disciples are walking towards Emmaus. A traveller explains the Scriptures to them and, when he breaks the bread, they recognise him: it is the risen Jesus.",
+                        "The Mass also has these two parts: the Liturgy of the Word, in which we listen, and the Liturgy of the Eucharist, in which we recognise Jesus in the bread."
+                    ],
+                    "attivita_en": [
+                        "Team quiz on the responses of the Mass (\"Thanks be to God\", \"Praise to you, Lord Jesus Christ\"...).",
+                        "Each child has a task at the group Mass: readings, offertory, welcoming.",
+                        "Sunday diary: what struck me in the Gospel?"
+                    ],
+                    "preghiera_en": "Stay with us, Lord, for evening is coming.\nMay we recognise you when you break the bread. Amen.",
+                    "riti_en": {
+                        "roman": [
+                            "At the Roman Mass on Sundays there are three readings (Old Testament, Psalm, Apostle) and the Gospel. The sign of peace takes place before Communion."
+                        ],
+                        "ambrosian": [
+                            "The Ambrosian Mass also has the Liturgy of the Word and the Liturgy of the Eucharist, but with some differences you notice straight away.",
+                            "The readings are called Reading, Psalm, Epistle and Gospel. The sign of peace is exchanged before the presentation of the gifts, recalling Jesus' words: «If you are offering your gift at the altar and there remember that your brother has something against you, go first and be reconciled with him». The Creed is said after the presentation of the gifts.",
+                            "At the end, the deacon or the priest dismisses the assembly saying: «Let us go forth in peace», and everyone answers: «In the name of Christ»."
+                        ]
+                    }
+                },
+                {
+                    "id": "3-4",
+                    "titolo": "Il perdono: la Riconciliazione",
+                    "sintesi": "Dio ci perdona sempre e ci aiuta a ricominciare.",
+                    "obiettivo": "Prepararsi al sacramento della Riconciliazione scoprendo la gioia del perdono.",
+                    "parola": "Luca 19,1-10 (Zaccheo)",
+                    "racconto": [
+                        "Zaccheo era il capo dei pubblicani di Gerico: ricco, imbroglione e disprezzato da tutti. Era piccolo di statura e, per vedere Gesù, salì su un albero.",
+                        "Gesù si fermò proprio lì sotto: «Zaccheo, scendi subito, oggi devo fermarmi a casa tua». Zaccheo, sentendosi amato, cambiò vita: restituì quello che aveva rubato e diede metà dei suoi beni ai poveri."
+                    ],
+                    "attivita": [
+                        "Spieghiamo i passi della Confessione: esame di coscienza, confessione dei peccati, pentimento, assoluzione, penitenza.",
+                        "Ognuno scrive su un foglietto una cosa per cui chiedere scusa e poi lo strappa o lo brucia insieme, in segno di perdono.",
+                        "Prepariamo una semplice traccia di esame di coscienza a partire dai comandamenti."
+                    ],
+                    "preghiera": "Mio Dio, mi pento e mi dolgo con tutto il cuore dei miei peccati,\nperché peccando ho meritato i tuoi castighi,\ne molto più perché ho offeso te, infinitamente buono\ne degno di essere amato sopra ogni cosa.\nPropongo con il tuo santo aiuto di non offenderti mai più\ne di fuggire le occasioni prossime di peccato.\nSignore, misericordia, perdonami. Amen.",
+                    "titolo_en": "Forgiveness: Reconciliation",
+                    "sintesi_en": "God always forgives us and helps us start again.",
+                    "obiettivo_en": "To prepare for the sacrament of Reconciliation by discovering the joy of forgiveness.",
+                    "parola_en": "Luke 19:1-10 (Zacchaeus)",
+                    "racconto_en": [
+                        "Zacchaeus was the chief tax collector of Jericho: rich, a cheat and despised by everyone. He was short and, to see Jesus, he climbed a tree.",
+                        "Jesus stopped right under it: «Zacchaeus, come down at once, today I must stay at your house». Zacchaeus, feeling loved, changed his life: he gave back what he had stolen and gave half of his possessions to the poor."
+                    ],
+                    "attivita_en": [
+                        "Let's explain the steps of Confession: examination of conscience, confessing sins, contrition, absolution, penance.",
+                        "Each child writes on a slip of paper something to say sorry for, and then we tear or burn them together as a sign of forgiveness.",
+                        "Let's prepare a simple examination of conscience based on the commandments."
+                    ],
+                    "preghiera_en": "My God, I am sorry for my sins with all my heart.\nIn choosing to do wrong and failing to do good,\nI have sinned against you whom I should love above all things.\nI firmly intend, with your help, to do penance,\nto sin no more, and to avoid whatever leads me to sin.\nLord, have mercy, forgive me. Amen."
+                },
+                {
+                    "id": "3-5",
+                    "titolo": "Le parti della Messa",
+                    "sintesi": "Scopriamo che cosa succede alla Messa, momento per momento.",
+                    "obiettivo": "Conoscere le parti della Messa per partecipare in modo attivo e consapevole.",
+                    "parola": "Atti 2,42 · 1 Corinzi 11,23-26",
+                    "racconto": [
+                        "I primi cristiani si riunivano la domenica, il giorno della risurrezione, per ascoltare la Parola e spezzare il pane. Facciamo lo stesso ancora oggi.",
+                        "La Messa ha due grandi parti: la Liturgia della Parola, in cui Dio ci parla con le letture e il Vangelo, e la Liturgia eucaristica, in cui il pane e il vino diventano il Corpo e il Sangue di Gesù. All'inizio ci accogliamo e chiediamo perdono, alla fine siamo mandati a portare la pace."
+                    ],
+                    "attivita": [
+                        "Costruiamo un «puzzle della Messa»: rimettiamo in ordine i cartoncini con le varie parti.",
+                        "Visitiamo la chiesa e scopriamo altare, ambone, tabernacolo, fonte battesimale.",
+                        "Prepariamo insieme le preghiere dei fedeli per la Messa della domenica."
+                    ],
+                    "preghiera": "Signore Gesù, grazie perché ogni domenica\nci inviti alla tua festa.\nAiutami ad ascoltare la tua Parola\ne a riceverti con un cuore pronto. Amen.",
+                    "titolo_en": "The parts of the Mass",
+                    "sintesi_en": "Let's discover what happens at Mass, moment by moment.",
+                    "obiettivo_en": "To know the parts of the Mass so as to take part actively and consciously.",
+                    "parola_en": "Acts 2:42 · 1 Corinthians 11:23-26",
+                    "racconto_en": [
+                        "The first Christians gathered on Sunday, the day of the resurrection, to listen to the Word and break bread. We still do the same today.",
+                        "The Mass has two great parts: the Liturgy of the Word, in which God speaks to us through the readings and the Gospel, and the Liturgy of the Eucharist, in which bread and wine become the Body and Blood of Jesus. At the beginning we welcome one another and ask forgiveness; at the end we are sent out to bring peace."
+                    ],
+                    "attivita_en": [
+                        "Let's make a «Mass puzzle»: put the cards with the different parts back in order.",
+                        "Let's visit the church and discover the altar, ambo, tabernacle and baptismal font.",
+                        "Together let's prepare the prayers of the faithful for Sunday Mass."
+                    ],
+                    "preghiera_en": "Lord Jesus, thank you because every Sunday\nyou invite us to your feast.\nHelp me listen to your Word\nand receive you with a ready heart. Amen."
+                },
+                {
+                    "id": "3-6",
+                    "titolo": "Il giorno della Prima Comunione",
+                    "sintesi": "Gesù viene ad abitare in noi e ci rende una cosa sola con lui.",
+                    "obiettivo": "Vivere la Prima Comunione come un incontro di amicizia con Gesù, da rinnovare ogni domenica.",
+                    "parola": "Giovanni 15,4-5 · Giovanni 6,35",
+                    "racconto": [
+                        "Gesù ha detto: «Io sono la vite, voi i tralci. Rimanete in me e io in voi». Quando riceviamo la Comunione, Gesù viene ad abitare in noi, come la linfa che passa dalla vite ai tralci.",
+                        "La Prima Comunione non è un traguardo ma una partenza: è l'inizio di un'amicizia che si rinnova ogni domenica. Per questo dopo la festa è importante continuare ad andare a Messa."
+                    ],
+                    "attivita": [
+                        "Proviamo insieme come ci si accosta alla Comunione: il gesto delle mani, l'«Amen», il momento di silenzio dopo.",
+                        "Prepariamo un cartoncino a forma di grappolo d'uva: ogni acino è una persona per cui pregheremo.",
+                        "Scriviamo una lettera a Gesù da rileggere il giorno della Prima Comunione."
+                    ],
+                    "preghiera": "Gesù, vieni nel mio cuore.\nTi ringrazio perché vuoi essere mio amico\ne ti fai pane per me.\nResta con me ogni giorno. Amen.",
+                    "titolo_en": "The day of First Communion",
+                    "sintesi_en": "Jesus comes to live in us and makes us one with him.",
+                    "obiettivo_en": "To live First Communion as a meeting of friendship with Jesus, renewed every Sunday.",
+                    "parola_en": "John 15:4-5 · John 6:35",
+                    "racconto_en": [
+                        "Jesus said: «I am the vine, you are the branches. Remain in me and I in you». When we receive Communion, Jesus comes to live in us, like the sap that flows from the vine into the branches.",
+                        "First Communion is not a finishing line but a starting point: it is the beginning of a friendship renewed every Sunday. That is why after the celebration it is important to keep going to Mass."
+                    ],
+                    "attivita_en": [
+                        "Together let's practise how to come forward for Communion: how to hold our hands, the «Amen», the moment of silence afterwards.",
+                        "Let's make a card shaped like a bunch of grapes: each grape is a person we will pray for.",
+                        "Let's write a letter to Jesus to reread on the day of First Communion."
+                    ],
+                    "preghiera_en": "Jesus, come into my heart.\nThank you for wanting to be my friend\nand for becoming bread for me.\nStay with me every day. Amen."
+                }
             ],
-            "ambrosian": [
-              "Anche la Messa ambrosiana ha la Liturgia della Parola e la Liturgia eucaristica, ma con alcune differenze che si notano subito.",
-              "Le letture si chiamano Lettura, Salmo, Epistola e Vangelo. Lo scambio della pace si fa prima della presentazione dei doni, ricordando le parole di Gesù: «Se presenti la tua offerta all'altare e lì ti ricordi che tuo fratello ha qualcosa contro di te, va' prima a riconciliarti con lui». Il Credo si dice dopo la presentazione dei doni.",
-              "Alla fine, il diacono o il sacerdote congeda l'assemblea dicendo: «Procediamo in pace», e tutti rispondono: «Nel nome di Cristo»."
-            ]
-          },
-          "titolo_en": "The Mass, the community's celebration",
-          "sintesi_en": "The two great parts of the Mass: the Word and the Eucharist.",
-          "obiettivo_en": "To take part in Sunday Mass with awareness.",
-          "parola_en": "Luke 24:13-35 (the disciples of Emmaus)",
-          "racconto_en": [
-            "Two sad disciples are walking towards Emmaus. A traveller explains the Scriptures to them and, when he breaks the bread, they recognise him: it is the risen Jesus.",
-            "The Mass also has these two parts: the Liturgy of the Word, in which we listen, and the Liturgy of the Eucharist, in which we recognise Jesus in the bread."
-          ],
-          "attivita_en": [
-            "Team quiz on the responses of the Mass (\"Thanks be to God\", \"Praise to you, Lord Jesus Christ\"...).",
-            "Each child has a task at the group Mass: readings, offertory, welcoming.",
-            "Sunday diary: what struck me in the Gospel?"
-          ],
-          "preghiera_en": "Stay with us, Lord, for evening is coming.\nMay we recognise you when you break the bread. Amen.",
-          "riti_en": {
-            "roman": [
-              "At the Roman Mass on Sundays there are three readings (Old Testament, Psalm, Apostle) and the Gospel. The sign of peace takes place before Communion."
+            "nome_en": "Third year",
+            "eta_en": "Ages 9-10",
+            "tema_en": "The Eucharist, Jesus the bread of life",
+            "descrizione_en": "The year of preparation for First Communion: we discover the parts of the Mass and the meaning of the broken bread."
+        },
+        {
+            "id": "4",
+            "nome": "Quarto anno",
+            "eta": "10-12 anni",
+            "tema": "Lo Spirito Santo e la Cresima",
+            "descrizione": "In cammino verso la Confermazione: lo Spirito Santo, i suoi doni e la vita del cristiano come testimone.",
+            "lezioni": [
+                {
+                    "id": "4-1",
+                    "titolo": "Pentecoste, nasce la Chiesa",
+                    "sintesi": "Lo Spirito Santo scende sugli apostoli e li rende coraggiosi.",
+                    "obiettivo": "Conoscere chi è lo Spirito Santo e come agisce.",
+                    "parola": "Atti 2,1-13",
+                    "racconto": [
+                        "Gli apostoli sono chiusi nel cenacolo per paura. Arriva un vento forte e lingue come di fuoco si posano su di loro. Escono e annunciano Gesù a tutti, e ciascuno li capisce nella propria lingua.",
+                        "Lo Spirito Santo trasforma la paura in coraggio."
+                    ],
+                    "attivita": [
+                        "Simboli dello Spirito: vento, fuoco, colomba, acqua. Cosa ci dice ognuno?",
+                        "Racconto di un testimone: un adulto della comunità racconta quando ha sentito il coraggio della fede.",
+                        "Mappa delle lingue: come si dice \"Gesù è risorto\" nelle lingue che conosciamo?"
+                    ],
+                    "preghiera": "Vieni, Spirito Santo,\nriempi il mio cuore e accendi in me il fuoco del tuo amore. Amen.",
+                    "riti": {
+                        "ambrosian": [
+                            "Nel rito ambrosiano, dopo Pentecoste il tempo prende nomi diversi: le domeniche dopo Pentecoste, poi le domeniche dopo il Martirio di san Giovanni il Precursore (fine agosto) e quelle dopo la Dedicazione del Duomo (ottobre)."
+                        ]
+                    },
+                    "titolo_en": "Pentecost, the Church is born",
+                    "sintesi_en": "The Holy Spirit comes down on the apostles and makes them courageous.",
+                    "obiettivo_en": "To get to know who the Holy Spirit is and how he acts.",
+                    "parola_en": "Acts 2:1-13",
+                    "racconto_en": [
+                        "The apostles are shut in the upper room out of fear. A strong wind arrives and tongues as of fire rest on them. They go out and proclaim Jesus to everyone, and each person understands them in their own language.",
+                        "The Holy Spirit turns fear into courage."
+                    ],
+                    "attivita_en": [
+                        "Symbols of the Spirit: wind, fire, dove, water. What does each one tell us?",
+                        "A witness's story: an adult from the community tells about a time they felt the courage of faith.",
+                        "Map of languages: how do you say \"Jesus is risen\" in the languages we know?"
+                    ],
+                    "preghiera_en": "Come, Holy Spirit,\nfill my heart and kindle in me the fire of your love. Amen.",
+                    "riti_en": {
+                        "ambrosian": [
+                            "In the Ambrosian rite, after Pentecost the season takes different names: the Sundays after Pentecost, then the Sundays after the Martyrdom of Saint John the Forerunner (end of August) and those after the Dedication of the Cathedral (October)."
+                        ]
+                    }
+                },
+                {
+                    "id": "4-2",
+                    "titolo": "I sette doni dello Spirito",
+                    "sintesi": "Sapienza, intelletto, consiglio, fortezza, scienza, pietà e timore di Dio.",
+                    "obiettivo": "Riconoscere i doni dello Spirito nella vita quotidiana.",
+                    "parola": "Isaia 11,1-3 · Galati 5,22",
+                    "racconto": [
+                        "Il profeta Isaia descrive lo spirito che si poserà sul Messia. La tradizione della Chiesa vi legge i sette doni dello Spirito Santo, che riceviamo in modo speciale nella Cresima.",
+                        "Sono come attrezzi per vivere bene: scegliere con saggezza, avere coraggio, voler bene a Dio e agli altri."
+                    ],
+                    "attivita": [
+                        "Sette buste, sette doni: a gruppi si associa ogni dono a una situazione concreta della vita a scuola o in famiglia.",
+                        "Scegliamo il dono di cui abbiamo più bisogno e scriviamo perché.",
+                        "Impariamo la sequenza di Pentecoste \"Vieni, Santo Spirito\"."
+                    ],
+                    "preghiera": "Spirito Santo, donami sapienza per scegliere il bene,\nfortezza per non avere paura\ne amore per servire. Amen.",
+                    "titolo_en": "The seven gifts of the Spirit",
+                    "sintesi_en": "Wisdom, understanding, counsel, fortitude, knowledge, piety and fear of the Lord.",
+                    "obiettivo_en": "To recognise the gifts of the Spirit in daily life.",
+                    "parola_en": "Isaiah 11:1-3 · Galatians 5:22",
+                    "racconto_en": [
+                        "The prophet Isaiah describes the spirit that will rest on the Messiah. The Church's tradition reads in it the seven gifts of the Holy Spirit, which we receive in a special way in Confirmation.",
+                        "They are like tools for living well: choosing wisely, having courage, loving God and others."
+                    ],
+                    "attivita_en": [
+                        "Seven envelopes, seven gifts: in groups, match each gift with a concrete situation at school or at home.",
+                        "Let's choose the gift we need most and write down why.",
+                        "Let's learn the Pentecost sequence \"Come, Holy Spirit\"."
+                    ],
+                    "preghiera_en": "Holy Spirit, give me wisdom to choose what is good,\nfortitude not to be afraid\nand love to serve. Amen."
+                },
+                {
+                    "id": "4-3",
+                    "titolo": "Testimoni nel mondo",
+                    "sintesi": "Dopo la Cresima: vivere da cristiani a scuola, in famiglia, con gli amici.",
+                    "obiettivo": "Scoprire che la fede si vive con scelte concrete.",
+                    "parola": "Matteo 5,13-16",
+                    "racconto": [
+                        "Gesù dice ai discepoli: \"Voi siete il sale della terra, voi siete la luce del mondo\". Il cristiano non tiene la fede nascosta, ma la mostra con la vita.",
+                        "Molti santi giovani lo hanno fatto in modo semplice: con lo studio, lo sport, l'amicizia e il servizio."
+                    ],
+                    "attivita": [
+                        "Conosciamo la storia di un santo o beato giovane (per esempio Carlo Acutis o Pier Giorgio Frassati).",
+                        "Progetto di servizio del gruppo: un'attività concreta per la parrocchia o il quartiere.",
+                        "Lettera a me stesso: che cristiano voglio essere tra cinque anni?"
+                    ],
+                    "preghiera": "Signore, fammi sale e luce\nnei luoghi in cui vivo ogni giorno.\nChe chi mi incontra possa incontrare un po' di te. Amen.",
+                    "titolo_en": "Witnesses in the world",
+                    "sintesi_en": "After Confirmation: living as Christians at school, at home, with friends.",
+                    "obiettivo_en": "To discover that faith is lived through concrete choices.",
+                    "parola_en": "Matthew 5:13-16",
+                    "racconto_en": [
+                        "Jesus says to the disciples: \"You are the salt of the earth, you are the light of the world\". Christians do not keep their faith hidden, but show it with their lives.",
+                        "Many young saints did this in simple ways: through study, sport, friendship and service."
+                    ],
+                    "attivita_en": [
+                        "Let's get to know the story of a young saint or blessed (for example Carlo Acutis or Pier Giorgio Frassati).",
+                        "Group service project: a concrete activity for the parish or the neighbourhood.",
+                        "A letter to myself: what kind of Christian do I want to be in five years?"
+                    ],
+                    "preghiera_en": "Lord, make me salt and light\nin the places where I live every day.\nMay those who meet me meet a little of you. Amen."
+                },
+                {
+                    "id": "4-4",
+                    "titolo": "Il Battesimo e la Cresima",
+                    "sintesi": "La Cresima completa il Battesimo con il dono dello Spirito.",
+                    "obiettivo": "Capire il legame tra Battesimo e Cresima e conoscere i segni del rito della Confermazione.",
+                    "parola": "Atti 8,14-17 · Matteo 3,13-17",
+                    "racconto": [
+                        "Quando Gesù fu battezzato nel Giordano, lo Spirito Santo scese su di lui come una colomba e il Padre disse: «Questo è il Figlio mio, l'amato». Anche nel nostro Battesimo siamo diventati figli amati di Dio.",
+                        "Nella Cresima il vescovo impone le mani e unge la fronte con il crisma dicendo: «Ricevi il sigillo dello Spirito Santo che ti è dato in dono». È come una firma di Dio su di noi: ci rende forti per vivere e testimoniare la fede."
+                    ],
+                    "attivita": [
+                        "Cerchiamo a casa la data e la foto del nostro Battesimo e raccontiamo chi c'era.",
+                        "Spieghiamo i segni della Cresima: imposizione delle mani, crisma, segno di pace, e il ruolo del padrino o della madrina.",
+                        "Ognuno scrive una lettera al proprio padrino o madrina."
+                    ],
+                    "preghiera": "Vieni, Santo Spirito,\nriempi il mio cuore e accendi in me il fuoco del tuo amore.\nRendimi forte e coraggioso\nper essere testimone di Gesù. Amen.",
+                    "titolo_en": "Baptism and Confirmation",
+                    "sintesi_en": "Confirmation completes Baptism with the gift of the Spirit.",
+                    "obiettivo_en": "To understand the link between Baptism and Confirmation and know the signs of the rite of Confirmation.",
+                    "parola_en": "Acts 8:14-17 · Matthew 3:13-17",
+                    "racconto_en": [
+                        "When Jesus was baptised in the Jordan, the Holy Spirit came down on him like a dove and the Father said: «This is my Son, the beloved». In our Baptism we too became beloved children of God.",
+                        "At Confirmation the bishop lays his hands on us and anoints our forehead with chrism, saying: «Be sealed with the gift of the Holy Spirit». It is like God's signature on us: it makes us strong to live and witness to the faith."
+                    ],
+                    "attivita_en": [
+                        "At home let's look for the date and photo of our Baptism and tell who was there.",
+                        "Let's explain the signs of Confirmation: laying on of hands, chrism, sign of peace, and the role of the sponsor.",
+                        "Each child writes a letter to their sponsor."
+                    ],
+                    "preghiera_en": "Come, Holy Spirit,\nfill my heart and kindle in me the fire of your love.\nMake me strong and brave\nto be a witness to Jesus. Amen."
+                },
+                {
+                    "id": "4-5",
+                    "titolo": "I frutti dello Spirito",
+                    "sintesi": "Lo Spirito si riconosce dai frutti che produce nella vita.",
+                    "obiettivo": "Riconoscere i frutti dello Spirito nella propria vita e impegnarsi a coltivarli.",
+                    "parola": "Galati 5,16-25",
+                    "racconto": [
+                        "San Paolo scrive che lo Spirito Santo produce in noi dei frutti: amore, gioia, pace, pazienza, benevolenza, bontà, fedeltà, mitezza, dominio di sé.",
+                        "Come un albero si riconosce dai frutti, così un cristiano si riconosce da come vive. Non serve fare cose straordinarie: basta lasciare che lo Spirito lavori nelle piccole scelte di ogni giorno."
+                    ],
+                    "attivita": [
+                        "Disegniamo un grande albero: ognuno attacca un frutto di carta con scritto un frutto dello Spirito e un esempio concreto.",
+                        "Gioco delle situazioni: leggiamo dei casi (una lite, un compito difficile, un amico triste) e scegliamo quale frutto serve.",
+                        "Ognuno sceglie un frutto da «coltivare» per tutta la settimana."
+                    ],
+                    "preghiera": "Spirito Santo, fa' crescere in me\nl'amore, la gioia e la pace.\nRendimi paziente, buono e fedele.\nChe la mia vita porti frutti belli per tutti. Amen.",
+                    "titolo_en": "The fruits of the Spirit",
+                    "sintesi_en": "The Spirit is recognised by the fruits it produces in our lives.",
+                    "obiettivo_en": "To recognise the fruits of the Spirit in one's own life and commit to growing them.",
+                    "parola_en": "Galatians 5:16-25",
+                    "racconto_en": [
+                        "Saint Paul writes that the Holy Spirit produces fruits in us: love, joy, peace, patience, kindness, goodness, faithfulness, gentleness, self-control.",
+                        "As a tree is known by its fruits, so a Christian is known by how they live. There is no need to do extraordinary things: it is enough to let the Spirit work in the small choices of each day."
+                    ],
+                    "attivita_en": [
+                        "Let's draw a big tree: everyone attaches a paper fruit with one fruit of the Spirit and a concrete example.",
+                        "Situations game: we read some cases (a quarrel, difficult homework, a sad friend) and choose which fruit is needed.",
+                        "Everyone chooses one fruit to «grow» all week long."
+                    ],
+                    "preghiera_en": "Holy Spirit, make love, joy and peace\ngrow in me.\nMake me patient, good and faithful.\nMay my life bear good fruit for everyone. Amen."
+                },
+                {
+                    "id": "4-6",
+                    "titolo": "Una vita da cristiani",
+                    "sintesi": "Dopo la Cresima: il servizio, la comunità e la vocazione.",
+                    "obiettivo": "Scoprire come continuare il cammino di fede dopo la Cresima, nella comunità e nel servizio.",
+                    "parola": "Giovanni 13,1-15",
+                    "racconto": [
+                        "Durante l'Ultima Cena Gesù prese un asciugamano e lavò i piedi ai suoi discepoli, il lavoro dei servi. Poi disse: «Vi ho dato l'esempio, perché anche voi facciate come io ho fatto a voi».",
+                        "Dopo la Cresima il cammino continua: nel gruppo dei preadolescenti, nel servizio all'oratorio, come chierichetti, nel coro, nella Caritas. Ognuno ha una vocazione: un modo unico per amare e servire."
+                    ],
+                    "attivita": [
+                        "Facciamo il gesto della lavanda dei piedi (o delle mani) gli uni agli altri e parliamo di come ci siamo sentiti.",
+                        "Incontriamo un giovane o un adulto della parrocchia che racconta il suo servizio.",
+                        "Ognuno sceglie un servizio concreto da provare nella comunità nei prossimi mesi."
+                    ],
+                    "preghiera": "Signore Gesù, tu ti sei fatto servo per amore.\nInsegnami a mettermi a servizio degli altri.\nAiutami a scoprire la strada che hai pensato per me\ne a seguirla con gioia. Amen.",
+                    "titolo_en": "A Christian life",
+                    "sintesi_en": "After Confirmation: service, community and vocation.",
+                    "obiettivo_en": "To discover how to continue the journey of faith after Confirmation, in the community and in service.",
+                    "parola_en": "John 13:1-15",
+                    "racconto_en": [
+                        "During the Last Supper Jesus took a towel and washed his disciples' feet, the work of servants. Then he said: «I have given you an example, so that you also do as I have done to you».",
+                        "After Confirmation the journey continues: in the young teens' group, serving at the parish youth centre, as altar servers, in the choir, in Caritas. Everyone has a vocation: a unique way to love and serve."
+                    ],
+                    "attivita_en": [
+                        "Let's do the washing of the feet (or hands) for one another and talk about how we felt.",
+                        "Let's meet a young person or adult from the parish who tells us about their service.",
+                        "Everyone chooses a concrete service to try in the community in the coming months."
+                    ],
+                    "preghiera_en": "Lord Jesus, you became a servant out of love.\nTeach me to serve others.\nHelp me discover the path you have in mind for me\nand follow it with joy. Amen."
+                }
             ],
-            "ambrosian": [
-              "The Ambrosian Mass also has the Liturgy of the Word and the Liturgy of the Eucharist, but with some differences you notice straight away.",
-              "The readings are called Reading, Psalm, Epistle and Gospel. The sign of peace is exchanged before the presentation of the gifts, recalling Jesus' words: «If you are offering your gift at the altar and there remember that your brother has something against you, go first and be reconciled with him». The Creed is said after the presentation of the gifts.",
-              "At the end, the deacon or the priest dismisses the assembly saying: «Let us go forth in peace», and everyone answers: «In the name of Christ»."
-            ]
-          }
+            "nome_en": "Fourth year",
+            "eta_en": "Ages 10-12",
+            "tema_en": "The Holy Spirit and Confirmation",
+            "descrizione_en": "On the way to Confirmation: the Holy Spirit, his gifts and the Christian life as a witness."
         }
-      ],
-      "nome_en": "Third year",
-      "eta_en": "Ages 9-10",
-      "tema_en": "The Eucharist, Jesus the bread of life",
-      "descrizione_en": "The year of preparation for First Communion: we discover the parts of the Mass and the meaning of the broken bread."
-    },
-    {
-      "id": "4",
-      "nome": "Quarto anno",
-      "eta": "10-12 anni",
-      "tema": "Lo Spirito Santo e la Cresima",
-      "descrizione": "In cammino verso la Confermazione: lo Spirito Santo, i suoi doni e la vita del cristiano come testimone.",
-      "lezioni": [
-        {
-          "id": "4-1",
-          "titolo": "Pentecoste, nasce la Chiesa",
-          "sintesi": "Lo Spirito Santo scende sugli apostoli e li rende coraggiosi.",
-          "obiettivo": "Conoscere chi è lo Spirito Santo e come agisce.",
-          "parola": "Atti 2,1-13",
-          "racconto": [
-            "Gli apostoli sono chiusi nel cenacolo per paura. Arriva un vento forte e lingue come di fuoco si posano su di loro. Escono e annunciano Gesù a tutti, e ciascuno li capisce nella propria lingua.",
-            "Lo Spirito Santo trasforma la paura in coraggio."
-          ],
-          "attivita": [
-            "Simboli dello Spirito: vento, fuoco, colomba, acqua. Cosa ci dice ognuno?",
-            "Racconto di un testimone: un adulto della comunità racconta quando ha sentito il coraggio della fede.",
-            "Mappa delle lingue: come si dice \"Gesù è risorto\" nelle lingue che conosciamo?"
-          ],
-          "preghiera": "Vieni, Spirito Santo,\nriempi il mio cuore e accendi in me il fuoco del tuo amore. Amen.",
-          "riti": {
-            "ambrosian": [
-              "Nel rito ambrosiano, dopo Pentecoste il tempo prende nomi diversi: le domeniche dopo Pentecoste, poi le domeniche dopo il Martirio di san Giovanni il Precursore (fine agosto) e quelle dopo la Dedicazione del Duomo (ottobre)."
-            ]
-          },
-          "titolo_en": "Pentecost, the Church is born",
-          "sintesi_en": "The Holy Spirit comes down on the apostles and makes them courageous.",
-          "obiettivo_en": "To get to know who the Holy Spirit is and how he acts.",
-          "parola_en": "Acts 2:1-13",
-          "racconto_en": [
-            "The apostles are shut in the upper room out of fear. A strong wind arrives and tongues as of fire rest on them. They go out and proclaim Jesus to everyone, and each person understands them in their own language.",
-            "The Holy Spirit turns fear into courage."
-          ],
-          "attivita_en": [
-            "Symbols of the Spirit: wind, fire, dove, water. What does each one tell us?",
-            "A witness's story: an adult from the community tells about a time they felt the courage of faith.",
-            "Map of languages: how do you say \"Jesus is risen\" in the languages we know?"
-          ],
-          "preghiera_en": "Come, Holy Spirit,\nfill my heart and kindle in me the fire of your love. Amen.",
-          "riti_en": {
-            "ambrosian": [
-              "In the Ambrosian rite, after Pentecost the season takes different names: the Sundays after Pentecost, then the Sundays after the Martyrdom of Saint John the Forerunner (end of August) and those after the Dedication of the Cathedral (October)."
-            ]
-          }
-        },
-        {
-          "id": "4-2",
-          "titolo": "I sette doni dello Spirito",
-          "sintesi": "Sapienza, intelletto, consiglio, fortezza, scienza, pietà e timore di Dio.",
-          "obiettivo": "Riconoscere i doni dello Spirito nella vita quotidiana.",
-          "parola": "Isaia 11,1-3 · Galati 5,22",
-          "racconto": [
-            "Il profeta Isaia descrive lo spirito che si poserà sul Messia. La tradizione della Chiesa vi legge i sette doni dello Spirito Santo, che riceviamo in modo speciale nella Cresima.",
-            "Sono come attrezzi per vivere bene: scegliere con saggezza, avere coraggio, voler bene a Dio e agli altri."
-          ],
-          "attivita": [
-            "Sette buste, sette doni: a gruppi si associa ogni dono a una situazione concreta della vita a scuola o in famiglia.",
-            "Scegliamo il dono di cui abbiamo più bisogno e scriviamo perché.",
-            "Impariamo la sequenza di Pentecoste \"Vieni, Santo Spirito\"."
-          ],
-          "preghiera": "Spirito Santo, donami sapienza per scegliere il bene,\nfortezza per non avere paura\ne amore per servire. Amen.",
-          "titolo_en": "The seven gifts of the Spirit",
-          "sintesi_en": "Wisdom, understanding, counsel, fortitude, knowledge, piety and fear of the Lord.",
-          "obiettivo_en": "To recognise the gifts of the Spirit in daily life.",
-          "parola_en": "Isaiah 11:1-3 · Galatians 5:22",
-          "racconto_en": [
-            "The prophet Isaiah describes the spirit that will rest on the Messiah. The Church's tradition reads in it the seven gifts of the Holy Spirit, which we receive in a special way in Confirmation.",
-            "They are like tools for living well: choosing wisely, having courage, loving God and others."
-          ],
-          "attivita_en": [
-            "Seven envelopes, seven gifts: in groups, match each gift with a concrete situation at school or at home.",
-            "Let's choose the gift we need most and write down why.",
-            "Let's learn the Pentecost sequence \"Come, Holy Spirit\"."
-          ],
-          "preghiera_en": "Holy Spirit, give me wisdom to choose what is good,\nfortitude not to be afraid\nand love to serve. Amen."
-        },
-        {
-          "id": "4-3",
-          "titolo": "Testimoni nel mondo",
-          "sintesi": "Dopo la Cresima: vivere da cristiani a scuola, in famiglia, con gli amici.",
-          "obiettivo": "Scoprire che la fede si vive con scelte concrete.",
-          "parola": "Matteo 5,13-16",
-          "racconto": [
-            "Gesù dice ai discepoli: \"Voi siete il sale della terra, voi siete la luce del mondo\". Il cristiano non tiene la fede nascosta, ma la mostra con la vita.",
-            "Molti santi giovani lo hanno fatto in modo semplice: con lo studio, lo sport, l'amicizia e il servizio."
-          ],
-          "attivita": [
-            "Conosciamo la storia di un santo o beato giovane (per esempio Carlo Acutis o Pier Giorgio Frassati).",
-            "Progetto di servizio del gruppo: un'attività concreta per la parrocchia o il quartiere.",
-            "Lettera a me stesso: che cristiano voglio essere tra cinque anni?"
-          ],
-          "preghiera": "Signore, fammi sale e luce\nnei luoghi in cui vivo ogni giorno.\nChe chi mi incontra possa incontrare un po' di te. Amen.",
-          "titolo_en": "Witnesses in the world",
-          "sintesi_en": "After Confirmation: living as Christians at school, at home, with friends.",
-          "obiettivo_en": "To discover that faith is lived through concrete choices.",
-          "parola_en": "Matthew 5:13-16",
-          "racconto_en": [
-            "Jesus says to the disciples: \"You are the salt of the earth, you are the light of the world\". Christians do not keep their faith hidden, but show it with their lives.",
-            "Many young saints did this in simple ways: through study, sport, friendship and service."
-          ],
-          "attivita_en": [
-            "Let's get to know the story of a young saint or blessed (for example Carlo Acutis or Pier Giorgio Frassati).",
-            "Group service project: a concrete activity for the parish or the neighbourhood.",
-            "A letter to myself: what kind of Christian do I want to be in five years?"
-          ],
-          "preghiera_en": "Lord, make me salt and light\nin the places where I live every day.\nMay those who meet me meet a little of you. Amen."
-        }
-      ],
-      "nome_en": "Fourth year",
-      "eta_en": "Ages 10-12",
-      "tema_en": "The Holy Spirit and Confirmation",
-      "descrizione_en": "On the way to Confirmation: the Holy Spirit, his gifts and the Christian life as a witness."
-    }
-  ]
+    ]
 }

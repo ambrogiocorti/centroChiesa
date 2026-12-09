@@ -21,6 +21,8 @@
     <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "Cerca – Centro Chiesa", "url": "https://centro-chiesa.it/cerca.html", "description": "Cerca in tutto Centro Chiesa: testo della Bibbia, introduzioni ai libri, commenti, schede sulla Chiesa, glossario, catechismo, preghiere e paramenti.", "inLanguage": "it-IT", "isPartOf": {"@type": "WebSite", "name": "Centro Chiesa", "url": "https://centro-chiesa.it/"}, "breadcrumb": {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://centro-chiesa.it/"}, {"@type": "ListItem", "position": 2, "name": "Cerca", "item": "https://centro-chiesa.it/cerca.html"}]}}</script>
     <!-- /SEO -->
     <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+    <link rel="manifest" href="manifest.webmanifest">
+    <link rel="apple-touch-icon" href="assets/img/icon-192.png">
 
     <!-- Nuovi Font -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -42,12 +44,10 @@
 
             <nav>
                 <ul>
-                    <li><a href="index.html" data-lang-key="nav_home">Home</a></li>
                     <li id="bible-menu-container"><a href="bibbia.html" data-lang-key="nav_bible">Bibbia</a></li>
-                    <li><a href="giorno.html" data-lang-key="nav_today">Oggi</a></li>
-                    <li><a href="paramenti.html" data-lang-key="nav_vestments">Paramenti</a></li>
-                    <li><a href="chiesa.html" data-lang-key="nav_church">Chiesa</a></li>
-                    <li><a href="catechismo.html" data-lang-key="nav_catechism">Catechismo</a></li>
+                    <li><a href="giorno.html" data-lang-key="nav_liturgy">Liturgia</a></li>
+                    <li><a href="preghiere.html" data-lang-key="nav_prayers">Preghiere</a></li>
+                    <li><a href="chiesa.html" data-lang-key="nav_faith">Fede</a></li>
                 </ul>
             </nav>
 
@@ -65,13 +65,18 @@
     </header>
 
     <main>
-        <section class="section page-section">
+        <section class="church-hero page-hero">
+        <div class="container">
+            <div class="church-hero-content">
+                <p class="eyebrow" data-lang-key="search_eyebrow">Cerca</p>
+                <h1 class="page-title" data-lang-key="search_title">Cerca nel sito</h1>
+                <p data-lang-key="search_subtitle">Una parola o una frase: cerchiamo nella Bibbia, nelle schede sulla Chiesa, nel glossario, nel catechismo e nelle preghiere.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="section page-section">
             <div class="container">
-                <div class="section-heading">
-                    <p class="eyebrow" data-lang-key="search_eyebrow">Cerca</p>
-                    <h1 class="page-title" data-lang-key="search_title">Cerca nel sito</h1>
-                    <p data-lang-key="search_subtitle">Una parola o una frase: cerchiamo nella Bibbia, nelle schede sulla Chiesa, nel glossario, nel catechismo e nelle preghiere.</p>
-                </div>
                 <form class="search-form" id="search-form" role="search" action="cerca.html">
                     <label for="search-q" class="visually-hidden" data-lang-key="search_label">Cosa cerchi?</label>
                     <input type="search" id="search-q" name="q" autocomplete="off" placeholder="Es. pastore, Pentecoste, rosario…" data-lang-placeholder="search_placeholder">
@@ -93,10 +98,6 @@
     <script src="assets/js/main.js"></script>
     <script src="assets/js/bible-menu.js"></script>
     <script src="assets/js/lang-pages-en.js"></script>
-    <script src="assets/js/lang.js"></script>
-    <script src="assets/js/theme.js"></script>
-    <script src="assets/js/main.js"></script>
-    <script src="assets/js/bible-menu.js"></script>
     <script src="assets/js/lang.js"></script>
     <script src="assets/js/theme.js"></script>
     <script src="assets/js/cerca.js"></script>

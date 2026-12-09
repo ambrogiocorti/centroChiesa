@@ -21,6 +21,8 @@
     <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "Preghiere – Centro Chiesa", "url": "https://centro-chiesa.it/preghiere.html", "description": "Le preghiere cristiane di ogni giorno (Padre nostro, Ave Maria, Credo, Angelo di Dio…) e una guida al Rosario con i misteri del giorno.", "inLanguage": "it-IT", "isPartOf": {"@type": "WebSite", "name": "Centro Chiesa", "url": "https://centro-chiesa.it/"}, "breadcrumb": {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://centro-chiesa.it/"}, {"@type": "ListItem", "position": 2, "name": "Preghiere", "item": "https://centro-chiesa.it/preghiere.html"}]}}</script>
     <!-- /SEO -->
     <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+    <link rel="manifest" href="manifest.webmanifest">
+    <link rel="apple-touch-icon" href="assets/img/icon-192.png">
 
     <!-- Nuovi Font -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -42,12 +44,10 @@
 
             <nav>
                 <ul>
-                    <li><a href="index.html" data-lang-key="nav_home">Home</a></li>
                     <li id="bible-menu-container"><a href="bibbia.html" data-lang-key="nav_bible">Bibbia</a></li>
-                    <li><a href="giorno.html" data-lang-key="nav_today">Oggi</a></li>
-                    <li><a href="paramenti.html" data-lang-key="nav_vestments">Paramenti</a></li>
-                    <li><a href="chiesa.html" data-lang-key="nav_church">Chiesa</a></li>
-                    <li><a href="catechismo.html" data-lang-key="nav_catechism">Catechismo</a></li>
+                    <li><a href="giorno.html" data-lang-key="nav_liturgy">Liturgia</a></li>
+                    <li><a href="preghiere.html" data-lang-key="nav_prayers">Preghiere</a></li>
+                    <li><a href="chiesa.html" data-lang-key="nav_faith">Fede</a></li>
                 </ul>
             </nav>
 
@@ -65,13 +65,18 @@
     </header>
 
     <main>
-        <section class="section page-section">
+        <section class="church-hero page-hero">
+        <div class="container">
+            <div class="church-hero-content">
+                <p class="eyebrow" data-lang-key="nav_prayers">Preghiere</p>
+                <h1 class="page-title" data-lang-key="prayers_title">Le preghiere del cristiano</h1>
+                <p data-lang-key="prayers_subtitle">Le preghiere di ogni giorno, quelle a Maria e una guida semplice per recitare il Rosario.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="section page-section">
             <div class="container">
-                <div class="section-heading">
-                    <p class="eyebrow" data-lang-key="nav_prayers">Preghiere</p>
-                    <h1 class="page-title" data-lang-key="prayers_title">Le preghiere del cristiano</h1>
-                    <p data-lang-key="prayers_subtitle">Le preghiere di ogni giorno, quelle a Maria e una guida semplice per recitare il Rosario.</p>
-                </div>
                 <nav class="pill-nav" aria-label="Sezioni della pagina" id="prayer-nav"></nav>
                 <div id="prayer-list" aria-live="polite"><p>Caricamento…</p></div>
                 <section id="rosario" class="rosary" aria-labelledby="rosary-title">
@@ -90,10 +95,6 @@
     <script src="assets/js/main.js"></script>
     <script src="assets/js/bible-menu.js"></script>
     <script src="assets/js/lang-pages-en.js"></script>
-    <script src="assets/js/lang.js"></script>
-    <script src="assets/js/theme.js"></script>
-    <script src="assets/js/main.js"></script>
-    <script src="assets/js/bible-menu.js"></script>
     <script src="assets/js/lang.js"></script>
     <script src="assets/js/theme.js"></script>
     <script src="assets/js/preghiere.js"></script>
