@@ -662,6 +662,15 @@
     "lc-24": {
         "tema": "I discepoli di Emmaus",
         "sintesi": "Il giorno di Pasqua due discepoli delusi tornano a casa. Gesù risorto cammina con loro senza farsi riconoscere, spiega le Scritture e lo riconoscono quando spezza il pane. Allora corrono a Gerusalemme.",
+        "commento_bambini": [
+            "Il giorno di Pasqua, due amici di Gesù camminano tristi verso il villaggio di Emmaus. Pensano che tutto sia finito. Un uomo si mette a camminare con loro: è Gesù, ma non lo riconoscono!",
+            "Arrivati a casa, lo invitano a cena. Gesù prende il pane, lo benedice e lo spezza. In quel momento lo riconoscono! Ma lui sparisce.",
+            "Pieni di gioia, i due corrono a Gerusalemme a raccontarlo a tutti. Anche noi, a Messa, incontriamo Gesù quando ascoltiamo la sua Parola e riceviamo il pane spezzato."
+        ],
+        "domande_bambini": [
+            "Quando ti senti triste, ricordati che Gesù cammina con te.",
+            "Che cosa succede a Messa che assomiglia alla cena di Emmaus?"
+        ],
         "commento": [
             "I due camminano «con il volto triste»: speravano in Gesù e tutto sembra finito. Gesù non li rimprovera, si mette al loro passo e ascolta. Comincia sempre da dove siamo.",
             "«Non ardeva il nostro cuore mentre ci spiegava le Scritture?». La Parola di Dio, spiegata e ascoltata insieme, riaccende la speranza.",
@@ -671,6 +680,17 @@
             "Che cosa ti ha deluso ultimamente?",
             "Quando hai sentito il cuore «ardere»?",
             "Che cosa può cambiare nel modo in cui vivi la Messa?"
+        ],
+        "commento_adulti": [
+            "Il capitolo 24 è interamente collocato nel \"primo giorno della settimana\": la domenica, giorno della risurrezione, diventa il giorno della Chiesa. Le donne trovano la tomba vuota e ricevono l'annuncio: \"Perché cercate tra i morti colui che è vivo?\". Gli apostoli considerano le loro parole \"un vaneggiamento\".",
+            "Il racconto di Emmaus, proprio di Luca, ha la struttura della Messa: il Risorto cammina con i discepoli, spiega le Scritture \"cominciando da Mosè e da tutti i profeti\" (liturgia della Parola) e si fa riconoscere \"nello spezzare il pane\" (liturgia eucaristica). \"Non ardeva forse in noi il nostro cuore?\" è l'esperienza di chi ascolta la Parola con fede (CCC 1329, 1347).",
+            "Nell'apparizione agli Undici, Gesù mostra mani e piedi e mangia davanti a loro: il Risorto non è un fantasma, ma lo stesso Gesù con un corpo glorificato (CCC 645). Apre loro la mente all'intelligenza delle Scritture: tutto ciò che è scritto su di lui doveva compiersi.",
+            "Il Vangelo si chiude con il mandato (\"nel suo nome saranno predicati a tutti i popoli la conversione e il perdono dei peccati\"), la promessa dello Spirito e l'ascensione. I discepoli tornano a Gerusalemme \"con grande gioia\" e stanno \"sempre nel tempio lodando Dio\": il Vangelo che si era aperto nel tempio con Zaccaria si chiude nel tempio con la lode."
+        ],
+        "domande_adulti": [
+            "Nei miei momenti di delusione, riconosco il Risorto che cammina accanto a me?",
+            "Il mio cuore \"arde\" nell'ascolto della Parola durante la Messa?",
+            "Come posso essere testimone della risurrezione nella mia vita quotidiana?"
         ],
         "tema_en": "The disciples of Emmaus",
         "sintesi_en": "On Easter day two disappointed disciples are going home. The risen Jesus walks with them without being recognised, explains the Scriptures, and they recognise him when he breaks the bread. Then they run back to Jerusalem.",
@@ -2615,6 +2635,244 @@
             "Quali \"Lazzaro\" sono alla porta della mia casa, del mio quartiere, della mia città?",
             "Uso i beni che ho per farmi \"amici\" i poveri, o solo per il mio benessere?",
             "Quale abisso sto scavando con l'indifferenza, e come posso colmarlo oggi?"
+        ]
+    },
+    "lc-17": {
+        "tema": "Il lebbroso che torna a ringraziare",
+        "sintesi": "Gesù avverte contro lo scandalo e chiede di perdonare il fratello anche sette volte al giorno. Agli apostoli che chiedono \"Accresci in noi la fede\" parla del granello di senape e dei \"servi inutili\". Guarisce dieci lebbrosi, ma solo uno, un samaritano, torna a ringraziare. Il regno di Dio è \"in mezzo a voi\"; la venuta del Figlio dell'uomo sarà improvvisa come ai giorni di Noè.",
+        "commento_bambini": [
+            "Dieci uomini malati di lebbra chiedono a Gesù di guarirli. Gesù li manda dai sacerdoti e mentre camminano guariscono tutti!",
+            "Ma solo uno di loro torna indietro a dire grazie a Gesù, lodando Dio ad alta voce. Gesù chiede: \"E gli altri nove dove sono?\".",
+            "Dire grazie è importante! Ogni giorno Dio ci fa tanti regali: la vita, la famiglia, gli amici. Ricordiamoci di dirgli grazie."
+        ],
+        "domande_bambini": [
+            "Per quali cose vuoi dire grazie a Dio oggi?",
+            "Ti ricordi di dire grazie anche alle persone che ti aiutano?"
+        ],
+        "commento": [
+            "Dieci guariscono, uno solo torna. Gli altri nove non sono cattivi: fanno quello che Gesù aveva detto, vanno dai sacerdoti. Ma dimenticano di dire grazie. A volte siamo così presi dal ricevere che dimentichiamo chi ci ha donato.",
+            "Quello che torna è un samaritano, uno straniero. Ancora una volta, chi è considerato \"lontano\" dà la lezione più bella. La gratitudine trasforma la guarigione in salvezza: \"La tua fede ti ha salvato\".",
+            "Gli apostoli chiedono più fede. Gesù risponde che basta una fede piccola come un granello di senape, ma vera. Non serve una fede gigantesca, ma una fede viva."
+        ],
+        "domande": [
+            "Quante volte al giorno dici grazie? A Dio e alle persone?",
+            "Che cosa ti ha dato Dio per cui non l'hai mai ringraziato?",
+            "Ti capita di pensare di non avere abbastanza fede? Che cosa ti dice l'immagine del granello di senape?"
+        ],
+        "commento_adulti": [
+            "Il capitolo raccoglie insegnamenti sulla vita comunitaria: la gravità dello scandalo verso i piccoli, il dovere della correzione fraterna e del perdono illimitato (\"sette volte al giorno\"). Davanti a queste esigenze gli apostoli chiedono: \"Accresci in noi la fede\". Il perdono è un atto di fede.",
+            "La parabola dei \"servi inutili\" non svaluta il servizio, ma lo libera dalla pretesa: non possiamo vantare crediti davanti a Dio. Tutto è grazia. Chi serve nella Chiesa è chiamato a dire con semplicità \"abbiamo fatto quanto dovevamo fare\".",
+            "Nell'episodio dei dieci lebbrosi, tutti sono purificati, ma solo uno è \"salvato\". La differenza è il ritorno, la lode, il ringraziamento. La parola \"Eucaristia\" significa proprio rendimento di grazie: la vita cristiana è vita eucaristica (CCC 2637-2638).",
+            "\"Il regno di Dio è in mezzo a voi\": è già presente nella persona di Gesù. Il discorso sulla venuta del Figlio dell'uomo, improvvisa come ai giorni di Noè e di Lot, chiede una vigilanza che non si lascia assorbire dalla vita ordinaria (\"mangiavano, bevevano, compravano, vendevano\")."
+        ],
+        "domande_adulti": [
+            "Vivo il mio servizio nella Chiesa e in famiglia con gratuità, senza pretendere riconoscimento?",
+            "La gratitudine è un atteggiamento abituale della mia preghiera?",
+            "Come vivo la Messa domenicale: come precetto o come rendimento di grazie?"
+        ]
+    },
+    "lc-18": {
+        "tema": "Il fariseo e il pubblicano",
+        "sintesi": "Gesù racconta la parabola della vedova che insiste presso un giudice ingiusto, per insegnare a pregare sempre senza stancarsi. Poi la parabola del fariseo che si vanta davanti a Dio e del pubblicano che si batte il petto: \"O Dio, abbi pietà di me peccatore\". Accoglie i bambini, incontra un uomo ricco che se ne va triste, annuncia la passione e a Gerico ridà la vista a un cieco che grida: \"Gesù, figlio di Davide, abbi pietà di me!\".",
+        "commento_bambini": [
+            "Due uomini vanno al tempio a pregare. Il primo dice: \"Io sono bravissimo, non come gli altri!\". Il secondo resta in fondo, a testa bassa, e dice: \"O Dio, abbi pietà di me, che ho sbagliato\".",
+            "Gesù dice che Dio è contento del secondo, perché è sincero e umile. Con Dio non serve fare i bravi: basta essere veri.",
+            "Gesù dice anche: \"Lasciate che i bambini vengano a me\". I bambini sono i primi nel Regno di Dio!"
+        ],
+        "domande_bambini": [
+            "Quando preghi, dici a Dio anche le cose in cui hai sbagliato?",
+            "Come ti senti sapendo che Gesù vuole i bambini vicino a sé?"
+        ],
+        "commento": [
+            "La vedova della parabola è sola e senza potere, eppure non si arrende davanti al giudice. Gesù dice: se perfino un giudice ingiusto alla fine cede, quanto più Dio ascolta chi lo prega giorno e notte!",
+            "Il fariseo non prega davvero: parla di sé e si paragona agli altri. Il pubblicano invece non ha niente da vantare, ma è sincero. Davanti a Dio non serve un curriculum, serve un cuore vero.",
+            "Il cieco di Gerico grida più forte quando lo zittiscono. Gesù si ferma e gli chiede: \"Che cosa vuoi che io faccia per te?\". Non avere paura di dire a Dio quello che desideri davvero."
+        ],
+        "domande": [
+            "Ti stanchi presto di pregare quando non vedi risultati?",
+            "Ti capita di sentirti migliore degli altri, magari senza dirlo?",
+            "Che cosa risponderesti se Gesù ti chiedesse: \"Che cosa vuoi che io faccia per te?\""
+        ],
+        "commento_adulti": [
+            "La parabola della vedova insistente è introdotta con il suo scopo: \"pregare sempre, senza stancarsi mai\". Si chiude con una domanda inquietante: \"Il Figlio dell'uomo, quando verrà, troverà la fede sulla terra?\". La perseveranza nella preghiera è la forma della fede che attende (CCC 2573, 2613).",
+            "La parabola del fariseo e del pubblicano è rivolta \"ad alcuni che avevano l'intima presunzione di essere giusti e disprezzavano gli altri\". Il fariseo non mente sulle sue opere, ma la sua preghiera è un monologo autocompiaciuto. La preghiera del pubblicano è diventata la \"preghiera del cuore\" della tradizione orientale: \"Signore Gesù Cristo, abbi pietà di me peccatore\" (CCC 2667).",
+            "Accogliere il Regno \"come un bambino\" significa riceverlo come dono, senza titoli. Il notabile ricco, che ha osservato i comandamenti, non riesce a staccarsi dai beni: \"Quanto è difficile, per quelli che possiedono ricchezze, entrare nel regno di Dio!\". Ma \"ciò che è impossibile agli uomini è possibile a Dio\".",
+            "Il terzo annuncio della passione non viene compreso dai Dodici: \"quel parlare restava oscuro per loro\". Il cieco di Gerico, invece, vede e segue Gesù glorificando Dio. Spesso chi è ai margini comprende prima di chi sta vicino."
+        ],
+        "domande_adulti": [
+            "La mia preghiera è perseverante o si spegne nelle difficoltà?",
+            "Nella mia preghiera parlo con Dio o parlo di me stesso, confrontandomi con gli altri?",
+            "Accolgo il Regno come dono gratuito, o come premio che mi spetta?"
+        ]
+    },
+    "lc-19": {
+        "tema": "Zaccheo e l'ingresso a Gerusalemme",
+        "sintesi": "A Gerico Zaccheo, capo dei pubblicani e ricco, sale su un sicomoro per vedere Gesù. Gesù lo chiama: \"Oggi devo fermarmi a casa tua\". Zaccheo promette di dare metà dei beni ai poveri e restituire quattro volte quanto ha rubato. \"Il Figlio dell'uomo è venuto a cercare e a salvare ciò che era perduto\". Segue la parabola delle dieci monete. Gesù entra a Gerusalemme acclamato, piange sulla città e scaccia i venditori dal tempio.",
+        "commento_bambini": [
+            "Zaccheo è un uomo piccolo di statura e nessuno lo ama, perché è ricco e imbroglione. Vuole vedere Gesù, ma c'è troppa gente. Allora si arrampica su un albero!",
+            "Gesù passa, guarda in su e dice: \"Zaccheo, scendi subito! Oggi vengo a casa tua!\". Zaccheo è così felice che cambia vita: restituisce i soldi e ne dà metà ai poveri.",
+            "Gesù cerca ognuno di noi, anche quando sbagliamo. Il suo amore ci cambia il cuore."
+        ],
+        "domande_bambini": [
+            "Se Gesù venisse a casa tua oggi, che cosa gli faresti vedere?",
+            "Che cosa potresti fare per aggiustare uno sbaglio che hai fatto?"
+        ],
+        "commento": [
+            "Zaccheo è basso, ricco, odiato da tutti. Ma ha un desiderio: vedere Gesù. E non ha paura di rendersi ridicolo salendo su un albero. A volte, per incontrare Dio, bisogna superare un po' di vergogna.",
+            "Gesù non gli fa la predica. Lo chiama per nome e si autoinvita a casa sua. È l'essere amato senza condizioni che cambia Zaccheo, non i rimproveri. Il cambiamento viene dopo l'incontro, non prima.",
+            "La conversione di Zaccheo è concreta: metà dei beni ai poveri, restituire quattro volte. Quando incontri Gesù davvero, cambia anche il tuo portafoglio, il tuo tempo, le tue relazioni."
+        ],
+        "domande": [
+            "Qual è il tuo \"sicomoro\", cioè che cosa sei disposto a fare per vedere Gesù?",
+            "Ti sei mai sentito chiamato per nome da Dio, proprio tu?",
+            "Se incontrassi Gesù oggi, che cosa cambieresti concretamente?"
+        ],
+        "commento_adulti": [
+            "L'incontro con Zaccheo è il culmine del viaggio verso Gerusalemme e una sintesi del Vangelo di Luca. Il ricco che si converte contrasta con il notabile ricco del capitolo precedente: \"ciò che è impossibile agli uomini è possibile a Dio\". L'\"oggi\" della salvezza (\"Oggi per questa casa è venuta la salvezza\") è tema caro a Luca.",
+            "Gesù \"deve\" fermarsi a casa di Zaccheo: lo stesso \"bisogna\" della passione. Cercare il perduto è il cuore della missione del Figlio dell'uomo. La restituzione quadruplicata va oltre quanto chiedeva la Legge: la conversione autentica ripara anche l'ingiustizia sociale (CCC 2412).",
+            "La parabola delle monete (mine) corregge chi pensava che il Regno fosse imminente: è tempo di far fruttare i doni ricevuti. Il servo che nasconde la moneta per paura del padrone \"severo\" rivela che un'immagine sbagliata di Dio paralizza.",
+            "L'ingresso a Gerusalemme è il compimento del viaggio. Luca riprende il canto degli angeli del Natale: \"Pace in cielo e gloria nel più alto dei cieli\". Poi Gesù piange sulla città che \"non ha riconosciuto il tempo in cui è stata visitata\". Le lacrime di Dio per chi rifiuta la pace."
+        ],
+        "domande_adulti": [
+            "Riconosco il tempo in cui Dio visita la mia vita, o lo lascio passare?",
+            "La mia conversione ha toccato anche il modo in cui guadagno e uso il denaro?",
+            "Faccio fruttare i doni che ho ricevuto, o li nascondo per paura?"
+        ]
+    },
+    "lc-20": {
+        "tema": "Il Dio dei viventi",
+        "sintesi": "Nel tempio i capi chiedono a Gesù con quale autorità agisce. Egli racconta la parabola dei vignaioli omicidi che uccidono il figlio del padrone. Risponde alla domanda sul tributo a Cesare e a quella dei sadducei sulla risurrezione: Dio \"non è Dio dei morti, ma dei viventi; perché tutti vivono per lui\". Pone la questione del Messia, figlio e Signore di Davide, e mette in guardia dagli scribi che amano gli onori e divorano le case delle vedove.",
+        "commento_bambini": [
+            "Alcune persone cercano di mettere in difficoltà Gesù con domande difficili. Ma Gesù risponde sempre con saggezza.",
+            "Una delle domande riguarda la vita dopo la morte. Gesù dice che Dio è \"il Dio dei vivi\": per lui tutti vivono! Chi muore non scompare, ma vive con Dio.",
+            "Quando pensiamo ai nonni o alle persone care che sono morte, possiamo pregare per loro sapendo che sono vivi in Dio."
+        ],
+        "domande_bambini": [
+            "C'è una persona cara che è morta e per cui vuoi pregare?",
+            "Come ti fa sentire sapere che per Dio tutti sono vivi?"
+        ],
+        "commento": [
+            "Le domande dei capi non cercano la verità, ma una trappola. Gesù non si lascia incastrare, ma non scappa: risponde a fondo. È un modo di affrontare le discussioni: non cercare di vincere, ma di arrivare alla verità.",
+            "I sadducei, che non credevano nella risurrezione, inventano un caso assurdo per prendere in giro Gesù. Lui risponde che la vita dopo la morte non è una copia di questa, ma una vita nuova, da figli di Dio.",
+            "\"Tutti vivono per lui\": è una delle frasi più consolanti del Vangelo. La morte non ha l'ultima parola. Per chi crede, le persone che amiamo e che sono morte sono vive in Dio."
+        ],
+        "domande": [
+            "Quando discuti con qualcuno, cerchi di vincere o di capire?",
+            "Che cosa pensi della vita dopo la morte? Ti fa paura o ti dà speranza?",
+            "C'è qualcuno che hai perso e che senti \"vivo per Dio\"?"
+        ],
+        "commento_adulti": [
+            "Siamo nell'ultima settimana di Gesù a Gerusalemme. Le controversie nel tempio rivelano l'opposizione crescente delle autorità. La parabola dei vignaioli, con la citazione del Salmo 118 sulla pietra scartata divenuta testata d'angolo, è un annuncio della morte e della risurrezione.",
+            "Sul tributo a Cesare, Gesù afferma la legittimità dell'autorità civile nel suo ambito, ma la subordina a Dio: l'uomo, immagine di Dio, appartiene a Dio. È il fondamento della distinzione tra l'ordine politico e quello religioso, e del dovere cristiano di partecipazione alla vita civile (CCC 2238-2242).",
+            "La risposta ai sadducei è un insegnamento fondamentale sulla risurrezione. La vita risorta non è prolungamento dell'esistenza terrena (\"non prendono né moglie né marito\"), ma partecipazione alla vita di Dio: \"sono figli di Dio, essendo figli della risurrezione\". Il fondamento è la fedeltà di Dio all'alleanza con Abramo, Isacco e Giacobbe (CCC 993-994).",
+            "Gesù conclude mettendo in guardia dagli scribi che cercano onori e sfruttano le vedove con lunghe preghiere ostentate. La religione usata per il proprio interesse è oggetto della condanna più severa."
+        ],
+        "domande_adulti": [
+            "Come vivo il mio ruolo di cittadino alla luce della fede?",
+            "La fede nella risurrezione cambia il mio modo di vivere i lutti e di pensare alla mia morte?",
+            "Rischio di usare la religione per il mio prestigio o per il mio interesse?"
+        ]
+    },
+    "lc-21": {
+        "tema": "L'obolo della vedova e la perseveranza",
+        "sintesi": "Gesù vede una vedova povera gettare nel tesoro del tempio due monetine e dice che ha dato più di tutti, perché ha dato tutto ciò che aveva per vivere. Annuncia la distruzione del tempio, guerre, terremoti e persecuzioni, e promette ai discepoli parola e sapienza: \"Con la vostra perseveranza salverete la vostra vita\". Quando vedranno i segni, dovranno alzare il capo, perché la loro liberazione è vicina. Invita a vegliare e pregare in ogni momento.",
+        "commento_bambini": [
+            "Nel tempio i ricchi mettono tante monete nella cassetta delle offerte. Poi arriva una vedova povera e mette due monetine piccolissime.",
+            "Gesù dice: \"Questa donna ha dato più di tutti!\". Perché? Perché ha dato tutto quello che aveva, con tanto amore e fiducia in Dio.",
+            "Per Dio non conta quanto è grande il dono, ma quanto amore c'è dentro."
+        ],
+        "domande_bambini": [
+            "Che cosa puoi donare con amore, anche se è piccolo?",
+            "Hai mai partecipato alla raccolta per i poveri in parrocchia?"
+        ],
+        "commento": [
+            "La vedova dà due monetine, quasi niente. Ma è tutto quello che ha. Gesù non guarda la quantità, guarda il cuore. Non serve avere tanto per donare tanto.",
+            "Gesù parla di tempi difficili: guerre, disastri, persecuzioni. Non lo fa per spaventare, ma per preparare. E promette: \"Nemmeno un capello del vostro capo andrà perduto\". Dio ha cura di noi anche nelle prove.",
+            "\"Alzate il capo, perché la vostra liberazione è vicina\": davanti alle difficoltà, la tentazione è abbassare la testa e arrendersi. Gesù invita ad alzarla. Il cristiano guarda avanti con speranza."
+        ],
+        "domande": [
+            "Che cosa doni agli altri: il superfluo o qualcosa che ti costa?",
+            "Davanti alle difficoltà tendi ad abbassare la testa o ad alzarla?",
+            "Che cosa significa per te \"perseverare\"?"
+        ],
+        "commento_adulti": [
+            "L'episodio della vedova chiude l'insegnamento nel tempio e contrasta con gli scribi che \"divorano le case delle vedove\". Il dono della vedova è totale: \"tutto quello che aveva per vivere\" (letteralmente \"tutta la sua vita\"). È un'anticipazione del dono totale di Gesù sulla croce.",
+            "Il discorso escatologico in Luca distingue più chiaramente la distruzione di Gerusalemme (\"calpestata dai pagani finché i tempi dei pagani siano compiuti\") e la venuta finale del Figlio dell'uomo. Tra le due si colloca il tempo della Chiesa, tempo della testimonianza e della perseveranza.",
+            "\"Mettetevi in mente di non preparare prima la vostra difesa: io vi darò parola e sapienza\": è la promessa ai testimoni di ogni tempo, che Luca vedrà realizzarsi negli Atti (Stefano, Pietro, Paolo). La perseveranza (hypomoné) è la virtù del tempo della Chiesa.",
+            "L'esortazione finale, \"State attenti a voi stessi, che i vostri cuori non si appesantiscano in dissipazioni, ubriachezze e affanni della vita\", è attualissima. Il rimedio è la vigilanza nella preghiera, \"in ogni momento\"."
+        ],
+        "domande_adulti": [
+            "Il mio dare, di beni e di tempo, tocca \"ciò che mi serve per vivere\" o solo il superfluo?",
+            "Quali \"affanni della vita\" appesantiscono il mio cuore?",
+            "Come vivo la perseveranza nella fede nei momenti di prova personale o comunitaria?"
+        ]
+    },
+    "lc-22": {
+        "tema": "L'Ultima Cena e il Getsemani",
+        "sintesi": "Giuda si accorda per consegnare Gesù. Durante la cena pasquale Gesù prende il pane, rende grazie e dice: \"Questo è il mio corpo, che è dato per voi; fate questo in memoria di me\", e il calice: \"la nuova alleanza nel mio sangue\". Ai discepoli che discutono su chi è il più grande dice: \"Io sto in mezzo a voi come colui che serve\". Prega per Pietro perché la sua fede non venga meno. Sul monte degli Ulivi prega nell'angoscia e suda sangue; un angelo lo conforta. Viene arrestato con un bacio di Giuda; Pietro lo rinnega tre volte, poi incrocia il suo sguardo e piange.",
+        "commento_bambini": [
+            "Gesù fa l'ultima cena con i suoi amici. Prende il pane e dice: \"Questo è il mio corpo, dato per voi. Fate questo in memoria di me\". Per questo ogni domenica andiamo a Messa: per ricordare Gesù e riceverlo.",
+            "I discepoli litigano per sapere chi è il più importante. Gesù dice: \"Io sono in mezzo a voi come uno che serve\".",
+            "Dopo che Pietro ha detto di non conoscerlo, Gesù si gira e lo guarda. Pietro capisce di aver sbagliato e piange. Lo sguardo di Gesù è sempre pieno di amore e di perdono."
+        ],
+        "domande_bambini": [
+            "Che cosa vuol dire \"fate questo in memoria di me\"?",
+            "Come puoi servire qualcuno oggi, come fa Gesù?"
+        ],
+        "commento": [
+            "Durante l'ultima cena, mentre Gesù dona sé stesso, i discepoli discutono su chi è il più grande. Sembra incredibile, ma succede anche a noi: anche nelle cose più sante possiamo pensare a noi stessi. Gesù risponde con pazienza: \"Io sto in mezzo a voi come colui che serve\".",
+            "Gesù dice a Pietro: \"Ho pregato per te, perché la tua fede non venga meno. E tu, una volta convertito, conferma i tuoi fratelli\". Gesù sa che Pietro cadrà, ma ha già pregato per lui. Anche per te Gesù prega prima che tu cada.",
+            "Solo Luca racconta che, dopo il canto del gallo, \"il Signore si voltò e fissò lo sguardo su Pietro\". Non è uno sguardo di rimprovero, ma di amore ferito. Pietro esce e piange: quello sguardo gli ha spezzato e guarito il cuore."
+        ],
+        "domande": [
+            "Che cosa significa per te che Gesù preghi per te, anche quando stai per sbagliare?",
+            "Come immagini lo sguardo di Gesù su di te nei momenti in cui sbagli?",
+            "Hai mai sperimentato la forza di uno sguardo che perdona?"
+        ],
+        "commento_adulti": [
+            "Luca presenta l'Ultima Cena come cena pasquale e come testamento. L'istituzione dell'Eucaristia include il comando \"fate questo in memoria di me\" (anamnesi), che fonda la celebrazione della Chiesa e il sacerdozio ministeriale (CCC 1337, 1341). Il calice della \"nuova alleanza nel mio sangue\" realizza la profezia di Geremia 31.",
+            "Il discorso di addio contiene la lezione sul servizio (\"io sto in mezzo a voi come colui che serve\"), la promessa del Regno ai Dodici e la preghiera per Pietro: \"Satana vi ha cercati per vagliarvi come il grano; ma io ho pregato per te\". Il ministero di Pietro di \"confermare i fratelli\" nasce dalla preghiera di Cristo e dall'esperienza della propria fragilità perdonata (CCC 552).",
+            "Al monte degli Ulivi, l'angoscia di Gesù è descritta con i dettagli del sudore come gocce di sangue e dell'angelo che lo conforta. È la lotta (agonia) della preghiera. Gesù esorta due volte: \"Pregate, per non entrare in tentazione\".",
+            "Nell'arresto Gesù guarisce l'orecchio del servo ferito: anche nell'ora della violenza, la sua risposta è la guarigione. Lo sguardo di Gesù su Pietro, proprio di Luca, trasforma il rinnegamento nell'inizio del pentimento."
+        ],
+        "domande_adulti": [
+            "Come vivo la memoria eucaristica: \"fate questo\" diventa per me anche \"fatevi pane spezzato\"?",
+            "So rispondere alla violenza e all'offesa con gesti di guarigione?",
+            "Mi lascio raggiungere dallo sguardo di Cristo nel sacramento della Riconciliazione?"
+        ]
+    },
+    "lc-23": {
+        "tema": "Oggi sarai con me in paradiso",
+        "sintesi": "Gesù viene condotto da Pilato e da Erode; Pilato lo dichiara innocente tre volte, ma cede alla folla e libera Barabba. Simone di Cireneo porta la croce dietro a Gesù; le donne di Gerusalemme piangono. Crocifisso tra due malfattori, Gesù prega: \"Padre, perdona loro perché non sanno quello che fanno\". A uno dei malfattori che gli chiede di ricordarsi di lui, risponde: \"Oggi con me sarai nel paradiso\". Muore dicendo: \"Padre, nelle tue mani consegno il mio spirito\". Il centurione glorifica Dio; Giuseppe d'Arimatea lo seppellisce.",
+        "commento_bambini": [
+            "Gesù viene messo in croce anche se non ha fatto niente di male. Sulla croce, invece di arrabbiarsi, prega per quelli che gli fanno del male: \"Padre, perdonali!\".",
+            "Accanto a Gesù ci sono due ladroni. Uno di loro dice: \"Gesù, ricordati di me\". E Gesù gli promette: \"Oggi sarai con me in paradiso\".",
+            "Gesù muore affidandosi al Padre. Ci ha amati fino alla fine."
+        ],
+        "domande_bambini": [
+            "È difficile perdonare chi ci fa del male. Come puoi provarci, con l'aiuto di Gesù?",
+            "Prova a dire anche tu: \"Gesù, ricordati di me\"."
+        ],
+        "commento": [
+            "Sulla croce Gesù dice tre frasi, nel Vangelo di Luca. La prima è un perdono: \"Padre, perdona loro\". Mentre lo inchiodano, lui prega per chi lo inchioda. È l'amore che non si arrende nemmeno davanti all'odio.",
+            "Il ladrone pentito non ha nessun merito: ha sbagliato tutta la vita. Chiede solo di essere ricordato. Gesù gli promette il paradiso, \"oggi\". Non è mai troppo tardi per tornare a Dio.",
+            "L'ultima parola di Gesù è una preghiera di fiducia: \"Padre, nelle tue mani consegno il mio spirito\". Gesù muore come è vissuto: da Figlio che si fida del Padre."
+        ],
+        "domande": [
+            "C'è qualcuno che ti sembra impossibile perdonare? Che cosa ti dice la prima parola di Gesù?",
+            "Che cosa ti colpisce del dialogo tra Gesù e il ladrone pentito?",
+            "Nelle mani di chi metti la tua vita?"
+        ],
+        "commento_adulti": [
+            "Luca sottolinea l'innocenza di Gesù: Pilato la dichiara tre volte, Erode non trova colpa, il malfattore pentito lo riconosce, il centurione proclama \"Veramente quest'uomo era giusto\". Gesù muore come il Giusto sofferente, il Servo innocente.",
+            "Le donne di Gerusalemme che piangono e Simone di Cirene che porta la croce \"dietro a Gesù\" sono figure del discepolo. La parola alle donne (\"piangete su voi stesse e sui vostri figli\") rivela che anche nella passione Gesù pensa agli altri.",
+            "Le tre parole di Gesù in croce secondo Luca sono un vangelo nel Vangelo: il perdono ai crocifissori (CCC 597), la promessa del paradiso al malfattore pentito, l'affidamento al Padre con le parole del Salmo 31. L'\"oggi\" della salvezza, iniziato a Betlemme (\"oggi è nato per voi un Salvatore\") e annunciato a Nazaret e a Zaccheo, raggiunge il culmine sulla croce.",
+            "Le folle, \"ripensando a quanto era accaduto, se ne tornavano battendosi il petto\": la croce provoca conversione. Le donne osservano dove viene deposto il corpo e preparano gli aromi: la loro fedeltà le renderà le prime testimoni della risurrezione."
+        ],
+        "domande_adulti": [
+            "Riesco a pregare per chi mi ha ferito, come Gesù in croce?",
+            "Credo che la misericordia di Dio possa raggiungere chiunque, anche all'ultimo momento?",
+            "Come mi preparo a consegnare la mia vita nelle mani del Padre, nella fatica quotidiana e nella morte?"
         ]
     }
 }
