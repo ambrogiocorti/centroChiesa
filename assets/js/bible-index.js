@@ -85,6 +85,6 @@
             }
         }
     }).catch(function () {
-        root.innerHTML = '<p class="notice">Impossibile caricare l\'elenco dei libri.</p>';
+        root.innerHTML = '<p class="notice">' + (CC.lang() === 'en' ? 'Could not load the list of books.' : 'Impossibile caricare l\'elenco dei libri.') + '</p>';
     });
 })();

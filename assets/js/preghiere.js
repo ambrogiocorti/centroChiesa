@@ -57,7 +57,7 @@
         data = d; render();
         if (location.hash) { var t = document.querySelector(location.hash); if (t) t.scrollIntoView(); }
     }).catch(function () {
-        document.getElementById('prayer-list').innerHTML = '<p class="notice">Impossibile caricare le preghiere.</p>';
+        document.getElementById('prayer-list').innerHTML = '<p class="notice">' + (CC.lang() === 'en' ? 'Could not load the prayers.' : 'Impossibile caricare le preghiere.') + '</p>';
     });
     document.addEventListener('languagechange', function () { if (data) render(); });
 })();

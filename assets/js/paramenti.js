@@ -174,7 +174,7 @@
         document.getElementById('vestments-grid').innerHTML = f.parti.filter(function (k) { return db.paramenti[k]; }).map(function (k) {
             var v = db.paramenti[k];
             return '<li><button type="button" class="vest-item" data-v="' + k + '"><span class="vest-dot" style="background:' + partColor(v) + '"></span>' +
-                '<span><strong>' + esc(en() ? v.n_en : v.n) + '</strong><small>' + esc(v.tipo) + (v.colorato ? ' · ' + (en() ? 'colour of the day' : 'colore del giorno') : '') + '</small></span></button></li>';
+                '<span><strong>' + esc(en() ? v.n_en : v.n) + '</strong><small>' + esc(CC.t(v, 'tipo')) + (v.colorato ? ' · ' + (en() ? 'colour of the day' : 'colore del giorno') : '') + '</small></span></button></li>';
         }).join('');
     }
 
@@ -196,8 +196,8 @@
         document.getElementById('color-info').innerHTML =
             '<p><strong>' + esc(colorName(state.color)) + '.</strong> ' + esc(en() ? c.d_en : c.d) + '</p>' +
             '<p><strong>' + (en() ? 'When: ' : 'Quando: ') + '</strong>' + esc(en() ? c.u_en : c.u) + '</p>' +
-            (state.rite === 'ambrosian' && c.amb && !en() ? '<p class="notice">' + esc(c.amb) + '</p>' : '') +
-            (rite.nota && !en() ? '<p class="sources">' + esc(rite.nota) + '</p>' : '');
+            (state.rite === 'ambrosian' && c.amb ? '<p class="notice">' + esc(CC.t(c, 'amb')) + '</p>' : '') +
+            (rite.nota ? '<p class="sources">' + esc(CC.t(rite, 'nota')) + '</p>' : '');
     }
 
     function render() {
@@ -223,11 +223,11 @@
         document.getElementById('popup-color').textContent = v.colorato
             ? (en() ? 'Colour of the day: ' : 'Colore del giorno: ') + colorName(state.color)
             : (v.fisso ? v.fisso[en() ? 1 : 0] : (en() ? 'Always white' : 'Sempre bianco'));
-        document.getElementById('popup-description').textContent = v.d;
-        document.getElementById('popup-who').textContent = v.chi;
-        document.getElementById('popup-uses').textContent = v.u;
+        document.getElementById('popup-description').textContent = CC.t(v, 'd');
+        document.getElementById('popup-who').textContent = CC.t(v, 'chi');
+        document.getElementById('popup-uses').textContent = CC.t(v, 'u');
         var rn = document.getElementById('popup-rite');
-        rn.hidden = !(state.rite === 'ambrosian' && v.amb); rn.textContent = v.amb || '';
+        rn.hidden = !(state.rite === 'ambrosian' && v.amb); rn.textContent = CC.t(v, 'amb');
         // Dettaglio ingrandito della parte, con il colore scelto
         document.getElementById('popup-figure').innerHTML = '<svg viewBox="60 0 330 760" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">' +
             (k === 'mitra' ? head(true) : '') + PARTS[k](partColor(v), state.rite) + '</svg>';
@@ -238,7 +238,7 @@
             im.onerror = function () { im.hidden = true; cr.hidden = true; };
             im.alt = (en() ? 'Photo: ' : 'Foto: ') + (en() ? v.n_en : v.n);
             im.src = commonsUrl(v);
-            cr.innerHTML = (en() ? 'Photo: ' : 'Foto: ') + '<a href="https://commons.wikimedia.org/wiki/File:' + encodeURIComponent(v.img.replace(/ /g, '_')) + '" target="_blank" rel="noopener">Wikimedia Commons</a> · ' + esc(v.lic);
+            cr.innerHTML = (en() ? 'Photo: ' : 'Foto: ') + '<a href="https://commons.wikimedia.org/wiki/File:' + encodeURIComponent(v.img.replace(/ /g, '_')) + '" target="_blank" rel="noopener">Wikimedia Commons</a> · ' + esc(en() && v.lic === 'Pubblico dominio' ? 'Public domain' : v.lic);
         }
         document.getElementById('vestments-popup').hidden = false;
         document.getElementById('popup-close').focus();
@@ -271,6 +271,6 @@
         var v = CC.param('paramento');
         if (v && db.paramenti[v]) openPopup(v);
     }).catch(function () {
-        document.getElementById('vest-figure').innerHTML = '<p class="notice">Impossibile caricare i paramenti. Riprova più tardi.</p>';
+        document.getElementById('vest-figure').innerHTML = '<p class="notice">' + (CC.lang() === 'en' ? 'Could not load the vestments. Please try again later.' : 'Impossibile caricare i paramenti. Riprova più tardi.') + '</p>';
     });
 })();

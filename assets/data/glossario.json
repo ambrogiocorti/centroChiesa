@@ -2,27 +2,39 @@
   "voci": [
     {
       "termine": "Diocesi",
-      "definizione": "Porzione del popolo di Dio affidata a un vescovo."
+      "definizione": "Porzione del popolo di Dio affidata a un vescovo.",
+      "termine_en": "Diocese",
+      "definizione_en": "A portion of the people of God entrusted to a bishop."
     },
     {
       "termine": "Arcidiocesi",
-      "definizione": "Diocesi con particolare importanza storica o pastorale, guidata da un arcivescovo."
+      "definizione": "Diocesi con particolare importanza storica o pastorale, guidata da un arcivescovo.",
+      "termine_en": "Archdiocese",
+      "definizione_en": "A diocese of particular historical or pastoral importance, led by an archbishop."
     },
     {
       "termine": "Parrocchia",
-      "definizione": "Comunità locale affidata normalmente a un parroco."
+      "definizione": "Comunità locale affidata normalmente a un parroco.",
+      "termine_en": "Parish",
+      "definizione_en": "A local community normally entrusted to a parish priest."
     },
     {
       "termine": "Rito",
-      "definizione": "Tradizione liturgica, teologica e disciplinare con cui una Chiesa celebra la fede."
+      "definizione": "Tradizione liturgica, teologica e disciplinare con cui una Chiesa celebra la fede.",
+      "termine_en": "Rite",
+      "definizione_en": "The liturgical, theological and disciplinary tradition with which a Church celebrates the faith."
     },
     {
       "termine": "Sede vacante",
-      "definizione": "Periodo in cui una sede episcopale, o la Sede Apostolica, non ha ancora un titolare."
+      "definizione": "Periodo in cui una sede episcopale, o la Sede Apostolica, non ha ancora un titolare.",
+      "termine_en": "Vacant see (sede vacante)",
+      "definizione_en": "The period in which an episcopal see, or the Apostolic See, does not yet have a holder."
     },
     {
       "termine": "Curia romana",
-      "definizione": "Organismi che aiutano il Papa nel governo della Chiesa universale."
+      "definizione": "Organismi che aiutano il Papa nel governo della Chiesa universale.",
+      "termine_en": "Roman Curia",
+      "definizione_en": "The bodies that help the Pope govern the universal Church."
     }
   ]
 }

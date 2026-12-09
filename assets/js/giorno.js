@@ -16,6 +16,7 @@
     function rite() { return DATA_DIR[CC.rite()] ? CC.rite() : 'roman'; }
 
     function en() { return CC.lang() === 'en'; }
+    function tr(s) { return (en() && window.LiturgyEN && LiturgyEN.title(s)) || s; }
     function iso(d) { return d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0'); }
     function shift(n) {
         var d = new Date(input.value + 'T12:00:00');
@@ -44,24 +45,29 @@
         }).join('');
     }
 
+    function itTitle(s) { return s.titolo_it || s.titolo; }
+    var IT_NOTE = 'Shown in Italian: the official English liturgical translation is under copyright.';
+
     function sectionHtml(s, open) {
-        if (s.rubrica) return '<p class="rubric-line">' + esc(s.testo) + '</p>';
-        var isGospel = s.titolo === 'Vangelo';
+        if (s.rubrica) return '<p class="rubric-line"' + (en() ? ' lang="it"' : '') + '>' + esc(s.testo) + '</p>';
+        var isGospel = itTitle(s) === 'Vangelo';
         var head = '<span class="reading-title">' + esc(s.titolo) + '</span>' + (s.rif ? ' <span class="reading-ref">' + esc(s.rif) + '</span>' : '');
-        var body = (s.sottotitolo ? '<p class="reading-sub">' + esc(s.sottotitolo) + '</p>' : '') +
+        var it = en() && s.italiano;
+        var body = (it ? '<p class="reading-note">' + IT_NOTE + '</p>' : '') +
+            (s.sottotitolo ? '<p class="reading-sub">' + esc(s.sottotitolo) + '</p>' : '') +
             (s.intro ? '<p class="reading-intro">' + esc(s.intro) + '</p>' : '') +
-            '<div class="reading-text">' + para(s.testo) + '</div>';
+            '<div class="reading-text"' + (it ? ' lang="it"' : '') + '>' + para(s.testo) + '</div>';
         return '<details class="reading' + (isGospel ? ' reading-gospel' : '') + '"' + (open ? ' open' : '') + '><summary>' + head + '</summary>' + body + '</details>';
     }
 
     function messaHtml(sezioni) {
         var readings = [], prayers = [], names = MASS_NAME[rite()];
         sezioni.forEach(function (s) {
-            (READING_TITLES.indexOf(s.titolo) !== -1 || (s.rubrica && readings.length && !prayers.length) ? readings : prayers).push(s);
+            (READING_TITLES.indexOf(itTitle(s)) !== -1 || (s.rubrica && readings.length && !prayers.length) ? readings : prayers).push(s);
         });
         var first = readings.filter(function (s) { return !s.rubrica; })[0];
         return '<h2>' + names[en() ? 1 : 0] + '</h2>' +
-            readings.map(function (s) { return sectionHtml(s, s.titolo === 'Vangelo' || s === first); }).join('') +
+            readings.map(function (s) { return sectionHtml(s, itTitle(s) === 'Vangelo' || s === first); }).join('') +
             (prayers.length ? '<h3 class="prayers-title">' + names[en() ? 3 : 2] + '</h3>' + prayers.map(function (s) { return sectionHtml(s, false); }).join('') : '');
     }
 
@@ -73,7 +79,7 @@
         var calc = L.forDate(day, rt);
         var colorKey = data && COLOR_KEYS[data.colore] || calc.color;
         var c = L.COLORS[colorKey] || calc.colorInfo;
-        var title = data && data.titolo ? sentence(data.titolo) : (calc.celebration || (en() ? 'Weekday' : 'Feria'));
+        var title = data && data.titolo ? ((en() && window.LiturgyEN && LiturgyEN.title(data.titolo)) || sentence(data.titolo)) : (calc.celebration || (en() ? 'Weekday' : 'Feria'));
 
         document.getElementById('day-summary').innerHTML =
             '<div class="today-card"><div class="today-swatch" style="background:' + c.hex + '"></div><div>' +
@@ -86,9 +92,10 @@
         if (data && data.sezioni) {
             var html = messaHtml(data.sezioni);
             (data.altre_messe || []).forEach(function (m) {
-                html += '<details class="other-mass"><summary>' + esc(sentence(m.titolo)) + '</summary>' + messaHtml(m.sezioni) + '</details>';
+                html += '<details class="other-mass"><summary>' + esc((en() && LiturgyEN.title(m.titolo)) || sentence(m.titolo)) + '</summary>' + messaHtml(m.sezioni) + '</details>';
             });
-            html += '<p class="sources">' + (en() ? 'Source: ' : 'Fonte: ') + esc(data.fonte || '') + '. ' + esc(data.copyright || 'Testi liturgici © CEI.') + '</p>';
+            if (en()) html += '<p class="sources">Readings: World English Bible, Catholic Edition (public domain); verse numbering may differ slightly from the Italian lectionary. Other texts in Italian from ' + esc(data.fonte || '') + '. ' + esc(data.copyright || 'Testi liturgici © CEI.') + '</p>';
+            else html += '<p class="sources">' + (en() ? 'Source: ' : 'Fonte: ') + esc(data.fonte || '') + '. ' + esc(data.copyright || 'Testi liturgici © CEI.') + '</p>';
             r.innerHTML = html;
         } else {
             var other = rt !== 'roman' ? ' <a href="#" id="show-roman">' + (en() ? 'Show the Roman rite readings' : 'Mostra le letture del rito romano') + '</a>' : '';
@@ -104,10 +111,10 @@
         if (data && data.santo) {
             var st = data.santo;
             s.innerHTML = '<div class="tool-card saint-card"><p class="eyebrow">' + (en() ? 'Saint of the day' : 'Santo del giorno') + '</p>' +
-                '<h3>' + esc(st.nome) + '</h3>' + (st.grado && rt === 'roman' ? '<p class="tag">' + esc(st.grado) + '</p>' : '') +
-                (st.martirologio ? '<p class="martyrology">' + esc(st.martirologio) + '</p><p class="sources">' + (en() ? 'From the Roman Martyrology' : 'Dal Martirologio Romano') + '</p>' : '') +
+                '<h3>' + esc(tr(st.nome)) + '</h3>' + (st.grado && rt === 'roman' ? '<p class="tag">' + esc(tr(st.grado)) + '</p>' : '') +
+                (st.martirologio ? '<p class="martyrology"' + (en() ? ' lang="it"' : '') + '>' + esc(st.martirologio) + '</p><p class="sources">' + (en() ? 'From the Roman Martyrology (Italian text)' : 'Dal Martirologio Romano') + '</p>' : '') +
                 (st.altri && st.altri.length ? '<details><summary>' + (en() ? 'Other saints' : 'Altri santi') + ' (' + st.altri.length + ')</summary><ul>' +
-                    st.altri.map(function (a) { return '<li>' + esc(a) + '</li>'; }).join('') + '</ul></details>' : '') + '</div>';
+                    st.altri.map(function (a) { return '<li>' + esc(tr(a)) + '</li>'; }).join('') + '</ul></details>' : '') + '</div>';
         } else {
             s.innerHTML = '';
         }
@@ -145,7 +152,15 @@
             var data = res[0];
             if (rt === 'ambrosian' && res[1] && res[1].santo) { data = data || {}; if (!data.santo) data.santo = res[1].santo; }
             if (data && !data.sezioni && !data.santo) data = null;
-            render(day, data);
+            if (!en() || !data || !data.sezioni || !window.LiturgyEN) return render(day, data);
+            // Inglese: letture dalla World English Bible, il resto resta in italiano con una nota
+            var copy = Object.assign({}, data);
+            return Promise.all([LiturgyEN.sections(data.sezioni)].concat((data.altre_messe || []).map(function (m) { return LiturgyEN.sections(m.sezioni); })))
+                .then(function (r) {
+                    copy.sezioni = r[0];
+                    copy.altre_messe = (data.altre_messe || []).map(function (m, i) { return Object.assign({}, m, { sezioni: r[i + 1] }); });
+                    if (input.value === day) render(day, copy);
+                }).catch(function () { render(day, data); });
         });
     }
 
