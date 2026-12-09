@@ -24,10 +24,9 @@
     <link rel="manifest" href="manifest.webmanifest">
     <link rel="apple-touch-icon" href="assets/img/icon-192.png">
 
-    <!-- Nuovi Font -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Lora:wght@400;500;600&display=swap" rel="stylesheet">
+    <!-- Caratteri (ospitati sul sito) -->
+    <link rel="preload" href="assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="assets/fonts/fonts.css">
 
     <link rel="stylesheet" href="assets/css/style.css">
 </head>
@@ -70,7 +69,7 @@
             <div class="church-hero-content">
                 <p class="eyebrow">Centro Chiesa</p>
                 <h1 class="page-title" data-lang-key="privacy_title">Privacy</h1>
-                <p class="lead">Centro Chiesa non chiede di registrarsi, non usa cookie di profilazione o pubblicità e non raccoglie dati personali.</p>
+                <p class="lead">Centro Chiesa non chiede di registrarsi, non usa cookie di profilazione o pubblicità e raccoglie dati personali solo se ci scrivi.</p>
             </div>
         </div>
     </section>
@@ -82,15 +81,18 @@
                 <h2>Servizi esterni</h2>
                 <ul>
                     <li><strong>Hosting</strong>: il sito è ospitato su GitHub Pages (GitHub Inc.), che può registrare per motivi tecnici e di sicurezza l'indirizzo IP dei visitatori. <a href="https://docs.github.com/it/site-policy/privacy-policies/github-general-privacy-statement" rel="noopener">Informativa di GitHub</a>.</li>
-                    <li><strong>Caratteri</strong>: i caratteri tipografici sono caricati da Google Fonts, che riceve l'indirizzo IP del browser. <a href="https://policies.google.com/privacy" rel="noopener">Informativa di Google</a>.</li>
                     <li><strong>Immagini</strong>: le foto dei paramenti sono caricate da Wikimedia Commons. <a href="https://foundation.wikimedia.org/wiki/Policy:Privacy_policy" rel="noopener">Informativa di Wikimedia</a>.</li>
                 </ul>
-                <h2>Contatti via email</h2>
-                <p>Se ci scrivi, useremo il tuo indirizzo email solo per risponderti e non lo condivideremo con nessuno.</p>
+                <h2 id="contatti">Modulo di contatto ed email</h2>
+                <p>Se ci scrivi con il modulo della pagina <a href="chi-siamo.html#contatti">Chi siamo</a> o per email, riceviamo il tuo nome, il tuo indirizzo email e il testo del messaggio. Li usiamo solo per risponderti, non li condividiamo con nessuno e li cancelliamo quando la conversazione è conclusa, al più tardi dopo 12 mesi. Il trattamento si basa sulla tua richiesta di essere ricontattato.</p>
+                <p>Il modulo è inoltrato dal servizio <a href="https://formsubmit.co/" rel="noopener">FormSubmit</a>, che riceve i dati inseriti e l'indirizzo IP solo per recapitare il messaggio alla nostra casella email (Gmail, Google).</p>
                 <h2>Area di amministrazione</h2>
                 <p>Chi gestisce il sito accede all'area <em>/admin</em> con una chiave personale di GitHub, salvata solo nel suo browser. I visitatori non sono interessati da quest'area.</p>
-                <h2>Domande</h2>
-                <p>Per qualsiasi domanda sulla privacy scrivi a <a href="mailto:s.ambrogiocorti@gmail.com">s.ambrogiocorti@gmail.com</a>.</p>
+                <h2>Titolare del trattamento</h2>
+                <p>Il titolare del trattamento dei dati è <strong>Ambrogio Corti</strong>, che puoi contattare a <a href="mailto:corti.ambro@gmail.com">corti.ambro@gmail.com</a>.</p>
+                <h2>I tuoi diritti</h2>
+                <p>Puoi chiedere in ogni momento di vedere, correggere o cancellare i dati che ci hai inviato, oppure opporti al loro uso, scrivendo all'indirizzo qui sopra. Se ritieni che i tuoi dati siano trattati in modo non corretto puoi rivolgerti al <a href="https://www.garanteprivacy.it/" rel="noopener">Garante per la protezione dei dati personali</a>.</p>
+                <p><small>Ultimo aggiornamento: 9 dicembre 2026.</small></p>
             </div>
         </section>
     </main>

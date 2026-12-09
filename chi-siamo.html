@@ -24,10 +24,9 @@
     <link rel="manifest" href="manifest.webmanifest">
     <link rel="apple-touch-icon" href="assets/img/icon-192.png">
 
-    <!-- Nuovi Font -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Lora:wght@400;500;600&display=swap" rel="stylesheet">
+    <!-- Caratteri (ospitati sul sito) -->
+    <link rel="preload" href="assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="assets/fonts/fonts.css">
 
     <link rel="stylesheet" href="assets/css/style.css">
 </head>
@@ -89,7 +88,32 @@
                 <h2>Come lavoriamo</h2>
                 <p>I testi biblici e liturgici vengono dalle fonti ufficiali della Chiesa, indicate nella pagina <a href="fonti.html">Fonti</a>. Le spiegazioni sono scritte con parole semplici, ma restano fedeli all'insegnamento della Chiesa cattolica. Se trovi un errore, scrivici: lo correggiamo volentieri.</p>
                 <h2 id="contatti" data-lang-key="contact_title">Scrivici</h2>
-                <p>Per domande, segnalazioni o suggerimenti puoi scrivere a <a href="mailto:s.ambrogiocorti@gmail.com">s.ambrogiocorti@gmail.com</a>.</p>
+                <p>Per domande, segnalazioni o suggerimenti compila il modulo qui sotto, oppure scrivi a <a href="mailto:corti.ambro@gmail.com">corti.ambro@gmail.com</a>.</p>
+                <p class="form-ok" id="form-ok" role="status" hidden>Grazie! Il tuo messaggio è stato inviato: ti risponderemo il prima possibile.</p>
+                <form class="contact-form" action="https://formsubmit.co/corti.ambro@gmail.com" method="POST">
+                    <input type="hidden" name="_subject" value="Nuovo messaggio da Centro Chiesa">
+                    <input type="hidden" name="_next" value="https://centro-chiesa.it/chi-siamo.html?inviato=1#contatti">
+                    <input type="hidden" name="_captcha" value="false">
+                    <input type="hidden" name="_template" value="table">
+                    <input type="text" name="_honey" class="form-honey" tabindex="-1" autocomplete="off" aria-hidden="true">
+                    <div class="form-row">
+                        <label for="cf-nome">Nome</label>
+                        <input id="cf-nome" type="text" name="nome" required maxlength="100" autocomplete="name">
+                    </div>
+                    <div class="form-row">
+                        <label for="cf-email">Email</label>
+                        <input id="cf-email" type="email" name="email" required maxlength="200" autocomplete="email">
+                    </div>
+                    <div class="form-row">
+                        <label for="cf-messaggio">Messaggio</label>
+                        <textarea id="cf-messaggio" name="messaggio" required rows="6" maxlength="5000"></textarea>
+                    </div>
+                    <div class="form-check">
+                        <input id="cf-privacy" type="checkbox" required>
+                        <label for="cf-privacy">Ho letto l'<a href="privacy.html#contatti">informativa sulla privacy</a>.</label>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Invia il messaggio</button>
+                </form>
             </div>
         </section>
     </main>
@@ -101,5 +125,11 @@
     <script src="assets/js/lang-pages-en.js"></script>
     <script src="assets/js/lang.js"></script>
     <script src="assets/js/theme.js"></script>
+    <script>
+        if (/[?&]inviato=1/.test(location.search)) {
+            document.getElementById('form-ok').hidden = false;
+            document.querySelector('.contact-form').hidden = true;
+        }
+    </script>
 </body>
 </html>
