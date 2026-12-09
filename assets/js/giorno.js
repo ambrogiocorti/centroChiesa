@@ -68,7 +68,7 @@
         var body = (it ? '<p class="reading-note">' + IT_NOTE + '</p>' : '') +
             (s.sottotitolo ? '<p class="reading-sub">' + esc(s.sottotitolo) + '</p>' : '') +
             (s.intro ? '<p class="reading-intro">' + esc(s.intro) + '</p>' : '') +
-            '<div class="reading-text"' + (it ? ' lang="it"' : '') + '>' + para(s.testo) + '</div>'
+            '<div class="reading-text"' + (it ? ' lang="it"' : '') + '>' + para(s.testo) + '</div>' +
             (s.rif ? '<p class="reading-bible" data-rif="' + esc(s.rif) + '" hidden><a href="bibbia.html">' + (en() ? 'Read the whole chapter in the Bible →' : 'Leggi il capitolo nella Bibbia →') + '</a></p>' : '');
         return '<details class="reading' + (isGospel ? ' reading-gospel' : '') + '"' + (open ? ' open' : '') + '><summary>' + head + '</summary>' + body + '</details>';
     }

@@ -189,8 +189,8 @@ nav a.active { color: var(--primary-color); background: var(--primary-soft-color
     }
     body.menu-open > header nav { display: block; }
     body.menu-open { overflow: hidden; }
-    nav ul { flex-direction: column; align-items: stretch; gap: 4px; }
-    nav a, .nav-dropdown-btn { width: 100%; padding: 12px 14px; font-size: 1.05rem; }
+    body > header nav ul { flex-direction: column; align-items: stretch; gap: 4px; }
+    body > header nav a, .nav-dropdown-btn { width: 100%; padding: 12px 14px; font-size: 1.05rem; }
     .nav-dropdown-menu { position: static; box-shadow: none; border: none; border-left: 2px solid var(--border-color); border-radius: 0; margin: 2px 0 8px 14px; padding: 0 0 0 8px; display: none; min-width: 0; background: none; }
     .nav-dropdown.open > .nav-dropdown-menu { display: flex; }
     .nav-dropdown-btn { justify-content: space-between; }

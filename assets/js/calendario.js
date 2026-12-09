@@ -15,7 +15,9 @@
     function iso(y, m, d) { return y + '-' + pad(m) + '-' + pad(d); }
     function tr(s) { return (en() && window.LiturgyEN && LiturgyEN.title(s)) || s; }
     function sentence(s) {
-        if (!s || s !== s.toUpperCase()) return s;
+        if (!s) return s;
+        if (s.indexOf(' - ') !== -1) return s.split(' - ').map(sentence).join(' · ').replace(/ · Anno [ABC]$/i, '');
+        if (s !== s.toUpperCase()) return s;
         var small = ['di', 'del', 'della', 'dei', 'delle', 'e', 'nella', 'nel', 'a', 'in', 'per'];
         return s.toLowerCase().split(' ').map(function (w, i) {
             if (/^[ivxl]+$/.test(w)) return w.toUpperCase();
@@ -50,7 +52,7 @@
                 '<span class="cal-color" style="background:' + c.hex + '" title="' + esc(en() ? c.en : c.it) + '"></span>' +
                 '<span class="cal-day"><span class="cal-num">' + d + '</span><span class="cal-wd">' + esc(label) + '</span></span>' +
                 (title ? '<span class="cal-cel">' + esc(title) + '</span>' : '<span class="cal-cel cal-season">' + esc(x.season) + '</span>') +
-                (saint && saint !== title ? '<span class="cal-saint">' + esc(saint) + '</span>' : '') +
+                (saint && title.toLowerCase().indexOf(saint.toLowerCase().slice(0, 14)) === -1 ? '<span class="cal-saint">' + esc(saint) + '</span>' : '') +
                 '</a>');
         }
         grid.innerHTML = head.join('') + cells.join('');

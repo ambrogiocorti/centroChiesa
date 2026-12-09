@@ -133,6 +133,8 @@
             '<div><h4 data-lang-key="footer_discover">Scopri</h4><ul>' +
             '<li><a href="bibbia.html" data-lang-key="nav_bible">Bibbia</a></li>' +
             '<li><a href="giorno.html" data-lang-key="nav_today">Oggi</a></li>' +
+            '<li><a href="ore.html" data-lang-key="footer_hours">Liturgia delle Ore</a></li>' +
+            '<li><a href="calendario.html" data-lang-key="nav_calendar">Calendario liturgico</a></li>' +
             '<li><a href="paramenti.html" data-lang-key="nav_vestments">Paramenti</a></li>' +
             '<li><a href="preghiere.html" data-lang-key="nav_prayers">Preghiere</a></li>' +
             '<li><a href="cerca.html" data-lang-key="search_eyebrow">Cerca</a></li></ul></div>' +
