@@ -107,9 +107,25 @@
             '<div class="today-card"><div class="today-swatch" style="background:' + c.hex + '"></div><div>' +
             '<p class="eyebrow" style="margin-bottom:0.2rem">' + esc(label) + '</p>' +
             '<h2 class="day-title">' + esc(title) + '</h2>' +
-            '<p>' + esc(en() ? CC.riteLabel(rite()) + ' rite' : 'Rito ' + CC.riteLabel(rite()).toLowerCase()) + ' · ' + esc(calc.season) + '</p></div>' +
+            '<p>' + esc(en() ? CC.riteLabel(rite()) + ' rite' : 'Rito ' + CC.riteLabel(rite()).toLowerCase()) + ' · ' + esc(calc.season) + '</p>' +
+            psalterHtml(day, data) + '</div>' +
             '<a class="btn btn-secondary" href="giorno.html?data=' + day + '">' + (en() ? 'Mass readings' : 'Letture della Messa') + '</a></div>';
     }
+    // Settimana del salterio: per il romano vale quella indicata dalla CEI, altrimenti il calcolo
+    var ROMAN_N = ['', 'I', 'II', 'III', 'IV'];
+    function psalterHtml(day, data) {
+        var w = L.psalterWeek(day, rite());
+        var t = data && data.titolo || '';
+        var m = t.match(/\b(I{1,3}|IV) SETTIMANA DEL SALTERIO/);
+        if (m) w = ROMAN_N.indexOf(m[1]);
+        var proper = /LITURGIA PROPRIA/i.test(t);
+        var label;
+        if (!w) label = en() ? 'Proper psalms' : 'Salmi propri';
+        else label = en() ? 'Psalter week ' + ROMAN_N[w] : ROMAN_N[w] + ' settimana del salterio';
+        if (w && proper) label += en() ? ' · proper psalms today' : ' · oggi salmi propri';
+        return '<p class="psalter-week"><span class="psalter-badge">' + (w ? ROMAN_N[w] : '★') + '</span>' + esc(label) + '</p>';
+    }
+
     // "MERCOLEDI' - II SETTIMANA DI AVVENTO" -> "Mercoledì · II settimana di Avvento"
     var MAIUSCOLE = ['avvento', 'natale', 'quaresima', 'pasqua', 'pentecoste', 'signore', 'maria', 'vergine', 'salterio',
         'epifania', 'dedicazione', 'domenica', 'concezione', 'b.', 'v.', 's.', 'ss.', 'dio', 'cristo', 'gesù', 'spirito', 'santo', 'trinità', 'ottava', 'chiesa', 'ambrogio'];

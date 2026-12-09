@@ -256,12 +256,57 @@
         ambrosian: { label: 'Rito ambrosiano', label_en: 'Ambrosian rite', fn: ambrosian }
     };
 
+
+    // ---------- Settimana del salterio (Liturgia delle Ore, ciclo di quattro settimane) ----------
+    // Restituisce 1-4, oppure 0 nei giorni con salmi propri (ottava di Natale, ottava di Pasqua,
+    // per l'ambrosiano anche ferie prenatalizie e Settimana Autentica). Regole: Principi e norme
+    // per la Liturgia delle Ore (romana n. 133, ambrosiana n. 134-135): il ciclo riparte dalla
+    // I settimana alla prima domenica di Avvento, alla prima settimana del Tempo ordinario e alla
+    // prima domenica di Quaresima; dalla II domenica di Pasqua riparte dalla II settimana;
+    // nel Tempo ordinario segue il numero della settimana.
+    function psalterWeek(date, rite) {
+        var amb = rite === 'ambrosian';
+        var y = date.getUTCFullYear(), E = easter(y);
+        var christmas = d(y, 12, 25);
+        var advent1 = amb ? sundayOnOrAfter(d(y, 11, 12)) : add(sundayBefore(christmas), -21);
+        var romanAdvent1 = add(sundayBefore(christmas), -21);
+        var lent1 = add(E, -42), ash = add(E, -46), pentecost = add(E, 49);
+        var baptism = sundayOnOrAfter(add(d(y, 1, 6), 1));
+        var cyc = function (n) { return ((n - 1) % 4 + 4) % 4 + 1; };
+        var weekFrom = function (start) { return Math.floor(diffDays(date, start) / 7) + 1; };
+        var md = (date.getUTCMonth() + 1) * 100 + date.getUTCDate();
+
+        if (md >= 1225 || md <= 101) return 0;                       // ottava di Natale
+        if (date >= advent1) {                                        // Avvento
+            if (amb && md >= 1217) return 0;                          // ferie prenatalizie ambrosiane
+            return cyc(weekFrom(advent1));
+        }
+        if (date < baptism) {                                         // tempo di Natale dopo il 1° gennaio
+            var holyFamily = sundayOnOrAfter(d(y - 1, 12, 26));
+            if (diffDays(holyFamily, d(y - 1, 12, 31)) > 0) holyFamily = d(y - 1, 12, 30);
+            return cyc(weekFrom(add(holyFamily, -holyFamily.getUTCDay())));
+        }
+        var lentStart = amb ? lent1 : ash;
+        if (date < lentStart) return cyc(weekFrom(baptism));          // Tempo ordinario prima della Quaresima
+        if (date < lent1) return 4;                                   // dalle Ceneri al sabato: IV settimana
+        if (date < E) {
+            if (amb && date >= add(E, -7)) return 0;                  // Settimana Autentica
+            return cyc(weekFrom(lent1));
+        }
+        if (date < add(E, 7)) return 0;                               // ottava di Pasqua
+        if (date <= pentecost) return cyc(weekFrom(E));               // Tempo di Pasqua (II domenica -> II)
+        // Tempo ordinario dopo Pentecoste: la settimana 34 è quella che precede l'Avvento romano
+        var n = 34 - Math.floor(diffDays(add(romanAdvent1, -1), date) / 7);
+        return cyc(n);
+    }
+
     function parse(iso) { var p = iso.split('-'); return d(+p[0], +p[1], +p[2]); }
 
     window.Liturgy = {
         COLORS: COLORS,
         RITES: RITES,
         easter: easter,
+        psalterWeek: function (iso, rite) { return psalterWeek(typeof iso === 'string' ? parse(iso) : iso, rite); },
         forDate: function (iso, rite) {
             var date = typeof iso === 'string' ? parse(iso) : iso;
             var res = (RITES[rite] || RITES.roman).fn(date);
