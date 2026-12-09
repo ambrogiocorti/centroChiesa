@@ -10,7 +10,8 @@
     var EN = {
         title: 'Centro Chiesa – The Catholic faith, clear and close',
         nav_home: 'Home', nav_bible: 'Bible', nav_today: 'Today', nav_vestments: 'Vestments',
-        nav_church: 'Church', nav_catechism: 'Catechism', nav_prayers: 'Prayers',
+        nav_church: 'Church', nav_catechism: 'Catechism', nav_prayers: 'Prayers', nav_hours: 'Breviary', footer_hours: 'Liturgy of the Hours',
+        hours_title: 'Liturgy of the Hours', hours_card_title: 'Liturgy of the Hours', hours_card_text: 'Morning, Evening, Night Prayer and the other hours of this day.', hours_card_cta: 'Pray the Hours', hours_subtitle: 'Office of Readings, Morning, Daytime, Evening and Night Prayer for every day, in the Roman and Ambrosian rites (texts in Italian).',
         sec_prayers_text: 'Everyday prayers and a guide to the Rosary with today\'s mysteries.',
         verse_eyebrow: 'Verse of the day',
         prayers_title: 'Christian prayers', prayers_subtitle: 'Everyday prayers, prayers to Mary and a simple guide to praying the Rosary.', rosary_title: 'The Rosary',

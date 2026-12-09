@@ -61,6 +61,7 @@ def main():
         ('Home', 'index.html', 'Liturgia di oggi, versetto del giorno, sezioni del sito', 'Home', "Today's liturgy, verse of the day, sections of the site"),
         ('Bibbia', 'bibbia.html', 'Tutti i 73 libri della Bibbia CEI capitolo per capitolo', 'Bible', 'All 73 books of the Bible, chapter by chapter'),
         ('Oggi – liturgia del giorno', 'giorno.html', 'Santo del giorno, letture, Vangelo, colore liturgico, rito romano e ambrosiano', 'Today – liturgy of the day', 'Saint of the day, readings, Gospel, liturgical colour, Roman and Ambrosian rites'),
+        ('Liturgia delle Ore', 'ore.html', 'Ufficio delle letture, Lodi mattutine, Ora media, Vespri, Compieta, breviario, rito romano e ambrosiano', 'Liturgy of the Hours', 'Office of Readings, Morning, Daytime, Evening and Night Prayer, breviary, Roman and Ambrosian rites'),
         ('Paramenti', 'paramenti.html', 'Colori liturgici e vesti del sacerdote, del diacono e del vescovo', 'Vestments', 'Liturgical colours and the vestments of the priest, deacon and bishop'),
         ('Chiesa', 'chiesa.html', 'Gerarchia, luoghi, santi, documenti, glossario', 'Church', 'Hierarchy, places, saints, documents, glossary'),
         ('Catechismo', 'catechismo.html', 'Percorsi di catechismo per anni con lezioni', 'Catechism', 'Catechism paths by year with lessons'),

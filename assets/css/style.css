@@ -709,3 +709,31 @@ button.contact-link:hover { background: var(--primary-hover-color); color: #fff;
 .search-verses li { margin-bottom: 0.6rem; line-height: 1.6; color: var(--text-color); }
 .search-verses a { font-weight: 600; color: var(--primary-color); margin-right: 0.3rem; }
 mark { background: rgba(201, 162, 39, 0.3); color: inherit; padding: 0 1px; border-radius: 2px; }
+
+/* ---------- Liturgia delle Ore (ore.html) ---------- */
+.hours-bar { display: flex; flex-wrap: wrap; gap: 0.75rem; align-items: center; justify-content: space-between; margin: 1.5rem 0 1rem; }
+.hours-tabs { display: flex; flex-wrap: wrap; gap: 6px; }
+.hours-tabs button { border: 1px solid var(--border-color); background: var(--surface-color); color: var(--text-color); border-radius: 999px; padding: 0.45rem 0.95rem; font: inherit; font-weight: 600; font-size: 0.92rem; cursor: pointer; min-height: 40px; }
+.hours-tabs button:hover { border-color: var(--primary-color); }
+.hours-tabs button[aria-selected="true"] { background: var(--primary-color); border-color: var(--primary-color); color: #fff; }
+[data-theme="dark"] .hours-tabs button[aria-selected="true"] { color: #0e1420; }
+.hours-size { display: flex; gap: 6px; }
+.hours-text { --hours-scale: 1; max-width: 46rem; padding: 1.5rem 1.75rem; background: var(--surface-color); border: 1px solid var(--border-color); border-radius: var(--border-radius); box-shadow: var(--shadow-card);
+    font-family: var(--font-heading); font-size: calc(1.08rem * var(--hours-scale)); line-height: 1.75; color: var(--text-color); }
+.hours-text:empty { display: none; }
+.hours-text p { color: var(--text-color); margin: 0 0 0.85em; }
+.hours-text .hours-name { font-size: 1.5em; margin: 0 0 0.8em; color: var(--primary-color); }
+.hours-text h4, .hours-text .ore-titolo { font-family: var(--font-body, inherit); font-size: 0.78em; letter-spacing: 0.08em; text-transform: uppercase; color: #b3261e; margin: 1.6em 0 0.6em; font-weight: 700; line-height: 1.4; }
+.hours-text .ore-ant { color: #b3261e; font-weight: 700; font-family: var(--font-body, inherit); font-size: 0.85em; margin-right: 0.3em; }
+.hours-text .ore-sub, .hours-text .ore-nota { font-style: italic; font-size: 0.9em; color: var(--text-secondary-color); }
+.hours-text .ore-nota { color: #b3261e; }
+.hours-text .ore-rif { font-size: 0.88em; font-weight: 600; color: var(--primary-color); }
+.hours-text .rubric { color: #b3261e; }
+.hours-text strong { font-weight: 600; }
+[data-theme="dark"] .hours-text h4, [data-theme="dark"] .hours-text .ore-ant, [data-theme="dark"] .hours-text .ore-nota, [data-theme="dark"] .hours-text .rubric { color: #ff8a80; }
+.hours-page #hours-source { max-width: 46rem; margin-top: 1rem; }
+@media (max-width: 560px) { .hours-text { padding: 1.1rem 1rem; } .hours-tabs button { padding: 0.4rem 0.75rem; font-size: 0.86rem; } }
+@media print {
+    header, footer, .day-nav, .day-rite, .hours-bar, .skip-link { display: none !important; }
+    .hours-text { box-shadow: none; border: 0; max-width: none; padding: 0; }
+}

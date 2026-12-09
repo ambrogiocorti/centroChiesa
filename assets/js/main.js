@@ -18,6 +18,7 @@
         { href: 'index.html', key: 'nav_home', label: 'Home' },
         { id: 'bible-menu-container' },
         { href: 'giorno.html', key: 'nav_today', label: 'Oggi' },
+        { href: 'ore.html', key: 'nav_hours', label: 'Breviario' },
         { href: 'paramenti.html', key: 'nav_vestments', label: 'Paramenti' },
         { href: 'chiesa.html', key: 'nav_church', label: 'Chiesa', match: ['dettaglio-chiesa.html'] },
         { href: 'catechismo.html', key: 'nav_catechism', label: 'Catechismo', match: ['lezione-catechismo.html'] },
@@ -83,6 +84,7 @@
             '<div><h4 data-lang-key="footer_discover">Scopri</h4><ul>' +
             '<li><a href="bibbia.html" data-lang-key="nav_bible">Bibbia</a></li>' +
             '<li><a href="giorno.html" data-lang-key="nav_today">Oggi</a></li>' +
+            '<li><a href="ore.html" data-lang-key="footer_hours">Liturgia delle Ore</a></li>' +
             '<li><a href="paramenti.html" data-lang-key="nav_vestments">Paramenti</a></li>' +
             '<li><a href="preghiere.html" data-lang-key="nav_prayers">Preghiere</a></li>' +
             '<li><a href="cerca.html" data-lang-key="search_eyebrow">Cerca</a></li></ul></div>' +

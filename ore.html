@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Liturgia delle Ore – Centro Chiesa</title>
+    <meta name="description" content="La Liturgia delle Ore di ogni giorno: Ufficio delle letture, Lodi, Ora media, Vespri e Compieta, nel rito romano e nel rito ambrosiano.">
+    <!-- SEO -->
+    <link rel="canonical" href="https://centro-chiesa.it/ore.html">
+    <meta property="og:site_name" content="Centro Chiesa">
+    <meta property="og:locale" content="it_IT">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Liturgia delle Ore – Centro Chiesa">
+    <meta property="og:description" content="La Liturgia delle Ore di ogni giorno: Ufficio delle letture, Lodi, Ora media, Vespri e Compieta, nel rito romano e nel rito ambrosiano.">
+    <meta property="og:url" content="https://centro-chiesa.it/ore.html">
+    <meta property="og:image" content="https://centro-chiesa.it/assets/img/og-image.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="theme-color" content="#0f5fd6">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "Liturgia delle Ore – Centro Chiesa", "url": "https://centro-chiesa.it/ore.html", "description": "La Liturgia delle Ore di ogni giorno: Ufficio delle letture, Lodi, Ora media, Vespri e Compieta, nel rito romano e nel rito ambrosiano.", "inLanguage": "it-IT", "isPartOf": {"@type": "WebSite", "name": "Centro Chiesa", "url": "https://centro-chiesa.it/"}, "breadcrumb": {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://centro-chiesa.it/"}, {"@type": "ListItem", "position": 2, "name": "Liturgia delle Ore", "item": "https://centro-chiesa.it/ore.html"}]}}</script>
+    <!-- /SEO -->
+    <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Lora:wght@400;500;600&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<header>
+    <div class="header-container">
+        <div class="logo">
+            <a href="index.html" aria-label="Home page">
+                <img src="assets/img/logo.svg" alt="">
+                    <span class="logo-text">Centro Chiesa</span>
+            </a>
+        </div>
+
+        <nav>
+                <ul>
+                    <li><a href="index.html" data-lang-key="nav_home">Home</a></li>
+                    <li id="bible-menu-container"><a href="bibbia.html" data-lang-key="nav_bible">Bibbia</a></li>
+                    <li><a href="giorno.html" data-lang-key="nav_today">Oggi</a></li>
+                    <li><a href="paramenti.html" data-lang-key="nav_vestments">Paramenti</a></li>
+                    <li><a href="chiesa.html" data-lang-key="nav_church">Chiesa</a></li>
+                    <li><a href="catechismo.html" data-lang-key="nav_catechism">Catechismo</a></li>
+                </ul>
+            </nav>
+
+        <div class="header-controls">
+            <button id="lang-it" onclick="setLanguage('it')" class="control-btn" aria-label="Italiano">IT</button>
+            <button id="lang-en" onclick="setLanguage('en')" class="control-btn" aria-label="Inglese">EN</button>
+            <button id="theme-toggle" class="control-btn" aria-label="Cambia tema"></button>
+            <button class="menu-toggle" aria-label="Apri/chiudi menu">
+                <span class="menu-icon-line"></span>
+                <span class="menu-icon-line"></span>
+                <span class="menu-icon-line"></span>
+            </button>
+        </div>
+    </div>
+</header>
+
+<main>
+    <section class="section day-page hours-page">
+        <div class="container">
+            <div class="section-heading">
+                <p class="eyebrow">Preghiera della Chiesa</p>
+                <h1 data-lang-key="hours_title" class="page-title">Liturgia delle Ore</h1>
+                <p data-lang-key="hours_subtitle">Ufficio delle letture, Lodi, Ora media, Vespri e Compieta di ogni giorno, nel rito romano e ambrosiano.</p>
+            </div>
+
+            <div class="day-nav" role="group" aria-label="Scegli il giorno">
+                <button type="button" class="btn btn-secondary" id="day-prev" aria-label="Giorno precedente">←</button>
+                <label for="date-input" class="visually-hidden">Data</label>
+                <input id="date-input" type="date" class="day-date">
+                <button type="button" class="btn btn-secondary" id="day-next" aria-label="Giorno successivo">→</button>
+                <button type="button" class="btn btn-secondary" id="day-today">Oggi</button>
+            </div>
+
+            <div class="segmented day-rite" id="day-rite" role="group" aria-label="Rito">
+                <button type="button" data-rite="roman">Rito romano</button>
+                <button type="button" data-rite="ambrosian">Rito ambrosiano</button>
+            </div>
+
+            <div id="hours-summary" aria-live="polite"></div>
+
+            <div class="hours-bar">
+                <div class="hours-tabs" id="hours-tabs" role="tablist" aria-label="Ora"></div>
+                <div class="hours-size" role="group" aria-label="Grandezza del testo">
+                    <button type="button" class="control-btn" id="size-down" aria-label="Testo più piccolo">A−</button>
+                    <button type="button" class="control-btn" id="size-up" aria-label="Testo più grande">A+</button>
+                </div>
+            </div>
+
+            <article id="hours-text" class="hours-text" role="tabpanel" aria-live="polite"></article>
+            <p id="hours-source" class="sources"></p>
+        </div>
+    </section>
+</main>
+
+<footer></footer>
+
+<script src="assets/js/main.js"></script>
+<script src="assets/js/bible-menu.js"></script>
+<script src="assets/js/lang.js"></script>
+<script src="assets/js/theme.js"></script>
+
+<script src="assets/js/liturgy.js"></script>
+<script src="assets/js/ore.js"></script>
+</body>
+</html>
+

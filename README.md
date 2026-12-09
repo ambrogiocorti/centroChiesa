@@ -9,6 +9,7 @@ Sito statico ([centro-chiesa.it](https://centro-chiesa.it)) che spiega la fede c
 | `index.html` | Home: liturgia di oggi, ricerca, versetto del giorno, sezioni, contatti |
 | `bibbia.html` | Indice dei 73 libri con ricerca e scelta del capitolo |
 | `capitolo.html?libro=lc&cap=15` | Capitolo: sintesi, testo (quando presente), commento e domande |
+| `ore.html?data=2026-12-08&ora=lodi-mattutine` | Liturgia delle Ore del giorno (Invitatorio, Ufficio delle letture, Lodi, Ora media, Vespri, Compieta) nel rito romano o ambrosiano |
 | `giorno.html?data=2026-12-08` | Liturgia di un giorno nel rito romano o ambrosiano: letture, Vangelo, orazioni, santo, colore |
 | `paramenti.html?figura=sacerdote&colore=violet` | Figura con i paramenti indosso (sacerdote, diacono, vescovo, benedizione eucaristica), cliccabili e del colore scelto |
 | `introduzione.html?id=gv` | Introduzione alla Bibbia, ai Testamenti, ai gruppi e ai libri |
@@ -62,6 +63,7 @@ Il menu Bibbia (`bible-menu.js`) si apre al passaggio del mouse ed è a fisarmon
 - **Testo biblico**: il testo CEI 2008 completo (1.328 capitoli, note escluse) è in `assets/data/bibbia/<libro>-<capitolo>.json`, pubblicato con l'autorizzazione della parrocchia. Si rigenera con `python3 tools/importa_cei.py [id libri]` (richiede `beautifulsoup4` e accesso a bibbiaedu.it; salta i capitoli già presenti). La dicitura di copyright è in `assets/data/bibbia/info.json`. I versetti assenti nei manoscritti più antichi (es. Mt 17,21) sono marcati `"omesso": true`.
 - **Liturgia del giorno**: `python3 tools/importa_liturgia.py [AAAA-MM-GG] [giorni]` scarica da chiesacattolica.it letture, orazioni e santo del giorno (predefinito: oggi e i 40 giorni successivi). La GitHub Action `.github/workflows/liturgia.yml` lo esegue ogni notte e fa il commit dei nuovi file. Le letture sono quelle del rito romano.
 - **Letture ambrosiane**: `python3 tools/importa_ambrosiano.py [AAAA-MM-GG] [giorni]` scarica da chiesadimilano.it (calendario «Letture rito ambrosiano») letture, salmo, epistola, Vangelo e, nei giorni con più Messe (vigilie, Natale), le altre Messe in `altre_messe`. Scrive in `assets/data/liturgia/ambrosiano/` e aggiorna `indice.json`. La stessa Action lo esegue ogni notte.
+- **Liturgia delle Ore**: `python3 tools/importa_ore.py [AAAA-MM-GG] [giorni] [romano|ambrosiano] [--forza]` scarica le ore del giorno da chiesacattolica.it (romano) e da chiesadimilano.it (ambrosiano, calendario «Liturgia delle Ore»). Scrive `assets/data/ore/<rito>/AAAA-MM-GG.json` (`{data, titolo, fonte, copyright, url, ore: [{id, nome, html}]}`) con HTML ripulito (solo `p`, `br`, `strong`, `em`, `h4`, `span` e classi `ore-*`), aggiorna `indice.json`, salta i giorni già presenti e cancella quelli più vecchi di 14 giorni. La stessa Action lo esegue ogni notte.
 - **Lezione di catechismo**: aggiungi un oggetto nell'array `lezioni` dell'anno in `assets/data/catechismo.json`.
 - **Scheda della Chiesa**: aggiungi una chiave in `assets/data/chiesa.json` e il link `dettaglio-chiesa.html?id=<chiave>` in `chiesa.html`.
 
