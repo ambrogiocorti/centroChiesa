@@ -1356,7 +1356,7 @@
                     h('div', { class: 'field' }, h('label', null, 'Termine *'), tIn),
                     h('div', { class: 'field' }, h('label', null, 'Definizione *'), dIn),
                     h('p', null, submit, ' ', cancel)));
-            return h('div', null, head('Glossario', null, 'Le voci compaiono in ordine alfabetico nella sezione <a href="' + esc(SITE) + 'chiesa.html#glossario" target="_blank" rel="noopener">Glossario</a> della pagina Chiesa.'),
+            return h('div', null, head('Glossario', null, 'Le voci compaiono in ordine alfabetico nella pagina <a href="' + esc(SITE) + 'glossario.html" target="_blank" rel="noopener">Glossario</a> (alcune anche nella pagina Chiesa).'),
                 h('div', { class: 'edit-layout', style: 'grid-template-columns: 340px minmax(0,1fr)' },
                     h('div', { class: 'side' }, addForm),
                     listTable({

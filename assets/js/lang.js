@@ -46,6 +46,7 @@
         contact_title: 'Write to us', contact_subtitle: 'For questions, suggestions or reflections, you can contact us here.',
 
         footer_about: 'The Catholic faith explained simply: Bible, liturgy, Church and catechism.',
+        glossary_eyebrow: "Words of faith", glossary_subtitle: "The words you hear at Mass, in catechism and when reading the Bible, explained simply.", glossary_filter_label: "Search for a word", glossary_filter_ph: "Search for a word…", resume_eyebrow: "Pick up where you left off", resume_cta: "Continue reading", contact_subtitle_home: "Questions, suggestions or a mistake to report? You will find how to contact us on the About us page.", contact_cta: "Contact us", sec_hours_text: "Morning Prayer, Evening Prayer, Night Prayer and the other hours: the prayer of the Church for every day.", sec_calendar_text: "The whole month at a glance: seasons, feasts, saints and colours.", hours_card_title: "Liturgy of the Hours", day_today: "Today", cal_subtitle: "The whole month at a glance: season, feasts, saints and liturgical colour of every day.", cal_note: "Season and colour are calculated by the site; saints and the titles of celebrations come from official sources, when available. Tap a day to open its readings and prayers.",
         footer_discover: 'Discover', footer_learn: 'Learn', footer_info: 'Info', footer_glossary: 'Glossary',
 
         commentary_title: 'Commentary for young people', commentary_loading: 'Commentary not yet available.',

@@ -139,7 +139,7 @@
             '<div><h4 data-lang-key="footer_learn">Impara</h4><ul>' +
             '<li><a href="chiesa.html" data-lang-key="nav_church">Chiesa</a></li>' +
             '<li><a href="catechismo.html" data-lang-key="nav_catechism">Catechismo</a></li>' +
-            '<li><a href="chiesa.html#glossario" data-lang-key="footer_glossary">Glossario</a></li></ul></div>' +
+            '<li><a href="glossario.html" data-lang-key="footer_glossary">Glossario</a></li></ul></div>' +
             '<div><h4 data-lang-key="footer_info">Info</h4><ul>' +
             '<li><a href="chi-siamo.html" data-lang-key="about_title">Chi siamo</a></li>' +
             '<li><a href="chi-siamo.html#contatti" data-lang-key="contact_title">Scrivici</a></li>' +

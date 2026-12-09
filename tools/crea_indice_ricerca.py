@@ -15,6 +15,7 @@ Va rieseguito quando cambiano i file in assets/data (lo fa anche la Action nottu
 import json
 import os
 import re
+import unicodedata
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(ROOT, 'assets', 'data')
@@ -65,6 +66,8 @@ def main():
         ('Chiesa', 'chiesa.html', 'Gerarchia, luoghi, santi, documenti, glossario', 'Church', 'Hierarchy, places, saints, documents, glossary'),
         ('Catechismo', 'catechismo.html', 'Percorsi di catechismo per anni con lezioni', 'Catechism', 'Catechism paths by year with lessons'),
         ('Preghiere', 'preghiere.html', 'Padre nostro, Ave Maria, Credo, Rosario e altre preghiere', 'Prayers', 'Our Father, Hail Mary, Creed, Rosary and other prayers'),
+        ('Calendario liturgico', 'calendario.html', 'Calendario del mese con tempi, feste, santi e colori liturgici', 'Liturgical calendar', 'Monthly calendar with seasons, feasts, saints and liturgical colours'),
+        ('Glossario', 'glossario.html', 'Le parole della fede spiegate in modo semplice', 'Glossary', 'The words of faith explained simply'),
         ('Chi siamo', 'chi-siamo.html', 'Chi siamo, contatti, scopo del sito', 'About us', 'About us, contacts, purpose of the site'),
         ('Fonti', 'fonti.html', 'Fonti dei testi biblici, liturgici e delle immagini', 'Sources', 'Sources of the biblical and liturgical texts and of the images'),
         ('Privacy', 'privacy.html', 'Informativa privacy e cookie', 'Privacy', 'Privacy and cookie policy'),
@@ -95,7 +98,8 @@ def main():
             c.get('titolo_en'), flat(c.get('descrizione_en')) + ' ' + flat(c.get('curiosita_en')))
 
     for v in load('glossario.json').get('voci', []):
-        add('glossario', v['termine'], v.get('definizione', ''), 'chiesa.html#glossario', v.get('termine_en'), v.get('definizione_en'))
+        ancora = re.sub(r'[^a-z0-9]+', '-', unicodedata.normalize('NFD', v['termine'].lower()).encode('ascii', 'ignore').decode())
+        add('glossario', v['termine'], v.get('definizione', ''), 'glossario.html#voce-' + ancora, v.get('termine_en'), v.get('definizione_en'))
 
     for a in load('catechismo.json')['anni']:
         for l in a.get('lezioni', []):
