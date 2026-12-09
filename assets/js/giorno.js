@@ -45,6 +45,18 @@
         }).join('');
     }
 
+    // Collega ogni lettura al capitolo della Bibbia, con i versetti evidenziati
+    function linkRefs(root) {
+        if (!window.Scripture || !Scripture.link) return;
+        root.querySelectorAll('.reading-bible[data-rif]').forEach(function (p) {
+            Scripture.link(p.getAttribute('data-rif')).then(function (url) {
+                if (!url) return;
+                p.querySelector('a').href = url;
+                p.hidden = false;
+            });
+        });
+    }
+
     function itTitle(s) { return s.titolo_it || s.titolo; }
     var IT_NOTE = 'Shown in Italian: the official English liturgical translation is under copyright.';
 
@@ -56,7 +68,8 @@
         var body = (it ? '<p class="reading-note">' + IT_NOTE + '</p>' : '') +
             (s.sottotitolo ? '<p class="reading-sub">' + esc(s.sottotitolo) + '</p>' : '') +
             (s.intro ? '<p class="reading-intro">' + esc(s.intro) + '</p>' : '') +
-            '<div class="reading-text"' + (it ? ' lang="it"' : '') + '>' + para(s.testo) + '</div>';
+            '<div class="reading-text"' + (it ? ' lang="it"' : '') + '>' + para(s.testo) + '</div>'
+            (s.rif ? '<p class="reading-bible" data-rif="' + esc(s.rif) + '" hidden><a href="bibbia.html">' + (en() ? 'Read the whole chapter in the Bible →' : 'Leggi il capitolo nella Bibbia →') + '</a></p>' : '');
         return '<details class="reading' + (isGospel ? ' reading-gospel' : '') + '"' + (open ? ' open' : '') + '><summary>' + head + '</summary>' + body + '</details>';
     }
 
@@ -97,6 +110,7 @@
             if (en()) html += '<p class="sources">Readings: World English Bible, Catholic Edition (public domain); verse numbering may differ slightly from the Italian lectionary. Other texts in Italian from ' + esc(data.fonte || '') + '. ' + esc(data.copyright || 'Testi liturgici © CEI.') + '</p>';
             else html += '<p class="sources">' + (en() ? 'Source: ' : 'Fonte: ') + esc(data.fonte || '') + '. ' + esc(data.copyright || 'Testi liturgici © CEI.') + '</p>';
             r.innerHTML = html;
+            linkRefs(r);
         } else {
             var other = rt !== 'roman' ? ' <a href="#" id="show-roman">' + (en() ? 'Show the Roman rite readings' : 'Mostra le letture del rito romano') + '</a>' : '';
             if (rt === 'ambrosian') other += ' · <a href="https://www.chiesadimilano.it/letture-rito-ambrosiano" target="_blank" rel="noopener">' + (en() ? 'Ambrosian readings on chiesadimilano.it' : 'Letture ambrosiane su chiesadimilano.it') + '</a>';

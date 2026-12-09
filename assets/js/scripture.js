@@ -118,5 +118,22 @@
         });
     }
 
-    window.Scripture = { parse: parse, verses: verses, format: format, chapter: chapter, books: books, psalmOffset: psalmOffset };
+    // "Gen 3,9-15.20" -> "capitolo.html?libro=gen&cap=3&hl=9-15,20" (versetti evidenziati nel primo capitolo)
+    function link(ref) {
+        var p = parse(ref);
+        if (!p || !p.spans.length) return Promise.resolve(null);
+        return books().then(function (B) {
+            var b = B.byCei[p.cei.toLowerCase()];
+            if (!b) return null;
+            var c = p.spans[0].c1, hl = [];
+            p.spans.forEach(function (s) {
+                if (s.c1 > c || (s.v1 === 1 && s.v2 === 999)) return;
+                var to = s.c2 > c ? 999 : s.v2;
+                hl.push(s.v1 === to ? String(s.v1) : s.v1 + '-' + (to === 999 ? 200 : to));
+            });
+            return 'capitolo.html?libro=' + encodeURIComponent(b.id) + '&cap=' + c + (hl.length ? '&hl=' + hl.join(',') : '');
+        }).catch(function () { return null; });
+    }
+
+    window.Scripture = { link: link, parse: parse, verses: verses, format: format, chapter: chapter, books: books, psalmOffset: psalmOffset };
 })();
