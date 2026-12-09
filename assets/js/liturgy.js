@@ -266,6 +266,12 @@
             var date = typeof iso === 'string' ? parse(iso) : iso;
             var res = (RITES[rite] || RITES.roman).fn(date);
             res.colorInfo = COLORS[res.color];
+            // In inglese tempo e celebrazione passano dal traduttore di liturgy-en.js (se caricato)
+            if (window.CC && window.CC.lang() === 'en' && window.LiturgyEN) {
+                res.season_it = res.season; res.celebration_it = res.celebration;
+                res.season = window.LiturgyEN.title(res.season) || res.season;
+                if (res.celebration) res.celebration = window.LiturgyEN.title(res.celebration) || res.celebration;
+            }
             return res;
         },
         todayIso: function () {

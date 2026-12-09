@@ -47,8 +47,8 @@
 
         var c = data.commento;
         if (c) {
-            html += '<p><span class="tag">' + CC.escape(c.tema) + '</span></p>';
-            html += '<h2>' + (en ? 'What this chapter is about' : 'Di cosa parla') + '</h2><p>' + CC.escape(c.sintesi) + '</p>';
+            html += '<p><span class="tag">' + CC.escape(CC.t(c, 'tema')) + '</span></p>';
+            html += '<h2>' + (en ? 'What this chapter is about' : 'Di cosa parla') + '</h2><p>' + CC.escape(CC.t(c, 'sintesi')) + '</p>';
         }
         if (data.testo && data.testo.versetti) {
             // versetti: [{ "n": "1", "t": "testo", "titolo": "eventuale titoletto" }] oppure semplici stringhe
@@ -81,15 +81,34 @@
         textEl.innerHTML = html;
 
         if (c) {
-            var ch = c.commento.map(function (p) { return '<p>' + CC.escape(p) + '</p>'; }).join('');
-            if (c.domande && c.domande.length) {
+            var ch = CC.t(c, 'commento').map(function (p) { return '<p>' + CC.escape(p) + '</p>'; }).join('');
+            var dom = CC.t(c, 'domande');
+            if (dom && dom.length) {
                 ch += '<div class="questions-box"><h3>' + (en ? 'Questions for reflection' : 'Domande per riflettere') + '</h3><ol>' +
-                    c.domande.map(function (q) { return '<li>' + CC.escape(q) + '</li>'; }).join('') + '</ol></div>';
+                    dom.map(function (q) { return '<li>' + CC.escape(q) + '</li>'; }).join('') + '</ol></div>';
             }
             commEl.innerHTML = ch;
         } else {
             commEl.innerHTML = '<p>' + (en ? 'Commentary not yet available for this chapter.' : 'Il commento per questo capitolo non è ancora disponibile.') + '</p>';
         }
+    }
+
+    // In inglese il testo viene dalla World English Bible, Catholic Edition (dominio pubblico)
+    // in assets/data/bible-en/; in italiano dalla CEI 2008 in assets/data/bibbia/.
+    function loadText() {
+        var dir = CC.lang() === 'en' ? 'assets/data/bible-en/' : 'assets/data/bibbia/';
+        data.testo = null; data.info = null;
+        return Promise.all([
+            CC.fetchJSON(dir + 'indice.json'),
+            CC.fetchJSON(dir + 'info.json').catch(function () { return {}; })
+        ])
+            .then(function (r) {
+                var idx = r[0]; data.info = r[1];
+                if (idx.indexOf(bookId + '-' + cap) === -1) return;
+                return CC.fetchJSON(dir + bookId + '-' + cap + '.json').then(function (t) { data.testo = t; });
+            })
+            .catch(function () { /* testo non ancora presente */ })
+            .then(render);
     }
 
     Promise.all([
@@ -103,21 +122,11 @@
         if (!found) return render();
         // Testo opzionale: assets/data/bibbia/<libro>-<cap>.json  { "versetti": [...], "fonte": "..." }
         // l'indice elenca i capitoli il cui testo è già presente (es. "lc-15")
-        return Promise.all([
-            CC.fetchJSON('assets/data/bibbia/indice.json'),
-            CC.fetchJSON('assets/data/bibbia/info.json').catch(function () { return {}; })
-        ])
-            .then(function (r) {
-                var idx = r[0]; data.info = r[1];
-                if (idx.indexOf(bookId + '-' + cap) === -1) return;
-                return CC.fetchJSON('assets/data/bibbia/' + bookId + '-' + cap + '.json').then(function (t) { data.testo = t; });
-            })
-            .catch(function () { /* testo non ancora presente */ })
-            .then(render);
+        return loadText();
     }).catch(function () {
-        titleEl.textContent = 'Errore';
-        textEl.innerHTML = '<p class="notice">Impossibile caricare i dati. Riprova più tardi.</p>';
+        titleEl.textContent = CC.lang() === 'en' ? 'Error' : 'Errore';
+        textEl.innerHTML = '<p class="notice">' + (CC.lang() === 'en' ? 'Could not load the data. Please try again later.' : 'Impossibile caricare i dati. Riprova più tardi.') + '</p>';
     });
 
-    document.addEventListener('languagechange', render);
+    document.addEventListener('languagechange', function () { if (data && data.found) loadText(); else render(); });
 })();

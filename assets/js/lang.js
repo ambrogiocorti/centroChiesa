@@ -48,7 +48,7 @@
         footer_discover: 'Discover', footer_learn: 'Learn', footer_info: 'Info', footer_glossary: 'Glossary',
 
         commentary_title: 'Commentary for young people', commentary_loading: 'Commentary not yet available.',
-        catechism_eyebrow: 'Formation paths', catechism_hero_title: 'Catechism',
+        catechism_title: 'Catechism – Centro Chiesa', catechism_eyebrow: 'Formation paths', catechism_hero_title: 'Catechism',
         catechism_hero_subtitle: 'Faith journeys divided by year, designed to help children and young people grow together in the love of Jesus.',
         back_to_catechism: 'Back to Catechism', back_to_church: 'Back to the Church',
         church_detail_eyebrow: 'Structure detail', did_you_know: 'Did you know?', key_examples: 'Key elements and examples',
@@ -75,12 +75,51 @@
             var key = el.getAttribute('data-lang-placeholder');
             el.placeholder = lang === 'en' && EN[key] ? EN[key] : el.dataset.placeholderIt;
         });
+        applyPages(lang);
         document.documentElement.lang = lang;
         var it = document.getElementById('lang-it');
         var en = document.getElementById('lang-en');
         if (it) { it.classList.toggle('active', lang === 'it'); it.setAttribute('aria-pressed', String(lang === 'it')); }
         if (en) { en.classList.toggle('active', lang === 'en'); en.setAttribute('aria-pressed', String(lang === 'en')); }
     }
+
+    // Testi scritti nelle pagine HTML senza data-lang-key: dizionario in lang-pages-en.js
+    var TAGS = 'h1,h2,h3,h4,h5,p,li,a,button,span,label,summary,figcaption,th,td,dt,dd,small,option,legend,blockquote,strong,em,div';
+    var pageOrig = new WeakMap(), attrOrig = new WeakMap(), titleIt = null;
+    function normHtml(s) { return s.replace(/\s+/g, ' ').replace(/&amp;/g, '&').trim(); }
+    function applyPages(lang) {
+        var P = window.CC_EN_PAGES;
+        if (!P) return;
+        var scope = document.querySelector('main') || document.body;
+        var done = [];
+        scope.querySelectorAll(TAGS).forEach(function (el) {
+            if (el.closest('[data-lang-key]')) return;
+            if (done.some(function (d) { return d.contains(el); })) return;
+            if (lang === 'en') {
+                if (pageOrig.has(el)) { done.push(el); return; }
+                var en = P.testi[normHtml(el.innerHTML)];
+                if (en) { pageOrig.set(el, el.innerHTML); el.innerHTML = en; done.push(el); }
+            } else if (pageOrig.has(el)) {
+                el.innerHTML = pageOrig.get(el); pageOrig.delete(el); done.push(el);
+            }
+        });
+        document.querySelectorAll('[aria-label],[placeholder]:not([data-lang-placeholder]),[title]:not(title)').forEach(function (el) {
+            ['aria-label', 'placeholder', 'title'].forEach(function (a) {
+                if (!el.hasAttribute(a)) return;
+                var o = attrOrig.get(el) || {};
+                if (lang === 'en') {
+                    var v = o[a] !== undefined ? o[a] : el.getAttribute(a);
+                    if (P.attributi[v]) { o[a] = v; attrOrig.set(el, o); el.setAttribute(a, P.attributi[v]); }
+                } else if (o[a] !== undefined) { el.setAttribute(a, o[a]); }
+            });
+        });
+        if (titleIt === null) titleIt = document.title;
+        if (lang === 'en' && P.titoli[document.title]) { titleIt = document.title; document.title = P.titoli[document.title]; }
+        else if (lang !== 'en' && document.title === P.titoli[titleIt]) document.title = titleIt;
+        var md = document.querySelector('meta[name="description"]');
+        if (md && md.dataset.en) { if (!md.dataset.it) md.dataset.it = md.content; md.content = lang === 'en' ? md.dataset.en : md.dataset.it; }
+    }
+    window.CC_applyPages = function () { applyPages((window.CC && window.CC.lang()) || 'it'); };
 
     window.setLanguage = function (lang) {
         if (lang !== 'en') lang = 'it';

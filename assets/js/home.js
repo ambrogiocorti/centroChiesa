@@ -21,12 +21,16 @@
         var c = (data && L.COLORS[COLOR_KEYS[data.colore]]) || x.colorInfo;
         var date = new Date().toLocaleDateString(en ? 'en-GB' : 'it-IT', { weekday: 'long', day: 'numeric', month: 'long' });
         document.getElementById('today-swatch').style.background = c.hex;
-        document.getElementById('today-title').textContent = data && data.titolo ? title(data.titolo) : (x.celebration || x.season);
+        document.getElementById('today-title').textContent = data && data.titolo ? ((en && window.LiturgyEN && LiturgyEN.title(data.titolo)) || title(data.titolo)) : (x.celebration || x.season);
         var parts = [date, (en ? CC.riteLabel(rt) + ' rite' : 'Rito ' + CC.riteLabel(rt).toLowerCase()), x.season, (en ? 'Colour: ' + c.en : 'Colore: ' + c.it)];
-        if (data && data.santo) parts.push((en ? 'Saint: ' : 'Santo: ') + data.santo.nome);
+        if (data && data.santo) parts.push((en ? 'Saint: ' + ((window.LiturgyEN && LiturgyEN.title(data.santo.nome)) || data.santo.nome) : 'Santo: ' + data.santo.nome));
         var g = data && data.sezioni && data.sezioni.filter(function (s) { return s.titolo === 'Vangelo'; })[0];
         if (g && g.rif) parts.push((en ? 'Gospel: ' : 'Vangelo: ') + g.rif);
-        document.getElementById('today-sub').textContent = parts.join(' · ');
+        var sub = document.getElementById('today-sub');
+        sub.textContent = parts.join(' · ');
+        if (en && g && g.rif && window.Scripture) Scripture.format(g.rif, 'en').then(function (f) {
+            if (CC.lang() === 'en') sub.textContent = parts.join(' · ').replace('Gospel: ' + g.rif, 'Gospel: ' + f);
+        });
     }
     function load() {
         data = null;
@@ -50,14 +54,15 @@
         var day = Math.floor((Date.UTC(now.getFullYear(), now.getMonth(), now.getDate()) - start) / 86400000);
         return (day + now.getFullYear() * 7) % n;
     }
-    function render(verses) {
+    function render(verses, off) {
         var a = parseInt(ref.v, 10), z = parseInt(ref.v.split('-')[1] || ref.v, 10);
-        var text = verses.filter(function (x) { var n = parseInt(x.n, 10); return n >= a && n <= z; })
+        var en = CC.lang() === 'en';
+        var text = verses.filter(function (x) { var n = parseInt(x.n, 10) + (off || 0); return n >= a && n <= z; })
             .map(function (x) { return x.t; }).join(' ');
-        if (ref.da && text.indexOf(ref.da) > 0) text = text.slice(text.indexOf(ref.da));
+        if (!en && ref.da && text.indexOf(ref.da) > 0) text = text.slice(text.indexOf(ref.da));
         var name = libro ? CC.t(libro, 'nome') : ref.libro;
         var cite = name + ' ' + ref.cap + (CC.lang() === 'en' ? ':' : ',') + ref.v;
-        box.querySelector('.verse-text').textContent = '«' + text.replace(/^"|"$/g, '') + '»';
+        box.querySelector('.verse-text').textContent = en ? '“' + text.replace(/^[“"]|[”"]$/g, '') + '”' : '«' + text.replace(/^"|"$/g, '') + '»';
         var link = box.querySelector('.verse-reference');
         link.innerHTML = '<a href="capitolo.html?libro=' + encodeURIComponent(ref.libro) + '&cap=' + ref.cap + '#v' + a + '">' + CC.escape(cite) + '</a>';
     }
@@ -66,7 +71,16 @@
         var list = r[0].versetti;
         ref = list[dayIndex(list.length)];
         r[1].gruppi.forEach(function (g) { g.libri.forEach(function (b) { if (b.id === ref.libro) libro = b; }); });
-        return CC.fetchJSON('assets/data/bibbia/' + ref.libro + '-' + ref.cap + '.json');
-    }).then(function (d) { verses = d.versetti; render(verses); }).catch(function () { /* resta il versetto scritto nella pagina */ });
-    document.addEventListener('languagechange', function () { if (verses) render(verses); });
+        return load();
+    }).catch(function () { /* resta il versetto scritto nella pagina */ });
+    // In inglese il testo viene dalla World English Bible (Catholic Edition); nei Salmi si corregge lo scarto di numerazione
+    function load() {
+        var en = CC.lang() === 'en';
+        return CC.fetchJSON('assets/data/' + (en ? 'bible-en/' : 'bibbia/') + ref.libro + '-' + ref.cap + '.json').then(function (d) {
+            verses = d.versetti;
+            if (!en || !window.Scripture) return render(verses, 0);
+            return Scripture.psalmOffset(ref.libro, ref.cap).then(function (off) { render(verses, off); });
+        });
+    }
+    document.addEventListener('languagechange', function () { if (ref) load().catch(function () {}); });
 })();

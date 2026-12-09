@@ -520,6 +520,7 @@ button.contact-link:hover { background: var(--primary-hover-color); color: #fff;
 .reading-text p { color: var(--text-color); }
 .reading-sub { font-style: italic; color: var(--text-color); margin-bottom: 0.4rem; }
 .reading-intro { font-size: 0.9rem; margin-bottom: 0.6rem; }
+.reading-note { font-size: 0.85rem; opacity: 0.8; border-left: 3px solid var(--accent-color, #c9a227); padding-left: 0.6rem; margin-bottom: 0.6rem; }
 .reading-gospel { border-left: 4px solid var(--accent-color); }
 .rubric, .rubric-line { color: #b3261e; font-weight: 600; }
 [data-theme="dark"] .rubric, [data-theme="dark"] .rubric-line { color: #ff8a80; }
