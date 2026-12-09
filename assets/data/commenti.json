@@ -348,6 +348,15 @@
     "sal-1": {
         "tema": "Le due strade",
         "sintesi": "Il primo salmo apre il libro della preghiera con un'immagine: chi ama la Parola di Dio è come un albero piantato lungo un fiume, che dà frutto; chi segue il male è come la pula portata via dal vento.",
+        "commento_bambini": [
+            "Il primo Salmo parla di un albero piantato vicino a un ruscello: ha sempre acqua, le sue foglie restano verdi e fa tanti frutti.",
+            "Chi ama la Parola di Dio e la ascolta ogni giorno è come quell'albero: forte, felice e pieno di frutti buoni.",
+            "Invece chi segue i cattivi consigli è come la paglia che il vento porta via."
+        ],
+        "domande_bambini": [
+            "Come puoi \"bere\" ogni giorno la Parola di Dio, come l'albero beve l'acqua?",
+            "Chi ti dà buoni consigli?"
+        ],
         "commento": [
             "Il salmo comincia con «Beato»: cioè felice. La Bibbia ci tiene alla nostra felicità e indica dove trovarla.",
             "L'albero non fa sforzi per avere acqua: ha le radici nel posto giusto. Così chi ogni giorno si nutre della Parola di Dio diventa forte senza accorgersene.",
@@ -357,6 +366,17 @@
             "Dove hai messo le tue «radici»?",
             "Quali compagnie ti aiutano a crescere e quali no?",
             "Potresti leggere ogni giorno un versetto della Bibbia?"
+        ],
+        "commento_adulti": [
+            "Il Salmo 1 è la porta d'ingresso del Salterio: presenta due vie, quella del giusto e quella dei malvagi, e invita a scegliere. La beatitudine iniziale (\"Beato l'uomo\") anticipa le Beatitudini di Gesù.",
+            "La progressione dei verbi (\"non entra\", \"non resta\", \"non siede\") descrive come ci si lascia gradualmente assorbire dal male: prima si cammina accanto, poi ci si ferma, infine ci si installa. La vigilanza riguarda i primi passi.",
+            "Il giusto \"medita la legge del Signore giorno e notte\": la meditazione (haghah, mormorare) è una ruminazione continua della Parola. È la radice della lectio divina che la Chiesa raccomanda a tutti i fedeli (CCC 2708; Dei Verbum 25).",
+            "L'albero piantato lungo corsi d'acqua è un'immagine di stabilità e di fecondità. Per i Padri della Chiesa il vero \"uomo beato\" del Salmo è Cristo, e chi si radica in lui porta frutto a suo tempo."
+        ],
+        "domande_adulti": [
+            "Su quale delle due vie mi stanno portando, a piccoli passi, le mie abitudini?",
+            "Quanto tempo dedico a \"ruminare\" la Parola di Dio?",
+            "I frutti della mia vita mostrano radici profonde?"
         ],
         "tema_en": "The two ways",
         "sintesi_en": "The first psalm opens the book of prayer with an image: whoever loves God's Word is like a tree planted by a river, bearing fruit; whoever follows evil is like chaff blown away by the wind.",
@@ -4483,6 +4503,312 @@
             "La mia comunità e la mia società accolgono gli stranieri \"con rara umanità\"?",
             "Mi lascio sostenere dai fratelli nella fede quando sono stanco o provato?",
             "Quale \"capitolo 29\" sto scrivendo con la mia testimonianza cristiana?"
+        ]
+    },
+    "sal-2": {
+        "tema": "Tu sei mio figlio",
+        "sintesi": "I re della terra congiurano contro il Signore e il suo consacrato, ma Dio ride di loro dal cielo. Ha stabilito il suo re su Sion e gli dice: \"Tu sei mio figlio, oggi ti ho generato\". Il salmo invita i potenti a servire il Signore con timore: \"Beato chi in lui si rifugia\".",
+        "commento_bambini": [
+            "In questo Salmo, Dio dice al suo re: \"Tu sei mio figlio\". I cristiani hanno capito che queste parole parlano di Gesù, il Figlio di Dio.",
+            "Anche quando i potenti del mondo fanno i prepotenti, Dio è più forte e non lascia vincere il male.",
+            "\"Beato chi si rifugia in lui\": Dio è come una casa sicura dove possiamo sempre andare."
+        ],
+        "domande_bambini": [
+            "Dove ti senti al sicuro? Dio è un rifugio sempre aperto!",
+            "Ti ricordi in quale momento del Battesimo di Gesù il Padre dice \"Tu sei mio figlio\"?"
+        ],
+        "commento": [
+            "Il Salmo descrive i potenti della terra che si alleano contro Dio, convinti di poter fare a meno di lui. E Dio... ride. Non per cattiveria, ma perché le loro pretese sono ridicole davanti alla sua grandezza.",
+            "\"Tu sei mio figlio, oggi ti ho generato\": queste parole sono state applicate a Gesù nel Battesimo e nella risurrezione. In Gesù, anche noi diventiamo figli di Dio. Non sei un suddito: sei un figlio.",
+            "La conclusione è un invito: \"Beato chi in lui si rifugia\". Davanti a chi si sente potente, la vera forza è avere un rifugio in Dio."
+        ],
+        "domande": [
+            "Che cosa vuol dire per te essere \"figlio\" di Dio?",
+            "Ci sono \"potenti\" (persone, mode, pressioni) che ti fanno paura? Come ti aiuta questo Salmo?",
+            "Dove cerchi rifugio quando le cose vanno male?"
+        ],
+        "commento_adulti": [
+            "Il Salmo 2 è un salmo regale, probabilmente usato nell'intronizzazione dei re di Giuda. Il re è chiamato \"consacrato\" (messia) e \"figlio\" adottivo di Dio. La tradizione ebraica e cristiana lo ha letto in senso messianico.",
+            "Il Nuovo Testamento lo cita spesso: la comunità perseguitata lo rilegge alla luce della passione (At 4,25-27), Paolo applica il \"oggi ti ho generato\" alla risurrezione (At 13,33), la Lettera agli Ebrei lo usa per affermare la superiorità del Figlio sugli angeli (Eb 1,5). Gesù è il Figlio in senso pieno ed eterno (CCC 441-445).",
+            "Il riso di Dio davanti ai complotti dei potenti esprime la relativizzazione di ogni potere umano che si oppone a Dio. È una parola di speranza per chi soffre ingiustizie e un monito per chi detiene il potere: \"Siate saggi, o sovrani\".",
+            "La beatitudine finale fa da cornice con il Salmo 1: insieme formano l'introduzione del Salterio. La via del giusto (Salmo 1) e il regno del Messia (Salmo 2) sono le due chiavi per pregare tutti i salmi."
+        ],
+        "domande_adulti": [
+            "Come vivo la mia identità di figlio di Dio nella vita adulta, fatta di responsabilità e potere?",
+            "Se ho una forma di autorità, la esercito con la saggezza a cui il Salmo invita i sovrani?",
+            "Nelle ingiustizie del mondo, mi lascio consolare dalla signoria di Cristo?"
+        ]
+    },
+    "sal-3": {
+        "tema": "Mi corico e mi addormento sereno",
+        "sintesi": "Il salmista è circondato da molti nemici che dicono: \"Per lui non c'è salvezza in Dio\". Ma egli confessa: \"Tu sei mio scudo, mia gloria\". Grida al Signore e riceve risposta; per questo può coricarsi, dormire e svegliarsi, perché il Signore lo sostiene. Non teme le migliaia di nemici: \"La salvezza viene dal Signore\".",
+        "commento_bambini": [
+            "Il re Davide scrive questo Salmo mentre scappa da tanti nemici. Ha paura, ma dice a Dio: \"Tu sei il mio scudo\". Uno scudo protegge da tutto!",
+            "Poi Davide dice: \"Mi corico, mi addormento e mi risveglio, perché il Signore mi sostiene\". Anche se ci sono pericoli, riesce a dormire tranquillo!",
+            "Prima di dormire, puoi ricordarti anche tu che Dio è il tuo scudo."
+        ],
+        "domande_bambini": [
+            "Hai mai paura la sera prima di dormire? Prova a dire: \"Signore, tu sei il mio scudo\".",
+            "Che cosa vuoi affidare a Dio prima di addormentarti stasera?"
+        ],
+        "commento": [
+            "Questo Salmo nasce da un momento terribile: Davide scappa dal figlio Assalonne che vuole prendergli il trono. Tradito dalla sua famiglia, circondato da nemici. Eppure prega.",
+            "I nemici dicono: \"Per lui non c'è salvezza in Dio\". È la voce che a volte sentiamo anche noi: \"Dio ti ha abbandonato\". Davide risponde con fiducia: \"Tu sei mio scudo\".",
+            "Il versetto più bello è quello del sonno: \"Io mi corico, mi addormento e mi risveglio\". Riuscire a dormire nelle difficoltà è un segno di fiducia. L'ansia ci tiene svegli; la fede ci permette di riposare."
+        ],
+        "domande": [
+            "C'è una voce dentro di te che ti dice che Dio non può aiutarti?",
+            "Che cosa ti tiene sveglio la notte? Puoi affidarlo a Dio?",
+            "Chi o che cosa è il tuo \"scudo\" nei momenti difficili?"
+        ],
+        "commento_adulti": [
+            "Il titolo collega il Salmo alla fuga di Davide davanti al figlio Assalonne (2 Sam 15-18): la prova più dolorosa, perché viene dalla famiglia. È il primo dei salmi di supplica individuale, che danno voce al credente perseguitato.",
+            "La tentazione più grave non è il numero dei nemici, ma la loro parola: \"Per lui non c'è salvezza in Dio\". È la tentazione dello scoraggiamento spirituale, che la tradizione monastica chiamava acedia. La risposta è la professione di fede: \"Tu sei mio scudo\".",
+            "Il versetto 6 (\"Io mi corico, mi addormento e mi risveglio\") è stato letto dai Padri come profezia della morte e risurrezione di Cristo. La Chiesa lo usa nella preghiera della notte. Il sonno sereno è frutto dell'abbandono fiducioso (CCC 2830).",
+            "La conclusione, \"La salvezza viene dal Signore\", è una sintesi della fede biblica: non dalle alleanze o dalle armi, ma da Dio. È anche il significato del nome Gesù."
+        ],
+        "domande_adulti": [
+            "Come vivo i conflitti familiari dolorosi alla luce di questo Salmo?",
+            "Riconosco la tentazione dello scoraggiamento spirituale? Come la combatto?",
+            "La mia preghiera serale mi aiuta a consegnare a Dio le preoccupazioni della giornata?"
+        ]
+    },
+    "sal-4": {
+        "tema": "In pace mi corico",
+        "sintesi": "Il salmista invoca Dio che gli ha dato sollievo nell'angoscia. Rimprovera chi ama cose vane e cerca la menzogna. Invita a tremare e non peccare, a riflettere in silenzio sul proprio letto, a confidare nel Signore. Molti dicono: \"Chi ci farà vedere il bene?\"; ma Dio ha messo nel suo cuore una gioia più grande di quella dell'abbondanza di grano e di vino. \"In pace mi corico e subito mi addormento\".",
+        "commento_bambini": [
+            "In questo Salmo chi prega dice a Dio: \"Hai messo nel mio cuore una gioia grande\". È una gioia più bella di tutti i regali e di tutto il cibo buono!",
+            "Alla sera, prima di dormire, possiamo pensare alla giornata e parlare con Dio nel silenzio.",
+            "\"In pace mi corico e subito mi addormento, perché tu, Signore, mi fai stare sicuro\"."
+        ],
+        "domande_bambini": [
+            "Che cosa di bello è successo oggi? Puoi dire grazie a Dio.",
+            "Prova a ripetere stasera: \"In pace mi corico e subito mi addormento\"."
+        ],
+        "commento": [
+            "\"Fino a quando amerete cose vane e cercherete la menzogna?\": il Salmo parla di chi rincorre cose che non saziano. Anche oggi: follower, apparenza, cose da comprare. Sembrano promettere felicità, ma lasciano vuoti.",
+            "\"Sul vostro letto riflettete e state in silenzio\": la sera è un momento prezioso per fermarsi. Prima di prendere in mano il telefono, prova a ripensare alla giornata davanti a Dio.",
+            "Il Salmo dice che la gioia che viene da Dio è più grande di quella di chi ha raccolti abbondanti. C'è una gioia che non dipende da ciò che possiedi, e che ti permette di dormire in pace."
+        ],
+        "domande": [
+            "Quali \"cose vane\" rincorri che poi ti lasciano insoddisfatto?",
+            "Che cosa fai negli ultimi minuti prima di dormire?",
+            "Qual è la gioia più grande che hai provato senza che c'entrassero cose materiali?"
+        ],
+        "commento_adulti": [
+            "Il Salmo 4 è una preghiera della sera, che la Chiesa recita nella Compieta della domenica. Il salmista, già esaudito nell'angoscia (\"mi hai dato sollievo\"), parla ora con autorità a chi si è allontanato da Dio.",
+            "\"Tremate e non peccate\" (ripreso da Ef 4,26 come \"Adiratevi, ma non peccate\"): le emozioni, anche l'ira, non sono peccato in sé, ma devono essere governate. Il silenzio sul proprio letto è l'esame di coscienza serale raccomandato dalla tradizione spirituale.",
+            "\"Chi ci farà vedere il bene?\" è la domanda di una generazione disillusa. La risposta è nella benedizione sacerdotale: \"Risplenda su di noi la luce del tuo volto\" (cfr. Nm 6,25). Il bene vero è il volto di Dio.",
+            "La gioia \"più grande di quando abbondano vino e frumento\" è la gioia spirituale, frutto dello Spirito (Gal 5,22), che non dipende dalla prosperità materiale. Il sonno in pace è il dono finale della fiducia."
+        ],
+        "domande_adulti": [
+            "Pratico l'esame di coscienza alla sera? Come potrei renderlo più regolare?",
+            "Come gestisco l'ira e le emozioni forti senza lasciare che diventino peccato?",
+            "La mia gioia dipende dall'abbondanza materiale o dal volto di Dio?"
+        ]
+    },
+    "sal-5": {
+        "tema": "Al mattino ti espongo la mia richiesta",
+        "sintesi": "Al mattino il salmista presenta a Dio la sua preghiera e resta in attesa. Dio non gode del male, detesta chi fa il male e la menzogna. Per la grandezza del suo amore il salmista entra nella sua casa e si prostra verso il tempio santo. Chiede di essere guidato nella giustizia. Gioiscano quanti in Dio si rifugiano: \"Signore, tu benedici il giusto, come scudo lo circondi di benevolenza\".",
+        "commento_bambini": [
+            "Questo Salmo è una preghiera del mattino. Appena svegli, possiamo dire a Dio: \"Buongiorno, Signore! Ascolta la mia preghiera\".",
+            "Chi prega chiede a Dio di guidarlo sulla strada giusta durante la giornata.",
+            "Dio protegge chi si fida di lui, come uno scudo che lo circonda di bene."
+        ],
+        "domande_bambini": [
+            "Qual è la prima cosa che fai al mattino? Potresti aggiungere una piccola preghiera?",
+            "Che cosa vuoi chiedere a Dio per la giornata di domani?"
+        ],
+        "commento": [
+            "\"Al mattino ti espongo la mia richiesta e resto in attesa\": la giornata inizia con Dio. Non è una formalità, è dare una direzione alla giornata prima che le notifiche la decidano per te.",
+            "\"Resto in attesa\": la preghiera non è un ordine al bar. È affidare a Dio i propri desideri e poi fidarsi, lasciando a lui i tempi e i modi.",
+            "Il Salmo dice che Dio non sopporta la menzogna e l'inganno. Chiedere a Dio \"guidami nella tua giustizia\" vuol dire chiedergli di aiutarci a essere sinceri e giusti nelle scelte di ogni giorno."
+        ],
+        "domande": [
+            "Come inizi la tua giornata? Che spazio c'è per Dio?",
+            "Quando preghi, sai \"restare in attesa\" o pretendi risposte immediate?",
+            "In quale situazione hai bisogno che Dio ti guidi nella giustizia?"
+        ],
+        "commento_adulti": [
+            "Il Salmo 5 è una preghiera del mattino, legata al sacrificio quotidiano nel tempio. La Chiesa lo usa nelle Lodi. Il gesto di \"esporre\" la richiesta (come si dispone l'offerta sull'altare) e poi \"restare in attesa\" esprime la preghiera come offerta e vigilanza.",
+            "Il salmista distingue nettamente il giusto dagli empi, descritti soprattutto attraverso le parole: \"la loro gola è un sepolcro aperto, la loro lingua seduce\". Paolo cita questo versetto in Romani 3,13 per descrivere la condizione universale del peccato. I peccati della parola sono tra i più diffusi e sottovalutati (CCC 2475-2487).",
+            "Il salmista non entra nella casa di Dio per i suoi meriti, ma \"per la grandezza del tuo amore\" (hesed). È la consapevolezza che fonda la liturgia: entriamo alla presenza di Dio per grazia.",
+            "La conclusione allarga la gioia a \"quanti in te si rifugiano\": la preghiera personale si apre alla comunità. Lo scudo di benevolenza è la protezione di chi vive nella fedeltà."
+        ],
+        "domande_adulti": [
+            "Offro a Dio la giornata al mattino, prima che il lavoro e gli impegni prendano il sopravvento?",
+            "Come custodisco la mia parola dalla menzogna, dalla maldicenza e dalla seduzione?",
+            "Entro nella liturgia consapevole che è la grandezza dell'amore di Dio a farmi entrare?"
+        ]
+    },
+    "sal-6": {
+        "tema": "Pietà di me, Signore, sono sfinito",
+        "sintesi": "Il salmista, malato e angosciato, supplica il Signore di non punirlo nella sua ira e di guarirlo: le sue ossa tremano, la sua anima è sconvolta. Ogni notte bagna di lacrime il suo letto. Poi, all'improvviso, la certezza: \"Il Signore ascolta la voce del mio pianto\". È il primo dei sette salmi penitenziali.",
+        "commento_bambini": [
+            "Chi prega questo Salmo è malato e molto triste. Piange tanto che bagna il cuscino di lacrime. E chiede a Dio: \"Abbi pietà di me, guariscimi!\".",
+            "Alla fine sente nel cuore che Dio lo ha ascoltato: \"Il Signore ha ascoltato il mio pianto!\".",
+            "Quando sei triste o stai male, puoi dirlo a Dio senza paura. Lui ascolta anche le tue lacrime."
+        ],
+        "domande_bambini": [
+            "Quando sei triste, a chi lo dici?",
+            "Sai che puoi raccontare a Dio anche le cose che ti fanno piangere?"
+        ],
+        "commento": [
+            "Questo Salmo non ha paura di mostrare il dolore: ossa che tremano, notti passate a piangere, occhi consumati. La Bibbia non chiede di nascondere la sofferenza o di fare finta che vada tutto bene.",
+            "\"Fino a quando, Signore?\": è la domanda di chi aspetta da troppo tempo che qualcosa cambi. Si può dire a Dio anche la propria impazienza.",
+            "Il Salmo cambia tono all'improvviso: \"Il Signore ascolta la voce del mio pianto\". Non è cambiata la situazione, è cambiato il cuore. Sapere di essere ascoltati è già l'inizio della guarigione."
+        ],
+        "domande": [
+            "Ti è capitato di piangere di notte, da solo? Hai pensato che Dio potesse essere lì?",
+            "C'è un \"fino a quando?\" che vorresti dire a Dio?",
+            "Che differenza fa sapere di essere ascoltati, anche se il problema rimane?"
+        ],
+        "commento_adulti": [
+            "Il Salmo 6 apre la serie dei sette salmi penitenziali (6, 32, 38, 51, 102, 130, 143), che la tradizione cristiana ha usato nella Quaresima e nella preparazione alla confessione. Il salmista legge la sua malattia come possibile segno dell'ira di Dio e chiede misericordia.",
+            "La sofferenza fisica e quella spirituale sono intrecciate: \"guariscimi, perché tremano le mie ossa... trema tutta l'anima mia\". La Bibbia ha una visione unitaria della persona. La Chiesa accompagna i malati con il sacramento dell'Unzione, che dona conforto al corpo e all'anima (CCC 1520).",
+            "\"Nessuno tra i morti ti ricorda\": il salmista chiede di vivere per poter lodare Dio. L'Antico Testamento ha una visione ancora oscura dell'aldilà; la risurrezione di Cristo illuminerà questa domanda.",
+            "La svolta finale (\"Il Signore ascolta la voce del mio pianto\") è tipica dei salmi di supplica: la certezza dell'esaudimento nasce dentro la preghiera stessa. Il pianto, portato a Dio, diventa preghiera."
+        ],
+        "domande_adulti": [
+            "Come vivo la malattia, mia o dei miei cari, alla luce della fede?",
+            "Uso i salmi penitenziali per preparare la mia confessione?",
+            "Ho fatto esperienza che la preghiera cambia il cuore anche quando la situazione resta difficile?"
+        ]
+    },
+    "sal-7": {
+        "tema": "Dio giudice giusto",
+        "sintesi": "Perseguitato e accusato ingiustamente, il salmista si rifugia in Dio e si dichiara innocente: se ha fatto del male, che il nemico lo raggiunga. Invoca il giudizio di Dio, che scruta mente e cuore. Il malvagio scava una fossa e vi cade dentro: il male ricade su chi lo compie. Il salmo si chiude con la lode al Signore per la sua giustizia.",
+        "commento_bambini": [
+            "Chi prega questo Salmo è accusato di cose che non ha fatto. Si sente trattato ingiustamente e chiede aiuto a Dio.",
+            "Dio conosce il nostro cuore e sa sempre la verità, anche quando gli altri non ci credono.",
+            "Il Salmo dice che chi scava una buca per far cadere gli altri ci cade dentro lui stesso. Il male non porta mai niente di buono!"
+        ],
+        "domande_bambini": [
+            "Ti è mai capitato di essere accusato di qualcosa che non avevi fatto? Come ti sei sentito?",
+            "Che cosa vuol dire che Dio conosce il nostro cuore?"
+        ],
+        "commento": [
+            "Essere accusati ingiustamente è una delle esperienze più dolorose: a scuola, tra amici, online. Il salmista non si vendica da solo, ma porta il suo caso davanti a Dio.",
+            "\"Tu scruti mente e cuore\": Dio vede oltre le apparenze e le chiacchiere. Questo è una consolazione per chi è giudicato male, ma anche un invito a essere sinceri con sé stessi.",
+            "L'immagine di chi scava una fossa e ci cade dentro è vera anche oggi: le cattiverie, le bugie, i ricatti alla fine ritornano su chi li fa. Il male è un boomerang."
+        ],
+        "domande": [
+            "Come reagisci quando qualcuno parla male di te?",
+            "Sei sincero con te stesso davanti a Dio, che vede il cuore?",
+            "Ti è capitato di vedere il male \"tornare indietro\" su chi lo faceva?"
+        ],
+        "commento_adulti": [
+            "Il Salmo 7 è la preghiera dell'innocente perseguitato, che si appella al tribunale di Dio. Il titolo lo collega a un episodio della vita di Davide, ma è una preghiera che appartiene a tutti coloro che subiscono calunnie e ingiustizie.",
+            "Il salmista non si proclama perfetto, ma innocente rispetto all'accusa specifica. Accetta di sottoporsi al giudizio di Dio: \"Se ho fatto questo... il nemico mi raggiunga\". È un atto di grande onestà, che presuppone una coscienza esaminata.",
+            "Dio \"scruta mente e cuore\" (letteralmente \"reni e cuore\", sede dei sentimenti e delle decisioni). Il giudizio di Dio non si ferma alle apparenze. Questa certezza libera dalla necessità di difendersi a ogni costo davanti agli uomini.",
+            "L'immagine del male che ricade su chi lo compie esprime una legge morale: il peccato porta in sé la propria punizione. Il Nuovo Testamento chiederà di più: non solo affidare la vendetta a Dio, ma pregare per chi ci perseguita."
+        ],
+        "domande_adulti": [
+            "Come affronto le calunnie e le ingiustizie nel lavoro e nelle relazioni?",
+            "Faccio un esame onesto della mia coscienza prima di proclamarmi innocente?",
+            "So affidare a Dio il giudizio, senza cercare vendetta?"
+        ]
+    },
+    "sal-8": {
+        "tema": "Che cosa è l'uomo perché te ne ricordi?",
+        "sintesi": "Il salmista contempla la grandezza di Dio nel cielo, nella luna e nelle stelle, e si chiede: \"Che cosa è mai l'uomo perché di lui ti ricordi?\". Eppure Dio lo ha fatto poco meno di un dio, lo ha coronato di gloria e di onore e gli ha affidato il dominio sulle opere delle sue mani. \"O Signore, quanto è mirabile il tuo nome su tutta la terra!\".",
+        "commento_bambini": [
+            "Di notte, guardando il cielo pieno di stelle, chi prega questo Salmo si sente piccolo piccolo. E chiede a Dio: \"Chi sono io, perché tu ti ricordi di me?\".",
+            "Eppure Dio ci ha fatti grandi e importanti! Ci ha affidato tutto il creato: gli animali, i pesci, gli uccelli. Dobbiamo prendercene cura.",
+            "Il Salmo dice anche che Dio riceve lode dalla bocca dei bambini. Quando lodi Dio, gli fai un regalo!"
+        ],
+        "domande_bambini": [
+            "Hai mai guardato un cielo pieno di stelle? Che cosa hai provato?",
+            "Come puoi prenderti cura degli animali e della natura?"
+        ],
+        "commento": [
+            "Guardare il cielo stellato fa sentire piccoli. Il salmista prova lo stesso stupore e si chiede: \"Che cosa è l'uomo?\". È una delle domande più antiche e più attuali: chi sono io in questo universo immenso?",
+            "La risposta è sorprendente: l'uomo è piccolo, ma \"poco meno di un dio\", coronato di gloria. La tua dignità non dipende dai like, dai voti o dall'aspetto: viene da Dio che si ricorda di te.",
+            "Dio affida all'uomo il creato. Non per sfruttarlo, ma per custodirlo. Prendersi cura della Terra è un modo di rispondere alla fiducia di Dio."
+        ],
+        "domande": [
+            "Ti sei mai chiesto \"chi sono io\" davanti alla grandezza dell'universo?",
+            "Da che cosa dipende, secondo te, il valore di una persona?",
+            "Che cosa fai concretamente per custodire il creato?"
+        ],
+        "commento_adulti": [
+            "Il Salmo 8 è un inno alla grandezza di Dio creatore e alla dignità dell'uomo. È incorniciato da un ritornello identico: \"O Signore, quanto è mirabile il tuo nome su tutta la terra!\". La contemplazione del cosmo conduce alla lode.",
+            "Il paradosso dell'uomo è al centro: piccolo davanti ai cieli, eppure \"di gloria e di onore lo hai coronato\". È la teologia della creazione di Genesi 1: l'uomo a immagine di Dio, chiamato a custodire il creato (CCC 355-357). Il \"dominio\" non è dispotismo, ma responsabilità (Laudato si' 67).",
+            "\"Con la bocca di bambini e di lattanti affermi la tua potenza\": Gesù cita questo versetto davanti ai bambini che lo acclamano nel tempio (Mt 21,16). La lode dei piccoli confonde i potenti.",
+            "La Lettera agli Ebrei (2,6-9) applica il Salmo a Cristo, il vero uomo nel quale si compie la vocazione dell'umanità: abbassato per poco al di sotto degli angeli, ora coronato di gloria a causa della morte che ha sofferto."
+        ],
+        "domande_adulti": [
+            "Coltivo la capacità di stupore davanti al creato, o sono troppo preso dal fare?",
+            "Riconosco la dignità di ogni persona, anche di chi la società considera \"piccolo\"?",
+            "Come esercito la responsabilità verso il creato nelle mie scelte di consumo e di stile di vita?"
+        ]
+    },
+    "sal-9": {
+        "tema": "Il Signore è rifugio per l'oppresso",
+        "sintesi": "Il salmista loda il Signore con tutto il cuore e annuncia le sue meraviglie. Dio siede come giudice giusto, è rifugio per l'oppresso, un rifugio nei momenti di angoscia. Non dimentica il grido dei poveri. \"Il misero non sarà dimenticato per sempre, la speranza dei poveri non sarà mai delusa\". Il salmo (alfabetico insieme al 10) chiede a Dio di alzarsi contro l'arroganza dei popoli.",
+        "commento_bambini": [
+            "Questo Salmo è un grande \"grazie\" a Dio per tutte le cose meravigliose che ha fatto.",
+            "Il Salmo dice che Dio è un rifugio per chi è povero e debole. Non si dimentica mai di chi grida a lui!",
+            "\"La speranza dei poveri non sarà mai delusa\": Dio è sempre dalla parte di chi è piccolo."
+        ],
+        "domande_bambini": [
+            "Quali meraviglie di Dio vuoi ringraziare oggi?",
+            "Come puoi aiutare chi è povero o debole?"
+        ],
+        "commento": [
+            "Il Salmo comincia con la lode \"con tutto il cuore\". Non una lode distratta, ma totale. A volte preghiamo con metà del cuore e metà del pensiero altrove.",
+            "\"Il Signore non dimentica il grido dei poveri\": in un mondo dove i poveri sono spesso invisibili, Dio li vede e li ascolta. Se Dio non li dimentica, nemmeno noi possiamo farlo.",
+            "\"La speranza dei poveri non sarà mai delusa\": è una promessa forte. Non vuol dire che i problemi spariscono subito, ma che Dio ha l'ultima parola sulla storia, e sarà una parola di giustizia."
+        ],
+        "domande": [
+            "Quando preghi, lo fai \"con tutto il cuore\"?",
+            "Chi sono i poveri \"invisibili\" vicino a te?",
+            "Che cosa può fare un ragazzo come te per la giustizia nel mondo?"
+        ],
+        "commento_adulti": [
+            "I Salmi 9 e 10 formavano originariamente un unico salmo alfabetico (ogni strofa inizia con una lettera dell'alfabeto ebraico), come mostra la numerazione greca che li unisce. Il Salmo 9 è prevalentemente un ringraziamento, il 10 una supplica.",
+            "Il Dio di Israele è giudice dei popoli e difensore dei poveri. \"Il Signore è un rifugio per l'oppresso\" esprime la predilezione di Dio per i piccoli che attraversa tutta la Scrittura e fonda l'opzione preferenziale per i poveri nella dottrina sociale della Chiesa (CCC 2443-2449).",
+            "\"Il misero non sarà dimenticato per sempre, la speranza dei poveri non sarà mai delusa\": la speranza biblica non è ottimismo, ma fiducia nella fedeltà di Dio che farà giustizia. Il Magnificat di Maria ne è il compimento.",
+            "La conclusione, \"sappiano le genti che sono uomini\", invita i potenti a riconoscere il proprio limite. Ogni potere che si assolutizza dimentica di essere umano."
+        ],
+        "domande_adulti": [
+            "La mia preghiera porta davanti a Dio il grido dei poveri del mio tempo?",
+            "Come la mia comunità si fa \"rifugio per l'oppresso\"?",
+            "Come mi ricordo, nelle responsabilità che ho, di \"essere uomo\" e non padrone?"
+        ]
+    },
+    "sal-10": {
+        "tema": "Perché, Signore, stai lontano?",
+        "sintesi": "\"Perché, Signore, ti tieni lontano, nei momenti di pericolo ti nascondi?\". Il salmista descrive il malvagio arrogante che perseguita il povero, pensa \"Dio non vede\" e tende agguati come un leone. Ma il salmista è certo: Dio vede l'affanno e il dolore, è il sostegno dell'orfano. \"Tu accogli, Signore, il desiderio dei poveri\", e rendi giustizia all'orfano e all'oppresso.",
+        "commento_bambini": [
+            "A volte sembra che Dio sia lontano, soprattutto quando i prepotenti fanno del male ai più deboli. Chi prega questo Salmo chiede: \"Signore, dove sei?\".",
+            "I prepotenti pensano: \"Dio non vede quello che facciamo\". Ma si sbagliano!",
+            "Dio vede tutto e ascolta chi è debole. Si prende cura degli orfani e di chi è solo."
+        ],
+        "domande_bambini": [
+            "Hai mai visto un prepotente fare del male a un compagno? Che cosa puoi fare?",
+            "Come ti senti sapendo che Dio vede e ascolta sempre?"
+        ],
+        "commento": [
+            "\"Perché, Signore, stai lontano?\": è la domanda di chi vede l'ingiustizia trionfare. La Bibbia non ha paura di fare a Dio domande scomode. Anche tu puoi farle.",
+            "Il malvagio del Salmo pensa: \"Dio non vede, non se ne accorge\". È l'atteggiamento di chi fa il bullo, imbroglia, sfrutta gli altri convinto di farla franca. Ma il Salmo dice che non è così.",
+            "\"Tu accogli il desiderio dei poveri, rafforzi i loro cuori\": Dio non sempre interviene subito come vorremmo, ma dà forza a chi soffre. E chiede a noi di essere le sue mani per i più deboli."
+        ],
+        "domande": [
+            "Ti è mai capitato di chiederti dove fosse Dio davanti a un'ingiustizia?",
+            "Ci sono situazioni in cui anche tu pensi \"tanto nessuno vede\"?",
+            "Come puoi essere \"le mani di Dio\" per qualcuno che subisce ingiustizie?"
+        ],
+        "commento_adulti": [
+            "Il Salmo 10 completa il 9 e ne capovolge il tono: alla lode subentra la domanda angosciata sul silenzio di Dio davanti all'oppressione. È una delle prime espressioni bibliche del problema del male e della sofferenza dell'innocente.",
+            "Il ritratto del malvagio è psicologicamente acuto: arroganza, avidità, bestemmia, sicurezza di sé, e soprattutto un ateismo pratico: \"Dio non se ne cura, non c'è Dio\" (CCC 2125). Non nega Dio in teoria, ma vive come se non esistesse.",
+            "La svolta avviene nella preghiera: \"Eppure tu vedi l'affanno e il dolore\". Il salmista passa dall'apparenza dell'assenza alla fede nella presenza di Dio che \"prende nelle sue mani\" la causa del povero.",
+            "La conclusione, \"Tu accogli il desiderio dei poveri, rafforzi i loro cuori, porgi l'orecchio\", descrive l'azione di Dio non solo come intervento esterno, ma come forza interiore donata a chi soffre."
+        ],
+        "domande_adulti": [
+            "Come vivo il silenzio di Dio davanti alle ingiustizie del mondo e della mia vita?",
+            "Riconosco in me forme di \"ateismo pratico\", nel lavoro o nelle scelte economiche?",
+            "Come posso contribuire, con le mie scelte, a far giustizia all'orfano e all'oppresso?"
         ]
     }
 }
