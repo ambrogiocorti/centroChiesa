@@ -92,7 +92,7 @@ def main():
     for key, c in load('commenti.json').items():
         libro, cap = key.rsplit('-', 1)
         add('commento', '%s %s – %s' % (nomi.get(libro, libro), cap, c.get('tema', '')), flat({k: v for k, v in c.items() if not k.endswith('_en')}), 'capitolo.html?libro=%s&cap=%s' % (libro, cap),
-            '%s %s – %s' % (nomi_en.get(libro, libro), cap, en(c, 'tema') or ''), flat([en(c, 'sintesi'), en(c, 'commento'), en(c, 'domande')]))
+            '%s %s – %s' % (nomi_en.get(libro, libro), cap, en(c, 'tema') or ''), flat([en(c, 'sintesi'), en(c, 'commento'), en(c, 'domande'), en(c, 'commento_bambini'), en(c, 'commento_adulti')]))
 
     for key, c in load('chiesa.json').items():
         add('chiesa', c.get('titolo', key), flat(c.get('descrizione')) + ' ' + flat(c.get('curiosita')), 'dettaglio-chiesa.html?id=' + key,

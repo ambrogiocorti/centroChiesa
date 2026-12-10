@@ -518,8 +518,12 @@
                 { k: '_cap', l: 'Capitolo', t: 'number', min: 1, required: true }
             ] },
             { k: 'sintesi', l: 'Sintesi del capitolo', t: 'textarea', rows: 4 },
-            { k: 'commento', l: 'Commento', t: 'paras', tall: true, help: 'Separa i paragrafi con una riga vuota.' },
-            { k: 'domande', l: 'Domande per riflettere', t: 'lines', rows: 4, help: 'Una domanda per riga.' }
+            { k: 'commento_bambini', l: 'Commento per i bambini', t: 'paras', tall: true, help: 'Linguaggio semplice, per 6-11 anni. Separa i paragrafi con una riga vuota.' },
+            { k: 'domande_bambini', l: 'Domande per i bambini', t: 'lines', rows: 3, help: 'Una domanda per riga.' },
+            { k: 'commento', l: 'Commento per i giovani', t: 'paras', tall: true, help: 'Separa i paragrafi con una riga vuota.' },
+            { k: 'domande', l: 'Domande per i giovani', t: 'lines', rows: 4, help: 'Una domanda per riga.' },
+            { k: 'commento_adulti', l: 'Commento per gli adulti', t: 'paras', tall: true, help: 'Separa i paragrafi con una riga vuota.' },
+            { k: 'domande_adulti', l: 'Domande per gli adulti', t: 'lines', rows: 4, help: 'Una domanda per riga.' }
         ];
     };
     var SCHEDA_FIELDS = [
@@ -1014,7 +1018,7 @@
             var order = {}; libri.forEach(function (b, i) { order[b.id] = i; });
             var rows = Object.keys(d).map(function (k) { var s = splitKey(k); return { k: k, c: d[k], libro: s.libro, cap: s.cap }; })
                 .sort(function (a, b) { return (order[a.libro] - order[b.libro]) || (a.cap - b.cap); });
-            return h('div', null, head('Commenti ai capitoli', addNew('#/commenti/nuovo'), 'Sintesi, commento e domande mostrati sotto il testo di un capitolo della Bibbia.'),
+            return h('div', null, head('Commenti ai capitoli', addNew('#/commenti/nuovo'), 'Sintesi, commenti (bambini, giovani, adulti) e domande mostrati sotto il testo di un capitolo della Bibbia.'),
                 listTable({
                     rows: rows, search: function (r) { return bookName(r.libro) + ' ' + r.cap + ' ' + r.c.tema + ' ' + r.c.sintesi; },
                     columns: [
@@ -1026,7 +1030,11 @@
                                 delLink('Cestina', function () { deleteCommento(r.k); })
                             ], trunc(r.c.sintesi, 140));
                         } },
-                        { l: 'Capitolo', w: '200px', v: function (r) { return bookName(r.libro) + ' ' + r.cap; } }
+                        { l: 'Capitolo', w: '200px', v: function (r) { return bookName(r.libro) + ' ' + r.cap; } },
+                        { l: 'Versioni', w: '170px', v: function (r) {
+                            return [['commento_bambini', 'Bambini'], ['commento', 'Giovani'], ['commento_adulti', 'Adulti']]
+                                .filter(function (x) { return r.c[x[0]] && r.c[x[0]].length; }).map(function (x) { return x[1]; }).join(', ') || '—';
+                        } }
                     ]
                 }));
         });

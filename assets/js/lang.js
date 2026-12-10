@@ -25,7 +25,7 @@
         bible_all_books: 'All books', bible_ot: 'Old Testament', bible_nt: 'New Testament',
         bible_pentateuch: 'Pentateuch', bible_wisdom: 'Wisdom books and Psalms', bible_prophets: 'Prophets',
         bible_gospels: 'Gospels', bible_letters: 'Acts and Letters',
-        bible_title: 'The Bible', bible_subtitle: 'Choose a book, then a chapter. Chapters with a commentary for young people are highlighted.',
+        bible_title: 'The Bible', bible_subtitle: 'Choose a book, then a chapter. Chapters with a commentary are highlighted.',
         bible_search_placeholder: 'Search a book (e.g. Luke, Psalms)…',
 
         hero_title: 'The faith, clear and close.',
@@ -33,7 +33,7 @@
         hero_cta_bible: 'Open the Bible', hero_cta_today: 'What we celebrate today',
         today_eyebrow: 'Today in the liturgy', today_open: 'Open the day',
         sections_title: 'Explore Centro Chiesa',
-        sec_bible_title: 'Bible', sec_bible_text: 'All 73 books, chapter by chapter, with commentaries for young people.',
+        sec_bible_title: 'Bible', sec_bible_text: 'All 73 books, chapter by chapter, with commentaries for children, young people and adults.',
         sec_today_title: 'Today', sec_today_text: 'Saint, readings and colour of every day, in the Roman and Ambrosian rites.',
         sec_vestments_title: 'Vestments', sec_vestments_text: 'Colours and liturgical garments: what they are and what they mean.',
         sec_church_title: 'Church', sec_church_text: 'Hierarchy, places, saints, documents and history explained simply.',
@@ -51,7 +51,7 @@
         glossary_eyebrow: "Words of faith", glossary_subtitle: "The words you hear at Mass, in catechism and when reading the Bible, explained simply.", glossary_filter_label: "Search for a word", glossary_filter_ph: "Search for a word…", resume_eyebrow: "Pick up where you left off", resume_cta: "Continue reading", contact_subtitle_home: "Questions, suggestions or a mistake to report? You will find how to contact us on the About us page.", contact_cta: "Contact us", sec_hours_text: "Morning Prayer, Evening Prayer, Night Prayer and the other hours: the prayer of the Church for every day.", sec_calendar_text: "The whole month at a glance: seasons, feasts, saints and colours.", hours_card_title: "Liturgy of the Hours", day_today: "Today", cal_subtitle: "The whole month at a glance: season, feasts, saints and liturgical colour of every day.", cal_note: "Season and colour are calculated by the site; saints and the titles of celebrations come from official sources, when available. Tap a day to open its readings and prayers.",
         footer_discover: 'Discover', footer_learn: 'Learn', footer_info: 'Info', footer_glossary: 'Glossary',
 
-        commentary_title: 'Commentary for young people', commentary_loading: 'Commentary not yet available.',
+        commentary_loading: 'Commentary not yet available.',
         catechism_title: 'Catechism – Centro Chiesa', catechism_eyebrow: 'Formation paths', catechism_hero_title: 'Catechism',
         catechism_hero_subtitle: 'Faith journeys divided by year, designed to help children and young people grow together in the love of Jesus.',
         back_to_catechism: 'Back to Catechism', back_to_church: 'Back to the Church',
