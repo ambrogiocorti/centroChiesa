@@ -30,6 +30,7 @@
         { key: 'nav_faith', label: 'Fede', href: 'chiesa.html', children: [
             { href: 'chiesa.html', key: 'nav_church_long', label: 'La Chiesa', match: ['dettaglio-chiesa.html'] },
             { href: 'catechismo.html', key: 'nav_catechism', label: 'Catechismo', match: ['lezione-catechismo.html'] },
+            { href: 'santi.html', key: 'nav_saints', label: 'Santi' },
             { href: 'glossario.html', key: 'footer_glossary', label: 'Glossario' }
         ] }
     ];
@@ -141,6 +142,7 @@
             '<div><h4 data-lang-key="footer_learn">Impara</h4><ul>' +
             '<li><a href="chiesa.html" data-lang-key="nav_church">Chiesa</a></li>' +
             '<li><a href="catechismo.html" data-lang-key="nav_catechism">Catechismo</a></li>' +
+            '<li><a href="santi.html" data-lang-key="nav_saints">Santi</a></li>' +
             '<li><a href="glossario.html" data-lang-key="footer_glossary">Glossario</a></li></ul></div>' +
             '<div><h4 data-lang-key="footer_info">Info</h4><ul>' +
             '<li><a href="chi-siamo.html" data-lang-key="about_title">Chi siamo</a></li>' +

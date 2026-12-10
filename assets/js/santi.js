@@ -55,7 +55,9 @@
             var d = dateFor(s, k);
             var label = k === 'roman' ? L('Rito romano', 'Roman rite') : L('Rito ambrosiano', 'Ambrosian rite');
             if (!d) {
-                if (!short) out.push('<li><strong>' + label + ':</strong> ' + L('non è nel calendario generale', 'not in the general calendar') + '</li>');
+                if (!short) out.push('<li><strong>' + label + ':</strong> ' + (k === 'roman'
+                    ? L('non è nel calendario romano generale', 'not in the General Roman Calendar')
+                    : L('nessuna data propria nel calendario ambrosiano', 'no date of its own in the Ambrosian calendar')) + '</li>');
                 return;
             }
             if (short && k === other && d === dateFor(s, r) && rankFor(s, k) === rankFor(s, r)) return;
@@ -162,6 +164,16 @@
             '<option value="az"' + (state.sort === 'az' ? ' selected' : '') + '>' + L('Ordine alfabetico', 'Alphabetical order') + '</option>';
     }
 
+    // "di Milano; degli apicoltori" -> "Patrono di Milano; degli apicoltori"
+    function patron(s) {
+        var txt = CC.t(s, 'patrono');
+        if (!txt) return '';
+        if (en()) return /^of /.test(txt) ? 'Patron ' + txt : txt;
+        if (!/^(di|d'|del|dell|della|dello|dei|degli|delle)\b/.test(txt)) return txt;
+        var n = s.n || '';
+        var w = /^(Sante|Beate) /.test(n) ? 'Patrone' : /^(Santi|Beati) /.test(n) ? 'Patroni' : /^(Santa|Beata) /.test(n) ? 'Patrona' : 'Patrono';
+        return w + ' ' + txt;
+    }
     function section(title, text) {
         return text ? '<h4>' + title + '</h4><p>' + esc(text) + '</p>' : '';
     }
@@ -183,8 +195,9 @@
             '<h4>' + L('Quando si ricorda', 'Feast day') + '</h4>' + feastLines(s, false) +
             section(L('Vita', 'Life'), CC.t(s, 'vita')) +
             section(L('Opere', 'Works'), CC.t(s, 'opere')) +
-            section(L('Miracoli', 'Miracles'), CC.t(s, 'miracoli')) +
-            section(L('Patrono di', 'Patron of'), CC.t(s, 'patrono')) +
+            section(L('Miracoli e tradizioni', 'Miracles and traditions'), CC.t(s, 'miracoli')) +
+            section(L('Patronati', 'Patronage'), patron(s)) +
+            section(L('Altre celebrazioni', 'Other celebrations'), CC.t(s, 'altre')) +
             section(L('Come si riconosce nell\'arte', 'How to recognise them in art'), CC.t(s, 'simboli')) +
             '<p class="saint-share"><a href="#' + esc(s.id) + '">' + L('Link a questa scheda', 'Link to this page') + '</a></p>' +
             '</div>';

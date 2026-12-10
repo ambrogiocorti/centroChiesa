@@ -197,6 +197,7 @@
         { r: 'liturgia', ico: '☼', l: 'Liturgia del giorno' },
         { r: 'schede', ico: '⛪', l: 'Schede Chiesa' },
         { r: 'glossario', ico: 'Aa', l: 'Glossario' },
+        { r: 'santi', ico: '✝', l: 'Santi' },
         { sep: true },
         { r: 'file', ico: '{ }', l: 'File dati (avanzato)' },
         { r: 'impostazioni', ico: '⚙', l: 'Impostazioni' }
@@ -1383,6 +1384,123 @@
                     })));
         });
     };
+
+    // ---------- Santi (assets/data/santi.json) ----------
+    var SANTI = DATA + 'santi.json';
+    var GRADI = [{ v: '', l: '— non nel calendario —' }, 'Solennità', 'Festa', 'Memoria', 'Memoria facoltativa', 'Commemorazione'];
+    var SANTI_CATS = 'apostoli, martiri, papi, vescovi, dottori, sacerdoti, religiosi, vergini, laici, bibbia, milano';
+    var SANTO_FIELDS = [
+        { t: 'row', fields: [
+            { k: '_id', l: 'Codice (indirizzo)', t: 'text', required: true, help: 'Usato nel link santi.html#codice. Solo lettere minuscole, numeri e trattini.' },
+            { k: 'tit', l: 'Titolo', t: 'text', ph: 'Es. vescovo e dottore della Chiesa' }
+        ] },
+        { k: 'cat', l: 'Categorie', t: 'lines', rows: 3, help: 'Una per riga, tra: ' + SANTI_CATS + '.' },
+        { t: 'row', fields: [
+            { k: 'rom', l: 'Data nel rito romano (MM-GG)', t: 'text', ph: 'Es. 12-07' },
+            { k: 'rom_g', l: 'Grado nel rito romano', t: 'select', options: GRADI }
+        ] },
+        { t: 'row', fields: [
+            { k: 'amb', l: 'Data nel rito ambrosiano (MM-GG)', t: 'text', ph: 'Es. 12-07' },
+            { k: 'amb_g', l: 'Grado nel rito ambrosiano', t: 'select', options: GRADI }
+        ] },
+        { k: 'amb_n', l: 'Nome della celebrazione ambrosiana (se diverso)', t: 'text' },
+        { t: 'row', fields: [
+            { k: 'nasc', l: 'Nascita', t: 'text', ph: 'Luogo, data' },
+            { k: 'morte', l: 'Morte', t: 'text', ph: 'Luogo, data' }
+        ] },
+        { k: 'vita', l: 'Vita', t: 'textarea', rows: 7, required: true },
+        { k: 'opere', l: 'Opere', t: 'textarea', rows: 3 },
+        { k: 'miracoli', l: 'Miracoli e tradizioni', t: 'textarea', rows: 3 },
+        { k: 'patrono', l: 'Patronati', t: 'text', help: 'Inizia con "di…", "dei…": sul sito diventa "Patrono di…".' },
+        { k: 'simboli', l: 'Come si riconosce nell\'arte', t: 'text' },
+        { k: 'altre', l: 'Altre celebrazioni', t: 'textarea', rows: 2 },
+        { t: 'row', fields: [
+            { k: 'img', l: 'Immagine (nome del file su Wikimedia Commons)', t: 'text', ph: 'Es. Sant Ambrogio.jpg' },
+            { k: 'aut', l: 'Autore dell\'immagine', t: 'text' }
+        ] },
+        { k: 'lic', l: 'Licenza dell\'immagine', t: 'text', ph: 'Es. Pubblico dominio, CC BY-SA 4.0' }
+    ];
+    function mdLabel(md) {
+        if (!md) return '';
+        var m = ['gen', 'feb', 'mar', 'apr', 'mag', 'giu', 'lug', 'ago', 'set', 'ott', 'nov', 'dic'];
+        var p = md.split('-'); return parseInt(p[1], 10) + ' ' + (m[parseInt(p[0], 10) - 1] || '');
+    }
+    VIEWS.santi = function (p) {
+        if (p.action === 'modifica' || p.action === 'nuovo') return editSanto(p.params.get('id'));
+        return getJSON(SANTI, true).then(function (d) {
+            var rows = (d.santi || []).slice().sort(function (a, b) { return (a.rom || a.amb || '').localeCompare(b.rom || b.amb || ''); });
+            return h('div', null, head('Santi', addNew('#/santi/nuovo'),
+                'Le schede della pagina <a href="' + esc(SITE) + 'santi.html" target="_blank" rel="noopener">Santi</a>. Qui si modifica il testo italiano: i campi inglesi (*_en) vanno aggiornati a mano nel file dati.'),
+                listTable({
+                    rows: rows, search: function (s) { return s.n + ' ' + s.id + ' ' + (s.patrono || '') + ' ' + (s.tit || ''); },
+                    columns: [
+                        { l: 'Nome', v: function (s) {
+                            var edit = '#/santi/modifica?id=' + encodeURIComponent(s.id);
+                            return titleCell(s.n, edit, [
+                                h('a', { href: edit }, 'Modifica'),
+                                h('a', { href: SITE + 'santi.html#' + encodeURIComponent(s.id), target: '_blank', rel: 'noopener' }, 'Visualizza'),
+                                delLink('Cestina', function () { deleteSanto(s.id, s.n); })
+                            ]);
+                        } },
+                        { l: 'Romano', w: '150px', v: function (s) { return s.rom ? mdLabel(s.rom) + (s.rom_g ? ' · ' + s.rom_g : '') : '—'; } },
+                        { l: 'Ambrosiano', w: '150px', v: function (s) { return s.amb ? mdLabel(s.amb) + (s.amb_g ? ' · ' + s.amb_g : '') : '—'; } },
+                        { l: 'Immagine', w: '90px', v: function (s) { return s.img ? 'sì' : '—'; } }
+                    ]
+                }));
+        });
+    };
+    function deleteSanto(id, n) {
+        if (!confirm('Eliminare la scheda "' + n + '"?')) return;
+        commitJSON(SANTI, function (d) { d.santi = (d.santi || []).filter(function (s) { return s.id !== id; }); }, commitMsg('Elimina santo ' + id))
+            .then(function () { toast('Scheda eliminata.'); go('#/santi', true); }).catch(function (e) { toast(e.message, true); });
+    }
+    function editSanto(id) {
+        return getJSON(SANTI, true).then(function (d) {
+            var cur = id ? (d.santi || []).filter(function (s) { return s.id === id; })[0] : null;
+            if (id && !cur) throw new Error('Scheda non trovata.');
+            var obj = cur ? clone(cur) : {};
+            obj._id = id || '';
+            var titleIn = h('input', { class: 'title-input', type: 'text', placeholder: 'Nome (es. Sant\'Ambrogio)', required: true });
+            titleIn.value = obj.n || '';
+            var auto = !id;
+            var form = buildForm(SANTO_FIELDS, obj);
+            var idIn = form.querySelector('input[type=text]');
+            idIn.addEventListener('input', function () { auto = false; });
+            titleIn.addEventListener('input', function () {
+                obj.n = titleIn.value; onEdit();
+                if (auto) { obj._id = slug(titleIn.value.replace(/^(san|santa|santo|sant'|santi|sante|beato|beata|beati|beate)\s*/i, '')); idIn.value = obj._id; }
+            });
+            return editScreen({
+                title: id ? 'Modifica santo' : 'Nuovo santo', isNew: !id, backHash: '#/santi',
+                viewUrl: id ? SITE + 'santi.html#' + encodeURIComponent(id) : null,
+                main: [titleIn, h('div', { class: 'postbox' }, h('div', { class: 'inside' }, form))],
+                onDelete: id ? function () { deleteSanto(id, obj.n); } : null,
+                onSave: function () {
+                    var key = slug(obj._id);
+                    if (!key) throw new Error('Indica il codice della scheda.');
+                    if (!(obj.n || '').trim()) throw new Error('Indica il nome.');
+                    ['rom', 'amb'].forEach(function (k) {
+                        if (obj[k] && !/^(0[1-9]|1[0-2])-(0[1-9]|[12]\d|3[01])$/.test(obj[k].trim())) throw new Error('Data non valida: usa il formato MM-GG (es. 12-07).');
+                    });
+                    if (!obj.rom && !obj.amb) throw new Error('Indica almeno una data (rito romano o ambrosiano).');
+                    var out = prune(SANTO_FIELDS, clone(obj)); delete out._id;
+                    out.n = out.n.trim();
+                    return commitJSON(SANTI, function (data) {
+                        data.santi = data.santi || [];
+                        var i = data.santi.findIndex(function (s) { return s.id === id; });
+                        if (key !== id && data.santi.some(function (s) { return s.id === key; })) throw new Error('Esiste già un santo con codice "' + key + '".');
+                        var base = i !== -1 ? data.santi[i] : {};
+                        // campi gestiti dal modulo: si tolgono e si riscrivono; i campi *_en restano
+                        SANTO_FIELDS.forEach(function f(x) { if (x.fields) x.fields.forEach(f); else if (x.k) delete base[x.k]; });
+                        var rec = Object.assign({ id: key, n: out.n }, base, out, { id: key });
+                        if (i !== -1) data.santi[i] = rec; else data.santi.push(rec);
+                    }, commitMsg((id ? 'Aggiorna' : 'Nuovo') + ' santo: ' + out.n)).then(function () {
+                        go('#/santi/modifica?id=' + encodeURIComponent(key), true);
+                    });
+                }
+            });
+        });
+    }
 
     // ---------- Media ----------
     var MEDIA_DIR = 'assets/img/uploads';
