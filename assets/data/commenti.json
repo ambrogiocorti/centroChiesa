@@ -320,6 +320,14 @@
     "es-3": {
         "tema": "Il roveto ardente",
         "sintesi": "Mentre pascola il gregge, Mosè vede un roveto che brucia senza consumarsi. Dio gli parla, rivela il suo nome e lo manda a liberare il suo popolo schiavo in Egitto.",
+        "commento_bambini": [
+            "Mosè pascola le pecore sul monte e vede un cespuglio che brucia, ma non si consuma! Da lì Dio lo chiama: \"Mosè, Mosè!\". E Mosè si toglie i sandali, perché quel posto è santo.",
+            "Dio gli dice: \"Ho visto la sofferenza del mio popolo e sono sceso a liberarlo. Vai tu dal faraone\". Mosè ha paura, ma Dio promette: \"Io sarò con te\". E gli dice il suo nome: \"Io sono\"."
+        ],
+        "domande_bambini": [
+            "Che cosa vede Mosè sul monte?",
+            "Perché Mosè si toglie i sandali?"
+        ],
         "commento": [
             "Mosè si avvicina per curiosità e Dio lo chiama per nome. Spesso Dio ci raggiunge nelle cose di tutti i giorni, se abbiamo occhi per vedere.",
             "«Ho osservato la miseria del mio popolo, ho udito il suo grido». Dio non è lontano: vede chi soffre e decide di intervenire, e lo fa attraverso una persona.",
@@ -329,6 +337,17 @@
             "Dove potrebbe esserci un «roveto ardente» nella tua giornata?",
             "Di quale grido di aiuto ti accorgi intorno a te?",
             "Quali scuse usi quando ti viene chiesto qualcosa di difficile?"
+        ],
+        "commento_adulti": [
+            "Il roveto che arde senza consumarsi è simbolo di Dio che si fa presente senza distruggere la creatura: la tradizione vi ha visto un'immagine di Maria, che porta Dio restando vergine. Il fuoco è segno della santità divina; l'ordine di togliersi i sandali esprime riverenza (CCC 2777).",
+            "Dio si rivela come colui che vede, ascolta, conosce e \"scende\" per liberare: è il Dio dell'alleanza con i padri, non un principio astratto. La sua iniziativa precede la richiesta di Mosè (CCC 205; 2575).",
+            "La rivelazione del Nome, \"Io sono colui che sono\" (in ebraico YHWH), è uno dei vertici della Scrittura. Il Catechismo vi legge sia il mistero di Dio, che non si lascia definire, sia la sua presenza fedele: \"Io sono\" con voi (CCC 203-213). Gesù riprenderà questa formula: \"Prima che Abramo fosse, Io Sono\" (Gv 8,58).",
+            "Le obiezioni di Mosè (\"Chi sono io?\") esprimono la sproporzione tra la missione e le forze umane. La risposta di Dio non è una rassicurazione sulle capacità di Mosè, ma una promessa: \"Io sarò con te\". È la struttura di ogni vocazione."
+        ],
+        "domande_adulti": [
+            "Dove sono i \"roveti\" in cui Dio mi chiede di fermarmi e togliermi i sandali?",
+            "Che cosa significa per me pregare un Dio che si rivela come \"Io sono\"?",
+            "Nella mia vocazione, mi appoggio sulle mie capacità o sulla promessa \"Io sarò con te\"?"
         ],
         "tema_en": "The burning bush",
         "sintesi_en": "While tending the flock, Moses sees a bush that burns without being consumed. God speaks to him, reveals his name and sends him to free his people, enslaved in Egypt.",
@@ -15383,7 +15402,7 @@
         ],
         "commento_adulti": [
             "La prova a cui Giuseppe sottopone i fratelli non è vendetta ma pedagogia: deve verificare se sono cambiati, in particolare nei confronti di Beniamino, l'altro figlio di Rachele. La riconciliazione autentica richiede la verità.",
-            "Il riconoscimento della colpa (v. 21) avviene sotto la pressione della prova: la coscienza accusa e lega le sofferenze presenti al peccato passato. È l'inizio della contrizione (CCC 1451-1453). Ruben aggiunge: \"Ora ci si domanda conto del suo sangue\".",
+            "Il riconoscimento della colpa (v. 21) avviene sotto la pressione della prova: la coscienza accusa e lega le sofferenze presenti al peccato passato. È l'inizio della contrizione (CCC 1451-1453). Ruben aggiunge: \"Ecco, ora ci viene domandato conto del suo sangue\".",
             "Le lacrime di Giuseppe, ripetute nel racconto (42,24; 43,30; 45,2), rivelano un cuore che non si è indurito nonostante il torto subito.",
             "Il denaro nei sacchi trasforma un gesto di generosità in una fonte di paura: chi ha la coscienza turbata legge tutto come castigo. Giacobbe, ancora ferito, sembra prigioniero del lutto: \"Tutto ricade su di me\"."
         ],
@@ -15655,6 +15674,468 @@
             "Credo davvero al perdono di Dio o vivo ancora nella paura del castigo?",
             "Riesco a rinunciare alla vendetta lasciando a Dio il giudizio?",
             "In quale situazione della mia vita ho bisogno di credere che Dio trarrà il bene dal male?"
+        ]
+    },
+    "es-1": {
+        "tema": "Israele oppresso in Egitto",
+        "sintesi": "I discendenti di Giacobbe in Egitto \"prolificarono e crebbero, divennero numerosi e molto forti\". \"Allora sorse sull'Egitto un nuovo re, che non aveva conosciuto Giuseppe\". Temendo quel popolo numeroso, li costringe ai lavori forzati per costruire le città di Pitom e Ramses. \"Ma quanto più opprimevano il popolo, tanto più si moltiplicava\". Il faraone ordina alle levatrici ebree, Sifra e Pua, di uccidere i neonati maschi. \"Ma le levatrici temettero Dio\" e li lasciano vivere, dicendo al re che le donne ebree partoriscono prima del loro arrivo. Dio benedice le levatrici. Allora il faraone ordina a tutto il popolo: \"Gettate nel Nilo ogni figlio maschio che nascerà\".",
+        "commento_bambini": [
+            "Dopo la morte di Giuseppe arriva un nuovo re in Egitto, il faraone, che ha paura degli Israeliti e li fa diventare schiavi. Li obbliga a lavorare tantissimo.",
+            "Il faraone ordina perfino di far morire i bambini. Ma due donne coraggiose, Sifra e Pua, dicono di no, perché vogliono obbedire a Dio. Salvano tanti bambini!"
+        ],
+        "domande_bambini": [
+            "Come si chiamano le due donne coraggiose?",
+            "Perché non obbediscono al faraone?"
+        ],
+        "commento": [
+            "\"Un re che non aveva conosciuto Giuseppe\": quando si dimentica il bene ricevuto, nasce la paura dell'altro e poi l'oppressione.",
+            "Il faraone vede gli stranieri come una minaccia e cerca di eliminarli. È un meccanismo che si ripete nella storia.",
+            "Sifra e Pua sono due donne semplici che dicono no al potere più grande del mondo. Il coraggio inizia dalla coscienza."
+        ],
+        "domande": [
+            "Dove vedi oggi la paura dello straniero trasformarsi in oppressione?",
+            "Ti è mai capitato di dover dire no a un ordine ingiusto?",
+            "Che cosa ti insegnano le levatrici?"
+        ],
+        "commento_adulti": [
+            "Il libro dell'Esodo si apre collegandosi alla Genesi: la promessa di fecondità ad Abramo si è realizzata (\"il paese ne fu pieno\"), ma ora incontra l'opposizione del potere. La storia della salvezza è una storia di liberazione (CCC 1363; 2057).",
+            "Il faraone ragiona secondo la logica della paura e della sicurezza nazionale: prima l'asservimento, poi l'eliminazione dei neonati. È il primo genocidio descritto nella Bibbia, e la Scrittura mostra come Dio stia dalla parte degli oppressi.",
+            "Le levatrici \"temettero Dio\": il timore di Dio libera dal timore degli uomini. Sono il primo esempio biblico di obiezione di coscienza contro una legge ingiusta. La Chiesa insegna che non si deve obbedire a leggi che comandano ciò che è contrario alla legge morale (CCC 2242; EV 73-74; At 5,29).",
+            "La strage dei neonati sarà ripresa da Matteo nella figura di Erode (Mt 2,16): Mosè, salvato dalla strage, è figura di Gesù, nuovo Mosè. La difesa della vita nascente attraversa tutta la Scrittura."
+        ],
+        "domande_adulti": [
+            "Quali leggi o pratiche di oggi chiedono di scegliere tra il timore di Dio e quello degli uomini?",
+            "Come difendo concretamente la vita dei più deboli, a cominciare da quella nascente?",
+            "In quali dimenticanze della storia nascono le nuove oppressioni?"
+        ]
+    },
+    "es-2": {
+        "tema": "La nascita di Mosè",
+        "sintesi": "Una donna della tribù di Levi partorisce un figlio, \"vide che era bello e lo tenne nascosto per tre mesi\". Poi lo pone in un cestello di papiro spalmato di bitume tra i giunchi del Nilo, mentre la sorella osserva da lontano. La figlia del faraone lo trova, ne ha compassione, e la sorella propone una nutrice ebrea: la madre stessa. Cresciuto, il bambino è adottato dalla principessa, che lo chiama Mosè: \"Io l'ho tratto dalle acque!\". Da adulto Mosè vede un egiziano picchiare un ebreo e lo uccide. Il giorno dopo cerca di separare due ebrei che litigano, ma uno gli dice: \"Chi ti ha costituito capo e giudice su di noi?\". Mosè fugge nel paese di Madian. Presso un pozzo difende le figlie del sacerdote Ietro dai pastori, viene accolto e sposa Sipporà; nasce Ghersom. Intanto in Egitto \"il loro grido dalla schiavitù salì a Dio. Dio ascoltò... si ricordò della sua alleanza... Dio guardò... Dio se ne diede pensiero\".",
+        "commento_bambini": [
+            "Una mamma, per salvare il suo bambino, lo mette in una cesta sul fiume. La figlia del faraone lo trova e lo chiama Mosè. E la sorellina Maria (in ebraico Miriam) fa in modo che sia la sua vera mamma ad allattarlo!",
+            "Da grande Mosè vede i suoi fratelli soffrire. Poi deve scappare lontano. Ma Dio sente il grido degli Israeliti e si ricorda di loro."
+        ],
+        "domande_bambini": [
+            "Chi trova il piccolo Mosè nel fiume?",
+            "Che cosa fa Dio quando sente il grido del suo popolo?"
+        ],
+        "commento": [
+            "La salvezza comincia con delle donne: una madre coraggiosa, una sorella attenta, una principessa che si commuove. Anche la figlia del nemico può avere compassione.",
+            "Mosè sente l'ingiustizia e reagisce, ma con la violenza e da solo. Il suo primo tentativo di liberare il popolo fallisce.",
+            "Il capitolo finisce con quattro verbi di Dio: ascoltò, si ricordò, guardò, se ne diede pensiero. Dio non è indifferente."
+        ],
+        "domande": [
+            "Chi, nella tua vita, ti ha protetto come la sorella di Mosè?",
+            "Ti è mai capitato di voler sistemare un'ingiustizia nel modo sbagliato?",
+            "Che cosa vuol dire per te che Dio \"si dà pensiero\" di chi soffre?"
+        ],
+        "commento_adulti": [
+            "Il cestello (in ebraico tevah) è lo stesso termine usato per l'arca di Noè: Mosè è salvato dalle acque come Noè. Il futuro liberatore d'Israele nasce in una situazione di morte e sopravvive grazie a una rete di donne, una delle quali egiziana.",
+            "Mosè cresce alla corte egiziana, ma si riconosce fratello degli oppressi (Eb 11,24-26). Il suo gesto violento rivela un senso di giustizia ancora non purificato e un'iniziativa personale, non ancora una missione ricevuta da Dio (At 7,23-29).",
+            "L'esilio a Madian, il pozzo, il matrimonio con Sipporà richiamano la storia dei patriarchi. Il nome del figlio, Ghersom (\"forestiero là\"), esprime la condizione di Mosè, prima di diventare la guida di un popolo forestiero.",
+            "I vv. 23-25 sono il cardine del libro: il grido degli oppressi sale a Dio, e Dio risponde in virtù della sua alleanza. Il Catechismo cita questo grido tra i peccati che \"gridano verso il cielo\" (CCC 1867; 2057)."
+        ],
+        "domande_adulti": [
+            "Riconosco le \"reti di donne e uomini giusti\" attraverso cui Dio protegge la vita?",
+            "Il mio senso di giustizia è purificato dalla preghiera o resta impulsivo?",
+            "Sento anch'io il grido degli oppressi che sale a Dio?"
+        ]
+    },
+    "es-4": {
+        "tema": "I segni e il ritorno di Mosè",
+        "sintesi": "Mosè obietta: \"Non mi crederanno\". Dio gli dà tre segni: il bastone che diventa serpente, la mano che diventa lebbrosa e guarisce, l'acqua del Nilo che diventa sangue. Mosè insiste: \"io non sono un buon parlatore\". \"Chi ha dato una bocca all'uomo?... Ora va'! Io sarò con la tua bocca\". Mosè chiede ancora di mandare qualcun altro, e il Signore, adirato, gli affianca il fratello Aronne come portavoce. Mosè prende congedo da Ietro e parte per l'Egitto con moglie e figli. Dio lo avverte: il faraone avrà il cuore ostinato; Mosè dovrà dire: \"Israele è il mio figlio primogenito\". Durante il viaggio, in un misterioso episodio, il Signore aggredisce Mosè; Sipporà circoncide il figlio e il pericolo cessa. Aronne gli va incontro al monte di Dio. In Egitto radunano gli anziani, compiono i segni, e \"il popolo credette\": si inginocchiano e si prostrano.",
+        "commento_bambini": [
+            "Mosè ha paura che nessuno gli creda e dice a Dio: \"Non so parlare bene!\". Dio gli dà dei segni speciali, come un bastone che diventa serpente.",
+            "E gli dà un aiutante: suo fratello Aronne, che parlerà per lui. Quando Dio ci chiede qualcosa, ci dà anche l'aiuto e le persone giuste per farlo!"
+        ],
+        "domande_bambini": [
+            "Di che cosa ha paura Mosè?",
+            "Chi aiuta Mosè?"
+        ],
+        "commento": [
+            "Mosè trova una scusa dopo l'altra: non mi crederanno, non so parlare, manda un altro. Ci assomiglia quando Dio ci chiede qualcosa di grande.",
+            "Dio non si arrende: \"Io sarò con la tua bocca\". Le nostre debolezze non sono un ostacolo per lui.",
+            "Dio dà a Mosè un fratello come aiuto. Nessuno è chiamato a fare tutto da solo."
+        ],
+        "domande": [
+            "Quali scuse usi quando ti viene chiesto qualcosa di impegnativo?",
+            "Quale tua debolezza Dio potrebbe usare?",
+            "Chi è il tuo \"Aronne\", la persona che ti sostiene?"
+        ],
+        "commento_adulti": [
+            "Le cinque obiezioni di Mosè (cap. 3-4) formano un vero dialogo vocazionale. Dio risponde con segni, con la promessa della sua presenza e con l'aiuto di un fratello. La vocazione è sempre ecclesiale, mai solitaria.",
+            "\"Io sarò con la tua bocca\": la forza del profeta non viene dalla sua eloquenza (cfr. Ger 1,6-9; 1Cor 2,1-5). Dio sceglie ciò che è debole per confondere i forti.",
+            "\"Israele è il mio figlio primogenito\" (v. 22) è un'affermazione decisiva: la relazione tra Dio e il suo popolo è filiale. Questa filiazione si compirà in Cristo e in coloro che in lui diventano figli (CCC 238; 441).",
+            "L'episodio notturno dei vv. 24-26 è uno dei più oscuri della Bibbia. Sembra legato all'obbligo della circoncisione, segno dell'alleanza, trascurato da Mosè: chi guiderà il popolo dell'alleanza deve prima esserne lui stesso segnato. Sipporà, una straniera, interviene e salva."
+        ],
+        "domande_adulti": [
+            "Riconosco nelle mie obiezioni a Dio delle forme di paura o di resistenza?",
+            "Vivo la mia vocazione come un compito solitario o condiviso con altri?",
+            "Che cosa significa per me appartenere a un popolo che Dio chiama \"mio figlio primogenito\"?"
+        ]
+    },
+    "es-5": {
+        "tema": "Il faraone indurisce l'oppressione",
+        "sintesi": "Mosè e Aronne si presentano al faraone: \"Così dice il Signore, il Dio d'Israele: Lascia partire il mio popolo, perché mi celebri una festa nel deserto!\". Il faraone risponde: \"Chi è il Signore, perché io debba ascoltare la sua voce?... Non conosco il Signore\". Accusa il popolo di pigrizia e ordina ai sorveglianti di non fornire più la paglia per i mattoni: gli Israeliti dovranno procurarsela da soli, producendo lo stesso numero di mattoni. Gli scribi israeliti vengono bastonati e protestano dal faraone, che li tratta da fannulloni. Uscendo incontrano Mosè e Aronne e li accusano: \"ci avete resi odiosi agli occhi del faraone\". Mosè si rivolge al Signore: \"Perché hai maltrattato questo popolo? Perché dunque mi hai inviato?... tu non hai per nulla liberato il tuo popolo!\".",
+        "commento_bambini": [
+            "Mosè chiede al faraone di lasciar andare il popolo. Ma il faraone si arrabbia e li fa lavorare ancora di più: ora devono anche cercarsi la paglia per fare i mattoni!",
+            "Il popolo se la prende con Mosè, e Mosè si lamenta con Dio: \"Perché mi hai mandato?\". Anche Mosè era scoraggiato. Possiamo dire tutto a Dio, anche quando siamo delusi."
+        ],
+        "domande_bambini": [
+            "Che cosa risponde il faraone a Mosè?",
+            "Che cosa fai quando sei scoraggiato?"
+        ],
+        "commento": [
+            "\"Non conosco il Signore\": il faraone si considera un dio e non riconosce nessuno sopra di sé. Il potere assoluto non sopporta Dio.",
+            "Il primo risultato della missione di Mosè è un peggioramento. A volte, quando si comincia a fare il bene, le cose sembrano andare peggio.",
+            "Mosè porta la sua frustrazione davanti a Dio. Anche il lamento è una forma di preghiera."
+        ],
+        "domande": [
+            "Ti è mai capitato che fare la cosa giusta ti creasse più problemi?",
+            "Come reagisci quando chi volevi aiutare ti accusa?",
+            "Riesci a dire a Dio la tua delusione?"
+        ],
+        "commento_adulti": [
+            "La richiesta di Mosè è anzitutto cultuale: \"perché mi celebri una festa\". La liberazione d'Israele ha come scopo il servizio di Dio, cioè il culto e l'alleanza. Il servizio al faraone e il servizio a Dio sono incompatibili (CCC 2057; Mt 6,24).",
+            "\"Chi è il Signore?\" è la domanda che guida i capitoli delle piaghe: il faraone e tutto l'Egitto dovranno \"conoscere che io sono il Signore\" (7,5). Il conflitto è teologico prima che politico.",
+            "Il faraone usa la strategia classica dell'oppressione: aumentare il carico per impedire la riflessione e dividere gli oppressi dai loro capi. Il popolo si rivolta contro Mosè anziché contro il tiranno.",
+            "Il lamento di Mosè (vv. 22-23) appartiene alla grande tradizione della preghiera biblica di protesta (cfr. Sal 44; Ger 20). Dio non lo rimprovera, ma risponde rivelandosi di nuovo (cap. 6). La fede matura attraverso le crisi (CCC 2734-2737)."
+        ],
+        "domande_adulti": [
+            "A quali \"faraoni\" della mia vita, lavoro, consumi, ritmi, sto servendo invece di servire Dio?",
+            "Quando una buona iniziativa sembra fallire, persevero o mi scoraggio?",
+            "Ho imparato a portare a Dio anche la protesta e il lamento?"
+        ]
+    },
+    "es-6": {
+        "tema": "Io sono il Signore",
+        "sintesi": "Il Signore risponde a Mosè: \"Ora vedrai quello che sto per fare al faraone\". \"Io sono il Signore! Sono apparso ad Abramo, a Isacco, a Giacobbe come Dio l'Onnipotente, ma non ho fatto conoscere loro il mio nome di Signore\". Ricorda l'alleanza e il lamento ascoltato, e promette con sette verbi: \"Vi sottrarrò ai lavori forzati... vi libererò... vi riscatterò con braccio teso... Vi prenderò come mio popolo e diventerò il vostro Dio... vi farò entrare nella terra... ve la darò in possesso\". Mosè riferisce agli Israeliti, \"ma essi non lo ascoltarono, perché erano stremati dalla dura schiavitù\". Dio lo manda di nuovo dal faraone, e Mosè obietta: \"io ho le labbra incirconcise\". Segue la genealogia di Ruben, Simeone e Levi, fino ad Aronne e Mosè, figli di Amram e Iochebed.",
+        "commento_bambini": [
+            "Dio dice a Mosè: \"Io sono il Signore! Libererò il mio popolo e sarò il vostro Dio\". Sono promesse bellissime.",
+            "Ma gli Israeliti sono così stanchi e tristi che non riescono ad ascoltare. Quando qualcuno è molto stanco, ha bisogno prima di tutto di tanto affetto e pazienza."
+        ],
+        "domande_bambini": [
+            "Che cosa promette Dio al suo popolo?",
+            "Come puoi aiutare qualcuno che è molto stanco o triste?"
+        ],
+        "commento": [
+            "Dio rilancia la sua promessa con sette verbi pieni di forza: sottrarre, liberare, riscattare, prendere, essere, far entrare, dare. È lui che agisce.",
+            "Il popolo non ascolta, non per cattiveria, ma perché è distrutto dalla fatica. La sofferenza può chiudere le orecchie anche alle buone notizie.",
+            "La genealogia ricorda che Mosè e Aronne vengono da una famiglia concreta: Dio sceglie persone con una storia, non eroi senza radici."
+        ],
+        "domande": [
+            "Ti è mai successo di essere così stanco da non riuscire ad ascoltare una parola di speranza?",
+            "Quale dei sette verbi di Dio senti più vicino a te?",
+            "Che cosa ti dice il fatto che Dio sceglie persone normali?"
+        ],
+        "commento_adulti": [
+            "Il capitolo è un secondo racconto della vocazione di Mosè, di tradizione sacerdotale. Dio si presenta con il nome YHWH, \"il Signore\", e collega la rivelazione del Nome all'evento della liberazione: Israele conoscerà chi è Dio sperimentando ciò che fa (CCC 206-207).",
+            "Le promesse dei vv. 6-8 sono all'origine della liturgia pasquale ebraica (i quattro calici della cena di Pasqua corrispondono ai verbi \"sottrarrò, libererò, riscatterò, prenderò\"). Il verbo \"riscattare\" (gaal) descrive Dio come il parente che riscatta: un'immagine che il Nuovo Testamento applica a Cristo (1Pt 1,18-19).",
+            "\"Non lo ascoltarono, perché erano stremati\": la sofferenza estrema può impedire l'accoglienza della Parola. La Chiesa sa che l'annuncio del Vangelo va unito alla promozione umana e alla liberazione dall'oppressione (EN 31; CCC 2443-2448).",
+            "Le \"labbra incirconcise\" di Mosè esprimono la sua inadeguatezza. La genealogia inserita qui fonda il sacerdozio di Aronne e la legittimità dei mediatori nella storia del popolo."
+        ],
+        "domande_adulti": [
+            "Conosco Dio per sentito dire o per averlo sperimentato come Liberatore?",
+            "Come annuncio la speranza a chi è \"stremato\", senza parole vuote?",
+            "In che senso Cristo è il mio \"riscattatore\"?"
+        ]
+    },
+    "es-7": {
+        "tema": "La prima piaga: l'acqua in sangue",
+        "sintesi": "Il Signore dice a Mosè: \"io ti ho posto a far le veci di Dio di fronte al faraone: Aronne, tuo fratello, sarà il tuo profeta\". Annuncia che indurirà il cuore del faraone e moltiplicherà i suoi segni, \"Allora gli Egiziani sapranno che io sono il Signore\". Mosè ha ottant'anni, Aronne ottantatré. Davanti al faraone, il bastone di Aronne diventa serpente; i maghi egiziani fanno lo stesso, \"ma il bastone di Aronne inghiottì i loro bastoni\". Poi, sulla riva del Nilo, Aronne percuote le acque: \"Tutte le acque che erano nel Nilo si mutarono in sangue\"; i pesci muoiono e l'acqua diventa imbevibile. I maghi riproducono il prodigio, e \"il cuore del faraone si ostinò\". Gli Egiziani scavano intorno al Nilo per trovare acqua da bere. Passano sette giorni.",
+        "commento_bambini": [
+            "Mosè e Aronne vanno dal faraone con il bastone di Dio. Il bastone diventa serpente e mangia i serpenti dei maghi egiziani!",
+            "Poi l'acqua del grande fiume Nilo diventa rossa come il sangue. È il primo segno, la prima \"piaga\". Ma il faraone non vuole ascoltare: ha il cuore duro come una pietra."
+        ],
+        "domande_bambini": [
+            "Che cosa succede all'acqua del Nilo?",
+            "Che cosa vuol dire avere il \"cuore duro\"?"
+        ],
+        "commento": [
+            "Comincia una sfida tra il Dio d'Israele e i poteri dell'Egitto. I maghi riescono a imitare i primi segni, ma il bastone di Aronne li inghiotte.",
+            "Il Nilo era la fonte della vita dell'Egitto, venerato come un dio. Ora diventa sangue: ciò che si idolatra può trasformarsi in morte.",
+            "Il faraone vede, ma non vuole capire. Il problema non è la mancanza di prove, ma il cuore chiuso."
+        ],
+        "domande": [
+            "Quali \"Nilo\" della nostra società vengono trattati come idoli?",
+            "Ti è mai capitato di non voler vedere una verità evidente?",
+            "Che cosa ammorbidisce un cuore duro?"
+        ],
+        "commento_adulti": [
+            "Le piaghe sono chiamate \"segni e prodigi\": il loro scopo è rivelare chi è il Signore, agli Egiziani e agli Israeliti (7,5; 10,2). Molte colpiscono realtà divinizzate dall'Egitto: il Nilo, gli animali sacri, il sole. È un giudizio \"contro tutti gli dèi dell'Egitto\" (12,12).",
+            "L'indurimento del cuore del faraone è descritto in tre modi: il faraone indurisce il suo cuore, il cuore \"si ostina\", Dio lo indurisce. La tradizione cattolica legge queste espressioni senza negare la libertà umana: Dio permette che il peccatore si chiuda e lascia che la sua ostinazione produca le sue conseguenze (CCC 311; 600; Rm 9,17-18).",
+            "I maghi riescono a imitare i primi segni: il male può contraffare le opere di Dio (cfr. 2Ts 2,9; Ap 13,13), ma non può superarle. Il bastone che inghiotte gli altri annuncia la vittoria finale.",
+            "L'acqua mutata in sangue sarà rovesciata da un altro segno: a Cana l'acqua diventa vino, primo segno di Gesù (Gv 2,1-11), e dal costato di Cristo usciranno sangue e acqua per la vita (Gv 19,34)."
+        ],
+        "domande_adulti": [
+            "Quali idoli del mio tempo rischiano di trasformarsi in fonti di morte?",
+            "Come vivo la tensione tra la mia libertà e la grazia di Dio quando il mio cuore si chiude?",
+            "So distinguere le opere di Dio dalle loro contraffazioni?"
+        ]
+    },
+    "es-8": {
+        "tema": "Rane, zanzare e mosconi",
+        "sintesi": "Il Signore manda Mosè dal faraone: \"Lascia partire il mio popolo\". Al rifiuto, Aronne stende il bastone e le rane invadono l'Egitto, le case, i letti, i forni. I maghi fanno lo stesso. Il faraone chiede a Mosè di pregare perché le rane se ne vadano, promettendo di lasciar partire il popolo; Mosè prega, le rane muoiono, ma il faraone si ostina. Aronne percuote la polvere ed essa diventa zanzare: questa volta i maghi non riescono e dicono al faraone: \"È il dito di Dio!\", ma lui non ascolta. Poi i mosconi invadono l'Egitto, tranne la terra di Gosen, dove abita Israele: \"così saprai che io sono il Signore in mezzo alla terra!\". Il faraone propone di sacrificare in Egitto, poi di andare non lontano; Mosè prega e i mosconi spariscono. \"Ma il faraone si ostinò anche questa volta e non lasciò partire il popolo\".",
+        "commento_bambini": [
+            "Arrivano tantissime rane, nelle case, nei letti e perfino nei forni! Poi zanzare dappertutto e mosconi fastidiosi. Ma nella terra dove vivono gli Israeliti i mosconi non ci sono.",
+            "Ogni volta il faraone promette di lasciar partire il popolo, ma poi cambia idea. Mantenere le promesse è importante!"
+        ],
+        "domande_bambini": [
+            "Quali animali arrivano in Egitto?",
+            "Ti è mai capitato di promettere qualcosa e poi non farlo?"
+        ],
+        "commento": [
+            "Il faraone promette quando ha paura e si rimangia la parola quando il problema passa. Una conversione dettata solo dalla paura non dura.",
+            "I maghi a un certo punto si arrendono: \"È il dito di Dio!\". Anche chi è contro Dio può riconoscerlo, ma il faraone non vuole.",
+            "Il faraone cerca compromessi: andate, ma non lontano. Il male non chiede sempre tutto; spesso si accontenta di una libertà a metà."
+        ],
+        "domande": [
+            "Quando hai fatto promesse a Dio solo perché eri nei guai?",
+            "Quali \"compromessi\" ti propone il male per non lasciarti libero davvero?",
+            "Che cosa ti serve per riconoscere \"il dito di Dio\" nella tua vita?"
+        ],
+        "commento_adulti": [
+            "Le piaghe si succedono con una progressione: i maghi imitano le prime due, falliscono con la terza e confessano \"il dito di Dio\" (cfr. Lc 11,20, dove Gesù scaccia i demoni \"con il dito di Dio\"). Da qui in poi appare anche la distinzione tra Egitto e Gosen: Dio protegge il suo popolo.",
+            "Il faraone alterna promesse e ritrattazioni: è il ritratto di una falsa conversione, motivata dalla paura della pena e non dall'amore della verità. La Chiesa distingue tra contrizione perfetta e imperfetta: anche la paura può essere un inizio, se apre a un vero cambiamento (CCC 1452-1453).",
+            "I compromessi proposti dal faraone (sacrificate qui, non andate lontano, solo gli uomini, senza il bestiame) mostrano la tattica del male che concede libertà parziali per mantenere il controllo. Mosè non accetta: il servizio di Dio richiede tutta la vita.",
+            "Mosè prega per il faraone ogni volta che glielo chiede: l'intercessione non dipende dalla sincerità dell'altro."
+        ],
+        "domande_adulti": [
+            "La mia conversione nasce dall'amore o solo dalla paura delle conseguenze?",
+            "Quali compromessi accetto per non lasciare del tutto il mio \"Egitto\"?",
+            "So pregare anche per chi mi ostacola, come Mosè per il faraone?"
+        ]
+    },
+    "es-9": {
+        "tema": "Peste, ulcere e grandine",
+        "sintesi": "Il Signore colpisce con la peste il bestiame degli Egiziani, ma non quello degli Israeliti; il faraone si informa, ma resta ostinato. Mosè getta in aria fuliggine di fornace e sugli uomini e sugli animali spuntano ulcere; nemmeno i maghi possono stare davanti a Mosè. Il Signore manda a dire al faraone: \"per questo ti ho lasciato sussistere, per dimostrarti la mia potenza e per divulgare il mio nome in tutta la terra\". Annuncia una grandine come non si è mai vista: alcuni ministri del faraone, che temono la parola del Signore, mettono al riparo servi e bestiame. La grandine con fuoco devasta l'Egitto, tranne Gosen. Il faraone confessa: \"Questa volta ho peccato: il Signore è il giusto; io e il mio popolo siamo colpevoli\". Mosè prega e la grandine cessa, ma il faraone \"continuò a peccare e si ostinò\".",
+        "commento_bambini": [
+            "Arrivano altre piaghe: gli animali degli Egiziani si ammalano, le persone hanno brutte piaghe sulla pelle e poi cade una grandine fortissima.",
+            "Il faraone dice: \"Ho sbagliato!\". Ma appena smette la grandine, ricomincia come prima. Chiedere scusa vuol dire anche cambiare davvero."
+        ],
+        "domande_bambini": [
+            "Che cosa dice il faraone quando ha paura della grandine?",
+            "Che cosa vuol dire chiedere scusa davvero?"
+        ],
+        "commento": [
+            "Alcuni ministri del faraone ascoltano la parola di Dio e mettono al riparo i loro servi. Anche dentro un sistema chiuso, qualcuno può scegliere diversamente.",
+            "\"Ho peccato: il Signore è il giusto\": il faraone dice le parole giuste, ma il suo cuore non cambia. Le parole senza decisione non bastano.",
+            "Più il faraone si ostina, più le conseguenze diventano gravi. Il rifiuto ripetuto rende sempre più difficile tornare indietro."
+        ],
+        "domande": [
+            "Ti è capitato di essere \"diverso\" in un gruppo che sbagliava?",
+            "Qual è la differenza tra dire \"ho sbagliato\" e cambiare?",
+            "Perché ostinarsi nel male rende sempre più difficile uscirne?"
+        ],
+        "commento_adulti": [
+            "Le piaghe colpiscono progressivamente beni, corpi e raccolti: la creazione stessa si ribella contro chi si oppone al Creatore. Il libro della Sapienza rileggerà le piaghe mostrando che \"con quelle stesse cose con cui uno pecca, con esse è punito\" (Sap 11,16).",
+            "Il v. 16 è citato da Paolo (Rm 9,17) per affermare la sovranità di Dio nella storia. La Chiesa insegna che Dio non predestina nessuno al male, ma permette il male rispettando la libertà e lo fa servire al suo disegno (CCC 600; 1037).",
+            "Il gruppo dei ministri che \"temono la parola del Signore\" (v. 20) mostra che la salvezza non è riservata etnicamente: chiunque ascolta può essere protetto. Molti Egiziani usciranno poi con Israele (12,38).",
+            "La confessione del faraone (v. 27) è formalmente impeccabile, ma non porta a un cambiamento: il pentimento autentico comporta il proposito di non peccare più (CCC 1451). L'ostinazione nel peccato, rifiutando la grazia, è il cammino che può portare all'indurimento definitivo (CCC 1864)."
+        ],
+        "domande_adulti": [
+            "Come leggo, alla luce della fede, le conseguenze che il peccato produce nella vita e nel creato?",
+            "Le mie confessioni sono accompagnate da un vero proposito?",
+            "In quali ambienti sono chiamato a \"temere la parola del Signore\" contro corrente?"
+        ]
+    },
+    "es-10": {
+        "tema": "Cavallette e tenebre",
+        "sintesi": "Il Signore dice a Mosè che ha indurito il cuore del faraone \"perché tu possa raccontare e fissare nella memoria di tuo figlio e del figlio di tuo figlio\" i segni compiuti, \"così saprete che io sono il Signore!\". Mosè annuncia le cavallette. I ministri supplicano il faraone: \"Non sai ancora che l'Egitto va in rovina?\". Il faraone propone di far partire solo gli uomini, poi caccia Mosè. Le cavallette coprono la terra e divorano ogni verde rimasto dopo la grandine. Il faraone chiama in fretta Mosè: \"Ho peccato... perdonate il mio peccato anche questa volta\"; un vento le porta nel Mar Rosso, ma il faraone si ostina. Poi tenebre fitte per tre giorni: \"Non si vedevano più l'un l'altro... Ma per tutti gli Israeliti c'era luce là dove abitavano\". Il faraone concede di partire con i bambini ma senza il bestiame; Mosè rifiuta. Il faraone lo minaccia: \"Nel giorno in cui vedrai il mio volto, morirai!\".",
+        "commento_bambini": [
+            "Arrivano milioni di cavallette che mangiano tutte le piante. Poi per tre giorni c'è un buio così fitto che nessuno vede niente.",
+            "Ma dove abitano gli Israeliti c'è la luce! Dio è luce per il suo popolo. E tutte queste storie vanno raccontate ai bambini, perché non dimentichino quello che Dio ha fatto."
+        ],
+        "domande_bambini": [
+            "Dove c'è luce durante il buio?",
+            "Chi ti racconta le storie della Bibbia?"
+        ],
+        "commento": [
+            "Dio vuole che questi fatti siano raccontati ai figli e ai nipoti. La fede si trasmette attraverso il racconto in famiglia.",
+            "Le tenebre sono così fitte che nessuno vede l'altro: è l'immagine di un mondo chiuso in sé stesso. In mezzo, Israele ha la luce.",
+            "Il faraone continua a trattare, ma Mosè non cede: \"Non resterà neppure un'unghia\". La libertà non si negozia a pezzi."
+        ],
+        "domande": [
+            "Chi ti ha raccontato la fede? Che cosa racconteresti tu?",
+            "Quando hai sentito di avere \"luce\" mentre intorno era buio?",
+            "Su quali cose non sei disposto a negoziare?"
+        ],
+        "commento_adulti": [
+            "Il v. 2 rivela uno scopo delle piaghe: diventare memoria trasmessa di generazione in generazione. La catechesi familiare è il primo luogo della trasmissione della fede (CCC 2223-2226; 2685).",
+            "Le tenebre colpiscono Ra, il dio sole, vertice del pantheon egiziano. \"Per gli Israeliti c'era luce\": il libro della Sapienza commenta che i figli di Dio avevano una luce splendida, mentre gli Egiziani erano prigionieri di una notte che veniva dagli inferi (Sap 17-18).",
+            "Le trattative sempre più strette mostrano il faraone che cerca di trattenere almeno una parte (gli uomini, i bambini, il bestiame). Mosè risponde che tutto deve partire, perché non sanno con che cosa dovranno servire il Signore: il culto coinvolge tutta la vita e tutti i beni (Rm 12,1).",
+            "La minaccia finale, \"Nel giorno in cui vedrai il mio volto, morirai!\", si rovescia: sarà il primogenito del faraone a morire. La rottura diventa definitiva."
+        ],
+        "domande_adulti": [
+            "Racconto ai miei figli o nipoti le opere di Dio nella mia vita?",
+            "Che cosa significa per me essere \"luce\" in un ambiente di tenebre?",
+            "Quale parte della mia vita cerco ancora di trattenere invece di offrirla tutta?"
+        ]
+    },
+    "es-11": {
+        "tema": "L'annuncio dell'ultima piaga",
+        "sintesi": "Il Signore dice a Mosè: \"Ancora una piaga manderò contro il faraone e l'Egitto; dopo di che egli vi lascerà partire\". Chiede che gli Israeliti domandino ai vicini oggetti d'argento e d'oro; il Signore fa trovare favore al popolo presso gli Egiziani, e Mosè è molto stimato in Egitto. Mosè annuncia: \"Verso la metà della notte io uscirò attraverso l'Egitto: morirà ogni primogenito nella terra d'Egitto, dal primogenito del faraone che siede sul trono fino al primogenito della schiava che sta dietro la mola\". Ci sarà un grande grido in tutto l'Egitto, \"ma contro tutti gli Israeliti neppure un cane punterà la lingua\". Mosè esce dal faraone \"pieno d'ira\". Il Signore aveva detto: \"Il faraone non vi darà ascolto, perché si moltiplichino i miei prodigi\".",
+        "commento_bambini": [
+            "Dio annuncia l'ultima piaga, la più terribile: in Egitto moriranno i figli maggiori. Il faraone ha detto no tante volte, e ora arriva un grande dolore.",
+            "Ma Dio vuole salvare il suo popolo. È una pagina difficile e triste, che ci ricorda quanto è importante ascoltare Dio quando ci chiama."
+        ],
+        "domande_bambini": [
+            "Quante volte il faraone ha detto di no?",
+            "Perché è importante ascoltare quando qualcuno ci avverte di un pericolo?"
+        ],
+        "commento": [
+            "Il faraone aveva fatto morire i figli degli Ebrei (cap. 1). Ora la morte colpisce i figli dell'Egitto. Il male che si semina torna indietro.",
+            "Il pensiero dei bambini innocenti egiziani ci turba, e deve turbarci. La Bibbia non nasconde il prezzo dell'ostinazione dei potenti.",
+            "Gli Israeliti, prima schiavi disprezzati, ora sono stimati e ricevono doni: Dio rovescia la situazione."
+        ],
+        "domande": [
+            "Che cosa provi davanti a questa pagina così dura?",
+            "In che modo le scelte dei potenti ricadono sugli innocenti?",
+            "Hai visto situazioni ribaltarsi a favore di chi era disprezzato?"
+        ],
+        "commento_adulti": [
+            "L'ultima piaga corrisponde al decreto del faraone contro i neonati ebrei (1,22) e alla dichiarazione \"Israele è il mio figlio primogenito\" (4,22-23): chi colpisce il primogenito di Dio vedrà colpito il proprio. È una logica di giustizia retributiva tipica dell'Antico Testamento.",
+            "Il testo resta difficile per la sensibilità cristiana. La Chiesa insegna a leggere l'Antico Testamento nella sua pedagogia progressiva, alla luce di Cristo (DV 15-16; CCC 122). Il Nuovo Testamento rovescia la prospettiva: è il Figlio primogenito di Dio a morire, per la vita di tutti, anche dei nemici (Rm 5,10; Col 1,18).",
+            "La richiesta di oggetti preziosi (cfr. 3,21-22; 12,35-36) è stata letta come giusto salario dopo anni di lavoro forzato. I Padri, come Origene e Agostino, l'hanno interpretata come l'uso cristiano delle ricchezze della cultura pagana, \"l'oro degli Egiziani\".",
+            "Il contrasto tra il grande grido d'Egitto e il silenzio in Israele (\"neppure un cane\") prepara la notte di Pasqua: la distinzione tra i due popoli non dipende dai meriti, ma dal segno del sangue (12,13)."
+        ],
+        "domande_adulti": [
+            "Come leggo le pagine violente dell'Antico Testamento alla luce del Figlio primogenito morto per tutti?",
+            "Che cosa significa per me \"spogliare gli Egiziani\", valorizzare ciò che di buono c'è nella cultura del mio tempo?",
+            "Riconosco che la mia salvezza dipende dal sangue di Cristo e non dai miei meriti?"
+        ]
+    },
+    "es-12": {
+        "tema": "La Pasqua del Signore",
+        "sintesi": "Il Signore istituisce la Pasqua: \"Questo mese sarà per voi l'inizio dei mesi\". Il dieci del mese ogni famiglia prenda un agnello \"senza difetto, maschio, nato nell'anno\", lo immoli al tramonto del quattordici, ne metta il sangue sugli stipiti e sull'architrave delle case, e ne mangi la carne arrostita con pane azzimo ed erbe amare. \"Lo mangerete con i fianchi cinti, i sandali ai piedi, il bastone in mano... È la Pasqua del Signore!\". \"Io vedrò il sangue e passerò oltre\". \"Questo giorno sarà per voi un memoriale\", da celebrare per sempre con sette giorni di azzimi. Quando i figli chiederanno il significato del rito, i genitori risponderanno: \"È il sacrificio della Pasqua per il Signore, il quale è passato oltre le case degli Israeliti\". A mezzanotte il Signore colpisce i primogeniti d'Egitto; si leva un grande grido. Il faraone chiama Mosè e Aronne di notte: \"Andatevene!\". Gli Israeliti partono da Ramses con le pasta non ancora lievitata, seicentomila uomini e una massa di gente mista. \"Notte di veglia fu questa per il Signore\". Dell'agnello \"non ne spezzerete alcun osso\".",
+        "commento_bambini": [
+            "Dio dice agli Israeliti di preparare una cena speciale: un agnello, pane senza lievito e erbe amare. Mettono il sangue dell'agnello sulla porta di casa, e così sono salvi.",
+            "Questa cena si chiama Pasqua, che vuol dire \"passaggio\": Dio passa e libera il suo popolo! Per noi cristiani, Gesù è il vero Agnello che ci salva, e a Pasqua festeggiamo la sua risurrezione."
+        ],
+        "domande_bambini": [
+            "Che cosa mangiano gli Israeliti nella cena di Pasqua?",
+            "Chi è per noi l'Agnello di Dio?"
+        ],
+        "commento": [
+            "La liberazione comincia con una cena in famiglia. Prima di partire, il popolo celebra: la fede si vive insieme, attorno a una tavola.",
+            "Si mangia in piedi, vestiti per il viaggio, in fretta: la Pasqua è la festa di chi è pronto a partire, a lasciare la schiavitù.",
+            "\"Quando i vostri figli vi chiederanno...\": la Pasqua è pensata per essere raccontata ai giovani. La fede passa attraverso le domande."
+        ],
+        "domande": [
+            "Da quali schiavitù vorresti \"passare\" alla libertà?",
+            "Sei pronto a partire quando Dio ti chiama, o ti senti troppo comodo?",
+            "Quali domande sulla fede vorresti fare a chi è più grande di te?"
+        ],
+        "commento_adulti": [
+            "La Pasqua è il centro della fede d'Israele e la chiave del Nuovo Testamento. È un \"memoriale\" (zikkaron): non un semplice ricordo, ma la ripresentazione efficace dell'evento a ogni generazione (CCC 1363). Ogni ebreo, dice la tradizione, deve considerarsi come se fosse uscito lui stesso dall'Egitto.",
+            "Gesù celebra la sua Pasqua nel contesto della cena pasquale e ne cambia il significato: il pane e il vino diventano il suo Corpo e il suo Sangue, memoriale della nuova alleanza (Lc 22,15-20; CCC 1339-1340). \"Cristo, nostra Pasqua, è stato immolato\" (1Cor 5,7).",
+            "Giovanni presenta Gesù come l'Agnello senza difetto, morto nell'ora in cui si immolavano gli agnelli, a cui \"non sarà spezzato alcun osso\" (Gv 19,36; cfr. Es 12,46). Il sangue sugli stipiti è figura del sangue di Cristo che salva (1Pt 1,19; CCC 608).",
+            "La \"notte di veglia\" (v. 42) è all'origine della Veglia pasquale, \"madre di tutte le veglie\" (sant'Agostino), in cui la Chiesa legge proprio questo racconto e celebra il passaggio di Cristo dalla morte alla vita e il Battesimo dei nuovi cristiani (CCC 1217; 1168)."
+        ],
+        "domande_adulti": [
+            "Vivo l'Eucaristia come memoriale che rende presente la Pasqua di Cristo?",
+            "Partecipo alla Veglia pasquale come centro dell'anno liturgico?",
+            "Come rispondo alle domande dei giovani sul \"significato del rito\"?"
+        ]
+    },
+    "es-13": {
+        "tema": "La colonna di nube e di fuoco",
+        "sintesi": "Il Signore dice: \"Consacrami ogni primogenito\". Mosè dice al popolo: \"Ricòrdati di questo giorno, nel quale siete usciti dall'Egitto, dalla dimora di schiavitù\": nella terra promessa celebreranno ogni anno la festa degli azzimi. \"In quel giorno tu spiegherai a tuo figlio: È a causa di quanto ha fatto il Signore per me, quando sono uscito dall'Egitto\". Sarà come \"segno sulla tua mano e memoriale fra i tuoi occhi\". Ogni primogenito degli uomini sarà riscattato. Dio non conduce il popolo per la strada più breve, quella dei Filistei, \"perché Dio pensava: Che il popolo non si penta alla vista della guerra\", ma per la via del deserto verso il Mar Rosso. Mosè porta con sé le ossa di Giuseppe. \"Il Signore marciava alla loro testa di giorno con una colonna di nube... e di notte con una colonna di fuoco, per far loro luce\".",
+        "commento_bambini": [
+            "Il popolo esce dall'Egitto e Dio lo guida in un modo speciale: di giorno con una grande nuvola e di notte con una colonna di fuoco che fa luce.",
+            "Dio non lascia mai solo il suo popolo, né di giorno né di notte. Anche noi possiamo chiedere a Dio: \"Guidami tu\"."
+        ],
+        "domande_bambini": [
+            "Come guida Dio il suo popolo di giorno e di notte?",
+            "Quando hai bisogno che Dio ti guidi?"
+        ],
+        "commento": [
+            "Dio non sceglie la strada più corta, ma quella più adatta: conosce le paure del suo popolo e non vuole che si scoraggi subito.",
+            "Mosè porta con sé le ossa di Giuseppe: il popolo che parte non dimentica le sue radici e le promesse antiche.",
+            "La nube e il fuoco sono una presenza costante. Il cammino è incerto, ma la guida è sicura."
+        ],
+        "domande": [
+            "Ti è mai capitato che la strada più lunga si rivelasse la migliore?",
+            "Quali \"ossa di Giuseppe\", radici e memorie, porti con te nel cammino?",
+            "Che cosa è per te oggi la \"colonna di fuoco\" che ti guida?"
+        ],
+        "commento_adulti": [
+            "La consacrazione dei primogeniti ricorda che Israele appartiene a Dio perché è stato riscattato. Gesù, primogenito di Maria, sarà presentato al tempio secondo questa legge (Lc 2,22-23); la festa della Presentazione lo ricorda (CCC 529).",
+            "La pedagogia di Dio emerge nel v. 17: conosce la fragilità del popolo e sceglie un cammino graduale. La Chiesa parla della \"pedagogia divina\" che adatta la Rivelazione alla capacità umana (CCC 53; 708).",
+            "La nube e il fuoco sono segni della presenza di Dio che guida, protegge e illumina. La tradizione vi ha visto una figura dello Spirito Santo (CCC 697) e della Chiesa pellegrina guidata da Cristo, luce del mondo (Gv 8,12).",
+            "Il comando di legare la memoria \"sulla mano e tra gli occhi\" è all'origine dei filatteri (tefillin) ebraici. Per il cristiano, la memoria delle opere di Dio deve plasmare il pensiero e l'azione (Dt 6,8)."
+        ],
+        "domande_adulti": [
+            "Accetto i percorsi lunghi attraverso cui Dio mi educa?",
+            "Lascio che la memoria delle opere di Dio orienti i miei pensieri e le mie azioni?",
+            "Come riconosco oggi la guida dello Spirito nella mia vita e nella Chiesa?"
+        ]
+    },
+    "es-14": {
+        "tema": "Il passaggio del Mar Rosso",
+        "sintesi": "Il Signore fa accampare Israele presso il mare. Il faraone si pente di averli lasciati partire e li insegue con seicento carri scelti. \"Gli Israeliti ebbero grande paura e gridarono al Signore\" e accusano Mosè: \"È forse perché non c'erano sepolcri in Egitto che ci hai portati a morire nel deserto?\". Mosè risponde: \"Non abbiate paura! Siate forti e vedrete la salvezza del Signore... Il Signore combatterà per voi, e voi starete tranquilli\". Il Signore dice a Mosè: \"Perché gridi verso di me? Ordina agli Israeliti di riprendere il cammino\". L'angelo e la nube si spostano dietro il popolo, tenebre per gli Egiziani e luce per Israele. Mosè stende la mano: tutta la notte un forte vento d'oriente divide le acque, e \"gli Israeliti entrarono nel mare sull'asciutto, mentre le acque erano per loro un muro a destra e a sinistra\". Gli Egiziani li inseguono, ma all'alba le acque tornano e li travolgono. \"Il popolo temette il Signore e credette in lui e in Mosè suo servo\".",
+        "commento_bambini": [
+            "Il popolo è davanti al mare, e dietro arrivano i soldati del faraone. Tutti hanno paura! Ma Mosè dice: \"Non abbiate paura, il Signore combatterà per voi\".",
+            "Mosè stende la mano, Dio manda un vento fortissimo e il mare si apre! Gli Israeliti passano all'asciutto. Dio apre una strada anche quando sembra che non ci sia nessuna via d'uscita."
+        ],
+        "domande_bambini": [
+            "Che cosa succede al mare?",
+            "Quando hai avuto paura e Dio ti ha aiutato?"
+        ],
+        "commento": [
+            "Il popolo, appena liberato, si fa prendere dal panico e rimpiange l'Egitto. La libertà fa paura, a volte più della schiavitù.",
+            "\"Perché gridi verso di me? Riprendete il cammino\": a volte la preghiera deve diventare un passo avanti, anche se davanti c'è il mare.",
+            "La salvezza arriva \"durante tutta la notte\". Dio lavora anche quando non vediamo niente."
+        ],
+        "domande": [
+            "Quali \"Egitti\" rimpiangi quando la libertà diventa faticosa?",
+            "Quando è il momento di smettere di lamentarti e fare un passo?",
+            "Qual è il \"mare\" che ti sembra impossibile da attraversare?"
+        ],
+        "commento_adulti": [
+            "Il passaggio del mare è l'evento fondatore della fede d'Israele, celebrato in innumerevoli salmi. Il racconto intreccia un'immagine naturale (il vento d'oriente) e una prodigiosa (le acque come muro): è Dio che agisce attraverso e al di sopra della natura.",
+            "Paolo legge il passaggio del mare come figura del Battesimo: \"tutti furono battezzati in rapporto a Mosè nella nube e nel mare\" (1Cor 10,1-2). La Veglia pasquale proclama sempre questa lettura, con la preghiera: \"ciò che hai compiuto con la tua mano potente... ora lo compi attraverso l'acqua del Battesimo\" (CCC 1221).",
+            "\"Il Signore combatterà per voi, e voi starete tranquilli\" e \"Riprendete il cammino\" non si contraddicono: la fiducia totale in Dio si esprime nell'obbedienza attiva. La salvezza è dono, ma va accolta camminando.",
+            "La fine degli Egiziani resta un passo doloroso; la tradizione rabbinica racconta che Dio rimproverò gli angeli che volevano cantare mentre le sue creature annegavano. Il testo mira a mostrare la sconfitta definitiva del potere oppressore e la nascita della fede: \"credette in lui e in Mosè\"."
+        ],
+        "domande_adulti": [
+            "Vivo il mio Battesimo come passaggio dalla schiavitù alla libertà?",
+            "So tenere insieme abbandono fiducioso e impegno nel cammino?",
+            "In quale \"notte\" della mia vita Dio sta aprendo una strada che ancora non vedo?"
+        ]
+    },
+    "es-15": {
+        "tema": "Il cantico di Mosè e le acque di Mara",
+        "sintesi": "\"Allora Mosè e gli Israeliti cantarono questo canto al Signore: Voglio cantare al Signore, perché ha mirabilmente trionfato: cavallo e cavaliere ha gettato nel mare. Mia forza e mio canto è il Signore, egli è stato la mia salvezza\". Il cantico celebra la destra potente del Signore, il soffio che ammassa le acque, e chiede: \"Chi è come te fra gli dèi, Signore?\". Annuncia che Dio guiderà il popolo riscattato fino alla sua santa dimora, dove regnerà \"in eterno e per sempre\". Maria, la profetessa, sorella di Aronne, prende un tamburello e guida le donne nella danza: \"Cantate al Signore, perché ha mirabilmente trionfato\". Poi il popolo cammina tre giorni nel deserto senza acqua; a Mara l'acqua è amara e il popolo mormora. Mosè invoca il Signore, che gli indica un legno: gettato nell'acqua, essa diventa dolce. \"Io sono il Signore, colui che ti guarisce!\". Arrivano a Elim, con dodici sorgenti e settanta palme.",
+        "commento_bambini": [
+            "Dopo aver attraversato il mare, tutti cantano e ballano di gioia! Mosè canta: \"Il Signore è la mia forza e il mio canto\". Sua sorella Maria suona il tamburello e danza con le donne.",
+            "Poi nel deserto trovano un'acqua amara, che non si può bere. Dio mostra a Mosè un legno: lo getta nell'acqua e l'acqua diventa dolce. Dio è colui che guarisce!"
+        ],
+        "domande_bambini": [
+            "Chi suona il tamburello?",
+            "Ti piace cantare per ringraziare Dio?"
+        ],
+        "commento": [
+            "La prima reazione alla salvezza è un canto. Quando Dio fa qualcosa di grande, la gioia ha bisogno di musica e di danza.",
+            "Dopo tre giorni, la gioia lascia il posto alla mormorazione. Quanto è facile dimenticare in fretta il bene ricevuto!",
+            "Il legno che rende dolce l'acqua amara: Dio sa trasformare le amarezze della vita. Si presenta come \"colui che ti guarisce\"."
+        ],
+        "domande": [
+            "Quale canzone canteresti per ringraziare Dio di qualcosa?",
+            "Perché dimentichiamo così in fretta il bene ricevuto?",
+            "Quale \"acqua amara\" della tua vita ha bisogno di essere addolcita?"
+        ],
+        "commento_adulti": [
+            "Il cantico del mare (vv. 1-18) è uno dei testi poetici più antichi della Bibbia. La Chiesa lo canta nella Veglia pasquale e nelle Lodi; l'Apocalisse mostra i vincitori che cantano \"il canto di Mosè e il canto dell'Agnello\" (Ap 15,3). La salvezza genera la lode (CCC 2578).",
+            "Il canto celebra il Signore che \"regna in eterno\": il passaggio del mare culmina nella regalità di Dio e nella sua dimora sul monte santo. Israele è il popolo \"riscattato\" e \"acquistato\".",
+            "Maria la profetessa è la prima donna chiamata profetessa nella Bibbia: guida la lode del popolo. I Padri l'hanno accostata a Maria di Nazaret, che canta il Magnificat per le grandi opere di Dio.",
+            "A Mara il legno gettato nell'acqua è stato letto dai Padri come figura della croce che addolcisce le amarezze della vita. Il titolo \"il Signore, colui che ti guarisce\" (YHWH rofeka) prepara il ministero di guarigione di Gesù (CCC 1503)."
+        ],
+        "domande_adulti": [
+            "La lode ha nella mia preghiera lo spazio che merita, accanto alla domanda?",
+            "Come passo dalla gioia del dono alla fedeltà nella prova del deserto?",
+            "Lascio che la croce di Cristo addolcisca le mie amarezze?"
         ]
     }
 }
