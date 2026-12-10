@@ -413,6 +413,14 @@
     "sal-139": {
         "tema": "Tu mi conosci",
         "sintesi": "Il salmista si rende conto che Dio lo conosce fino in fondo: sa quando si siede e quando si alza, lo ha formato nel grembo della madre e non c'è luogo dove la sua presenza non arrivi.",
+        "commento_bambini": [
+            "Dio ti conosce benissimo: sa quando ti siedi, quando ti alzi, che cosa pensi. Ti conosceva già quando eri nella pancia della mamma!",
+            "E dice: \"Sei una meraviglia\". Non c'è posto dove puoi andare senza che Dio sia con te, nemmeno al buio."
+        ],
+        "domande_bambini": [
+            "Che cosa ti piace di come Dio ti ha fatto?",
+            "Ti consola sapere che Dio è con te anche al buio?"
+        ],
         "commento": [
             "Essere conosciuti fino in fondo può fare paura. Ma qui è il contrario: Dio conosce tutto di noi e ci ama lo stesso. Non dobbiamo recitare una parte davanti a lui.",
             "«Ti lodo perché mi hai fatto come un prodigio». Prima di ogni giudizio, nostro o degli altri, c'è lo sguardo di Dio che dice: sei una meraviglia.",
@@ -422,6 +430,17 @@
             "Che cosa provi sapendo che Dio ti conosce davvero?",
             "Riesci a guardarti come «un prodigio»?",
             "C'è qualcuno a cui potresti far sentire che vale?"
+        ],
+        "commento_adulti": [
+            "Il Salmo 139 è una meditazione sull'onniscienza (vv. 1-6), l'onnipresenza (7-12) e l'opera creatrice di Dio (13-18). Non sono attributi astratti: sono vissuti in relazione personale, \"tu mi conosci\".",
+            "\"Sei tu che hai formato i miei reni e mi hai tessuto nel grembo di mia madre\" (v. 13): il salmo è testo fondamentale per la dignità della vita umana fin dal concepimento (Evangelium vitae 61).",
+            "\"Se scendo negli inferi, eccoti\" (v. 8): nessun luogo, neppure la morte, è fuori della presenza di Dio. La discesa di Cristo agli inferi ne è il compimento.",
+            "La conclusione (\"Scrutami, o Dio, e conosci il mio cuore... guidami per una via di eternità\") è un modello di esame di coscienza: lasciarsi conoscere da Dio per essere guidati."
+        ],
+        "domande_adulti": [
+            "Mi lascio conoscere da Dio, o mi nascondo come Adamo?",
+            "Difendo la dignità della vita in ogni sua fase?",
+            "Pratico l'esame di coscienza come lasciarmi \"scrutare\" da Dio?"
         ],
         "tema_en": "You know me",
         "sintesi_en": "The psalmist realises that God knows him through and through: he knows when he sits and when he rises, he formed him in his mother's womb, and there is no place his presence does not reach.",
@@ -8710,6 +8729,303 @@
             "Prego per i miei defunti con il De profundis?",
             "La mia relazione con Dio è segnata dal timore che nasce dal perdono?",
             "Come vivo l'attesa: con la certezza della sentinella o con ansia?"
+        ]
+    },
+    "sal-131": {
+        "tema": "Come un bimbo in braccio a sua madre",
+        "sintesi": "Brevissimo salmo di abbandono: \"Signore, non si esalta il mio cuore né i miei occhi guardano in alto; non vado cercando cose grandi né meraviglie più alte di me. Io invece resto quieto e sereno: come un bimbo svezzato in braccio a sua madre, come un bimbo svezzato è in me l'anima mia\". \"Israele attenda il Signore, da ora e per sempre\".",
+        "commento_bambini": [
+            "Questo Salmo è dolcissimo: chi prega si sente tranquillo come un bambino in braccio alla mamma.",
+            "Non ha bisogno di fare il grande o di avere tutto. Gli basta stare vicino a Dio."
+        ],
+        "domande_bambini": [
+            "Come ti senti quando sei in braccio a qualcuno che ti vuole bene?",
+            "Proviamo a stare un minuto in silenzio vicino a Dio?"
+        ],
+        "commento": [
+            "\"Non vado cercando cose grandi\": in un mondo che ti chiede di essere sempre il migliore, questo salmo è una boccata d'aria. Non devi dimostrare niente.",
+            "Il \"bimbo svezzato\" non piange più per il latte: sta in braccio alla mamma solo per stare con lei. È l'immagine di una fede matura, che cerca Dio per sé stesso e non solo per i suoi doni.",
+            "\"Resto quieto e sereno\": la pace interiore non è assenza di problemi, è fiducia."
+        ],
+        "domande": [
+            "Senti la pressione di dover essere sempre \"grande\"?",
+            "Cerchi Dio per quello che ti dà o per stare con lui?",
+            "Che cosa ti dà pace interiore?"
+        ],
+        "commento_adulti": [
+            "Il Salmo 131 è tra i più brevi e intimi del Salterio. L'immagine materna applicata all'anima davanti a Dio è rara e preziosa (cfr. Is 49,15; 66,13).",
+            "Il \"bimbo svezzato\" (gamul) non cerca più il seno per nutrirsi, ma riposa per amore: la preghiera supera la domanda e diventa presenza. È l'orazione di quiete dei mistici.",
+            "Santa Teresa di Lisieux ha vissuto la \"piccola via\" come questo salmo: rinuncia a \"cose grandi\" per l'abbandono fiducioso. Gesù: \"Se non diventerete come i bambini...\" (Mt 18,3).",
+            "L'umiltà del salmo non è disistima di sé, ma verità: riconoscere i propri limiti libera dalla superbia e dall'ansia di prestazione."
+        ],
+        "domande_adulti": [
+            "La mia preghiera è soprattutto domanda o anche quiete in Dio?",
+            "Dove cerco \"cose troppo grandi\" per me per orgoglio o ansia?",
+            "Conosco l'abbandono fiducioso della \"piccola via\"?"
+        ]
+    },
+    "sal-132": {
+        "tema": "Ricordati di Davide",
+        "sintesi": "\"Ricordati, Signore, di Davide, di tutte le sue fatiche\": Davide giurò di non riposare finché non avesse trovato una sede per il Signore. Il salmo rievoca il trasporto dell'arca: \"Sorgi, Signore, verso il luogo del tuo riposo\". Dio giura a sua volta: \"Il frutto delle tue viscere io metterò sul tuo trono\". \"Il Signore ha scelto Sion... Questo è il luogo del mio riposo per sempre\". \"Là farò germogliare una potenza per Davide, preparerò una lampada per il mio consacrato\".",
+        "commento_bambini": [
+            "Il re Davide voleva costruire una casa bella per Dio, e promise di non riposare finché non ci fosse riuscito.",
+            "Dio gli rispose con una promessa ancora più grande: \"Un tuo discendente sarà re per sempre\". Quel discendente è Gesù!"
+        ],
+        "domande_bambini": [
+            "Che cosa faresti di bello per Dio?",
+            "Chi è il discendente di Davide che è re per sempre?"
+        ],
+        "commento": [
+            "Davide giura di non dormire finché Dio non abbia una casa. È la passione di chi mette Dio al primo posto.",
+            "Ma Dio risponde con un giuramento più grande: non è Davide che costruisce una casa a Dio, è Dio che costruisce una \"casa\" (una famiglia) a Davide.",
+            "\"Preparerò una lampada per il mio consacrato\": la promessa resta accesa come una luce nella storia, fino a Gesù."
+        ],
+        "domande": [
+            "Per che cosa saresti disposto a \"non dormire\"?",
+            "Che cosa fai tu per Dio e che cosa fa lui per te?",
+            "Quale \"lampada\" tiene accesa la tua speranza?"
+        ],
+        "commento_adulti": [
+            "Il Salmo 132 è un salmo regale e liturgico che rievoca il trasporto dell'arca a Gerusalemme (2Sam 6) e la profezia di Natan (2Sam 7). C'è un doppio giuramento: di Davide (vv. 2-5) e di Dio (vv. 11-12).",
+            "Pietro (At 2,30) cita il v. 11 per mostrare che Davide profetizzava la risurrezione del Messia, \"frutto dei suoi lombi\".",
+            "Il \"luogo del riposo\" di Dio (v. 14) è Sion; nel Nuovo Testamento è Cristo stesso, vero tempio (Gv 2,21), e la Chiesa. Maria è salutata dalle litanie come \"Arca dell'alleanza\".",
+            "La promessa ai sacerdoti (\"rivestirò di salvezza i suoi sacerdoti\", v. 16) è usata nelle liturgie di ordinazione."
+        ],
+        "domande_adulti": [
+            "Che posto ha Dio tra le mie priorità, rispetto ai miei progetti?",
+            "Riconosco che è Dio a costruire la mia \"casa\" più di quanto io costruisca per lui?",
+            "Che cosa mi dice Maria \"Arca dell'alleanza\"?"
+        ]
+    },
+    "sal-133": {
+        "tema": "Com'è bello stare insieme come fratelli",
+        "sintesi": "\"Ecco, com'è bello e com'è dolce che i fratelli vivano insieme!\". È come olio profumato sul capo, che scende sulla barba di Aronne fino all'orlo della sua veste; come la rugiada dell'Ermon, che scende sui monti di Sion. \"Perché là il Signore manda la benedizione, la vita per sempre\".",
+        "commento_bambini": [
+            "\"Che bello quando i fratelli stanno insieme e vanno d'accordo!\".",
+            "È bello come un profumo buono o come la rugiada fresca del mattino. E Dio è contento quando ci vogliamo bene."
+        ],
+        "domande_bambini": [
+            "Con chi ti piace stare insieme?",
+            "Come si fa pace con un fratello o un amico?"
+        ],
+        "commento": [
+            "\"Com'è bello e com'è dolce\": la fraternità non è solo un dovere, è una bellezza. Si sente, si gusta.",
+            "L'olio che scende e la rugiada che cade: la comunione viene dall'alto, è un dono. Non si fabbrica solo con le buone intenzioni.",
+            "\"Là il Signore manda la benedizione\": dove c'è unità, Dio benedice. È una promessa per ogni gruppo, famiglia, squadra."
+        ],
+        "domande": [
+            "Dove hai sentito la bellezza dello stare insieme?",
+            "C'è un rapporto in cui manca l'unità? Che cosa puoi fare?",
+            "Che cosa rovina la fraternità nei tuoi gruppi?"
+        ],
+        "commento_adulti": [
+            "Il Salmo 133 celebra l'unità dei fratelli, forse dei pellegrini riuniti a Gerusalemme, forse delle tribù. È diventato il salmo della vita comunitaria.",
+            "Le due immagini sono liturgiche e cosmiche: l'olio della consacrazione di Aronne (Es 29,7) e la rugiada dell'Ermon. La comunione fraterna è consacrazione e fecondità.",
+            "Sant'Agostino dice che questo salmo \"ha generato i monasteri\": \"Ecce quam bonum\" ha ispirato la vita comune. Gli Atti (2,42-47; 4,32) descrivono la prima comunità come sua realizzazione.",
+            "Il dinamismo \"discendente\" (olio che scende, rugiada che cade) dice che l'unità viene da Dio, dallo Spirito, ed è da accogliere e custodire."
+        ],
+        "domande_adulti": [
+            "Gusto la bellezza della fraternità nella mia comunità o la vivo come peso?",
+            "Sono strumento di unità o di divisione?",
+            "Come custodisco la comunione nella mia famiglia?"
+        ]
+    },
+    "sal-134": {
+        "tema": "Benedite il Signore nella notte",
+        "sintesi": "Ultimo dei Canti delle salite: \"Ecco, benedite il Signore, voi tutti, servi del Signore; voi che state nella casa del Signore durante la notte. Alzate le mani verso il santuario e benedite il Signore\". La risposta: \"Il Signore ti benedica da Sion: egli ha fatto cielo e terra\".",
+        "commento_bambini": [
+            "Questo Salmo si prega di sera: \"Alzate le mani e dite grazie a Dio prima di dormire\".",
+            "E Dio risponde con una benedizione. Che bello addormentarsi benedetti da Dio!"
+        ],
+        "domande_bambini": [
+            "Preghi prima di dormire?",
+            "Proviamo ad alzare le mani e dire \"Grazie Signore\"?"
+        ],
+        "commento": [
+            "Il cammino del pellegrino finisce di notte, nel tempio. I servi che vegliano sono invitati a benedire.",
+            "Lo scambio è bello: noi benediciamo Dio, Dio benedice noi. La preghiera è un dialogo.",
+            "La notte non è solo il tempo del buio e della paura: può diventare il tempo della lode."
+        ],
+        "domande": [
+            "Come chiudi le tue giornate?",
+            "Ti sei mai fermato a ringraziare di notte?",
+            "Che cosa vuol dire per te \"benedire\" Dio?"
+        ],
+        "commento_adulti": [
+            "Il Salmo 134 conclude i Canti delle salite con un dialogo liturgico: invito ai leviti di turno notturno nel tempio e benedizione sacerdotale.",
+            "La Chiesa lo prega nella Compieta del sabato: l'ultima parola della settimana è una benedizione. La veglia notturna è tradizione monastica antica (Vigilie).",
+            "\"Alzate le mani\": il gesto dell'orante, che il sacerdote compie nella liturgia. Il corpo partecipa alla preghiera (CCC 2702-2703).",
+            "Benedire Dio significa riconoscerlo fonte di ogni bene; essere benedetti da lui significa ricevere vita. È il ciclo dell'alleanza."
+        ],
+        "domande_adulti": [
+            "Concludo la giornata con un atto di lode, anche breve?",
+            "Uso il corpo nella preghiera (gesti, posizioni)?",
+            "Benedico i miei figli, i miei cari, prima del riposo?"
+        ]
+    },
+    "sal-135": {
+        "tema": "Il Signore si è scelto Giacobbe",
+        "sintesi": "\"Alleluia. Lodate il nome del Signore, lodatelo, servi del Signore\". \"Il Signore si è scelto Giacobbe, Israele come sua proprietà\". Dio è più grande di tutti gli dèi, fa salire le nubi, manda la pioggia e il vento. Ha colpito i primogeniti d'Egitto, ha sconfitto i re, ha dato la terra in eredità. Gli idoli delle genti \"hanno bocca e non parlano\". \"Benedite il Signore, casa d'Israele\".",
+        "commento_bambini": [
+            "Dio ha scelto un popolo e lo ha amato in modo speciale, come un tesoro.",
+            "Gli idoli sono statue che non parlano e non vedono. Il nostro Dio invece fa piovere, soffiare il vento, e salva il suo popolo."
+        ],
+        "domande_bambini": [
+            "Ti senti un tesoro per Dio?",
+            "Che cosa fa Dio nella natura?"
+        ],
+        "commento": [
+            "\"Si è scelto Giacobbe come sua proprietà\": essere scelti non è un privilegio da vantare, ma un amore da ricambiare.",
+            "Il salmo riprende la critica agli idoli del Salmo 115: ciò che costruiamo noi non può salvarci.",
+            "Dio agisce nella natura e nella storia: la stessa mano che manda la pioggia ha liberato il popolo dall'Egitto."
+        ],
+        "domande": [
+            "Che cosa significa per te essere \"scelto\" da Dio?",
+            "Quali idoli \"muti\" occupano spazio nella tua vita?",
+            "Dove vedi Dio all'opera, nella natura o nella storia?"
+        ],
+        "commento_adulti": [
+            "Il Salmo 135 è un mosaico di citazioni (Sal 115, 134, 136; Deut; Ger) che forma un inno per il culto. Insieme al 136 era detto \"Grande Hallel\".",
+            "L'elezione (segullah, \"proprietà preziosa\", Es 19,5) è il fondamento dell'identità d'Israele. La Chiesa riceve questa vocazione: \"popolo che Dio si è acquistato\" (1Pt 2,9).",
+            "Creazione e storia sono unite: lo stesso Signore governa il cosmo e libera il suo popolo. Non esistono due ambiti separati.",
+            "La ripresa della satira degli idoli ricorda che l'idolatria è tentazione permanente, anche per il popolo eletto."
+        ],
+        "domande_adulti": [
+            "Vivo la mia elezione battesimale come responsabilità?",
+            "Riconosco l'unico Dio sia nella natura sia nella storia?",
+            "Quale idolatria è la mia tentazione ricorrente?"
+        ]
+    },
+    "sal-136": {
+        "tema": "Perché il suo amore è per sempre",
+        "sintesi": "Litania di ringraziamento: ogni versetto termina con \"perché il suo amore è per sempre\". Il salmo loda Dio buono, Dio degli dèi, creatore dei cieli, della terra, delle luci; liberatore dall'Egitto, che divise il mar Rosso e guidò il popolo nel deserto, che diede la terra in eredità. \"Nella nostra umiliazione si è ricordato di noi... dà il cibo a ogni vivente\". \"Rendete grazie al Dio del cielo\".",
+        "commento_bambini": [
+            "In questo Salmo c'è un ritornello che si ripete 26 volte: \"perché il suo amore è per sempre!\".",
+            "Dio ha fatto il cielo, il sole, la luna, ha salvato il suo popolo e dà da mangiare a tutti. E ogni volta rispondiamo: \"perché il suo amore è per sempre!\"."
+        ],
+        "domande_bambini": [
+            "Inventiamo insieme altre righe? \"Mi ha dato la mia famiglia... perché il suo amore è per sempre!\"",
+            "Quante cose belle ti vengono in mente?"
+        ],
+        "commento": [
+            "Il ritornello ripetuto 26 volte non è noioso: è come un battito. Tutto quello che succede, creazione e storia, ha una sola spiegazione: l'amore di Dio che non finisce.",
+            "\"Nella nostra umiliazione si è ricordato di noi\": l'amore di Dio si vede anche, e soprattutto, nei momenti bassi.",
+            "Prova a scrivere il tuo Salmo 136: elenca i fatti della tua vita e dopo ognuno scrivi \"perché il suo amore è per sempre\"."
+        ],
+        "domande": [
+            "Quali fatti della tua vita metteresti nel tuo Salmo 136?",
+            "Anche i momenti difficili possono stare in questa lista?",
+            "Che cosa vuol dire \"per sempre\" per te?"
+        ],
+        "commento_adulti": [
+            "Il Salmo 136 è il \"Grande Hallel\" della tradizione ebraica, recitato a Pasqua. La forma litanica, con il ritornello ki le'olam hasdo, suggerisce un canto alternato tra solista e assemblea.",
+            "Ripercorre creazione (vv. 4-9), esodo (10-15), deserto (16-20), conquista (21-22) e provvidenza universale (25). Tutta la storia è letta come espressione dell'hesed.",
+            "Il ritornello è anche nell'acclamazione dei sacerdoti alla dedicazione del tempio (2Cr 7,3). La liturgia cristiana usa forme litaniche simili (Litanie dei santi, Preghiera dei fedeli).",
+            "È un esercizio di lettura credente della propria storia: il Catechismo ricorda che la Provvidenza agisce attraverso tutti gli eventi (CCC 302-314)."
+        ],
+        "domande_adulti": [
+            "Ho mai scritto il \"mio\" Salmo 136?",
+            "So vedere l'amore di Dio anche nelle \"umiliazioni\" della mia storia?",
+            "La preghiera litanica ha un posto nella mia vita spirituale?"
+        ]
+    },
+    "sal-137": {
+        "tema": "Lungo i fiumi di Babilonia",
+        "sintesi": "\"Lungo i fiumi di Babilonia, là sedevamo e piangevamo ricordandoci di Sion\". Agli oppressori che chiedevano \"Cantateci canti di Sion!\", gli esuli rispondono: \"Come cantare i canti del Signore in terra straniera?\". \"Se mi dimentico di te, Gerusalemme, si dimentichi di me la mia destra\". Il salmo finisce con un grido di vendetta contro Edom e Babilonia.",
+        "commento_bambini": [
+            "Il popolo di Dio era stato portato lontano da casa, a Babilonia. Erano così tristi che non riuscivano più a cantare.",
+            "Ma promettono: \"Gerusalemme, non ti dimenticheremo mai!\". Anche lontani da casa, si può restare fedeli."
+        ],
+        "domande_bambini": [
+            "Come ti senti quando sei lontano da casa?",
+            "Preghiamo per chi ha dovuto lasciare il suo paese?"
+        ],
+        "commento": [
+            "\"Come cantare in terra straniera?\": quando sei lontano da tutto ciò che ami, la gioia sembra impossibile. Lo sanno i migranti, i profughi, chi ha perso casa.",
+            "\"Se mi dimentico di te, Gerusalemme\": la memoria tiene viva l'identità. Senza memoria si perde chi si è.",
+            "La fine è terribile, un grido di vendetta. La Bibbia non nasconde i sentimenti più oscuri; ma Gesù ci insegnerà un'altra strada: pregare per i nemici."
+        ],
+        "domande": [
+            "Ti sei mai sentito \"in terra straniera\", fuori posto?",
+            "Che cosa ti aiuta a ricordare chi sei?",
+            "Come gestisci la rabbia verso chi ti ha fatto del male?"
+        ],
+        "commento_adulti": [
+            "Il Salmo 137 è la voce degli esuli dopo il 587 a.C. Il dolore per la perdita di Gerusalemme è anche crisi di fede: il canto di Sion non può essere spettacolo per gli oppressori.",
+            "La fedeltà alla memoria (vv. 5-6) è giuramento sul proprio corpo: la destra che suona, la lingua che canta. La memoria è vitale per l'identità di un popolo e della Chiesa.",
+            "Il v. 9 è uno dei più scandalosi della Bibbia. Va letto come espressione cruda del trauma della violenza subita (cfr. 2Re 25), affidata a Dio. La Liturgia delle Ore lo omette; la tradizione patristica ne ha fatto un'allegoria: schiacciare i \"piccoli\" pensieri cattivi sulla roccia che è Cristo.",
+            "Agostino legge Babilonia come la città terrena e Gerusalemme come la patria celeste: il cristiano vive \"lungo i fiumi di Babilonia\", pellegrino con nostalgia di casa."
+        ],
+        "domande_adulti": [
+            "Che cosa mi ricorda di essere pellegrino e non residente definitivo?",
+            "Come accompagno migranti e profughi nella loro nostalgia?",
+            "Che cosa faccio della mia rabbia per le ingiustizie subite?"
+        ]
+    },
+    "sal-138": {
+        "tema": "Ti rendo grazie con tutto il cuore",
+        "sintesi": "\"Ti rendo grazie, Signore, con tutto il cuore... davanti agli angeli a te voglio cantare\". \"Nel giorno in cui ti ho invocato, mi hai risposto, hai accresciuto in me la forza\". Tutti i re della terra loderanno il Signore. \"Eccelso è il Signore, ma guarda verso l'umile\". \"Se cammino in mezzo al pericolo, tu mi ridoni vita\". \"Il Signore farà tutto per me. Signore, il tuo amore è per sempre: non abbandonare l'opera delle tue mani\".",
+        "commento_bambini": [
+            "Chi prega questo Salmo dice grazie a Dio con tutto il cuore, perché quando lo ha chiamato, Dio gli ha risposto.",
+            "Dio è grandissimo, ma guarda i piccoli. Anche te!"
+        ],
+        "domande_bambini": [
+            "Per che cosa vuoi dire grazie con tutto il cuore?",
+            "Ti piace sapere che Dio guarda proprio te?"
+        ],
+        "commento": [
+            "\"Mi hai risposto, hai accresciuto in me la forza\": a volte la risposta di Dio non cambia la situazione, ma ci dà la forza di affrontarla.",
+            "\"Eccelso è il Signore, ma guarda verso l'umile\": più Dio è grande, più si china sui piccoli.",
+            "\"Non abbandonare l'opera delle tue mani\": siamo opera di Dio, e lui non lascia le cose a metà."
+        ],
+        "domande": [
+            "Ti è capitato che Dio ti abbia dato forza più che soluzioni?",
+            "Ti senti \"opera delle mani\" di Dio?",
+            "Che cosa vuol dire ringraziare \"con tutto il cuore\"?"
+        ],
+        "commento_adulti": [
+            "Il Salmo 138 apre l'ultima collezione davidica (138-145). È un ringraziamento individuale che si allarga all'universale (\"tutti i re della terra\").",
+            "\"Hai accresciuto in me la forza\" (v. 3): la grazia spesso non elimina la prova ma fortifica nella prova, come Paolo: \"Ti basta la mia grazia\" (2Cor 12,9).",
+            "\"Davanti agli angeli\" (v. 1): la liturgia terrena è unita a quella celeste, come la Messa nel Prefazio: \"Uniti agli angeli e ai santi\".",
+            "Il v. 8 è una preghiera di perseveranza: Dio porterà a compimento l'opera iniziata (Fil 1,6). È una base della speranza cristiana."
+        ],
+        "domande_adulti": [
+            "So ringraziare per la forza ricevuta anche quando la prova non è finita?",
+            "Vivo la liturgia come partecipazione alla lode celeste?",
+            "Affido a Dio il compimento di ciò che in me è ancora incompiuto?"
+        ]
+    },
+    "sal-140": {
+        "tema": "Liberami dall'uomo violento",
+        "sintesi": "\"Liberami, Signore, dall'uomo malvagio, proteggimi dall'uomo violento\". I malvagi \"aguzzano la loro lingua come quella di un serpente, veleno di vipera è sotto le loro labbra\". Tendono lacci e reti. \"Io dico al Signore: Tu sei il mio Dio\". \"So che il Signore difende la causa dei poveri, il diritto dei miseri. Sì, i giusti loderanno il tuo nome\".",
+        "commento_bambini": [
+            "Chi prega questo Salmo ha paura di persone cattive che dicono parole velenose come serpenti.",
+            "Chiede a Dio di proteggerlo. E sa che Dio difende sempre i poveri e i deboli."
+        ],
+        "domande_bambini": [
+            "Ti hanno mai detto una parola che ti ha fatto male?",
+            "Come puoi usare parole buone invece che velenose?"
+        ],
+        "commento": [
+            "\"La lingua come quella di un serpente\": le parole possono avvelenare. Calunnie, prese in giro, commenti cattivi online: ferite vere.",
+            "Il salmista non risponde con altro veleno, ma si rivolge a Dio: \"Tu sei il mio Dio\".",
+            "\"Il Signore difende la causa dei poveri\": chi è attaccato non è solo."
+        ],
+        "domande": [
+            "Hai mai subito parole \"velenose\"? Come hai reagito?",
+            "Hai mai usato tu parole velenose?",
+            "A chi ti rivolgi quando sei attaccato?"
+        ],
+        "commento_adulti": [
+            "Il Salmo 140 è una supplica contro avversari che usano soprattutto la parola come arma: calunnia, inganno, trappole.",
+            "Paolo cita il v. 4 (\"veleno di vipera sotto le loro labbra\") in Romani 3,13 nella descrizione dell'universalità del peccato. La lingua è luogo privilegiato del male (Gc 3,8).",
+            "La fiducia si esprime nel v. 13: Dio difende \"la causa dei poveri\". Il povero non ha avvocati; Dio stesso si fa suo difensore.",
+            "Il salmo è pregato nei Vespri: alla fine del giorno si affidano a Dio le ferite ricevute e le parole ostili, per non portarsele nel sonno."
+        ],
+        "domande_adulti": [
+            "Come uso la parola nei confronti di chi non mi piace?",
+            "So consegnare a Dio le calunnie ricevute senza rispondere con altrettanto?",
+            "Mi faccio difensore della \"causa dei poveri\"?"
         ]
     }
 }
