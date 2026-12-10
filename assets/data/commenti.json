@@ -455,6 +455,14 @@
     "1sam-17": {
         "tema": "Davide e Golia",
         "sintesi": "Il gigante filisteo Golia sfida l'esercito d'Israele e tutti hanno paura. Il giovane pastore Davide lo affronta con una fionda e cinque sassi, confidando in Dio, e vince.",
+        "commento_bambini": [
+            "Golia era un gigante enorme e tutti i soldati avevano paura di lui. Davide, un ragazzo pastore, dice: \"Dio mi ha aiutato contro il leone e l'orso, mi aiuterà anche ora!\".",
+            "Con una fionda e un sasso sconfigge il gigante. Quando hai paura, ricordati: Dio è più grande di qualsiasi gigante!"
+        ],
+        "domande_bambini": [
+            "Con che cosa sconfigge Davide il gigante?",
+            "Qual è un \"gigante\" che ti fa paura?"
+        ],
         "commento": [
             "Tutti guardano Golia e vedono quanto è grande. Davide guarda Dio e vede che è più grande. La paura dipende molto da dove fissiamo lo sguardo.",
             "Davide rifiuta l'armatura del re: troppo pesante, non è sua. Dio non ci chiede di essere come gli altri, ma di usare i doni che abbiamo, anche se sembrano piccoli.",
@@ -464,6 +472,17 @@
             "Qual è un «gigante» che devi affrontare?",
             "Quali sono le tue «fionde», i doni che hai?",
             "Hai mai provato a imitare qualcuno invece di essere te stesso?"
+        ],
+        "commento_adulti": [
+            "Il racconto contrappone due visioni: Golia confida nelle armi, Davide nel \"nome del Signore degli eserciti\" (v. 45). Il centro teologico è il v. 47: \"il Signore non salva per mezzo della spada o della lancia\". È il tema dei piccoli scelti da Dio (cf. 1Cor 1,27).",
+            "La fede di Davide nasce dalla memoria: \"il Signore che mi ha liberato dalle unghie del leone... mi libererà anche\" (v. 37). L'esperienza dell'aiuto passato fonda la fiducia presente (CCC 2638).",
+            "Il rifiuto dell'armatura di Saul (vv. 38-39) è un'immagine della vocazione personale: ciascuno serve Dio con i propri doni, non con quelli degli altri (Rm 12,6; CCC 1937).",
+            "I Padri hanno letto Davide che vince il gigante come figura di Cristo, che sconfigge il male con le armi umili della croce (Col 2,15)."
+        ],
+        "domande_adulti": [
+            "Su che cosa fondo la mia sicurezza nelle prove?",
+            "Faccio memoria degli aiuti di Dio per affrontare le sfide di oggi?",
+            "Servo Dio con i miei doni o cerco di imitare quelli degli altri?"
         ],
         "tema_en": "David and Goliath",
         "sintesi_en": "The Philistine giant Goliath challenges Israel's army and everyone is afraid. The young shepherd David faces him with a sling and five stones, trusting in God, and wins.",
@@ -21997,6 +22016,294 @@
             "Vivo la consacrazione della mia Cresima?",
             "Lascio che lo Spirito mi trasformi?",
             "Custodisco l'umiltà nel tempo delle responsabilità?"
+        ]
+    },
+    "1sam-11": {
+        "tema": "Saul salva Iabes",
+        "sintesi": "Nacas l'Ammonita assedia Iabes di Gàlaad e pone una condizione umiliante per la resa: cavare a tutti l'occhio destro. Gli abitanti chiedono aiuto. Saul torna dai campi dietro ai buoi e sente la notizia: \"Lo spirito di Dio irruppe allora su Saul\". Raduna tutto Israele, attacca all'alba e libera la città. Alcuni vogliono uccidere quelli che avevano disprezzato Saul, ma lui risponde: \"Oggi non si deve far morire nessuno, perché in questo giorno il Signore ha operato la salvezza in Israele\". A Gàlgala il regno è rinnovato e tutti fanno festa.",
+        "commento_bambini": [
+            "Una città è in grande pericolo e chiede aiuto. Saul, pieno dello Spirito di Dio, raduna il popolo e la salva.",
+            "Dopo la vittoria qualcuno vuole punire chi aveva parlato male di Saul. Ma Saul dice: \"No, oggi è un giorno di festa, nessuno deve morire!\". Che bello perdonare!"
+        ],
+        "domande_bambini": [
+            "Chi salva Saul?",
+            "Che cosa fa Saul con chi lo aveva disprezzato?"
+        ],
+        "commento": [
+            "Saul era tornato a lavorare nei campi, senza fare il re. Quando arriva l'emergenza, lo Spirito lo spinge ad agire.",
+            "La sua indignazione davanti all'ingiustizia è giusta: non si può restare indifferenti mentre una città viene umiliata.",
+            "La cosa più bella è dopo: rinuncia alla vendetta. \"Oggi il Signore ha salvato\": la vittoria rende generosi."
+        ],
+        "domande": [
+            "Ti indigni davanti alle ingiustizie?",
+            "Sei capace di rinunciare a \"vendicarti\" quando vinci?",
+            "Riconosci che i tuoi successi vengono da Dio?"
+        ],
+        "commento_adulti": [
+            "Saul agisce come i giudici carismatici: lo Spirito \"irrompe\" e lo spinge alla liberazione. È il momento migliore del suo regno.",
+            "La magnanimità verso gli oppositori (v. 13) è segno di vera regalità: chi attribuisce a Dio la vittoria non ha bisogno di vendette. È un modello di riconciliazione dopo i conflitti (CCC 2302-2306).",
+            "La gratitudine di Iabes non verrà dimenticata: alla morte di Saul, gli abitanti di Iabes rischieranno la vita per dargli sepoltura (31,11-13)."
+        ],
+        "domande_adulti": [
+            "Lo Spirito mi spinge ad agire davanti alle ingiustizie?",
+            "Sono magnanimo con chi mi ha criticato?",
+            "Ricordo con gratitudine chi mi ha aiutato?"
+        ]
+    },
+    "1sam-12": {
+        "tema": "Il congedo di Samuele",
+        "sintesi": "Samuele, anziano, si presenta al popolo: \"A chi ho portato via il bue? A chi ho portato via l'asino? Chi ho trattato con prepotenza?... Da chi ho accettato un regalo?\". Il popolo riconosce la sua onestà. Samuele ripercorre la storia della salvezza e rimprovera la richiesta del re. Al suo grido, Dio manda tuoni e pioggia durante la mietitura; il popolo ha paura e chiede la sua preghiera. Samuele risponde: \"Non temete... Quanto a me, non sia mai che io pecchi contro il Signore, tralasciando di supplicare per voi e di indicarvi la via buona e retta. Solo temete il Signore e servitelo fedelmente con tutto il cuore\".",
+        "commento_bambini": [
+            "Samuele è vecchio e chiede a tutti: \"Ho mai rubato qualcosa? Ho mai trattato male qualcuno?\". E tutti rispondono: \"No, sei sempre stato onesto!\".",
+            "Poi promette: \"Non smetterò mai di pregare per voi\". Che bello avere qualcuno che prega per noi!"
+        ],
+        "domande_bambini": [
+            "Che cosa chiede Samuele al popolo?",
+            "Chi prega per te?"
+        ],
+        "commento": [
+            "Samuele può guardare tutti negli occhi: \"A chi ho preso qualcosa?\". Una vita trasparente è il miglior discorso d'addio.",
+            "Anche se il popolo lo ha messo da parte chiedendo un re, Samuele non smette di pregare per loro. Non serba rancore.",
+            "\"Non smettere di pregare\" per gli altri: per Samuele sarebbe un peccato. La preghiera per gli altri è un dovere d'amore."
+        ],
+        "domande": [
+            "Potresti fare la domanda di Samuele a chi ti conosce?",
+            "Preghi anche per chi ti ha deluso?",
+            "Per chi dovresti pregare di più?"
+        ],
+        "commento_adulti": [
+            "Il discorso di Samuele (cf. Gs 24; At 20,33-35, il congedo di Paolo) è un modello di integrità nel servizio pubblico: nessuna appropriazione, nessuna corruzione. È un esame di coscienza per chiunque eserciti un'autorità (CCC 2409; 2238).",
+            "\"Non sia mai che io pecchi... tralasciando di supplicare per voi\" (v. 23): l'intercessione è un dovere del pastore. La Chiesa invita a pregare per tutti, anche per chi governa (1Tm 2,1-2; CCC 2634-2636).",
+            "Il popolo riconosce il suo errore e Samuele lo rassicura: Dio non abbandona il suo popolo \"a causa del suo grande nome\" (v. 22). La fedeltà di Dio precede ogni pentimento."
+        ],
+        "domande_adulti": [
+            "Il mio servizio è trasparente e onesto?",
+            "Intercedo regolarmente per la mia comunità?",
+            "Confido nella fedeltà di Dio nonostante i miei errori?"
+        ]
+    },
+    "1sam-13": {
+        "tema": "L'impazienza di Saul",
+        "sintesi": "Saul organizza l'esercito; suo figlio Giònata attacca un presidio filisteo. I Filistei si radunano con un esercito enorme; gli Israeliti, spaventati, si nascondono nelle caverne. Saul aspetta Samuele a Gàlgala sette giorni, come stabilito, ma Samuele tarda e il popolo si disperde. Saul offre lui stesso l'olocausto. Appena finito, arriva Samuele: \"Hai agito da stolto, non osservando il comando che il Signore, tuo Dio, ti aveva dato... Ora invece il tuo regno non durerà. Il Signore si è già scelto un uomo secondo il suo cuore\". Gli Israeliti sono senza fabbri: i Filistei controllano il ferro.",
+        "commento_bambini": [
+            "Saul deve aspettare Samuele per offrire un sacrificio a Dio. Ma Samuele tarda e Saul perde la pazienza e lo fa da solo.",
+            "Dio voleva che Saul si fidasse e aspettasse. A volte aspettare è la cosa più difficile, ma anche la più giusta!"
+        ],
+        "domande_bambini": [
+            "Che cosa fa Saul invece di aspettare?",
+            "Perché è importante saper aspettare?"
+        ],
+        "commento": [
+            "Saul aspetta sette giorni, il popolo se ne va, la paura cresce. Alla fine decide da solo. Chi non lo capirebbe?",
+            "Il problema non è solo l'impazienza: Saul si prende un ruolo che non è suo e mette la paura davanti all'obbedienza.",
+            "Dio cerca \"un uomo secondo il suo cuore\": non uno perfetto, ma uno che si fida di lui più che delle circostanze."
+        ],
+        "domande": [
+            "Quando la paura ti spinge a fare scelte affrettate?",
+            "Ti prendi ruoli che non sono tuoi?",
+            "Che cosa significa per te avere un cuore \"secondo Dio\"?"
+        ],
+        "commento_adulti": [
+            "La colpa di Saul è l'impazienza e la presunzione: anticipa il tempo di Dio e si arroga una funzione sacerdotale. Il comando disatteso mostra che l'obbedienza è il criterio del regno secondo Dio.",
+            "\"Un uomo secondo il suo cuore\" (v. 14) indica Davide; Paolo lo cita in At 13,22. Il cuore secondo Dio non è l'assenza di peccato (Davide peccherà gravemente), ma la disponibilità al pentimento e alla fiducia.",
+            "L'attesa è una prova della fede: \"Spera nel Signore, sii forte\" (Sal 27,14). La pazienza è frutto dello Spirito (Gal 5,22; CCC 1832)."
+        ],
+        "domande_adulti": [
+            "So attendere i tempi di Dio?",
+            "Mi arrogo ruoli che non mi spettano nella comunità?",
+            "Coltivo un cuore secondo Dio, capace di pentirsi?"
+        ]
+    },
+    "1sam-14": {
+        "tema": "Il coraggio di Giònata",
+        "sintesi": "Giònata, senza avvertire il padre, dice al suo scudiero: \"Vieni, avviciniamoci alla postazione di questi incirconcisi; forse il Signore opererà per noi, perché non è difficile per il Signore salvare con molti o con pochi\". I due attaccano un presidio filisteo; scoppia il panico nel campo nemico e Israele vince. Saul aveva imposto un digiuno sotto giuramento; Giònata, non sapendolo, assaggia del miele. Saul vuole farlo morire, ma il popolo lo difende: \"Dovrà forse morire Giònata, che ha ottenuto questa grande vittoria?... egli ha operato con Dio\". Giònata è salvato.",
+        "commento_bambini": [
+            "Giònata, figlio di Saul, è coraggioso e si fida di Dio: \"A Dio non è difficile salvare con tanti o con pochi!\".",
+            "Con il suo aiutante sconfigge i nemici. Poi Saul fa una regola troppo severa, ma il popolo difende Giònata. La fiducia in Dio vale più di tutto!"
+        ],
+        "domande_bambini": [
+            "Che cosa dice Giònata prima di attaccare?",
+            "Chi difende Giònata?"
+        ],
+        "commento": [
+            "Giònata ha la fede che manca al padre: \"Forse il Signore opererà per noi\". Non è presunzione, è fiducia.",
+            "Saul invece impone un digiuno assurdo durante la battaglia e poi vuole uccidere il figlio per rispettare il suo giuramento. Le regole senza saggezza diventano crudeli.",
+            "Il popolo si ribella al giuramento ingiusto: a volte bisogna dire no a un ordine sbagliato."
+        ],
+        "domande": [
+            "Hai la fiducia di Giònata nelle tue sfide?",
+            "Ti è capitato di imporre regole troppo dure?",
+            "Quando è giusto dire no a un ordine?"
+        ],
+        "commento_adulti": [
+            "La fede di Giònata (v. 6) esprime la convinzione che la salvezza viene da Dio, non dal numero. È lo spirito di Gedeone e di Davide. La fede autentica è audace e umile insieme (\"forse\").",
+            "Il giuramento di Saul (v. 24) è un esempio di religiosità rigida e ansiosa, che si rivela controproducente. Il popolo che \"riscatta\" Giònata (v. 45) mostra che la vita innocente vale più di un voto sconsiderato (cf. Iefte; CCC 2101).",
+            "Saul appare sempre più impulsivo e isolato; Giònata emerge come figura di nobiltà e fede, che preparerà l'amicizia con Davide."
+        ],
+        "domande_adulti": [
+            "La mia fede è audace e umile?",
+            "Impongo pesi religiosi inutili a me o agli altri?",
+            "So riconoscere quando una regola tradisce il suo scopo?"
+        ]
+    },
+    "1sam-15": {
+        "tema": "Obbedire è meglio del sacrificio",
+        "sintesi": "Samuele trasmette a Saul l'ordine di votare allo sterminio Amalek. Saul vince, ma risparmia il re Agag e il meglio del bestiame. Dio dice a Samuele: \"Mi pento di aver fatto regnare Saul, perché si è allontanato da me\"; Samuele \"alzò grida al Signore tutta la notte\". Saul si giustifica: il bestiame era per i sacrifici. Samuele risponde: \"Il Signore gradisce forse gli olocausti e i sacrifici quanto l'obbedienza alla voce del Signore? Ecco, obbedire è meglio del sacrificio... Poiché hai rigettato la parola del Signore, egli ti ha rigettato come re\". Saul confessa, ma pensa soprattutto al suo onore davanti al popolo. Samuele uccide Agag e non rivede più Saul, \"ma Samuele piangeva per Saul\".",
+        "commento_bambini": [
+            "Dio chiede una cosa a Saul, ma Saul fa come vuole lui e poi trova delle scuse.",
+            "Samuele gli dice: \"Obbedire a Dio è più importante di fare grandi regali\". A Dio piace di più un cuore che ascolta che tante cose belle fatte per farsi vedere."
+        ],
+        "domande_bambini": [
+            "Che cosa fa Saul invece di obbedire?",
+            "Che cosa piace di più a Dio?"
+        ],
+        "commento": [
+            "Saul fa metà di quello che gli è chiesto e poi trova una giustificazione religiosa: \"era per i sacrifici\". Un classico.",
+            "\"Obbedire è meglio del sacrificio\": a Dio non interessano i gesti religiosi se il cuore fa come gli pare.",
+            "Quando Saul chiede perdono, gli interessa soprattutto la sua immagine: \"onorami ora davanti agli anziani del mio popolo\". Il pentimento vero non pensa alla faccia."
+        ],
+        "domande": [
+            "Ti capita di obbedire \"a metà\" e trovare scuse?",
+            "Usi la religione per giustificare le tue scelte?",
+            "Quando chiedi scusa, pensi più alla tua immagine o a chi hai ferito?"
+        ],
+        "commento_adulti": [
+            "\"Obbedire è meglio del sacrificio\" (v. 22) è un principio profetico (Os 6,6; Sal 51,18-19; Mt 9,13): il culto senza obbedienza è vuoto. Il Catechismo richiama la necessità che il sacrificio esteriore esprima quello spirituale (CCC 2099-2100).",
+            "Il comando di sterminio di Amalek appartiene alla concezione antica della guerra santa e va letto secondo DV 15: non è un modello morale per oggi. Il nucleo teologico è altrove: la disobbedienza mascherata da pietà.",
+            "Il \"pentimento\" di Dio (v. 11) e la sua immutabilità (v. 29) sono due linguaggi: il primo esprime il dolore di Dio per il peccato, il secondo la fedeltà del suo disegno. Il pianto di Samuele per Saul mostra il cuore del pastore che soffre per chi si perde."
+        ],
+        "domande_adulti": [
+            "Il mio culto è accompagnato dall'obbedienza della vita?",
+            "Il mio pentimento è vero o di facciata?",
+            "Piango per chi si allontana da Dio?"
+        ]
+    },
+    "1sam-16": {
+        "tema": "Il Signore vede il cuore",
+        "sintesi": "\"Fino a quando piangerai su Saul?... Riempi d'olio il tuo corno e parti. Ti mando da Iesse il Betlemmita\". Samuele va a Betlemme; Iesse gli presenta i figli. Vedendo Eliàb, Samuele pensa: è lui. \"Non guardare al suo aspetto né alla sua alta statura... l'uomo vede l'apparenza, ma il Signore vede il cuore\". Passano sette figli, nessuno è scelto. Manca il più piccolo, che pascola il gregge: Davide. \"Àlzati e ungilo: è lui!\". \"Lo spirito del Signore irruppe su Davide da quel giorno in poi\". Lo spirito del Signore si ritira da Saul, tormentato da uno spirito cattivo; Davide, abile suonatore di cetra, viene chiamato a corte: quando suona, \"Saul si calmava e si sentiva meglio\".",
+        "commento_bambini": [
+            "Samuele va a scegliere un nuovo re tra i figli di Iesse. I fratelli più grandi sono alti e forti, ma Dio dice: \"Non guardare l'aspetto, io guardo il cuore\".",
+            "Dio sceglie Davide, il più piccolo, che pascolava le pecore. Per Dio non conta essere grandi o belli, conta avere un cuore buono!"
+        ],
+        "domande_bambini": [
+            "Chi sceglie Dio come nuovo re?",
+            "Che cosa guarda Dio nelle persone?"
+        ],
+        "commento": [
+            "Sette fratelli sfilano davanti a Samuele, e anche lui, il profeta, si lascia ingannare dall'aspetto. Dio corregge: \"Io guardo il cuore\".",
+            "Davide non era nemmeno stato invitato: era il più piccolo, mandato a pascolare. Dio sceglie chi gli altri dimenticano.",
+            "Il primo servizio di Davide è suonare la cetra per calmare Saul tormentato. Prima di essere re, è uno che porta pace."
+        ],
+        "domande": [
+            "Quanto conta per te l'aspetto nel giudicare gli altri (e te stesso)?",
+            "Ti sei mai sentito \"dimenticato\" come Davide?",
+            "Come puoi portare pace a chi è tormentato?"
+        ],
+        "commento_adulti": [
+            "\"L'uomo vede l'apparenza, ma il Signore vede il cuore\" (v. 7) è un principio chiave della Scrittura. Dio sceglie i piccoli (cf. 1Cor 1,26-29; Lc 1,52). Il \"cuore\" è il centro della persona, sede delle decisioni (CCC 2563).",
+            "L'unzione di Davide a Betlemme, \"in mezzo ai suoi fratelli\", prepara il Messia \"figlio di Davide\" nato a Betlemme (Mi 5,1; Mt 2,6; Lc 2,4). Lo Spirito che resta su Davide anticipa lo Spirito che si posa su Gesù (Is 11,1-2; CCC 436-440).",
+            "Il \"cattivo spirito, venuto dal Signore\" (vv. 14-23) è un modo antico di attribuire tutto alla causalità divina; oggi diremmo che Saul vive un tormento interiore. La musica di Davide è un'immagine della forza consolante della bellezza e della preghiera cantata."
+        ],
+        "domande_adulti": [
+            "Valuto le persone, me compreso, guardando il cuore?",
+            "Riconosco in Gesù il figlio di Davide pieno dello Spirito?",
+            "Uso la bellezza e la musica per consolare?"
+        ]
+    },
+    "1sam-18": {
+        "tema": "L'amicizia di Davide e Giònata, la gelosia di Saul",
+        "sintesi": "\"La vita di Giònata s'era legata alla vita di Davide, e Giònata lo amò come se stesso\". Giònata stringe un patto con Davide e gli dona il suo mantello, l'armatura, la spada e l'arco. Davide ha successo in ogni impresa. Tornando dalla battaglia, le donne cantano: \"Ha ucciso Saul i suoi mille e Davide i suoi diecimila\". Saul si irrita: \"Non gli manca altro che il regno\". Da quel giorno lo guarda con sospetto; due volte tenta di trafiggerlo con la lancia. Gli promette la figlia Mical come sposa sperando che muoia combattendo i Filistei, ma Davide vince. Mical ama Davide; Saul ha sempre più paura di lui.",
+        "commento_bambini": [
+            "Giònata e Davide diventano grandissimi amici. Giònata regala a Davide il suo mantello e le sue armi: un'amicizia vera!",
+            "Invece Saul diventa geloso di Davide perché tutti lo lodano. La gelosia fa male soprattutto a chi la prova."
+        ],
+        "domande_bambini": [
+            "Che cosa regala Giònata a Davide?",
+            "Che cosa prova Saul verso Davide?"
+        ],
+        "commento": [
+            "Giònata, figlio del re, potrebbe vedere Davide come un rivale. Invece gli vuole bene \"come a se stesso\" e gli dona le sue armi, cioè i segni del suo ruolo. Un'amicizia senza invidia.",
+            "Saul invece ascolta un ritornello e si avvelena: \"a lui diecimila, a me mille\". La gelosia nasce dal confronto.",
+            "Due modi di reagire al successo di un altro: gioire con lui o sentirsi diminuiti."
+        ],
+        "domande": [
+            "Hai un amico come Giònata?",
+            "Ti capita di confrontarti con gli altri e stare male?",
+            "Sai gioire del successo di un amico?"
+        ],
+        "commento_adulti": [
+            "L'amicizia di Davide e Giònata è uno dei modelli biblici più alti di amicizia: \"amare come se stesso\" (cf. Lv 19,18), un patto davanti a Dio, il dono di sé. Il Catechismo vede nell'amicizia un bene grande per la persona (CCC 2347). Sir 6,14: \"un amico fedele è rifugio sicuro\".",
+            "La gelosia di Saul è un'anatomia dell'invidia: nasce dal confronto, si nutre di sospetto, sfocia nella violenza. È uno dei vizi capitali (CCC 2538-2540).",
+            "Giònata che cede le insegne (v. 4) anticipa la rinuncia al trono a favore di Davide: un esempio di umiltà e di riconoscimento del disegno di Dio."
+        ],
+        "domande_adulti": [
+            "Coltivo amicizie fondate su Dio e sul dono di sé?",
+            "Riconosco i segni dell'invidia in me?",
+            "So riconoscere il disegno di Dio negli altri, anche a mio svantaggio?"
+        ]
+    },
+    "1sam-19": {
+        "tema": "Giònata difende Davide",
+        "sintesi": "Saul ordina di uccidere Davide. Giònata avverte l'amico e parla al padre: \"Egli ha esposto la vita, quando abbatté il Filisteo, e il Signore ha concesso una grande salvezza a tutto Israele... Dunque, perché pecchi contro un innocente?\". Saul giura di non ucciderlo; ma poco dopo tenta di nuovo di trafiggerlo con la lancia. Mical aiuta Davide a fuggire dalla finestra e mette nel letto un idolo coperto per ingannare i messi. Davide si rifugia da Samuele a Rama. Saul manda soldati e poi va lui stesso, ma ognuno è preso dallo spirito di Dio e si mette a profetizzare.",
+        "commento_bambini": [
+            "Saul vuole fare del male a Davide, ma Giònata lo difende davanti al papà: \"Davide è innocente!\".",
+            "Anche Mical, la moglie di Davide, lo aiuta a scappare dalla finestra. Gli amici veri ci proteggono!"
+        ],
+        "domande_bambini": [
+            "Chi difende Davide davanti a Saul?",
+            "Come scappa Davide?"
+        ],
+        "commento": [
+            "Giònata difende l'amico davanti al proprio padre, il re. Ci vuole coraggio a dire la verità a chi ha il potere su di te.",
+            "Saul promette, poi ricade. La gelosia non si spegne con un giuramento: serve un cambiamento del cuore.",
+            "Quando Saul va a prendere Davide, lo Spirito di Dio lo blocca. Dio protegge chi ha scelto."
+        ],
+        "domande": [
+            "Hai mai difeso qualcuno davanti a chi era più forte di te?",
+            "Ti capita di promettere di cambiare e poi ricadere?",
+            "Ti senti protetto da Dio?"
+        ],
+        "commento_adulti": [
+            "L'intercessione di Giònata (vv. 4-5) è un modello di correzione fraterna rispettosa: ricorda al padre i fatti e la giustizia. È il coraggio della verità anche verso l'autorità (CCC 2468).",
+            "Il giuramento di Saul subito tradito mostra la fragilità delle buone intenzioni senza conversione profonda. Le passioni non governate tornano a dominare (CCC 1767-1770).",
+            "Lo spirito che \"blocca\" Saul a Rama (vv. 18-24) mostra che il disegno di Dio non può essere fermato dalla violenza umana. Il Sal 59 è tradizionalmente legato alla fuga di Davide dalla casa di Saul."
+        ],
+        "domande_adulti": [
+            "Ho il coraggio di difendere l'innocente davanti al potere?",
+            "Le mie buone intenzioni sono sostenute da una vera conversione?",
+            "Confido che il disegno di Dio vada avanti nonostante le opposizioni?"
+        ]
+    },
+    "1sam-20": {
+        "tema": "Il patto di amicizia",
+        "sintesi": "Davide fugge e va da Giònata: \"Che cosa ho fatto?\". Giònata non crede che il padre voglia ucciderlo, ma promette di scoprirlo. Stringono un patto: Giònata chiede a Davide di non far mancare la sua bontà alla sua casa. \"Giònata volle ancora far giurare Davide, perché gli voleva bene e lo amava come se stesso\". Al banchetto della luna nuova Saul, vedendo vuoto il posto di Davide, si infuria contro Giònata e gli scaglia contro la lancia. Il giorno dopo Giònata, con il segnale delle frecce convenuto, avverte Davide. I due si abbracciano piangendo. \"Va' in pace, ora che noi due abbiamo giurato nel nome del Signore: Il Signore sia tra me e te, tra la mia discendenza e la tua discendenza per sempre\".",
+        "commento_bambini": [
+            "Giònata e Davide devono separarsi, perché Saul vuole fare del male a Davide. Si salutano piangendo.",
+            "Giònata dice: \"Dio sia sempre tra me e te\". Anche quando gli amici sono lontani, Dio li tiene uniti."
+        ],
+        "domande_bambini": [
+            "Perché Davide e Giònata devono separarsi?",
+            "Che cosa si promettono i due amici?"
+        ],
+        "commento": [
+            "Giònata rischia tutto per Davide, anche la lancia del padre. Sa che Davide sarà re al posto suo, eppure lo ama.",
+            "\"Il Signore sia tra me e te\": un'amicizia che ha Dio al centro resiste anche alla distanza.",
+            "Si separano piangendo: anche le amicizie più belle conoscono il dolore dell'addio."
+        ],
+        "domande": [
+            "Che cosa saresti disposto a rischiare per un amico?",
+            "Dio è al centro delle tue amicizie?",
+            "Come vivi le separazioni dalle persone care?"
+        ],
+        "commento_adulti": [
+            "Il patto di Davide e Giònata (vv. 8.16-17.42) è fondato su Dio: \"il Signore sia tra me e te\". L'amicizia diventa alleanza, estesa alle generazioni. Davide lo onorerà accogliendo Merib-Baal, figlio di Giònata (2Sam 9).",
+            "La rinuncia di Giònata al trono, implicita (v. 31), fa di lui una delle figure più nobili della Bibbia: preferisce la fedeltà all'amico e al disegno di Dio alla propria successione. È l'amore che \"non cerca il proprio interesse\" (1Cor 13,5).",
+            "Gesù porta l'amicizia al vertice: \"Nessuno ha un amore più grande di questo: dare la vita per i propri amici\" (Gv 15,13)."
+        ],
+        "domande_adulti": [
+            "Le mie amicizie sono alleanze fondate su Dio?",
+            "So rinunciare al mio interesse per il bene dell'altro?",
+            "Vivo l'amicizia con Gesù come modello delle altre?"
         ]
     }
 }
