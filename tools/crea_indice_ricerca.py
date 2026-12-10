@@ -68,6 +68,7 @@ def main():
         ('Catechismo', 'catechismo.html', 'Percorsi di catechismo per anni con lezioni', 'Catechism', 'Catechism paths by year with lessons'),
         ('Preghiere', 'preghiere.html', 'Padre nostro, Ave Maria, Credo, Rosario e altre preghiere', 'Prayers', 'Our Father, Hail Mary, Creed, Rosary and other prayers'),
         ('Calendario liturgico', 'calendario.html', 'Calendario del mese con tempi, feste, santi e colori liturgici', 'Liturgical calendar', 'Monthly calendar with seasons, feasts, saints and liturgical colours'),
+        ('Santi', 'santi.html', 'Vite dei santi del calendario romano e ambrosiano: opere, miracoli, patronati, feste', 'Saints', 'Lives of the saints of the Roman and Ambrosian calendars: works, miracles, patronages, feasts'),
         ('Glossario', 'glossario.html', 'Le parole della fede spiegate in modo semplice', 'Glossary', 'The words of faith explained simply'),
         ('Chi siamo', 'chi-siamo.html', 'Chi siamo, contatti, scopo del sito', 'About us', 'About us, contacts, purpose of the site'),
         ('Fonti', 'fonti.html', 'Fonti dei testi biblici, liturgici e delle immagini', 'Sources', 'Sources of the biblical and liturgical texts and of the images'),
@@ -101,6 +102,10 @@ def main():
     for v in load('glossario.json').get('voci', []):
         ancora = re.sub(r'[^a-z0-9]+', '-', unicodedata.normalize('NFD', v['termine'].lower()).encode('ascii', 'ignore').decode())
         add('glossario', v['termine'], v.get('definizione', ''), 'glossario.html#voce-' + ancora, v.get('termine_en'), v.get('definizione_en'))
+
+    for s in load('santi.json').get('santi', []):
+        add('santo', s['n'], ' '.join(x for x in (s.get('tit'), s.get('patrono'), s.get('vita')) if x), 'santi.html#' + s['id'],
+            s.get('n_en'), ' '.join(x for x in (s.get('tit_en'), s.get('patrono_en'), s.get('vita_en')) if x))
 
     for a in load('catechismo.json')['anni']:
         for l in a.get('lezioni', []):

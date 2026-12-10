@@ -50,6 +50,11 @@
         footer_about: 'The Catholic faith explained simply: Bible, liturgy, Church and catechism.',
         glossary_eyebrow: "Words of faith", glossary_subtitle: "The words you hear at Mass, in catechism and when reading the Bible, explained simply.", glossary_filter_label: "Search for a word", glossary_filter_ph: "Search for a word…", resume_eyebrow: "Pick up where you left off", resume_cta: "Continue reading", contact_subtitle_home: "Questions, suggestions or a mistake to report? You will find how to contact us on the About us page.", contact_cta: "Contact us", sec_hours_text: "Morning Prayer, Evening Prayer, Night Prayer and the other hours: the prayer of the Church for every day.", sec_calendar_text: "The whole month at a glance: seasons, feasts, saints and colours.", hours_card_title: "Liturgy of the Hours", day_today: "Today", cal_subtitle: "The whole month at a glance: season, feasts, saints and liturgical colour of every day.", cal_note: "Season and colour are calculated by the site; saints and the titles of celebrations come from official sources, when available. Tap a day to open its readings and prayers.",
         footer_discover: 'Discover', footer_learn: 'Learn', footer_info: 'Info', footer_glossary: 'Glossary',
+        nav_saints: 'Saints', saints_eyebrow: 'Witnesses of the Gospel', saints_title: 'The saints',
+        saints_subtitle: 'The people the Church remembers in the liturgy of the Roman and Ambrosian rites: who they were, what they did and when they are celebrated.',
+        saints_search_label: 'Search for a saint', saints_search_ph: 'Search for a saint, a patronage, a city…',
+        saints_month_label: 'Month', saints_cat_label: 'Category', saints_sort_label: 'Order', saints_today: "Today's saints",
+        saints_sources: 'Dates and ranks of the celebrations: General Roman Calendar with the proper calendar for Italy (CEI) and Ambrosian calendar (Archdiocese of Milan). Images: Wikimedia Commons, with author and licence shown on each card.',
 
         commentary_title: 'Commentary for young people', commentary_loading: 'Commentary not yet available.',
         catechism_title: 'Catechism – Centro Chiesa', catechism_eyebrow: 'Formation paths', catechism_hero_title: 'Catechism',

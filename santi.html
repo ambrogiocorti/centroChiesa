@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Santi – Centro Chiesa</title>
+    <meta name="description" content="I santi del calendario romano e ambrosiano: vita, opere, miracoli, patronati e quando si festeggiano, con ricerca e filtri.">
+    <!-- SEO -->
+    <link rel="canonical" href="https://centro-chiesa.it/santi.html">
+    <meta property="og:site_name" content="Centro Chiesa">
+    <meta property="og:locale" content="it_IT">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Santi – Centro Chiesa">
+    <meta property="og:description" content="I santi del calendario romano e ambrosiano: vita, opere, miracoli, patronati e quando si festeggiano, con ricerca e filtri.">
+    <meta property="og:url" content="https://centro-chiesa.it/santi.html">
+    <meta property="og:image" content="https://centro-chiesa.it/assets/img/og-image.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="theme-color" content="#0f5fd6">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "Santi – Centro Chiesa", "url": "https://centro-chiesa.it/santi.html", "description": "I santi del calendario romano e ambrosiano: vita, opere, miracoli, patronati e quando si festeggiano, con ricerca e filtri.", "inLanguage": "it-IT", "isPartOf": {"@type": "WebSite", "name": "Centro Chiesa", "url": "https://centro-chiesa.it/"}, "breadcrumb": {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://centro-chiesa.it/"}, {"@type": "ListItem", "position": 2, "name": "Santi", "item": "https://centro-chiesa.it/santi.html"}]}}</script>
+    <!-- /SEO -->
+    <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+    <link rel="manifest" href="manifest.webmanifest">
+    <link rel="apple-touch-icon" href="assets/img/icon-192.png">
+
+    <!-- Caratteri (ospitati sul sito) -->
+    <link rel="preload" href="assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="assets/fonts/fonts.css">
+
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+    <!-- HEADER -->
+    <header>
+        <div class="header-container">
+            <div class="logo">
+                <a href="index.html" aria-label="Home page">
+                    <img src="assets/img/logo.svg" alt="">
+                    <span class="logo-text">Centro Chiesa</span>
+                </a>
+            </div>
+
+            <nav>
+                <ul>
+                    <li id="bible-menu-container"><a href="bibbia.html" data-lang-key="nav_bible">Bibbia</a></li>
+                    <li><a href="giorno.html" data-lang-key="nav_liturgy">Liturgia</a></li>
+                    <li><a href="preghiere.html" data-lang-key="nav_prayers">Preghiere</a></li>
+                    <li><a href="chiesa.html" data-lang-key="nav_faith">Fede</a></li>
+                </ul>
+            </nav>
+
+            <div class="header-controls">
+                <button id="lang-it" onclick="setLanguage('it')" class="control-btn" aria-label="Italiano">IT</button>
+                <button id="lang-en" onclick="setLanguage('en')" class="control-btn" aria-label="Inglese">EN</button>
+                <button id="theme-toggle" class="control-btn" aria-label="Cambia tema"></button>
+                <button class="menu-toggle" aria-label="Apri/chiudi menu">
+                    <span class="menu-icon-line"></span>
+                    <span class="menu-icon-line"></span>
+                    <span class="menu-icon-line"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="church-hero page-hero">
+            <div class="container">
+                <div class="church-hero-content">
+                    <p class="eyebrow" data-lang-key="saints_eyebrow">Testimoni del Vangelo</p>
+                    <h1 data-lang-key="saints_title">I santi</h1>
+                    <p data-lang-key="saints_subtitle">Le persone che la Chiesa ricorda nella liturgia del rito romano e del rito ambrosiano: chi erano, che cosa hanno fatto e quando si festeggiano.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container">
+                <div class="saints-tools" id="saints-tools">
+                    <div class="saints-search">
+                        <label for="saints-q" class="visually-hidden" data-lang-key="saints_search_label">Cerca un santo</label>
+                        <input type="search" id="saints-q" class="glossary-filter" placeholder="Cerca un santo, un patronato, una città…" data-lang-placeholder="saints_search_ph" autocomplete="off">
+                    </div>
+                    <div class="saints-filters">
+                        <div class="segmented saints-rite" id="saints-rite" role="group" aria-label="Rito"></div>
+                        <label class="visually-hidden" for="saints-month" data-lang-key="saints_month_label">Mese</label>
+                        <select id="saints-month" class="saints-select"></select>
+                        <label class="visually-hidden" for="saints-cat" data-lang-key="saints_cat_label">Categoria</label>
+                        <select id="saints-cat" class="saints-select"></select>
+                        <label class="visually-hidden" for="saints-sort" data-lang-key="saints_sort_label">Ordine</label>
+                        <select id="saints-sort" class="saints-select"></select>
+                        <button type="button" class="btn btn-secondary saints-today" id="saints-today" data-lang-key="saints_today">Santi di oggi</button>
+                    </div>
+                    <p class="saints-count" id="saints-count" aria-live="polite"></p>
+                </div>
+                <div class="saints-grid" id="saints-grid"></div>
+                <p class="sources saints-sources" data-lang-key="saints_sources">Date e gradi delle celebrazioni: calendario romano generale con il calendario proprio d'Italia (CEI) e calendario ambrosiano (Arcidiocesi di Milano). Immagini: Wikimedia Commons, con autore e licenza indicati in ogni scheda.</p>
+            </div>
+        </section>
+    </main>
+
+    <div id="saint-popup" class="vest-popup saint-popup" hidden>
+        <div class="vest-dialog saint-dialog" role="dialog" aria-modal="true" aria-labelledby="saint-title">
+            <div class="vest-dialog-head">
+                <div>
+                    <p class="eyebrow" id="saint-cat"></p>
+                    <h3 id="saint-title"></h3>
+                    <p id="saint-sub" class="vest-popup-color"></p>
+                </div>
+                <button id="saint-close" class="control-btn" aria-label="Chiudi">✕</button>
+            </div>
+            <div class="saint-dialog-body" id="saint-body"></div>
+        </div>
+    </div>
+
+    <footer></footer>
+
+    <script src="assets/js/main.js"></script>
+    <script src="assets/js/bible-menu.js"></script>
+    <script src="assets/js/lang-pages-en.js"></script>
+    <script src="assets/js/lang.js"></script>
+    <script src="assets/js/theme.js"></script>
+    <script src="assets/js/santi.js"></script>
+</body>
+</html>
