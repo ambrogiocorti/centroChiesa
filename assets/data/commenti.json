@@ -410,6 +410,14 @@
     "1sam-3": {
         "tema": "Parla, Signore",
         "sintesi": "Il giovane Samuele, che vive nel tempio, sente di notte una voce che lo chiama. Con l'aiuto del sacerdote Eli capisce che è Dio e risponde: «Parla, perché il tuo servo ti ascolta».",
+        "commento_bambini": [
+            "Samuele è un bambino che dorme nel tempio. Di notte sente una voce che lo chiama: \"Samuele!\". Corre da Eli, ma non è lui.",
+            "Alla fine Eli capisce che è Dio e dice a Samuele di rispondere: \"Parla, Signore, il tuo servo ti ascolta\". Puoi dirlo anche tu, prima di dormire!"
+        ],
+        "domande_bambini": [
+            "Chi chiama Samuele di notte?",
+            "Che cosa risponde Samuele?"
+        ],
         "commento": [
             "Samuele è un ragazzo e all'inizio non riconosce la voce di Dio: pensa che sia Eli. Non è strano non capire subito; la fede si impara con il tempo.",
             "Eli, anziano e pieno di difetti, fa una cosa preziosa: aiuta Samuele a riconoscere Dio. Abbiamo tutti bisogno di qualcuno che ci accompagni: un genitore, un catechista, un amico.",
@@ -419,6 +427,17 @@
             "Chi ti ha aiutato a conoscere Dio?",
             "Quanto spazio dai all'ascolto quando preghi?",
             "In che modo Dio potrebbe parlarti oggi?"
+        ],
+        "commento_adulti": [
+            "\"La parola del Signore era rara in quei giorni\" (v. 1): il contesto è di crisi spirituale, con un sacerdozio corrotto. Dio ricomincia da un ragazzo. La vocazione di Samuele è modello di ogni chiamata: iniziativa di Dio, iniziale incomprensione, mediazione di una guida, risposta disponibile (CCC 2578).",
+            "Eli, nonostante i suoi limiti, esercita un ministero prezioso: insegna a riconoscere la voce di Dio. È il compito dell'accompagnamento spirituale e del discernimento vocazionale (Christus vivit 291-298).",
+            "\"Parla, perché il tuo servo ti ascolta\" (v. 10) è l'atteggiamento fondamentale del credente davanti alla Parola (DV 5; Verbum Domini 24). Il messaggio affidato a Samuele è duro: la vocazione profetica include il coraggio di dire la verità, anche a chi si ama.",
+            "\"Il Signore fu con lui, né lasciò andare a vuoto una sola delle sue parole\" (v. 19): la credibilità del profeta nasce dalla fedeltà."
+        ],
+        "domande_adulti": [
+            "Aiuto i giovani a riconoscere la voce di Dio?",
+            "Prego più ascoltando o più parlando?",
+            "Ho il coraggio di dire la verità anche quando è difficile?"
         ],
         "tema_en": "Speak, Lord",
         "sintesi_en": "Young Samuel, who lives in the temple, hears a voice calling him at night. With the help of the priest Eli he understands it is God and answers: «Speak, for your servant is listening».",
@@ -21690,6 +21709,294 @@
             "Riconosco Cristo come lo sposo che mi riscatta?",
             "Credo che la mia fedeltà quotidiana sia parte di una storia più grande?",
             "Accolgo l'universalità della salvezza?"
+        ]
+    },
+    "1sam-1": {
+        "tema": "La preghiera di Anna",
+        "sintesi": "Elkana ha due mogli: Peninnà ha figli, Anna no, e Peninnà la umilia ogni anno al santuario di Silo. Anna \"aveva l'animo amareggiato e si mise a pregare il Signore, piangendo dirottamente\" e fa un voto: se avrà un figlio, \"io lo offrirò al Signore per tutti i giorni della sua vita\". \"Anna pregava in cuor suo e si muovevano soltanto le labbra\", tanto che il sacerdote Eli la crede ubriaca. \"Sto solo sfogando il mio cuore davanti al Signore\". Eli la benedice. Anna concepisce e chiama il figlio Samuele, \"perché - diceva - al Signore l'ho richiesto\". Svezzato il bambino, lo porta a Silo: \"Per questo fanciullo ho pregato... Anch'io lascio che il Signore lo richieda\".",
+        "commento_bambini": [
+            "Anna desiderava tanto un bambino e piangeva. Allora va al tempio e prega Dio con tutto il cuore, in silenzio.",
+            "Dio ascolta la sua preghiera e le dona Samuele. Anna è così grata che lo affida a Dio. Puoi dire a Dio tutto quello che hai nel cuore, anche quando sei triste!"
+        ],
+        "domande_bambini": [
+            "Che cosa chiede Anna a Dio?",
+            "Come si chiama il bambino che nasce?"
+        ],
+        "commento": [
+            "Anna è umiliata ogni anno da Peninnà. Invece di rispondere con cattiveria, porta il suo dolore a Dio.",
+            "La sua è una preghiera silenziosa, solo labbra che si muovono. Eli pensa che sia ubriaca: spesso chi prega davvero viene frainteso.",
+            "\"Sto sfogando il mio cuore davanti al Signore\": è la definizione più vera della preghiera. E Anna, ottenuto il figlio, lo restituisce a Dio. Ciò che riceviamo non è un possesso."
+        ],
+        "domande": [
+            "Come reagisci quando qualcuno ti umilia?",
+            "Hai mai \"sfogato il cuore\" davanti a Dio?",
+            "Che cosa hai ricevuto da Dio che potresti \"restituirgli\"?"
+        ],
+        "commento_adulti": [
+            "La preghiera di Anna è un modello di supplica: dolore sincero, perseveranza, abbandono (CCC 2559; 2613). La sua preghiera silenziosa (v. 13) è considerata dalla tradizione ebraica il modello della preghiera personale.",
+            "Il nome Samuele è spiegato con il verbo \"chiedere\" (sha'al): il figlio è frutto della preghiera e ritorna a Dio come dono. La consacrazione del figlio prefigura la presentazione di Gesù al tempio (Lc 2,22-24).",
+            "La storia della donna sterile che diventa madre per grazia (Sara, Rachele, la madre di Sansone, Elisabetta) mostra che la vita è dono di Dio e che egli innalza gli umili."
+        ],
+        "domande_adulti": [
+            "La mia preghiera è sincera e perseverante come quella di Anna?",
+            "Considero i figli e i doni ricevuti come affidati e non posseduti?",
+            "Credo che Dio innalzi gli umili?"
+        ]
+    },
+    "1sam-2": {
+        "tema": "Il cantico di Anna",
+        "sintesi": "\"Allora Anna pregò così: Il mio cuore esulta nel Signore... Non c'è santo come il Signore... non c'è roccia come il nostro Dio\". \"Il Signore fa morire e fa vivere... rende povero e arricchisce, abbassa ed esalta. Solleva dalla polvere il debole, dall'immondizia rialza il povero, per farli sedere con i nobili\". Samuele resta a servire a Silo; ogni anno la madre gli porta una piccola tunica. \"Ora i figli di Eli erano uomini perversi\": si appropriano delle offerte e disonorano il santuario. Eli li rimprovera debolmente. \"Invece il giovane Samuele andava crescendo ed era gradito al Signore e agli uomini\". Un uomo di Dio annuncia a Eli la fine della sua casa: \"chi mi onorerà anch'io l'onorerò\". \"Farò sorgere al mio servizio un sacerdote fedele\".",
+        "commento_bambini": [
+            "Anna è felicissima e canta un canto di gioia: Dio solleva chi è piccolo e povero!",
+            "Ogni anno porta a Samuele una piccola tunica fatta da lei. E Samuele cresce, buono e amato da Dio e dalle persone."
+        ],
+        "domande_bambini": [
+            "Che cosa canta Anna?",
+            "Che cosa porta Anna a Samuele ogni anno?"
+        ],
+        "commento": [
+            "Il canto di Anna è rivoluzionario: Dio rovescia le situazioni, abbassa i superbi e innalza gli umili. Ti ricorda qualcosa? Maria canterà quasi le stesse parole nel Magnificat.",
+            "Il contrasto è forte: i figli del sacerdote sono corrotti, il piccolo Samuele cresce nella grazia. La santità non dipende dal ruolo, ma dal cuore.",
+            "Eli rimprovera i figli, ma senza fermarli davvero. Un genitore che non corregge diventa complice."
+        ],
+        "domande": [
+            "Conosci il Magnificat? Che cosa ha in comune con il canto di Anna?",
+            "Chi ti sembra \"crescere\" in bontà intorno a te?",
+            "Ti è mai stato utile un rimprovero serio?"
+        ],
+        "commento_adulti": [
+            "Il cantico di Anna (vv. 1-10) è il modello del Magnificat (Lc 1,46-55): esultanza, santità di Dio, rovesciamento delle sorti, predilezione per i poveri. È il canto dei 'anawim, i poveri del Signore (CCC 2619; 2097). La liturgia lo usa nelle Lodi del mercoledì della II settimana.",
+            "Il v. 10 nomina per la prima volta il \"consacrato\" (messia) del Signore, aprendo la prospettiva regale e messianica dei libri di Samuele.",
+            "Il ritornello sulla crescita di Samuele (vv. 21.26; 3,19) è ripreso da Luca per Gesù (Lc 2,52). La colpa dei figli di Eli e la debolezza del padre mostrano la responsabilità educativa dei genitori (CCC 2223) e dei ministri."
+        ],
+        "domande_adulti": [
+            "Prego con il Magnificat come canto dei poveri?",
+            "Esercito la correzione educativa con fermezza e amore?",
+            "Onoro Dio nel servizio che svolgo?"
+        ]
+    },
+    "1sam-4": {
+        "tema": "L'arca presa dai Filistei",
+        "sintesi": "Israele è sconfitto dai Filistei. Gli anziani dicono: \"Andiamo a prenderci l'arca dell'alleanza del Signore a Silo, perché venga in mezzo a noi e ci liberi\". Quando l'arca arriva nell'accampamento, Israele esulta e i Filistei hanno paura, ma combattono con più forza: Israele è sconfitto, \"l'arca di Dio fu presa e i due figli di Eli, Ofni e Fineès, morirono\". Eli, vecchio e cieco, sentita la notizia dell'arca, cade all'indietro e muore. La nuora, partorendo, chiama il figlio Icabòd: \"Se n'è andata lontano da Israele la gloria\".",
+        "commento_bambini": [
+            "Il popolo porta l'arca di Dio in battaglia, come se fosse un portafortuna. Ma perde lo stesso, e i nemici prendono l'arca!",
+            "Dio non è un portafortuna. Non basta avere oggetti religiosi: bisogna voler bene a Dio e seguirlo con il cuore."
+        ],
+        "domande_bambini": [
+            "Perché il popolo porta l'arca in battaglia?",
+            "Dio è un portafortuna?"
+        ],
+        "commento": [
+            "Israele usa l'arca come un amuleto: \"portiamola, così vinciamo\". Ma Dio non si lascia usare.",
+            "Il problema non era l'assenza dell'arca, ma l'assenza di conversione: i sacerdoti erano corrotti e nessuno si chiedeva perché avessero perso.",
+            "\"Se n'è andata la gloria\": quando la fede diventa superstizione, Dio sembra ritirarsi."
+        ],
+        "domande": [
+            "Usi mai oggetti religiosi come portafortuna?",
+            "Quando qualcosa va male, ti chiedi che cosa devi cambiare?",
+            "Che cosa fa \"andare via la gloria\" dalla tua vita?"
+        ],
+        "commento_adulti": [
+            "L'uso dell'arca come talismano (v. 3) è una forma di magia religiosa: si pretende di disporre di Dio. Il Catechismo distingue la fede dalla superstizione, che attribuisce efficacia ai gesti indipendentemente dalle disposizioni interiori (CCC 2111).",
+            "La cattura dell'arca compie il giudizio annunciato su Eli (2,27-36): la corruzione del culto porta alla perdita della presenza. Geremia userà Silo come monito per il Tempio di Gerusalemme (Ger 7,12-14).",
+            "\"Icabòd\" (\"dov'è la gloria?\") esprime il lutto spirituale di un popolo. Ezechiele vedrà la gloria lasciare il Tempio (Ez 10) e tornarvi (Ez 43): Dio non abbandona definitivamente."
+        ],
+        "domande_adulti": [
+            "La mia pratica religiosa rischia di diventare superstizione?",
+            "Cerco la conversione quando le cose vanno male?",
+            "Credo che la gloria di Dio possa tornare dove sembra perduta?"
+        ]
+    },
+    "1sam-5": {
+        "tema": "Dagon cade davanti all'arca",
+        "sintesi": "I Filistei portano l'arca ad Asdod, nel tempio del loro dio Dagon, come trofeo. Il mattino dopo \"Dagon era caduto con la faccia a terra davanti all'arca del Signore\". Lo rimettono a posto, ma il giorno seguente è di nuovo a terra, con la testa e le mani spezzate sulla soglia. Una piaga di bubboni colpisce gli abitanti. L'arca viene mandata a Gat, poi a Ekron, e ovunque scoppiano panico e malattia. I Filistei decidono di rimandarla in Israele.",
+        "commento_bambini": [
+            "I Filistei mettono l'arca di Dio nel tempio della loro statua, Dagon. Al mattino la statua è caduta a faccia in giù! La rimettono su, e cade di nuovo.",
+            "Gli idoli sono solo statue: non possono stare in piedi davanti al vero Dio!"
+        ],
+        "domande_bambini": [
+            "Che cosa succede alla statua di Dagon?",
+            "Perché gli idoli non possono vincere il vero Dio?"
+        ],
+        "commento": [
+            "C'è ironia in questa storia: il dio Dagon finisce \"con la faccia a terra\", come chi si prostra in adorazione davanti al Dio vero.",
+            "Israele ha perso l'arca, ma Dio non ha perso: combatte da solo, in terra nemica.",
+            "I Filistei passano l'arca da una città all'altra come una patata bollente. Non si può tenere Dio come un trofeo."
+        ],
+        "domande": [
+            "Quali \"idoli\" nella tua vita dovrebbero cadere?",
+            "Ti è capitato di vedere Dio agire quando tutto sembrava perduto?",
+            "Si può \"possedere\" Dio?"
+        ],
+        "commento_adulti": [
+            "Il racconto dell'arca (cc. 4-6) mostra che la sconfitta d'Israele non è sconfitta di Dio. La caduta di Dagon è una satira dell'idolatria, sviluppata dai profeti (Is 44,9-20; Sal 115,4-8).",
+            "Dio difende il suo onore anche quando il suo popolo è infedele: la sua santità non dipende dalle vittorie umane. È un tema caro all'apologetica cristiana: la verità di Dio non si misura col successo (CCC 2112-2114).",
+            "La \"mano del Signore\" che pesa sulle città filistee esprime la sovranità di Dio su tutti i popoli. Non si può fare di Dio un trofeo o un oggetto di possesso."
+        ],
+        "domande_adulti": [
+            "Riconosco la vanità degli idoli moderni?",
+            "La mia fede dipende dal successo della Chiesa?",
+            "Tratto Dio come trofeo o come Signore?"
+        ]
+    },
+    "1sam-6": {
+        "tema": "L'arca torna in Israele",
+        "sintesi": "Dopo sette mesi, i Filistei consultano sacerdoti e indovini e rimandano l'arca con un'offerta di riparazione: cinque bubboni d'oro e cinque topi d'oro. La pongono su un carro nuovo tirato da due mucche che hanno appena partorito: se andranno verso Israele lasciando i vitelli, sarà segno che è stato il Signore. Le mucche vanno dritte verso Bet-Semes, muggendo. Gli abitanti, che mietevano il grano, esultano e offrono un sacrificio. Ma alcuni guardano dentro l'arca e vengono colpiti. \"Chi mai potrà stare al cospetto del Signore, questo Dio così santo?\". L'arca viene portata a Kiriat-Iearìm.",
+        "commento_bambini": [
+            "L'arca torna a casa su un carro tirato da due mucche, che vanno dritte verso Israele senza che nessuno le guidi!",
+            "Il popolo è felicissimo. Però capisce che Dio è santo e va trattato con grande rispetto."
+        ],
+        "domande_bambini": [
+            "Come torna l'arca in Israele?",
+            "Come dobbiamo trattare le cose di Dio?"
+        ],
+        "commento": [
+            "Le mucche che lasciano i vitelli e vanno dritte verso Israele: un segno che è Dio a guidare, contro ogni istinto naturale.",
+            "Gli abitanti di Bet-Semes fanno festa, ma poi trattano l'arca con curiosità irrispettosa. Dio è vicino, ma non è un oggetto da curiosare.",
+            "La loro domanda è profonda: \"Chi può stare davanti a un Dio così santo?\". La risposta piena verrà con Gesù, che ci rende capaci di stare davanti a Dio."
+        ],
+        "domande": [
+            "Come vivi la presenza di Dio in chiesa?",
+            "Sai unire confidenza e rispetto con Dio?",
+            "Che cosa significa per te che Dio è \"santo\"?"
+        ],
+        "commento_adulti": [
+            "Il ritorno dell'arca mostra Dio che guida la storia anche attraverso i pagani e la natura. La domanda di Bet-Semes (v. 20) esprime il timore del sacro: la santità di Dio è insieme attraente e tremenda (CCC 208; 2144).",
+            "Il rispetto per l'arca prefigura il rispetto per l'Eucaristia, presenza reale di Cristo. Il Catechismo raccomanda segni di adorazione e di riverenza verso il Santissimo Sacramento (CCC 1378; 1418).",
+            "La risposta alla domanda \"chi potrà stare al cospetto del Signore?\" è il Sal 24: \"chi ha mani innocenti e cuore puro\". In Cristo, nuova arca, possiamo accostarci \"con piena fiducia al trono della grazia\" (Eb 4,16)."
+        ],
+        "domande_adulti": [
+            "Unisco confidenza e riverenza nella preghiera?",
+            "Come esprimo il rispetto per la presenza eucaristica?",
+            "Mi accosto a Dio con fiducia, grazie a Cristo?"
+        ]
+    },
+    "1sam-7": {
+        "tema": "Fin qui ci ha soccorso il Signore",
+        "sintesi": "L'arca resta vent'anni a Kiriat-Iearìm. Samuele dice al popolo: \"Se è proprio di tutto cuore che voi tornate al Signore, eliminate da voi tutti gli dèi stranieri... e servite lui, lui solo\". Israele elimina i Baal e le Astarti. A Mispa il popolo digiuna e confessa: \"Abbiamo peccato contro il Signore\". I Filistei attaccano; Samuele offre un sacrificio e grida al Signore, che tuona contro i nemici e li mette in fuga. \"Samuele prese allora una pietra... e la chiamò Eben-Ezer, dicendo: Fin qui ci ha soccorso il Signore\". Samuele giudica Israele per tutta la vita, girando ogni anno tra Betel, Gàlgala e Mispa.",
+        "commento_bambini": [
+            "Samuele dice al popolo: \"Se volete tornare a Dio, buttate via gli idoli!\". E il popolo lo fa davvero.",
+            "Dopo la vittoria, Samuele mette una pietra e dice: \"Fin qui Dio ci ha aiutato\". Anche tu puoi dire grazie a Dio per tutto l'aiuto ricevuto finora!"
+        ],
+        "domande_bambini": [
+            "Che cosa chiede Samuele al popolo?",
+            "Che cosa scrive Samuele sulla pietra?"
+        ],
+        "commento": [
+            "Vent'anni di attesa, poi la svolta: \"tornate al Signore di tutto cuore\". Il ritorno a Dio non è solo un sentimento: si eliminano gli idoli.",
+            "Prima della battaglia, Samuele prega. La vittoria arriva dalla preghiera, non dalle armi.",
+            "\"Eben-Ezer\": fin qui ci ha soccorso. Una frase da ricordare quando guardi indietro alla tua vita."
+        ],
+        "domande": [
+            "Che cosa vuol dire per te \"tornare a Dio di tutto cuore\"?",
+            "Preghi prima delle tue \"battaglie\"?",
+            "Dove metteresti la tua \"Eben-Ezer\"?"
+        ],
+        "commento_adulti": [
+            "Il c. 7 è un modello di conversione comunitaria: eliminazione degli idoli, digiuno, confessione, intercessione del profeta (CCC 1430-1435). Samuele è il grande intercessore, accostato a Mosè (Ger 15,1; Sal 99,6).",
+            "\"Eben-Ezer\" (\"pietra dell'aiuto\") è un memoriale di gratitudine: riconosce l'aiuto di Dio nel cammino percorso, con fiducia per quello da percorrere. È lo spirito del Te Deum e dell'azione di grazie (CCC 2637-2638).",
+            "Samuele unisce funzioni profetiche, sacerdotali e giudiziarie: figura di transizione tra i giudici e la monarchia."
+        ],
+        "domande_adulti": [
+            "La mia conversione si traduce in gesti concreti?",
+            "Intercedo per la mia comunità?",
+            "Faccio memoria grata dell'aiuto di Dio finora?"
+        ]
+    },
+    "1sam-8": {
+        "tema": "Dateci un re",
+        "sintesi": "Samuele, invecchiato, costituisce giudici i suoi figli, ma essi cercano il guadagno e accettano regali. Gli anziani gli dicono: \"Tu ormai sei vecchio e i tuoi figli non camminano sulle tue orme. Stabilisci quindi per noi un re... come avviene per tutti i popoli\". Samuele è amareggiato e prega. \"Il Signore disse a Samuele: Ascolta la voce del popolo... perché non hanno rigettato te, ma hanno rigettato me\". Samuele descrive il \"diritto del re\": prenderà figli, figlie, campi, decime, servi. \"Allora griderete a causa del re che avrete voluto eleggere\". Il popolo insiste: \"Saremo anche noi come tutti i popoli\". Dio dice: \"Ascolta la loro voce\".",
+        "commento_bambini": [
+            "Il popolo chiede a Samuele un re, \"come ce l'hanno tutti gli altri popoli\". Samuele è triste, perché il vero re d'Israele è Dio.",
+            "A volte anche noi vogliamo le cose solo perché ce l'hanno gli altri. Ma non sempre è la cosa giusta!"
+        ],
+        "domande_bambini": [
+            "Che cosa chiede il popolo a Samuele?",
+            "Ti capita di volere qualcosa solo perché ce l'hanno gli altri?"
+        ],
+        "commento": [
+            "\"Come tutti gli altri\": il desiderio di essere uguali agli altri è fortissimo. Israele era chiamato a essere diverso.",
+            "Samuele avverte: il re prenderà, prenderà, prenderà. Il potere umano ha sempre un costo.",
+            "Dio rispetta la libertà del popolo, anche quando sceglie male: \"ascolta la loro voce\". Ma la scelta avrà conseguenze."
+        ],
+        "domande": [
+            "In che cosa vuoi essere \"come tutti gli altri\"?",
+            "Che cosa ti \"prendono\" le cose che scegli?",
+            "Come usi la libertà che Dio ti dà?"
+        ],
+        "commento_adulti": [
+            "La richiesta del re è letta come rifiuto della regalità di Dio (v. 7), anche se in altri passi la monarchia sarà benedetta (c. 9-10; 2Sam 7). Il testo conserva una doppia valutazione: la monarchia è un rischio e un dono.",
+            "Il \"diritto del re\" (vv. 11-18) è una critica lucida del potere assoluto, che sfrutta e prende. È una radice della riflessione biblica sui limiti del potere politico (CCC 1897-1904; 2235).",
+            "\"Come tutti i popoli\" (vv. 5.20) indica la tentazione dell'omologazione. La Chiesa è chiamata a essere nel mondo ma non del mondo (Gv 17,14-16; Rm 12,2)."
+        ],
+        "domande_adulti": [
+            "Riconosco Dio come re anche nelle scelte politiche e sociali?",
+            "Sono critico verso i poteri che \"prendono\"?",
+            "Resisto alla tentazione dell'omologazione?"
+        ]
+    },
+    "1sam-9": {
+        "tema": "Saul cerca le asine",
+        "sintesi": "Kis, un beniaminita, ha un figlio, Saul, \"prestante e bello: non c'era nessuno più bello di lui tra gli Israeliti; superava dalla spalla in su chiunque altro\". Mandato a cercare le asine smarrite del padre, Saul vaga senza trovarle; il servo propone di consultare il \"veggente\" della città. Il giorno prima Dio aveva detto a Samuele: \"Domani a quest'ora ti manderò un uomo della terra di Beniamino e tu lo ungerai come capo del mio popolo Israele... perché io ho guardato il mio popolo, essendo giunto fino a me il suo grido\". Samuele accoglie Saul, lo fa sedere al posto d'onore e lo ospita. Al mattino gli dice: \"Tu férmati un momento, perché ti possa comunicare la parola di Dio\".",
+        "commento_bambini": [
+            "Saul va a cercare delle asine che si sono perse. Non le trova, ma incontra il profeta Samuele!",
+            "Dio aveva già preparato tutto: Saul cercava degli animali e trova la sua missione. Dio ci aspetta anche dove non ce lo aspettiamo."
+        ],
+        "domande_bambini": [
+            "Che cosa cercava Saul?",
+            "Chi incontra invece Saul?"
+        ],
+        "commento": [
+            "Saul esce a cercare le asine e torna re. Le strade di Dio passano anche per le faccende più banali.",
+            "Saul è bello e alto, ma non sa niente di Dio: non conosce nemmeno Samuele. Dio sceglie, ma la persona dovrà poi rispondere.",
+            "\"Fermati, perché ti comunichi la parola di Dio\": prima di ogni missione, bisogna fermarsi ad ascoltare."
+        ],
+        "domande": [
+            "Hai mai trovato qualcosa di importante mentre cercavi altro?",
+            "Ti fermi ogni tanto ad ascoltare la parola di Dio?",
+            "Che cosa conta di più in un leader: l'aspetto o il cuore?"
+        ],
+        "commento_adulti": [
+            "La scelta di Saul è presentata positivamente: Dio risponde al \"grido\" del popolo (v. 16, cf. Es 3,7) e sceglie un salvatore. La Provvidenza si serve di un evento banale (le asine smarrite) per realizzare il suo disegno (CCC 306-308).",
+            "Saul è descritto per le sue qualità esteriori (v. 2): sarà proprio il criterio che Dio correggerà nella scelta di Davide (16,7: \"l'uomo vede l'apparenza, il Signore vede il cuore\").",
+            "L'ospitalità di Samuele e il colloquio sulla terrazza preparano l'unzione: il ministero profetico accompagna e discerne le vocazioni."
+        ],
+        "domande_adulti": [
+            "Riconosco la Provvidenza nelle vicende ordinarie?",
+            "Giudico le persone dalle apparenze?",
+            "Accompagno le vocazioni di chi mi sta accanto?"
+        ]
+    },
+    "1sam-10": {
+        "tema": "L'unzione di Saul",
+        "sintesi": "\"Samuele prese allora l'ampolla dell'olio e gliela versò sulla testa, poi lo baciò dicendo: Non ti ha forse unto il Signore come capo sulla sua eredità?\". Gli annuncia tre segni che si avverano lungo il cammino; incontrerà un gruppo di profeti: \"Lo spirito del Signore irromperà anche su di te... e sarai trasformato in un altro uomo\". Così avviene. A Mispa Samuele raduna il popolo e tira a sorte il re: esce Saul, che però si era nascosto tra i bagagli. Lo trovano: \"Vedete dunque chi il Signore ha eletto\". \"Tutto il popolo proruppe in un grido: Viva il re!\". Alcuni però lo disprezzano: \"Potrà forse salvarci costui?\". Saul tace.",
+        "commento_bambini": [
+            "Samuele versa dell'olio sulla testa di Saul: è il segno che Dio lo ha scelto come re.",
+            "Ma quando devono presentarlo al popolo, Saul si nasconde tra i bagagli per la timidezza! Dio sceglie anche le persone timide e dà loro coraggio."
+        ],
+        "domande_bambini": [
+            "Che cosa versa Samuele sulla testa di Saul?",
+            "Dove si nasconde Saul?"
+        ],
+        "commento": [
+            "L'olio sulla testa, il bacio, lo Spirito: Saul viene \"trasformato in un altro uomo\". La chiamata di Dio cambia la persona.",
+            "Saul si nasconde tra i bagagli: l'umiltà iniziale di chi si sente inadeguato. Peccato che più avanti la perderà.",
+            "C'è chi lo applaude e chi lo disprezza. Saul tace: una saggezza che non avrà sempre."
+        ],
+        "domande": [
+            "Ti sei mai sentito \"trasformato\" da un'esperienza di fede?",
+            "Ti nascondi davanti alle responsabilità?",
+            "Come reagisci quando qualcuno ti disprezza?"
+        ],
+        "commento_adulti": [
+            "L'unzione con l'olio fa del re il \"consacrato\" (mashiach, messia) del Signore. Da qui viene il titolo di Gesù, il Cristo, l'Unto per eccellenza (CCC 436; 695). Nella Cresima e nell'Ordine l'unzione conferisce un sigillo dello Spirito (CCC 1294-1296).",
+            "Lo Spirito che \"trasforma in un altro uomo\" (v. 6) anticipa la promessa del cuore nuovo (Ez 36,26) e la vita nuova nello Spirito (2Cor 5,17).",
+            "Saul nascosto \"tra i bagagli\" (v. 22) è figura dell'umiltà iniziale. La sua parabola, dall'umiltà all'orgoglio, è un monito per chi riceve una missione."
+        ],
+        "domande_adulti": [
+            "Vivo la consacrazione della mia Cresima?",
+            "Lascio che lo Spirito mi trasformi?",
+            "Custodisco l'umiltà nel tempo delle responsabilità?"
         ]
     }
 }
