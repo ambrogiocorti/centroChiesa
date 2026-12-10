@@ -826,3 +826,49 @@ a.cal-cell:hover { border-color: var(--primary-color); color: var(--text-color);
 .contact-form .btn { justify-self: start; border: 0; cursor: pointer; }
 .form-honey { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; }
 .form-ok { padding: 1rem 1.25rem; border-radius: 12px; border: 1px solid var(--primary-color); color: var(--text-color) !important; }
+
+/* ---------- Pagina Santi ---------- */
+.saints-tools { display: grid; gap: 10px; margin-bottom: 1.5rem; position: sticky; top: var(--header-height); z-index: 5; background: var(--bg-color); padding: 12px 0; }
+.saints-filters { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.saints-rite { min-width: 240px; }
+.saints-select { padding: 0.6rem 0.7rem; border: 1px solid var(--border-color); border-radius: 10px; background: var(--surface-color); color: var(--text-color); font: inherit; }
+.saints-today { padding: 0.55rem 1rem; }
+.saints-count { margin: 0; color: var(--text-secondary-color); font-size: 0.92rem; }
+.linklike { background: none; border: 0; padding: 0; color: var(--primary-color); font: inherit; cursor: pointer; text-decoration: underline; }
+.saints-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 1.1rem; }
+.saints-month { grid-column: 1 / -1; font-size: 1.5rem; color: var(--primary-color); margin: 1rem 0 0; padding-bottom: 4px; border-bottom: 1px solid var(--border-color); scroll-margin-top: calc(var(--header-height) + 170px); }
+.saints-month:first-child { margin-top: 0; }
+.saint-card { scroll-margin-top: calc(var(--header-height) + 170px); }
+.saint-card-btn { display: flex; flex-direction: column; width: 100%; height: 100%; padding: 0; text-align: left; font: inherit; color: var(--text-color); background: var(--surface-color); border: 1px solid var(--border-color); border-radius: var(--border-radius); overflow: hidden; cursor: pointer; box-shadow: var(--shadow-card); transition: transform .15s, border-color .15s; }
+.saint-card-btn:hover { transform: translateY(-2px); border-color: var(--primary-color); }
+.saint-img { position: relative; aspect-ratio: 4 / 3; background: linear-gradient(135deg, var(--primary-deep-color), var(--primary-color) 70%, var(--accent-color)); overflow: hidden; }
+.saint-img img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 20%; }
+.saint-initial { display: none; position: absolute; inset: 0; place-items: center; font-size: 2.6rem; color: rgba(255,255,255,0.85); }
+.saint-img.noimg .saint-initial { display: grid; }
+.saint-card-body { display: flex; flex-direction: column; gap: 0.35rem; padding: 0.9rem 1rem 1rem; flex: 1; }
+.saint-card-body h3 { font-size: 1.08rem; margin: 0; }
+.saint-title { margin: 0; color: var(--text-secondary-color); font-size: 0.9rem; }
+.saint-feasts { list-style: none; margin: 0.15rem 0; padding: 0; font-size: 0.86rem; }
+.saint-feasts li { margin: 0.1rem 0; }
+.saint-feasts strong { color: var(--primary-color); font-weight: 600; }
+.saint-excerpt { margin: 0.2rem 0 0; font-size: 0.9rem; color: var(--text-secondary-color); }
+.saint-cats { display: flex; flex-wrap: wrap; gap: 4px; margin: 0.3rem 0 0; }
+.saint-cats span { font-size: 0.74rem; padding: 2px 8px; border-radius: 999px; background: var(--primary-soft-color); color: var(--primary-color); font-weight: 600; }
+.saint-card-body .card-link { margin-top: auto; padding-top: 0.4rem; font-weight: 600; color: var(--primary-color); font-size: 0.88rem; }
+.saint-dialog { width: min(880px, 100%); }
+.saint-dialog-body { display: grid; grid-template-columns: 280px minmax(0, 1fr); gap: 1.25rem; padding: 1.25rem; }
+.saint-dialog-body:not(:has(.saint-dialog-media)) { grid-template-columns: 1fr; }
+.saint-dialog-media { margin: 0; align-self: start; position: sticky; top: 0; }
+.saint-dialog-media img { width: 100%; border-radius: 10px; display: block; background: var(--bg-secondary-color); }
+.saint-dialog-media figcaption { margin-top: 0.4rem; font-size: 0.8rem; }
+.saint-dialog-text h4 { margin: 0.9rem 0 0.2rem; color: var(--primary-color); font-family: var(--font-body); font-size: 0.95rem; }
+.saint-dialog-text h4:first-child { margin-top: 0; }
+.saint-dialog-text p { margin: 0 0 0.4rem; }
+.saint-share { font-size: 0.85rem; margin-top: 1rem !important; }
+.saints-sources { margin-top: 2rem; }
+@media (max-width: 700px) {
+    .saints-tools { position: static; }
+    .saint-dialog-body { grid-template-columns: 1fr; }
+    .saint-dialog-media { position: static; max-width: 320px; }
+    .saints-filters > * { flex: 1 1 45%; }
+}
