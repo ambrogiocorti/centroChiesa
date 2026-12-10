@@ -365,6 +365,14 @@
     "es-20": {
         "tema": "I dieci comandamenti",
         "sintesi": "Sul monte Sinai Dio dona al popolo liberato le dieci parole: indicazioni per restare liberi, amando Dio e rispettando il prossimo.",
+        "commento_bambini": [
+            "Sul monte Sinai Dio dà a Mosè le Dieci Parole, i Comandamenti. Dio dice prima: \"Io sono il Signore che ti ho liberato\". I comandamenti sono il regalo di un amico che ci vuole liberi e felici.",
+            "I comandamenti ci insegnano ad amare Dio (pregarlo, rispettare il suo nome, santificare la domenica) e ad amare gli altri: onorare papà e mamma, non uccidere, non rubare, non dire bugie, non essere invidiosi."
+        ],
+        "domande_bambini": [
+            "Qual è il comandamento che ti sembra più difficile?",
+            "Perché Dio ci ha dato i comandamenti?"
+        ],
         "commento": [
             "Prima dei comandi c'è una frase importante: «Io sono il Signore tuo Dio che ti ho fatto uscire dalla schiavitù». I comandamenti non sono catene, ma la strada per non tornare schiavi.",
             "I primi riguardano Dio: metterlo al primo posto, rispettare il suo nome, dedicargli un giorno. Gli altri riguardano le persone: famiglia, vita, fedeltà, verità, cose degli altri.",
@@ -374,6 +382,17 @@
             "Quale comandamento ti sembra più attuale oggi?",
             "Che cosa ti rende «schiavo» e ti toglie libertà?",
             "Come vivi il giorno del Signore, la domenica?"
+        ],
+        "commento_adulti": [
+            "Il Decalogo si apre con un'affermazione, non con un comando: \"Io sono il Signore, tuo Dio, che ti ho fatto uscire... dalla condizione servile\". I comandamenti sono la via per custodire la libertà ricevuta; sono \"dieci parole\" di un Dio che parla e libera (CCC 2056-2063).",
+            "La prima tavola riguarda il rapporto con Dio (unicità, rifiuto degli idoli, rispetto del Nome, sabato), la seconda il rapporto con il prossimo. Gesù li riassume nel doppio comandamento dell'amore (Mt 22,37-40; CCC 2055) e li porta a compimento interiorizzandoli (Mt 5,17-48).",
+            "La Chiesa insegna che i Dieci comandamenti esprimono la legge naturale, accessibile alla ragione, e insieme sono rivelati per una più chiara conoscenza dopo il peccato (CCC 2070-2071). Obbligano gravemente nella loro sostanza, e sono indissociabili tra loro (CCC 2069; 2072).",
+            "Il popolo, spaventato, chiede a Mosè di fare da mediatore: \"Parla tu a noi\". Mosè risponde: \"Non abbiate timore\": il timore di Dio non è paura servile, ma rispetto che protegge dal peccato (v. 20). Il capitolo si chiude con le norme sull'altare: la Legge è inseparabile dal culto."
+        ],
+        "domande_adulti": [
+            "Vivo i comandamenti come strada di libertà o come limiti imposti?",
+            "Quale dei Dieci comandamenti, letto alla luce di Gesù, mi interpella di più oggi?",
+            "Uso i comandamenti come guida nell'esame di coscienza?"
         ],
         "tema_en": "The Ten Commandments",
         "sintesi_en": "On Mount Sinai God gives the freed people the ten words: directions for staying free, loving God and respecting our neighbour.",
@@ -16008,7 +16027,7 @@
     },
     "es-12": {
         "tema": "La Pasqua del Signore",
-        "sintesi": "Il Signore istituisce la Pasqua: \"Questo mese sarà per voi l'inizio dei mesi\". Il dieci del mese ogni famiglia prenda un agnello \"senza difetto, maschio, nato nell'anno\", lo immoli al tramonto del quattordici, ne metta il sangue sugli stipiti e sull'architrave delle case, e ne mangi la carne arrostita con pane azzimo ed erbe amare. \"Lo mangerete con i fianchi cinti, i sandali ai piedi, il bastone in mano... È la Pasqua del Signore!\". \"Io vedrò il sangue e passerò oltre\". \"Questo giorno sarà per voi un memoriale\", da celebrare per sempre con sette giorni di azzimi. Quando i figli chiederanno il significato del rito, i genitori risponderanno: \"È il sacrificio della Pasqua per il Signore, il quale è passato oltre le case degli Israeliti\". A mezzanotte il Signore colpisce i primogeniti d'Egitto; si leva un grande grido. Il faraone chiama Mosè e Aronne di notte: \"Andatevene!\". Gli Israeliti partono da Ramses con le pasta non ancora lievitata, seicentomila uomini e una massa di gente mista. \"Notte di veglia fu questa per il Signore\". Dell'agnello \"non ne spezzerete alcun osso\".",
+        "sintesi": "Il Signore istituisce la Pasqua: \"Questo mese sarà per voi l'inizio dei mesi\". Il dieci del mese ogni famiglia prenda un agnello \"senza difetto, maschio, nato nell'anno\", lo immoli al tramonto del quattordici, ne metta il sangue sugli stipiti e sull'architrave delle case, e ne mangi la carne arrostita con pane azzimo ed erbe amare. \"Lo mangerete con i fianchi cinti, i sandali ai piedi, il bastone in mano... È la Pasqua del Signore!\". \"Io vedrò il sangue e passerò oltre\". \"Questo giorno sarà per voi un memoriale\", da celebrare per sempre con sette giorni di azzimi. Quando i figli chiederanno il significato del rito, i genitori risponderanno: \"È il sacrificio della Pasqua per il Signore, il quale è passato oltre le case degli Israeliti\". A mezzanotte il Signore colpisce i primogeniti d'Egitto; si leva un grande grido. Il faraone chiama Mosè e Aronne di notte: \"Andatevene!\". Gli Israeliti partono da Ramses con la pasta non ancora lievitata, seicentomila uomini e una massa di gente mista. \"Notte di veglia fu questa per il Signore\". Dell'agnello \"non ne spezzerete alcun osso\".",
         "commento_bambini": [
             "Dio dice agli Israeliti di preparare una cena speciale: un agnello, pane senza lievito e erbe amare. Mettono il sangue dell'agnello sulla porta di casa, e così sono salvi.",
             "Questa cena si chiama Pasqua, che vuol dire \"passaggio\": Dio passa e libera il suo popolo! Per noi cristiani, Gesù è il vero Agnello che ci salva, e a Pasqua festeggiamo la sua risurrezione."
@@ -16136,6 +16155,270 @@
             "La lode ha nella mia preghiera lo spazio che merita, accanto alla domanda?",
             "Come passo dalla gioia del dono alla fedeltà nella prova del deserto?",
             "Lascio che la croce di Cristo addolcisca le mie amarezze?"
+        ]
+    },
+    "es-16": {
+        "tema": "La manna e le quaglie",
+        "sintesi": "Nel deserto di Sin il popolo mormora: \"Fossimo morti per mano del Signore nella terra d'Egitto, quando eravamo seduti presso la pentola della carne\". Il Signore dice a Mosè: \"io sto per far piovere pane dal cielo per voi: il popolo uscirà a raccoglierne ogni giorno la razione di un giorno, perché io lo metta alla prova\". La sera arrivano le quaglie; al mattino, sul deserto, c'è una cosa fine e granulosa. \"Che cos'è?\". \"È il pane che il Signore vi ha dato in cibo\". Ognuno ne raccoglie quanto gli serve: \"colui che ne aveva preso di più, non ne aveva di troppo; colui che ne aveva preso di meno, non ne mancava\". Chi ne conserva per il giorno dopo la trova piena di vermi. Il sesto giorno se ne raccoglie il doppio, perché il settimo è \"sabato, riposo assoluto consacrato al Signore\"; alcuni escono a cercarla e non la trovano. La chiamano manna, \"aveva il sapore di una focaccia con miele\". Un omer di manna viene conservato davanti alla Testimonianza. \"Gli Israeliti mangiarono la manna per quarant'anni\".",
+        "commento_bambini": [
+            "Nel deserto non c'è niente da mangiare, e il popolo si lamenta. Allora Dio fa piovere dal cielo un pane speciale, la manna, dolce come il miele!",
+            "Ognuno ne prende quanto gli basta per un giorno. Dio ci insegna a fidarci di lui ogni giorno, come quando preghiamo: \"Dacci oggi il nostro pane quotidiano\"."
+        ],
+        "domande_bambini": [
+            "Che sapore aveva la manna?",
+            "Quale preghiera ci ricorda la manna?"
+        ],
+        "commento": [
+            "Il popolo idealizza l'Egitto: ricorda le pentole di carne e dimentica le frustate. La nostalgia della schiavitù è una tentazione forte.",
+            "La manna si raccoglie giorno per giorno: non si può accumulare. Dio insegna a vivere di fiducia, non di riserve.",
+            "\"Chi ne aveva preso di più non ne aveva di troppo\": nella logica di Dio nessuno accumula e a nessuno manca. È una lezione di condivisione."
+        ],
+        "domande": [
+            "Quali \"pentole di carne\" del passato rimpiangi a volte?",
+            "Riesci a vivere un giorno alla volta, fidandoti?",
+            "Che cosa ti dice la manna sul modo di usare le cose che hai?"
+        ],
+        "commento_adulti": [
+            "La manna è un dono e una prova: \"per vedere se cammina o no secondo la mia legge\". Il Deuteronomio ne spiega il senso: \"l'uomo non vive soltanto di pane, ma... di quanto esce dalla bocca del Signore\" (Dt 8,3), parola che Gesù oppone al tentatore (Mt 4,4).",
+            "La raccolta quotidiana educa a chiedere \"il pane di ogni giorno\" (CCC 2830-2837). Paolo cita il v. 18 per fondare la condivisione tra le Chiese: \"perché vi sia uguaglianza\" (2Cor 8,13-15). L'accumulo marcisce.",
+            "Il sabato compare qui prima del Sinai: il riposo è un dono legato alla fiducia nella Provvidenza. Chi esce il settimo giorno a cercare la manna mostra di non fidarsi (CCC 2168-2173).",
+            "Gesù si presenta come il vero pane disceso dal cielo, di cui la manna era figura: \"i vostri padri hanno mangiato la manna nel deserto e sono morti... chi mangia questo pane vivrà in eterno\" (Gv 6,31-58). La Chiesa canta l'Eucaristia come \"pane degli angeli\" (Sal 78,25; CCC 1094; 1334)."
+        ],
+        "domande_adulti": [
+            "Vivo la fiducia quotidiana nella Provvidenza o l'ansia dell'accumulo?",
+            "Come contribuisco a una condivisione in cui \"a nessuno manca\"?",
+            "Mi accosto all'Eucaristia come al pane che mi sostiene nel deserto?"
+        ]
+    },
+    "es-17": {
+        "tema": "L'acqua dalla roccia e la vittoria su Amalèk",
+        "sintesi": "A Refidìm non c'è acqua e il popolo protesta contro Mosè: \"Perché ci hai fatto salire dall'Egitto per far morire di sete noi?\". Mosè grida al Signore: \"Ancora un poco e mi lapideranno!\". Il Signore gli dice di prendere il bastone: \"io starò davanti a te là sulla roccia, sull'Oreb; tu batterai sulla roccia: ne uscirà acqua\". Il luogo è chiamato Massa e Merìba, \"perché misero alla prova il Signore, dicendo: Il Signore è in mezzo a noi sì o no?\". Poi Amalèk attacca Israele. Giosuè combatte, mentre Mosè, Aronne e Cur salgono sul colle. \"Quando Mosè alzava le mani, Israele prevaleva\"; quando le abbassava, prevaleva Amalèk. Mosè si siede su una pietra e Aronne e Cur gli sostengono le mani fino al tramonto. Giosuè sconfigge Amalèk. Mosè costruisce un altare: \"Il Signore è il mio vessillo\".",
+        "commento_bambini": [
+            "Il popolo ha sete e si lamenta. Dio dice a Mosè di battere una roccia con il bastone, e dalla roccia esce acqua fresca per tutti!",
+            "Poi c'è una battaglia. Mosè prega con le braccia alzate, e quando si stanca, i suoi amici Aronne e Cur gli tengono su le braccia. Così il popolo vince. Anche noi possiamo aiutarci a pregare!"
+        ],
+        "domande_bambini": [
+            "Da dove esce l'acqua?",
+            "Chi aiuta Mosè a tenere alzate le braccia?"
+        ],
+        "commento": [
+            "\"Il Signore è in mezzo a noi sì o no?\": è la domanda di chi, nella prova, dubita della presenza di Dio. Una domanda che facciamo anche noi.",
+            "Dio risponde dando acqua da una roccia, il luogo più improbabile.",
+            "Mosè non ce la fa da solo a tenere le braccia alzate. La preghiera di uno è sostenuta dagli altri: nessuno vince da solo."
+        ],
+        "domande": [
+            "Quando ti sei chiesto se Dio fosse davvero con te?",
+            "Chi sostiene le tue \"braccia\" quando sei stanco di pregare o di lottare?",
+            "Per chi potresti essere un Aronne o un Cur?"
+        ],
+        "commento_adulti": [
+            "Massa e Merìba diventano il simbolo della tentazione di \"mettere alla prova Dio\", cioè pretendere segni per credere (Sal 95,8-9; Dt 6,16; CCC 2119). Gesù rifiuterà questa tentazione nel deserto (Mt 4,7).",
+            "Paolo afferma che \"bevevano da una roccia spirituale che li accompagnava, e quella roccia era il Cristo\" (1Cor 10,4). I Padri hanno visto nell'acqua dalla roccia percossa una figura dell'acqua che sgorga dal costato di Cristo trafitto (Gv 19,34; 7,37-38).",
+            "Le mani alzate di Mosè sono un'immagine classica della preghiera d'intercessione e della sua fatica (CCC 2577). I Padri vi hanno visto anche la figura della croce, le braccia stese di Cristo che ottengono la vittoria.",
+            "Il sostegno di Aronne e Cur mostra la dimensione comunitaria della preghiera e della guida: anche chi guida ha bisogno di essere sostenuto. Giosuè, che qui compare per la prima volta, ha lo stesso nome di Gesù (\"il Signore salva\")."
+        ],
+        "domande_adulti": [
+            "Nella prova pretendo segni da Dio o resto nella fiducia?",
+            "Persevero nella preghiera d'intercessione anche quando le braccia si fanno pesanti?",
+            "Come sostengo concretamente i pastori e chi guida nella mia comunità?"
+        ]
+    },
+    "es-18": {
+        "tema": "Il consiglio di Ietro",
+        "sintesi": "Ietro, sacerdote di Madian e suocero di Mosè, sente ciò che Dio ha fatto per Israele e va incontro a Mosè nel deserto con Sipporà e i figli Ghersom ed Elièzer. Mosè gli racconta tutto; Ietro gioisce e benedice il Signore: \"Ora io so che il Signore è più grande di tutti gli dèi\", e offre sacrifici, mangiando con Aronne e gli anziani alla presenza di Dio. Il giorno dopo Ietro vede Mosè che giudica il popolo da mattina a sera. \"Non va bene quello che fai! Finirai per soccombere, tu e il popolo... perché il compito è troppo pesante per te; non puoi attendervi tu da solo\". Gli consiglia di insegnare al popolo le leggi e di scegliere \"uomini validi che temono Dio, uomini retti che odiano la venalità\" come capi di migliaia, centinaia, cinquantine e decine, riservando a sé le questioni più gravi. Mosè ascolta il suocero e fa così. Poi Ietro torna nella sua terra.",
+        "commento_bambini": [
+            "Il suocero di Mosè, Ietro, vede che Mosè lavora tutto il giorno da solo per aiutare tutte le persone, ed è stanchissimo.",
+            "Ietro gli dice: \"Fatti aiutare da altre persone buone e oneste!\". Mosè ascolta il consiglio. È bello lavorare insieme e dividersi i compiti."
+        ],
+        "domande_bambini": [
+            "Che consiglio dà Ietro a Mosè?",
+            "In famiglia vi dividete i compiti?"
+        ],
+        "commento": [
+            "Ietro è uno straniero, sacerdote di un altro popolo, eppure riconosce l'opera del Signore e dà a Mosè il consiglio più saggio.",
+            "Mosè, il grande capo, ha il problema di molti: vuole fare tutto da solo. Così si esaurisce e il popolo aspetta.",
+            "La qualità più importante dei collaboratori non è l'abilità, ma il carattere: persone che temono Dio, oneste, non attaccate ai soldi."
+        ],
+        "domande": [
+            "Accetti consigli anche da persone diverse da te?",
+            "Ti capita di voler fare tutto da solo? Perché?",
+            "Quali qualità cercheresti in chi deve guidare gli altri?"
+        ],
+        "commento_adulti": [
+            "Ietro, sacerdote madianita, è un esempio di straniero che riconosce il Dio d'Israele e partecipa al culto. La Bibbia riconosce la sapienza presente anche fuori d'Israele (CCC 843).",
+            "Il consiglio di Ietro è una lezione di buon governo: la delega, la sussidiarietà, l'organizzazione per livelli. La dottrina sociale della Chiesa riconosce il principio di sussidiarietà come criterio per ogni comunità (CCC 1883-1885).",
+            "I criteri di scelta dei responsabili, capacità, timore di Dio, rettitudine, rifiuto della venalità, valgono per ogni ministero e servizio. Anche gli Atti mostrano gli apostoli che istituiscono i Sette per non trascurare la Parola (At 6,1-6).",
+            "Mosè ascolta il suocero: anche il grande mediatore della Legge sa imparare. La docilità al consiglio è un dono dello Spirito (CCC 1831)."
+        ],
+        "domande_adulti": [
+            "Nel mio servizio, so delegare o accentro tutto, rischiando di esaurirmi?",
+            "Con quali criteri scelgo o sostengo i responsabili nella mia comunità?",
+            "Sono docile ai buoni consigli, anche quando vengono da chi non me lo aspetto?"
+        ]
+    },
+    "es-19": {
+        "tema": "Al Sinai: un regno di sacerdoti",
+        "sintesi": "Al terzo mese dall'uscita dall'Egitto, Israele arriva al deserto del Sinai e si accampa davanti al monte. Mosè sale verso Dio, che gli dice: \"Voi stessi avete visto ciò che io ho fatto all'Egitto e come ho sollevato voi su ali di aquile e vi ho fatto venire fino a me. Ora, se darete ascolto alla mia voce e custodirete la mia alleanza, voi sarete per me una proprietà particolare tra tutti i popoli... un regno di sacerdoti e una nazione santa\". Il popolo risponde: \"Quanto il Signore ha detto, noi lo faremo!\". Dio ordina di santificare il popolo per tre giorni, lavare le vesti e porre un limite intorno al monte. \"Il terzo giorno, sul far del mattino, vi furono tuoni e lampi, una nube densa sul monte e un suono fortissimo di corno\". \"Il monte Sinai era tutto fumante, perché su di esso era sceso il Signore nel fuoco\". Mosè parla e Dio gli risponde con il tuono.",
+        "commento_bambini": [
+            "Il popolo arriva a una grande montagna, il Sinai. Dio dice: \"Vi ho portati come un'aquila porta i suoi piccoli sulle ali. Voi sarete il mio popolo speciale!\".",
+            "Poi sul monte ci sono tuoni, lampi, fuoco e il suono di una tromba. Dio sta per parlare! Tutti si preparano con il cuore pulito per ascoltarlo."
+        ],
+        "domande_bambini": [
+            "Come ha portato Dio il suo popolo, secondo questo capitolo?",
+            "Come ti prepari ad ascoltare Dio, per esempio a Messa?"
+        ],
+        "commento": [
+            "Prima di dare la Legge, Dio ricorda ciò che ha fatto: \"vi ho sollevato su ali di aquile\". I comandamenti nascono da una storia d'amore.",
+            "Dio propone, il popolo risponde: l'alleanza è un rapporto libero tra due parti.",
+            "Tuoni, fuoco, tremore: l'incontro con Dio non è banale. Dio è vicino, ma è anche il Santo."
+        ],
+        "domande": [
+            "Che cosa cambia se vivi i comandamenti come risposta all'amore e non come regole?",
+            "Che cosa vuol dire per te essere \"proprietà particolare\" di Dio?",
+            "Come ti prepari a un incontro importante con Dio?"
+        ],
+        "commento_adulti": [
+            "Il Sinai è il cuore dell'Esodo e del Pentateuco: la liberazione è finalizzata all'alleanza. L'immagine delle \"ali di aquile\" (cfr. Dt 32,11) esprime la cura di Dio che porta il suo popolo verso di sé: lo scopo dell'Esodo è l'incontro (CCC 2060-2061).",
+            "\"Regno di sacerdoti e nazione santa\": Israele è chiamato a una mediazione sacerdotale verso tutti i popoli. Pietro applica queste parole alla Chiesa (1Pt 2,9), fondando il sacerdozio comune dei battezzati (LG 10; CCC 1268; 1546).",
+            "La preparazione del popolo (santificazione, vesti lavate, astinenza, limiti) esprime la santità di Dio e il rispetto necessario per incontrarlo. La Chiesa conserva questa sensibilità nella preparazione ai sacramenti.",
+            "Il \"terzo giorno\" e i segni cosmici (fuoco, nube, tuono) torneranno alla Pentecoste, che la tradizione ebraica lega al dono della Legge al Sinai: lo Spirito scende come fuoco per scrivere la Legge nei cuori (At 2,1-4; CCC 731; 2Cor 3,3)."
+        ],
+        "domande_adulti": [
+            "Vivo la mia fede come risposta alla memoria delle opere di Dio per me?",
+            "Come esercito il sacerdozio comune che ho ricevuto nel Battesimo?",
+            "Mi accosto all'Eucaristia e alla Parola con la preparazione che merita il Santo?"
+        ]
+    },
+    "es-21": {
+        "tema": "Le leggi sugli schiavi e sulla violenza",
+        "sintesi": "Inizia il \"codice dell'alleanza\". Lo schiavo ebreo serve sei anni e il settimo esce libero; se vuole restare per amore del padrone e della famiglia, gli si fora l'orecchio come segno. Sono fissati i diritti della schiava data in moglie. Chi colpisce a morte un uomo dev'essere messo a morte, ma per l'omicidio non intenzionale Dio stabilirà un luogo di rifugio. Sono puniti con la morte chi colpisce o maledice il padre o la madre e chi rapisce una persona. Seguono norme sulle ferite in una rissa, sui colpi inferti agli schiavi (\"Quando un uomo colpisce l'occhio del suo schiavo... gli darà la libertà\"), sulla donna incinta colpita: \"se segue una disgrazia, allora pagherai vita per vita: occhio per occhio, dente per dente\". Infine le responsabilità per il bue che incorna e per gli animali caduti in una cisterna.",
+        "commento_bambini": [
+            "Dio dà al suo popolo delle regole per vivere insieme con giustizia: per proteggere chi è più debole, per non vendicarsi troppo, per risarcire i danni.",
+            "C'è anche una regola per proteggere la mamma che aspetta un bambino. Dio vuole che ci si prenda cura di tutti, soprattutto di chi è fragile."
+        ],
+        "domande_bambini": [
+            "Perché servono delle regole per vivere insieme?",
+            "Chi sono le persone più deboli che dobbiamo proteggere?"
+        ],
+        "commento": [
+            "Queste leggi sembrano lontane: parlano di schiavi, buoi e risse. Ma il loro spirito è proteggere chi è più debole in una società dura.",
+            "\"Occhio per occhio\" a noi sembra crudele, ma ai tempi era un limite alla vendetta: non più del danno subito. Gesù andrà oltre: \"porgi l'altra guancia\".",
+            "Lo schiavo che viene ferito diventa libero: anche chi non ha diritti per la società ha una dignità per Dio."
+        ],
+        "domande": [
+            "Perché la Bibbia contiene leggi così lontane dal nostro mondo?",
+            "Che differenza c'è tra giustizia e vendetta?",
+            "Chi sono oggi le persone \"senza diritti\" da proteggere?"
+        ],
+        "commento_adulti": [
+            "Il Codice dell'alleanza (Es 20,22-23,33) è la più antica raccolta legislativa della Bibbia e assomiglia ad altri codici del Vicino Oriente (come quello di Hammurabi), ma con differenze significative: maggiore tutela dei deboli e motivazioni teologiche.",
+            "La schiavitù è regolata, non abolita: la Rivelazione è progressiva. Ma i limiti posti (liberazione al settimo anno, libertà per lo schiavo ferito) mostrano il seme di una dignità che il Vangelo farà fiorire (Fm 16; Gal 3,28). La Chiesa oggi condanna ogni forma di schiavitù come gravemente contraria alla dignità umana (CCC 2414; GS 27).",
+            "La legge del taglione (vv. 23-25) era un principio di proporzionalità che limitava la vendetta e fondava il risarcimento. Gesù la supera con la logica del perdono e della non-violenza (Mt 5,38-42; CCC 2262).",
+            "La protezione della donna incinta e del bambino non ancora nato è stata letta dalla tradizione come una delle radici bibliche del rispetto per la vita prenatale (CCC 2270-2274)."
+        ],
+        "domande_adulti": [
+            "Come leggo le leggi antiche della Bibbia senza scandalizzarmi e senza ignorarle?",
+            "Quali forme moderne di schiavitù interpellano la mia coscienza di cristiano?",
+            "Nei conflitti, applico ancora la logica del taglione o quella del Vangelo?"
+        ]
+    },
+    "es-22": {
+        "tema": "Le leggi sulla proprietà e sui poveri",
+        "sintesi": "Il capitolo continua il codice dell'alleanza: norme sul furto di bestiame, sui danni a campi e vigne, sui beni affidati in custodia, sugli animali presi in prestito, sulla seduzione di una ragazza. Poi leggi religiose e morali: contro la stregoneria e l'idolatria. Segue un forte richiamo sociale: \"Non molesterai il forestiero né lo opprimerai, perché voi siete stati forestieri in terra d'Egitto. Non maltratterai la vedova o l'orfano. Se tu lo maltratti, quando invocherà da me l'aiuto, io darò ascolto al suo grido\". \"Se tu presti denaro a qualcuno del mio popolo, all'indigente che sta con te, non ti comporterai con lui da usuraio\". \"Se prendi in pegno il mantello del tuo prossimo, glielo renderai prima del tramonto del sole\", perché è la sua sola coperta: \"io ascolterò il suo grido, perché io sono pietoso\". Infine le primizie e i primogeniti spettano al Signore, e \"Voi sarete per me uomini santi\".",
+        "commento_bambini": [
+            "Dio dà regole per proteggere chi è povero e solo: lo straniero, le vedove, gli orfani. Dice: \"Se gridano verso di me, io li ascolto\".",
+            "Se qualcuno ti presta il suo mantello per un po', devi restituirlo prima di sera, perché di notte ha freddo. Dio pensa proprio a tutto e a tutti!"
+        ],
+        "domande_bambini": [
+            "Chi protegge Dio in modo speciale?",
+            "Come puoi aiutare un bambino che si sente solo o straniero?"
+        ],
+        "commento": [
+            "\"Voi siete stati forestieri in Egitto\": Israele deve trattare lo straniero ricordando la propria storia. La memoria del dolore subito diventa empatia.",
+            "Il mantello del povero va restituito prima di sera perché è la sua coperta per la notte. Dio guarda i dettagli concreti della vita dei poveri.",
+            "Dio dice di sé: \"io sono pietoso\". La giustizia sociale nasce dal cuore di Dio."
+        ],
+        "domande": [
+            "Che cosa ti insegna la tua storia sul modo di trattare chi è straniero?",
+            "Ti è mai capitato di approfittare di qualcuno in difficoltà?",
+            "Come puoi stare dalla parte di chi \"grida\" senza essere ascoltato?"
+        ],
+        "commento_adulti": [
+            "Il passo sui forestieri, le vedove e gli orfani (vv. 20-26) è uno dei cuori sociali della Torah. La motivazione non è solo morale, ma storica e teologica: Israele è stato straniero, e Dio ascolta il grido dei poveri (cfr. 3,7). La Chiesa ne fa la base della sua opzione preferenziale per i poveri (CCC 2443-2449).",
+            "Il divieto di interesse sui prestiti ai poveri protegge dall'usura, che sfrutta il bisogno. La Chiesa ha sempre condannato l'usura come grave ingiustizia (CCC 2269; 2438).",
+            "Il mantello in pegno è un esempio del limite al diritto del creditore: nessun diritto può privare un uomo del necessario per vivere. È la radice biblica della destinazione universale dei beni (CCC 2402-2406).",
+            "La conclusione, \"Voi sarete per me uomini santi\", lega strettamente santità e giustizia: non si può onorare Dio e opprimere il povero (cfr. Gc 1,27)."
+        ],
+        "domande_adulti": [
+            "Come vivo concretamente l'accoglienza dello straniero, ricordando la mia storia?",
+            "Nella gestione del denaro, evito ogni forma di sfruttamento del bisogno altrui?",
+            "La mia santità personale si traduce in giustizia verso i poveri?"
+        ]
+    },
+    "es-23": {
+        "tema": "Giustizia, riposo e feste",
+        "sintesi": "Il codice prosegue con norme sulla giustizia nei tribunali: non diffondere false voci, non seguire la maggioranza per fare il male, non favorire nemmeno il povero in un processo. \"Quando incontrerai il bue del tuo nemico o il suo asino dispersi, glieli dovrai ricondurre\"; se l'asino del nemico è sotto il carico, aiutalo. Non si devono accettare regali che accecano. \"Non opprimerai il forestiero: anche voi conoscete la vita del forestiero\". Il settimo anno la terra riposi, perché ne mangino i poveri e gli animali; \"nel settimo giorno farai riposo, perché possano godere quiete il tuo bue e il tuo asino e possano respirare i figli della tua schiava e il forestiero\". Si stabiliscono tre feste annuali: Azzimi, Mietitura, Raccolto. Dio promette: \"Ecco, io mando un angelo davanti a te per custodirti sul cammino\"; chiede fedeltà e di non stringere alleanza con gli dèi dei popoli di Canaan.",
+        "commento_bambini": [
+            "Dio chiede di aiutare perfino gli animali del proprio nemico: se il suo asino è troppo carico, bisogna aiutarlo! Il bene si fa a tutti.",
+            "Dio chiede anche un giorno di riposo per tutti, anche per gli animali e per chi lavora. E promette un angelo che custodisce il suo popolo. Anche tu hai un angelo custode!"
+        ],
+        "domande_bambini": [
+            "Che cosa chiede Dio di fare con l'asino del nemico?",
+            "Conosci la preghiera all'Angelo custode?"
+        ],
+        "commento": [
+            "\"Non seguire la maggioranza per fare il male\": fare la cosa giusta a volte vuol dire andare contro il gruppo.",
+            "Aiutare l'asino del nemico: un gesto concreto che apre la strada alla riconciliazione. Il bene pratico disarma l'odio.",
+            "Il riposo non è solo per chi può permetterselo: è un diritto anche dello schiavo, dello straniero e degli animali. Respirare è un dono per tutti."
+        ],
+        "domande": [
+            "Ti è capitato di seguire il gruppo in qualcosa di sbagliato?",
+            "Quale gesto concreto potresti fare verso qualcuno con cui non vai d'accordo?",
+            "Come vivi il tuo riposo? Lasci riposare anche gli altri?"
+        ],
+        "commento_adulti": [
+            "Le norme processuali (vv. 1-9) proteggono l'integrità della giustizia: contro le false testimonianze, il conformismo, la corruzione e perfino la parzialità a favore del povero. La giustizia deve essere imparziale (CCC 2476-2477; Lv 19,15).",
+            "I vv. 4-5 sono un sorprendente anticipo dell'amore per i nemici (Mt 5,44): il comandamento non chiede sentimenti, ma gesti concreti di aiuto. Il bene pratico prepara la riconciliazione.",
+            "L'anno sabbatico e il riposo settimanale hanno una forte dimensione sociale ed ecologica: il riposo è perché \"possano respirare\" i lavoratori più deboli e la terra stessa (LS 71; CCC 2172; 2186).",
+            "L'angelo promesso a guida del popolo è all'origine della fede nella protezione degli angeli. La Chiesa insegna che \"dall'infanzia fino all'ora della morte la vita umana è circondata dalla loro protezione\" (CCC 336). La liturgia usa questo testo nella memoria degli Angeli custodi (2 ottobre)."
+        ],
+        "domande_adulti": [
+            "Nelle mie decisioni pubbliche e professionali, resisto alla pressione della maggioranza e ai \"regali\"?",
+            "Quale gesto concreto di aiuto posso fare a chi considero un avversario?",
+            "Il mio stile di vita permette agli altri e al creato di \"respirare\"?"
+        ]
+    },
+    "es-24": {
+        "tema": "Il sangue dell'alleanza",
+        "sintesi": "Mosè riferisce al popolo le parole del Signore e le norme, e il popolo risponde a una sola voce: \"Tutti i comandamenti che il Signore ha dato, noi li eseguiremo!\". Mosè scrive tutte le parole, costruisce un altare ai piedi del monte con dodici stele per le dodici tribù, e fa offrire olocausti. Prende metà del sangue e lo sparge sull'altare. \"Quindi prese il libro dell'alleanza e lo lesse alla presenza del popolo. Dissero: Quanto ha detto il Signore, lo eseguiremo e vi presteremo ascolto\". Mosè asperge il popolo: \"Ecco il sangue dell'alleanza che il Signore ha concluso con voi\". Poi Mosè, Aronne, Nadab, Abiu e settanta anziani salgono: \"videro il Dio d'Israele: sotto i suoi piedi vi era come un pavimento in lastre di zaffìro\", e \"videro Dio e poi mangiarono e bevvero\". Mosè sale con Giosuè per ricevere le tavole di pietra; la gloria del Signore, come fuoco divorante, copre il monte per sei giorni. \"Mosè rimase sul monte quaranta giorni e quaranta notti\".",
+        "commento_bambini": [
+            "Mosè legge al popolo le parole di Dio, e tutti rispondono: \"Faremo tutto quello che il Signore ha detto!\". È una grande promessa di amicizia con Dio: l'alleanza.",
+            "Poi i capi del popolo salgono sul monte, vedono la gloria di Dio e mangiano insieme alla sua presenza. Ci fa pensare alla Messa, dove ascoltiamo la Parola e mangiamo alla mensa di Gesù!"
+        ],
+        "domande_bambini": [
+            "Che cosa promette il popolo?",
+            "Che cosa facciamo a Messa che assomiglia a questo racconto?"
+        ],
+        "commento": [
+            "L'alleanza viene celebrata con una lettura pubblica e una risposta corale: \"lo eseguiremo e vi presteremo ascolto\". La fede è anche un impegno detto ad alta voce.",
+            "Il sangue sparso sull'altare e sul popolo unisce Dio e Israele: diventano come una famiglia, dello stesso sangue.",
+            "Gli anziani vedono Dio e mangiano: l'incontro con Dio non li distrugge, li fa sedere a tavola. La comunione con Dio è festa."
+        ],
+        "domande": [
+            "Hai mai fatto una promessa importante davanti agli altri?",
+            "Che cosa significa per te essere \"della stessa famiglia\" di Dio?",
+            "Perché mangiare insieme è un segno così forte?"
+        ],
+        "commento_adulti": [
+            "La conclusione dell'alleanza ha due momenti: la parola (lettura del libro e risposta del popolo) e il rito (il sangue, il banchetto). È la struttura della liturgia cristiana: liturgia della Parola e liturgia eucaristica (CCC 1346; 2060).",
+            "\"Ecco il sangue dell'alleanza\": Gesù riprende queste parole nell'Ultima Cena, \"Questo è il mio sangue dell'alleanza, versato per molti\" (Mc 14,24). La Lettera agli Ebrei commenta questo capitolo mostrando che Cristo è il mediatore di un'alleanza nuova, nel suo proprio sangue (Eb 9,18-28; CCC 610-613).",
+            "La visione di Dio e il banchetto sul monte sono un'anticipazione della comunione escatologica e della mensa eucaristica (cfr. Is 25,6). Il testo è prudente: descrive solo ciò che è \"sotto i suoi piedi\".",
+            "I quaranta giorni di Mosè sul monte, nella nube e nella gloria, preparano i capitoli sul santuario. Sono il modello dei quaranta giorni di Gesù nel deserto e della Quaresima."
+        ],
+        "domande_adulti": [
+            "Vivo la Messa nella sua unità di Parola ascoltata e alleanza celebrata?",
+            "Quando ascolto \"il sangue della nuova ed eterna alleanza\", che cosa rinnovo nel mio cuore?",
+            "La mia risposta \"lo eseguiremo e vi presteremo ascolto\" si traduce in vita?"
         ]
     }
 }
