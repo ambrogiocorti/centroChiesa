@@ -924,6 +924,14 @@
     "1cor-13": {
         "tema": "L'inno alla carità",
         "sintesi": "San Paolo scrive che senza amore anche i doni più straordinari non valgono nulla, e descrive com'è l'amore vero: paziente, benevolo, non invidioso, non cerca il proprio interesse, tutto sopporta.",
+        "commento_bambini": [
+            "Questo è il capitolo più bello sull'amore! Dice che l'amore è paziente, è gentile, non è invidioso, non si vanta, non si arrabbia.",
+            "Puoi saper fare tante cose, ma se non vuoi bene, non servono a niente. E l'amore non finisce mai!"
+        ],
+        "domande_bambini": [
+            "Proviamo a mettere il tuo nome al posto di \"amore\": \"... è paziente, ... è gentile\". Come ti viene?",
+            "Con chi vuoi essere più paziente?"
+        ],
         "commento": [
             "Paolo scrive a una comunità divisa, dove ognuno si vantava dei propri doni. La sua risposta: puoi parlare tutte le lingue, ma se non ami sei solo rumore.",
             "Prova a sostituire «la carità» con il tuo nome: «… è paziente, … non si vanta». È un ottimo esame di coscienza, e mostra quanto c'è ancora da crescere.",
@@ -933,6 +941,17 @@
             "Quale caratteristica dell'amore ti riesce più difficile?",
             "Chi conosci che ama in questo modo?",
             "Che cosa resterà davvero di questa tua giornata?"
+        ],
+        "commento_adulti": [
+            "1Corinzi 13 è inserito tra i capitoli sui carismi: è la \"via più sublime\" (12,31). Non è un inno romantico ma un criterio per una comunità divisa dai doni.",
+            "La carità (agape) è descritta con quindici verbi: è attiva, concreta, umile. Il ritratto è quello di Cristo stesso. Benedetto XVI, in Deus caritas est, ne fa la chiave della vita cristiana.",
+            "\"Ora vediamo come in uno specchio, in modo confuso; allora vedremo faccia a faccia\" (v. 12): la conoscenza di Dio in questa vita è parziale; la visione beatifica la compirà (CCC 163, 1023).",
+            "Fede, speranza e carità sono le virtù teologali (CCC 1812-1829). La carità è la più grande perché resta: in Dio fede e speranza si compiono, l'amore continua."
+        ],
+        "domande_adulti": [
+            "Quale dei quindici tratti della carità mi manca di più?",
+            "I miei doni e competenze sono animati dall'amore o dal bisogno di affermarmi?",
+            "Vivo la mia fede consapevole di vedere ancora \"in modo confuso\"?"
         ],
         "tema_en": "The hymn to love",
         "sintesi_en": "Saint Paul writes that without love even the most extraordinary gifts are worth nothing, and he describes what true love is like: patient, kind, not jealous, not self-seeking, bearing all things.",
@@ -10148,6 +10167,237 @@
             "La mia conoscenza della fede mi rende più umile o più orgoglioso?",
             "Mi preoccupo della coscienza dei più fragili nella mia comunità?",
             "Ci sono comportamenti leciti che dovrei evitare per non scandalizzare?"
+        ]
+    },
+    "1cor-9": {
+        "tema": "Tutto per tutti",
+        "sintesi": "Paolo difende la sua libertà di apostolo: avrebbe diritto a essere mantenuto dalla comunità, ma vi ha rinunciato per non creare ostacoli al Vangelo. \"Guai a me se non annuncio il Vangelo!\". \"Pur essendo libero da tutti, mi sono fatto servo di tutti... Mi sono fatto debole per i deboli... mi sono fatto tutto per tutti, per salvare a ogni costo qualcuno\". Usa l'immagine dello sport: \"Nelle corse allo stadio tutti corrono, ma uno solo conquista il premio? Correte anche voi in modo da conquistarlo!\". Gli atleti si allenano per una corona che appassisce, noi per una che dura per sempre.",
+        "commento_bambini": [
+            "San Paolo si paragona a un atleta che corre per vincere una gara. Si allena tanto!",
+            "Anche noi possiamo \"allenarci\" a essere buoni: ogni giorno un po' di più. Il premio è stare con Gesù per sempre."
+        ],
+        "domande_bambini": [
+            "Fai qualche sport? Come ti alleni?",
+            "Come puoi allenarti a essere più buono?"
+        ],
+        "commento": [
+            "\"Mi sono fatto tutto per tutti\": Paolo si adatta a ogni persona per farle incontrare Gesù. Non cambia il messaggio, cambia il modo di avvicinarsi.",
+            "\"Guai a me se non annuncio il Vangelo\": per Paolo parlare di Gesù non è un hobby, è una necessità del cuore.",
+            "L'immagine dello sport è perfetta: allenamento, disciplina, obiettivo. Anche la fede richiede costanza."
+        ],
+        "domande": [
+            "Sai adattarti agli altri per capirli, senza perdere te stesso?",
+            "Quali \"allenamenti\" spirituali fai?",
+            "Per quale \"premio\" corri nella vita?"
+        ],
+        "commento_adulti": [
+            "1Corinzi 9 è una digressione apparente: Paolo presenta se stesso come esempio di rinuncia ai propri diritti per amore, coerentemente con il c. 8.",
+            "\"Guai a me se non annuncio il Vangelo\" (v. 16) esprime la necessità interiore della missione. Paolo VI (Evangelii nuntiandi 14) dice che la Chiesa \"esiste per evangelizzare\".",
+            "\"Tutto per tutti\" (v. 22) è il principio dell'inculturazione: incarnare il Vangelo nelle culture senza snaturarlo (Redemptoris missio 52-54).",
+            "La metafora atletica (vv. 24-27), cara a una città che ospitava i giochi istmici, sottolinea l'ascesi: \"tratto duramente il mio corpo\". La vita spirituale richiede disciplina."
+        ],
+        "domande_adulti": [
+            "Annunciare il Vangelo è per me una necessità o un'opzione?",
+            "So rinunciare a qualche diritto per il bene del Vangelo?",
+            "Quale ascesi concreta pratico per la \"corona incorruttibile\"?"
+        ]
+    },
+    "1cor-10": {
+        "tema": "Un solo pane, un solo corpo",
+        "sintesi": "Paolo ricorda Israele nel deserto: tutti passarono il mare, mangiarono la manna e \"bevevano da una roccia spirituale... e quella roccia era il Cristo\". Eppure molti caddero nell'idolatria e nell'immoralità. \"Chi crede di stare in piedi, guardi di non cadere\". \"Dio è degno di fede e non permetterà che siate tentati oltre le vostre forze\". Bisogna fuggire l'idolatria: \"Il calice della benedizione... non è forse comunione con il sangue di Cristo? E il pane che noi spezziamo, non è forse comunione con il corpo di Cristo? Poiché vi è un solo pane, noi siamo, benché molti, un solo corpo\". \"Fate tutto per la gloria di Dio\".",
+        "commento_bambini": [
+            "Quando facciamo la Comunione, mangiamo tutti lo stesso pane, che è Gesù. Così diventiamo una sola famiglia!",
+            "San Paolo dice anche: Dio non ci lascia mai tentare più di quanto possiamo sopportare. Ci aiuta sempre."
+        ],
+        "domande_bambini": [
+            "Che cosa succede quando facciamo la Comunione?",
+            "Quando sei tentato di fare qualcosa di sbagliato, chi ti aiuta?"
+        ],
+        "commento": [
+            "\"Chi crede di stare in piedi, guardi di non cadere\": nessuno è al sicuro dalle cadute. L'umiltà protegge più della sicurezza.",
+            "\"Dio non permetterà che siate tentati oltre le vostre forze\": ogni tentazione ha una via d'uscita. Non sei mai senza possibilità di scelta.",
+            "\"Un solo pane, un solo corpo\": la Messa non è un momento privato tra me e Dio. Fa di tante persone diverse una comunità."
+        ],
+        "domande": [
+            "Ti senti mai troppo sicuro di te?",
+            "Ricordi una tentazione in cui hai trovato la \"via d'uscita\"?",
+            "Ti senti parte di \"un solo corpo\" quando sei a Messa?"
+        ],
+        "commento_adulti": [
+            "1Corinzi 10 usa la tipologia dell'Esodo: mare, manna, roccia sono figure di battesimo ed Eucaristia. I sacramenti però non sono garanzia magica: chi li riceve può ancora cadere.",
+            "Il v. 13 è un pilastro della teologia della tentazione: Dio è fedele, la tentazione non supera le forze sostenute dalla grazia (CCC 2848).",
+            "I vv. 16-17 sono il primo testo eucaristico del NT (prima dei Vangeli): koinonia con il corpo e il sangue di Cristo. L'unico pane fa della Chiesa un unico corpo: \"l'Eucaristia fa la Chiesa\" (Ecclesia de Eucharistia 21).",
+            "\"Fate tutto per la gloria di Dio\" (v. 31): ogni azione ordinaria, mangiare e bere compresi, può diventare culto."
+        ],
+        "domande_adulti": [
+            "Vivo i sacramenti con vigilanza o come garanzia automatica?",
+            "Nelle tentazioni, cerco la \"via d'uscita\" che Dio offre?",
+            "L'Eucaristia mi spinge alla comunione concreta con i fratelli?"
+        ]
+    },
+    "1cor-11": {
+        "tema": "Fate questo in memoria di me",
+        "sintesi": "Paolo dà indicazioni sull'assemblea: il velo delle donne che pregano e profetizzano, secondo le usanze dell'epoca. Poi un rimprovero grave: nelle cene comunitarie \"uno ha fame, l'altro è ubriaco\"; si umilia chi non ha niente. Paolo ricorda la tradizione ricevuta: \"Il Signore Gesù, nella notte in cui veniva tradito, prese del pane e, dopo aver reso grazie, lo spezzò e disse: Questo è il mio corpo, che è per voi; fate questo in memoria di me\". \"Ogni volta che mangiate questo pane e bevete al calice, voi annunciate la morte del Signore, finché egli venga\". \"Ciascuno esamini se stesso\".",
+        "commento_bambini": [
+            "San Paolo racconta l'Ultima Cena: Gesù prese il pane e disse \"Questo è il mio corpo\". Sono le parole che il sacerdote dice a ogni Messa!",
+            "A Corinto alcuni mangiavano tanto e altri niente. Paolo dice: alla tavola di Gesù tutti devono essere accolti."
+        ],
+        "domande_bambini": [
+            "Hai riconosciuto le parole della Messa?",
+            "Come puoi fare in modo che nessuno resti escluso?"
+        ],
+        "commento": [
+            "È il racconto più antico dell'Ultima Cena che abbiamo, scritto prima dei Vangeli. Paolo dice: \"Ho ricevuto e vi ho trasmesso\". La Messa è una catena ininterrotta da Gesù fino a noi.",
+            "A Corinto ricchi e poveri non condividevano il cibo. Paolo dice che così non si celebra la cena del Signore: l'Eucaristia è incompatibile con l'egoismo.",
+            "\"Ciascuno esamini se stesso\": prima di ricevere Gesù, è giusto chiedersi come stiamo vivendo."
+        ],
+        "domande": [
+            "Che cosa provi quando senti \"Questo è il mio corpo\"?",
+            "La tua comunità è attenta a chi ha meno?",
+            "Come ti prepari alla Comunione?"
+        ],
+        "commento_adulti": [
+            "1Corinzi 11,23-26 è il racconto dell'istituzione più antico (circa 55), con il linguaggio tecnico della tradizione (\"ho ricevuto... ho trasmesso\"). È la fonte delle parole consacratorie insieme ai Sinottici.",
+            "\"Fate questo in memoria di me\": l'anamnesi non è semplice ricordo, ma memoriale che rende presente il sacrificio di Cristo (CCC 1362-1366).",
+            "\"Annunciate la morte del Signore finché egli venga\" (v. 26): l'Eucaristia ha una dimensione escatologica, ripresa nell'acclamazione dopo la consacrazione.",
+            "Il legame tra Eucaristia e carità (vv. 17-22) è inscindibile: \"Non puoi celebrare l'Eucaristia e umiliare chi non ha niente\". L'esame di sé (vv. 27-29) fonda la disciplina sacramentale (CCC 1385)."
+        ],
+        "domande_adulti": [
+            "Partecipo alla Messa come memoriale vivo o come rito abituale?",
+            "L'Eucaristia mi rende più attento ai poveri?",
+            "Mi accosto alla Comunione dopo un sincero esame di coscienza?"
+        ]
+    },
+    "1cor-12": {
+        "tema": "Molte membra, un solo corpo",
+        "sintesi": "\"Vi sono diversi carismi, ma uno solo è lo Spirito; vi sono diversi ministeri, ma uno solo è il Signore\". \"A ciascuno è data una manifestazione particolare dello Spirito per il bene comune\": sapienza, conoscenza, fede, guarigioni, profezia, lingue. \"Come il corpo è uno solo e ha molte membra... così anche il Cristo\". Il piede non può dire \"non sono mano, dunque non sono del corpo\", né l'occhio dire alla mano \"non ho bisogno di te\". Le membra più deboli sono le più necessarie. \"Se un membro soffre, tutte le membra soffrono insieme\". \"Voi siete corpo di Cristo\". \"Vi mostro la via più sublime\".",
+        "commento_bambini": [
+            "Il corpo ha tante parti: occhi, mani, piedi, orecchie. Ognuna serve! Anche la Chiesa è così: ognuno ha un dono diverso.",
+            "Se una parte del corpo fa male, tutto il corpo sta male. Così, se un amico soffre, soffriamo con lui."
+        ],
+        "domande_bambini": [
+            "Qual è il tuo dono speciale?",
+            "Come puoi aiutare un amico che sta male?"
+        ],
+        "commento": [
+            "Non devi essere tutto: sei una parte, e la tua parte è necessaria. Non serve paragonarsi agli altri.",
+            "\"Non ho bisogno di te\": nessuno può dirlo a un altro nella Chiesa. Anche chi sembra più debole è indispensabile.",
+            "\"Se un membro soffre, tutti soffrono\": una comunità vera non lascia solo chi sta male."
+        ],
+        "domande": [
+            "Ti paragoni spesso agli altri e ti senti meno?",
+            "Qual è il tuo dono per il \"bene comune\"?",
+            "Chi nel tuo gruppo rischia di sentirsi \"non necessario\"?"
+        ],
+        "commento_adulti": [
+            "1Corinzi 12-14 tratta dei carismi, in una comunità che sopravvalutava i doni spettacolari (le lingue). Paolo pone due criteri: l'unico Spirito e il bene comune.",
+            "La triade carismi-ministeri-operazioni riferita a Spirito-Signore-Dio (vv. 4-6) è una delle prime formulazioni trinitarie.",
+            "L'immagine del corpo (vv. 12-27) diventa in Paolo identità reale: \"Voi siete corpo di Cristo\". Lumen gentium 7 e la Mystici Corporis la sviluppano. Il battesimo supera le divisioni etniche e sociali (v. 13).",
+            "La dignità delle membra \"più deboli\" (vv. 22-24) ha conseguenze per la vita ecclesiale: i piccoli, i malati, i poveri non sono destinatari di servizi, ma membra necessarie."
+        ],
+        "domande_adulti": [
+            "Riconosco e metto a servizio il mio carisma?",
+            "Valorizzo i carismi diversi dal mio, senza gelosia?",
+            "Le membra \"deboli\" della mia comunità sono considerate necessarie?"
+        ]
+    },
+    "1cor-14": {
+        "tema": "Tutto per l'edificazione",
+        "sintesi": "\"Aspirate alla carità. Desiderate intensamente i doni dello Spirito, soprattutto la profezia\". Chi parla in lingue edifica se stesso, chi profetizza \"parla agli uomini per loro edificazione, esortazione e conforto\". \"In assemblea preferisco dire cinque parole con la mia intelligenza per istruire anche gli altri, piuttosto che diecimila parole con il dono delle lingue\". Paolo dà regole per l'assemblea: parlare a turno, con interpretazione, perché tutti possano imparare. \"Dio non è un Dio di disordine, ma di pace\". \"Tutto avvenga decorosamente e con ordine\".",
+        "commento_bambini": [
+            "A Corinto durante la preghiera tutti parlavano insieme e nessuno capiva niente!",
+            "San Paolo dice: parlate uno alla volta, con parole che tutti capiscono. Dio ama la pace e l'ordine."
+        ],
+        "domande_bambini": [
+            "Che cosa succede se in classe parlano tutti insieme?",
+            "Come possiamo pregare insieme bene?"
+        ],
+        "commento": [
+            "Il criterio di Paolo è semplice: ciò che costruisce gli altri vale più di ciò che fa sentire speciale me.",
+            "\"Cinque parole comprensibili valgono più di diecimila incomprensibili\": vale anche per chi parla di fede. Meglio semplice e chiaro che complicato.",
+            "\"Dio non è un Dio di disordine\": la spontaneità va bene, ma serve anche rispetto e ordine perché tutti possano partecipare."
+        ],
+        "domande": [
+            "Quando parli di fede, ti fai capire?",
+            "Le tue parole edificano, esortano, consolano?",
+            "Che cosa aiuta te a partecipare alla preghiera comunitaria?"
+        ],
+        "commento_adulti": [
+            "1Corinzi 14 regola l'uso dei carismi nell'assemblea, in particolare glossolalia e profezia. Il criterio è l'oikodome, l'edificazione della comunità.",
+            "La profezia neotestamentaria non è anzitutto predizione, ma parola ispirata che edifica, esorta, consola (v. 3). Ogni battezzato partecipa alla funzione profetica di Cristo (LG 12).",
+            "L'intelligibilità della preghiera comunitaria (vv. 15-19) è un principio che la riforma liturgica del Vaticano II ha valorizzato con l'uso delle lingue vive (SC 36).",
+            "I vv. 34-35 sul silenzio delle donne vanno letti nel contesto storico e alla luce di 11,5, dove le donne pregano e profetizzano. La Chiesa li interpreta in relazione all'ordine dell'assemblea dell'epoca."
+        ],
+        "domande_adulti": [
+            "Nella mia comunità, le espressioni di fede edificano tutti o solo alcuni?",
+            "So parlare della fede in modo comprensibile?",
+            "Contribuisco all'ordine e alla pace dell'assemblea liturgica?"
+        ]
+    },
+    "1cor-15": {
+        "tema": "Cristo è risorto, primizia",
+        "sintesi": "Paolo ricorda il Vangelo ricevuto e trasmesso: \"Cristo morì per i nostri peccati secondo le Scritture, fu sepolto, è risorto il terzo giorno secondo le Scritture e apparve a Cefa e quindi ai Dodici\", poi a più di cinquecento fratelli, a Giacomo, a tutti gli apostoli, \"ultimo fra tutti anche a me\". Alcuni negano la risurrezione dei morti: \"Ma se Cristo non è risorto, vuota è la nostra predicazione, vuota anche la vostra fede\". \"Ora invece Cristo è risorto, primizia di coloro che sono morti\". \"L'ultimo nemico a essere annientato sarà la morte\". Il corpo è seminato corruttibile e risorge incorruttibile. \"Dov'è, o morte, la tua vittoria?\".",
+        "commento_bambini": [
+            "Questo capitolo dice la cosa più importante della nostra fede: Gesù è risorto! È vivo!",
+            "E un giorno anche noi risorgeremo con un corpo nuovo, come un seme che diventa una pianta bellissima. La morte non vince più."
+        ],
+        "domande_bambini": [
+            "Che cosa succede a un seme piantato nella terra?",
+            "Chi delle persone care che sono morte speri di rivedere in cielo?"
+        ],
+        "commento": [
+            "Paolo è chiarissimo: se Gesù non è risorto, la fede è vuota. Il cristianesimo non è solo una bella morale, è fondato su un fatto.",
+            "Ci sono testimoni: Pietro, i Dodici, cinquecento persone, Giacomo, Paolo. La risurrezione non è una leggenda nata secoli dopo.",
+            "\"Dov'è, o morte, la tua vittoria?\": la morte fa ancora paura, ma non ha l'ultima parola. È una sfida lanciata alla morte."
+        ],
+        "domande": [
+            "Che differenza fa nella tua vita credere nella risurrezione?",
+            "Hai dubbi sulla risurrezione? Ne parli con qualcuno?",
+            "Come guardi la morte, tua e delle persone che ami?"
+        ],
+        "commento_adulti": [
+            "1Corinzi 15 è il trattato più antico sulla risurrezione. I vv. 3-5 contengono un credo primitivo, probabilmente formulato pochi anni dopo la Pasqua, con il lessico della tradizione.",
+            "L'argomentazione è stringente: risurrezione di Cristo e risurrezione dei morti stanno o cadono insieme. \"Se abbiamo speranza in Cristo soltanto per questa vita, siamo da commiserare più di tutti gli uomini\" (v. 19).",
+            "Cristo \"primizia\" (v. 20): la sua risurrezione è l'inizio del raccolto. Il Catechismo (CCC 988-1004) espone la fede nella risurrezione della carne a partire da qui.",
+            "Il corpo risorto (vv. 35-49) è \"spirituale\" non perché immateriale, ma perché pienamente animato dallo Spirito: continuità e trasformazione, come seme e pianta. \"Perciò rimanete saldi: la vostra fatica non è vana nel Signore\" (v. 58)."
+        ],
+        "domande_adulti": [
+            "La fede nella risurrezione della carne informa il modo in cui vivo il corpo e la morte?",
+            "Saprei rendere ragione della risurrezione con i testimoni del v. 5-8?",
+            "Credo che la mia fatica \"non è vana nel Signore\"?"
+        ]
+    },
+    "1cor-16": {
+        "tema": "Tutto si faccia nella carità",
+        "sintesi": "Paolo organizza la colletta per i poveri di Gerusalemme: \"Ogni primo giorno della settimana ciascuno metta da parte ciò che è riuscito a risparmiare\". Racconta i suoi progetti di viaggio e raccomanda Timoteo e Apollo. \"Vigilate, state saldi nella fede, comportatevi in modo virile, siate forti. Tutto si faccia tra voi nella carità\". Saluti delle Chiese dell'Asia, di Aquila e Prisca. Chiude di suo pugno: \"Marana tha!\" (Vieni, Signore!) e \"Il mio amore con tutti voi in Cristo Gesù\".",
+        "commento_bambini": [
+            "San Paolo chiede a tutti di mettere da parte un po' di soldi ogni domenica per aiutare i cristiani poveri di Gerusalemme.",
+            "Finisce con una preghiera bellissima: \"Marana tha!\", che vuol dire \"Vieni, Signore Gesù!\"."
+        ],
+        "domande_bambini": [
+            "Potresti mettere da parte qualcosa per chi è povero?",
+            "Proviamo a dire: \"Vieni, Signore Gesù!\"?"
+        ],
+        "commento": [
+            "La colletta si fa \"il primo giorno della settimana\": già allora la domenica era il giorno della comunità e della condivisione.",
+            "\"Vigilate, state saldi, siate forti\": quattro imperativi da veri combattenti. \"Tutto nella carità\": la forza cristiana è sempre forza d'amore.",
+            "\"Marana tha\": una parola aramaica, la lingua di Gesù, conservata in una lettera greca. È la preghiera di chi aspetta il ritorno del Signore."
+        ],
+        "domande": [
+            "Che cosa condividi con chi ha meno?",
+            "In che cosa hai bisogno di \"stare saldo\"?",
+            "Aspetti davvero che il Signore venga?"
+        ],
+        "commento_adulti": [
+            "1Corinzi 16 mostra la dimensione pratica della comunione: la colletta per Gerusalemme è segno dell'unità tra Chiese di origine pagana e la Chiesa madre giudeo-cristiana.",
+            "\"Il primo giorno della settimana\" (v. 2) è una delle prime attestazioni della domenica come giorno di raduno (cfr. At 20,7; Dies Domini 21).",
+            "\"Tutto si faccia nella carità\" (v. 14) riassume la lettera intera: dottrina, disciplina, carismi, tutto è sottomesso all'agape.",
+            "\"Marana tha\" (v. 22) è una preghiera liturgica aramaica, ripresa nella Didaché alla fine della preghiera eucaristica. Esprime l'attesa escatologica della Chiesa (Ap 22,20; CCC 451, 671)."
+        ],
+        "domande_adulti": [
+            "La mia domenica include un gesto concreto di condivisione?",
+            "Le mie decisioni nella comunità sono prese \"nella carità\"?",
+            "La preghiera \"Vieni, Signore\" fa parte della mia spiritualità?"
         ]
     }
 }
