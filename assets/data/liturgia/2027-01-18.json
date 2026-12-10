@@ -1,0 +1,70 @@
+{
+ "data": "2027-01-18",
+ "titolo": "LUNEDÌ DELLA II SETTIMANA DEL TEMPO ORDINARIO (ANNO DISPARI)",
+ "colore": "verde",
+ "sezioni": [
+  {
+   "titolo": "Antifona",
+   "testo": "A te si prostri tutta la terra, o Dio.\nA te canti inni, canti al tuo nome, o Altissimo. (Cf. Sal 65,4)"
+  },
+  {
+   "titolo": "Colletta",
+   "testo": "Dio onnipotente ed eterno,\nche governi il cielo e la terra,\nascolta con bontà le preghiere del tuo popolo\ne dona ai nostri giorni la tua pace.\nPer il nostro Signore Gesù Cristo."
+  },
+  {
+   "titolo": "Prima Lettura",
+   "sottotitolo": "Pur essendo Figlio, imparò l'obbedienza da ciò che patì.",
+   "rif": "Eb 5,1-10",
+   "intro": "Dalla lettera agli Ebrei",
+   "testo": "Fratelli, ogni sommo sacerdote è scelto fra gli uomini e per il bene degli uomini viene costituito tale nelle cose che riguardano Dio, per offrire doni e sacrifici per i peccati. Egli è in grado di sentire giusta compassione per quelli che sono nell'ignoranza e nell'errore, essendo anche lui rivestito di debolezza. A causa di questa egli deve offrire sacrifici per i peccati anche per se stesso, come fa per il popolo.\nNessuno attribuisce a se stesso questo onore, se non chi è chiamato da Dio, come Aronne. Nello stesso modo Cristo non attribuì a se stesso la gloria di sommo sacerdote, ma colui che gli disse: «Tu sei mio figlio, oggi ti ho generato», gliela conferì come è detto in un altro passo:\n«Tu sei sacerdote per sempre,\nsecondo l'ordine di Melchìsedek».\nNei giorni della sua vita terrena egli offrì preghiere e suppliche, con forti grida e lacrime, a Dio che poteva salvarlo da morte e, per il suo pieno abbandono a lui, venne esaudito.\nPur essendo Figlio, imparò l'obbedienza da ciò che patì e, reso perfetto, divenne causa di salvezza eterna per tutti coloro che gli obbediscono, essendo stato proclamato da Dio sommo sacerdote secondo l'ordine di Melchìsedek.\n\nParola di Dio."
+  },
+  {
+   "titolo": "Salmo Responsoriale",
+   "intro": "Dal Sal 109 (110)",
+   "testo": "R. Tu sei sacerdote per sempre, Cristo Signore.\n\nOracolo del Signore al mio signore:\n«Siedi alla mia destra\nfinché io ponga i tuoi nemici\na sgabello dei tuoi piedi». R.\n\nLo scettro del tuo potere\nstende il Signore da Sion:\ndomina in mezzo ai tuoi nemici! R.\n\nA te il principato\nnel giorno della tua potenza\ntra santi splendori;\ndal seno dell'aurora,\ncome rugiada, io ti ho generato. R.\n\nIl Signore ha giurato e non si pente:\n«Tu sei sacerdote per sempre\nal modo di Melchìsedek». R."
+  },
+  {
+   "titolo": "Acclamazione al Vangelo",
+   "testo": "Alleluia, alleluia.\n\nLa parola di Dio è viva ed efficace,\ndiscerne i sentimenti e i pensieri del cuore. (Eb 4,12)\n\nAlleluia."
+  },
+  {
+   "titolo": "Vangelo",
+   "sottotitolo": "Lo sposo è con loro.",
+   "rif": "Mc 2,18-22",
+   "intro": "Dal Vangelo secondo Marco",
+   "testo": "In quel tempo, i discepoli di Giovanni e i farisei stavano facendo un digiuno. Vennero da Gesù e gli dissero: «Perché i discepoli di Giovanni e i discepoli dei farisei digiunano, mentre i tuoi discepoli non digiunano?».\nGesù disse loro: «Possono forse digiunare gli invitati a nozze, quando lo sposo è con loro? Finché hanno lo sposo con loro, non possono digiunare. Ma verranno giorni quando lo sposo sarà loro tolto: allora, in quel giorno, digiuneranno.\nNessuno cuce un pezzo di stoffa grezza su un vestito vecchio; altrimenti il rattoppo nuovo porta via qualcosa alla stoffa vecchia e lo strappo diventa peggiore. E nessuno versa vino nuovo in otri vecchi, altrimenti il vino spaccherà gli otri, e si perdono vino e otri. Ma vino nuovo in otri nuovi!».\n\nParola del Signore."
+  },
+  {
+   "titolo": "Sulle offerte",
+   "testo": "Concedi a noi tuoi fedeli, o Padre,\ndi partecipare con viva fede ai santi misteri,\npoiché ogni volta che celebriamo questo memoriale\ndel sacrificio del tuo Figlio,\nsi compie l’opera della nostra redenzione.\nPer Cristo nostro Signore."
+  },
+  {
+   "titolo": "Antifona alla comunione",
+   "testo": "Davanti a me tu prepari una mensa;\nil mio calice trabocca. (Sal 22,5)\n\nOppure:\n\nAbbiamo conosciuto e creduto\nl'amore che Dio ha in noi. (1Gv 4,16)"
+  },
+  {
+   "titolo": "Dopo la comunione",
+   "testo": "Infondi in noi, o Padre, lo Spirito del tuo amore,\nperché saziati dall’unico pane del cielo,\nnell’unica fede siamo resi un solo corpo.\nPer Cristo nostro Signore."
+  }
+ ],
+ "santo": {
+  "nome": "Santa Prisca, martire",
+  "grado": "",
+  "martirologio": "A Roma, commemorazione di santa Prisca, nel cui nome è dedicata a Dio una basilica sull'Aventino.",
+  "altri": [
+   "Santi martiri Successo, Paolo e Lucio, vescovi",
+   "Santi Cosconio, Zenone e Melanippo, martiri",
+   "San Volusiano, vescovo",
+   "San Deícolo, abate",
+   "Beata Beatrice d’Este",
+   "Santa Margherita d’Ungheria",
+   "Beato Facio",
+   "Beato Andrea da Peschiera Grego, sacerdote",
+   "Beata Cristina (Mattia) Ciccarelli, vergine",
+   "Beata Regina Protmann, vergine",
+   "Beate Felicita Pricet, Monica Pichery, Carlotta Lucas e Vittoria Gusteau, martiri",
+   "Beata Maria Teresa (Maria Giovanna) Fasce, badessa"
+  ]
+ },
+ "fonte": "Liturgia del giorno e Santo del giorno – chiesacattolica.it (CEI)"
+}
