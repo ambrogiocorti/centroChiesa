@@ -8051,5 +8051,335 @@
             "Come vivo il sacerdozio battesimale, unito al sacerdozio di Cristo?",
             "Prego per i sacerdoti della mia comunità?"
         ]
+    },
+    "sal-111": {
+        "tema": "Grandi sono le opere del Signore",
+        "sintesi": "Salmo alfabetico di lode: \"Renderò grazie al Signore con tutto il cuore\". \"Grandi sono le opere del Signore: le ricerchino coloro che le amano\". Ha lasciato un ricordo delle sue meraviglie, ha dato il cibo a chi lo teme, \"si è ricordato per sempre della sua alleanza\". Le sue opere sono verità e diritto. \"Principio della sapienza è il timore del Signore\".",
+        "commento_bambini": [
+            "Questo Salmo è costruito con l'alfabeto: ogni riga comincia con una lettera diversa. È come un abbecedario della lode a Dio!",
+            "Dice che Dio fa cose grandi e ci dà il cibo. Chi vuole essere saggio comincia dall'amare e rispettare Dio."
+        ],
+        "domande_bambini": [
+            "Che cosa ha fatto Dio di grande che ti piace?",
+            "Che cosa vuol dire essere saggi?"
+        ],
+        "commento": [
+            "\"Le ricerchino coloro che le amano\": le opere di Dio non si vedono di passaggio, si scoprono cercando con amore. Come la scienza, come l'arte.",
+            "\"Ha lasciato un ricordo delle sue meraviglie\": per i cristiani questo ricordo è l'Eucaristia, \"fate questo in memoria di me\".",
+            "\"Il timore del Signore\" non è paura: è rispetto, stupore, consapevolezza che Dio è Dio. È l'inizio di ogni sapienza."
+        ],
+        "domande": [
+            "Studiare la natura o la storia ti avvicina a Dio o te ne allontana?",
+            "Che cos'è per te il \"timore di Dio\"?",
+            "Dove cerchi la sapienza?"
+        ],
+        "commento_adulti": [
+            "Il Salmo 111 è acrostico (22 righe per le 22 lettere ebraiche) e forma una coppia con il 112: il 111 loda le opere di Dio, il 112 descrive il giusto che gli somiglia.",
+            "\"Ha lasciato un memoriale delle sue meraviglie\" (v. 4): nella liturgia giudaica è la Pasqua; per la tradizione cristiana l'Eucaristia è il memoriale per eccellenza. Il v. 5 (\"Egli dà il cibo a chi lo teme\") è usato nella liturgia del Corpus Domini.",
+            "\"Principio della sapienza è il timore del Signore\" (v. 10): il timore è uno dei sette doni dello Spirito (CCC 1831), che nasce dall'amore filiale, non dalla paura servile.",
+            "\"Le ricerchino quanti le amano\" è scritto sul portale del laboratorio Cavendish a Cambridge: fede e ricerca non si oppongono (Fides et ratio)."
+        ],
+        "domande_adulti": [
+            "Vivo l'Eucaristia come memoriale delle meraviglie di Dio nella mia vita?",
+            "Il mio rapporto con Dio è segnato da timore filiale o da paura?",
+            "Come integro la ricerca intellettuale e la fede?"
+        ]
+    },
+    "sal-112": {
+        "tema": "Beato l'uomo che teme il Signore",
+        "sintesi": "Salmo alfabetico gemello del 111. \"Beato l'uomo che teme il Signore e nei suoi precetti trova grande gioia\". La sua discendenza sarà potente; \"spunta nelle tenebre, luce per gli uomini retti\". È misericordioso, presta, \"dona largamente ai poveri\". \"Cattive notizie non avrà da temere, saldo è il suo cuore\". \"La sua giustizia rimane per sempre\".",
+        "commento_bambini": [
+            "Questo Salmo descrive una persona felice: ama Dio, aiuta i poveri, presta le sue cose, è generosa.",
+            "Una persona così è come una luce nel buio. Anche tu puoi essere luce quando sei generoso!"
+        ],
+        "domande_bambini": [
+            "Che cosa puoi condividere con chi ha meno?",
+            "Come puoi essere una luce per qualcuno?"
+        ],
+        "commento": [
+            "Il giusto somiglia a Dio: nel Salmo 111 Dio è \"misericordioso e pietoso\", qui lo è anche l'uomo. Chi ama Dio prende i suoi tratti.",
+            "\"Dona largamente ai poveri\": la generosità è il segno concreto della fede.",
+            "\"Cattive notizie non avrà da temere\": chi ha un cuore saldo in Dio non è travolto da ogni notizia brutta. È una pace che non dipende dalle circostanze."
+        ],
+        "domande": [
+            "Ti fanno paura le \"cattive notizie\"? Come reagisci?",
+            "In che cosa somigli a Dio?",
+            "Che cosa sei disposto a donare?"
+        ],
+        "commento_adulti": [
+            "Il Salmo 112 è lo specchio del 111: le stesse espressioni usate per Dio sono applicate al giusto. L'uomo è chiamato a riflettere l'immagine divina (Gen 1,27).",
+            "\"Dona largamente ai poveri, la sua giustizia rimane per sempre\": Paolo cita il v. 9 in 2Corinzi 9,9 per la colletta per Gerusalemme. L'elemosina è giustizia, non solo carità facoltativa (CCC 2447).",
+            "\"Non avrà da temere cattive notizie\" (v. 7): la stabilità interiore del giusto non è insensibilità, ma radicamento in Dio. È la pace che il mondo non può dare.",
+            "Il salmo descrive la fecondità del giusto anche per la discendenza: la fede vissuta è un'eredità."
+        ],
+        "domande_adulti": [
+            "Le mie scelte economiche riflettono la generosità di Dio?",
+            "Come reagisco alle cattive notizie: con ansia o con fiducia?",
+            "Quale eredità spirituale sto lasciando?"
+        ]
+    },
+    "sal-113": {
+        "tema": "Solleva dalla polvere il debole",
+        "sintesi": "Inizio dell'Hallel: \"Lodate, servi del Signore, lodate il nome del Signore\". \"Dal sorgere del sole al suo tramonto sia lodato il nome del Signore\". Dio siede nell'alto, ma \"si china a guardare sui cieli e sulla terra. Solleva dalla polvere il debole, dall'immondizia rialza il povero, per farlo sedere tra i prìncipi\". \"Fa abitare nella casa la sterile, come madre gioiosa di figli\".",
+        "commento_bambini": [
+            "Dio è altissimo, più su del cielo, ma si abbassa per guardare noi. È come un papà grande che si inginocchia per parlare con il suo bambino.",
+            "Dio rialza chi è caduto e rende felici le persone tristi."
+        ],
+        "domande_bambini": [
+            "Ti piace quando un grande si abbassa per parlare con te?",
+            "Come puoi \"rialzare\" un amico triste?"
+        ],
+        "commento": [
+            "Dio è \"in alto\", ma si china. È il movimento di tutta la Bibbia: Dio scende verso chi sta in basso.",
+            "\"Dall'immondizia rialza il povero, per farlo sedere tra i prìncipi\": Dio non si limita a dare l'elemosina, restituisce dignità.",
+            "È lo stesso canto di Anna e di Maria: Dio rovescia le situazioni a favore degli umili."
+        ],
+        "domande": [
+            "Chi è oggi \"nella polvere\" intorno a te?",
+            "Che differenza c'è tra aiutare qualcuno e ridargli dignità?",
+            "In che cosa senti che Dio ti ha rialzato?"
+        ],
+        "commento_adulti": [
+            "I salmi 113-118 formano l'Hallel egiziano, cantato a Pasqua. Gesù e i discepoli lo cantarono dopo l'Ultima Cena (Mt 26,30: \"dopo aver cantato l'inno\").",
+            "Il salmo contrappone l'altezza di Dio e la sua condiscendenza: \"Chi è pari al Signore... che si china a guardare\". È la logica dell'Incarnazione e della kenosi (Fil 2,6-8).",
+            "Il v. 7-8 riprende il cantico di Anna (1Sam 2,8) e prepara il Magnificat (Lc 1,52). Il rovesciamento è segno dell'azione di Dio nella storia.",
+            "La sterile resa madre (v. 9) richiama Sara, Rebecca, Rachele, Anna, Elisabetta: Dio fa fiorire ciò che sembrava senza futuro."
+        ],
+        "domande_adulti": [
+            "La mia fede mi rende capace di \"chinarmi\" come Dio?",
+            "Come restituisco dignità, e non solo aiuto, a chi è in difficoltà?",
+            "Quale \"sterilità\" della mia vita affido al Dio che dà fecondità?"
+        ]
+    },
+    "sal-114": {
+        "tema": "Il mare vide e si ritrasse",
+        "sintesi": "Breve e poetico canto dell'Esodo: \"Quando Israele uscì dall'Egitto... Giuda divenne il suo santuario\". \"Il mare vide e si ritrasse, il Giordano si volse indietro, le montagne saltellarono come arieti\". \"Che hai tu, mare, per fuggire?\". \"Trema, o terra, davanti al Signore... che muta la rupe in un lago, la roccia in sorgenti d'acqua\".",
+        "commento_bambini": [
+            "Questo Salmo è come un cartone animato: quando Dio passa, il mare scappa, il fiume torna indietro, le montagne saltano come caprette!",
+            "Dio è così forte che può far uscire l'acqua dalla roccia. Niente è impossibile per lui."
+        ],
+        "domande_bambini": [
+            "Prova a immaginare le montagne che saltano! Che cosa vedi?",
+            "Che cosa di \"impossibile\" vorresti chiedere a Dio?"
+        ],
+        "commento": [
+            "Il salmo racconta l'Esodo con l'immaginazione di un poeta: la natura reagisce come se fosse viva davanti a Dio.",
+            "\"Che hai tu, mare, per fuggire?\": l'ironia sottolinea che la creazione riconosce il suo Creatore, anche quando gli uomini no.",
+            "Dio \"muta la roccia in sorgente\": anche le situazioni più dure possono diventare fonte di vita."
+        ],
+        "domande": [
+            "C'è una \"roccia\" nella tua vita che speri diventi sorgente?",
+            "Come immagini la reazione della natura alla presenza di Dio?",
+            "Che cosa ti fa \"tremare\" di stupore?"
+        ],
+        "commento_adulti": [
+            "Il Salmo 114, nell'Hallel pasquale, condensa in pochi versi Esodo, Giordano, Sinai, Meriba. La poesia trasforma la storia in teofania cosmica.",
+            "\"Giuda divenne il suo santuario, Israele il suo dominio\": lo scopo dell'Esodo è la presenza di Dio nel popolo. Il vero santuario è un popolo.",
+            "Dante cita \"In exitu Israel de Aegypto\" nel Purgatorio (II, 46) e nella lettera a Cangrande lo usa per spiegare i quattro sensi della Scrittura: storico, allegorico (redenzione di Cristo), morale (conversione dell'anima), anagogico (passaggio alla gloria).",
+            "La Chiesa lo canta nei Vespri di Pasqua: il battesimo è il nostro passaggio del mare."
+        ],
+        "domande_adulti": [
+            "Leggo la mia vita come un esodo, un passaggio dalla schiavitù alla libertà?",
+            "La mia comunità è davvero \"santuario\" della presenza di Dio?",
+            "Quale dei quattro sensi della Scrittura frequento di meno?"
+        ]
+    },
+    "sal-115": {
+        "tema": "Non a noi, Signore",
+        "sintesi": "\"Non a noi, Signore, non a noi, ma al tuo nome da' gloria\". Le genti chiedono: \"Dov'è il loro Dio?\". \"Il nostro Dio è nei cieli: tutto ciò che vuole egli lo compie\". Gli idoli invece sono argento e oro: \"hanno bocca e non parlano, hanno occhi e non vedono, hanno orecchi e non odono\". \"Diventi come loro chi li fabbrica\". Israele, la casa di Aronne e quanti temono Dio confidino in lui. \"Il Signore si ricorda di noi, ci benedice\".",
+        "commento_bambini": [
+            "Gli idoli sono statue con la bocca ma non parlano, con gli occhi ma non vedono. Non possono voler bene a nessuno.",
+            "Il nostro Dio invece ci vede, ci sente e ci benedice. E la gloria non è per noi, è per lui."
+        ],
+        "domande_bambini": [
+            "Che differenza c'è tra una statua e una persona viva?",
+            "Quando fai una cosa bella, ti ricordi di dire grazie a Dio?"
+        ],
+        "commento": [
+            "\"Non a noi la gloria\": è l'opposto di \"guardate quanto sono bravo\". Una vita che dà gloria a Dio è libera dall'ansia del successo.",
+            "Gli idoli hanno occhi, bocca, orecchie, ma non vivono. Anche oggi ci sono idoli: soldi, like, immagine. Promettono tanto e non danno vita.",
+            "\"Diventi come loro chi li fabbrica\": si diventa ciò che si adora. Chi adora cose vuote diventa vuoto."
+        ],
+        "domande": [
+            "Qual è un idolo moderno che rischia di \"svuotarti\"?",
+            "Ti pesa il bisogno di essere riconosciuto e lodato?",
+            "Che cosa adori, nel senso di \"metti al centro\"?"
+        ],
+        "commento_adulti": [
+            "Il Salmo 115 è una liturgia contro l'idolatria, nell'Hallel. La domanda derisoria delle genti (\"Dov'è il loro Dio?\") nasce forse dalla situazione post-esilica, senza tempio né re.",
+            "La satira degli idoli (vv. 4-8) ha un principio antropologico: \"Diventi come loro chi li fabbrica\". L'uomo si conforma a ciò che adora; adorando il Dio vivente diventa vivo (CCC 2112-2114).",
+            "\"Non nobis, Domine\" è stato motto di ordini religiosi e canto di ringraziamento dopo le vittorie: ogni successo va restituito a Dio.",
+            "Il v. 16 (\"I cieli sono i cieli del Signore, ma la terra l'ha data ai figli dell'uomo\") fonda la responsabilità umana sul creato."
+        ],
+        "domande_adulti": [
+            "Quali idoli sto \"fabbricando\" e quanto mi stanno rendendo simile a loro?",
+            "So restituire a Dio la gloria dei miei successi?",
+            "Come esercito la responsabilità sulla terra che mi è stata affidata?"
+        ]
+    },
+    "sal-116": {
+        "tema": "Alzerò il calice della salvezza",
+        "sintesi": "\"Amo il Signore, perché ascolta il grido della mia preghiera\". \"Mi stringevano funi di morte... allora ho invocato il nome del Signore\". \"Ritorna, anima mia, al tuo riposo\". \"Ho creduto anche quando dicevo: sono troppo infelice\". \"Che cosa renderò al Signore per tutti i benefici che mi ha fatto? Alzerò il calice della salvezza e invocherò il nome del Signore\". \"Agli occhi del Signore è preziosa la morte dei suoi fedeli\". \"A te offrirò un sacrificio di ringraziamento\".",
+        "commento_bambini": [
+            "Chi prega questo Salmo era in pericolo, ha chiamato Dio e Dio lo ha salvato. Allora dice: \"Io amo il Signore!\".",
+            "E si chiede: \"Come posso ringraziarlo?\". Alza un calice e lo ringrazia. Nella Messa il sacerdote alza il calice per ringraziare Dio."
+        ],
+        "domande_bambini": [
+            "Hai visto il sacerdote alzare il calice a Messa?",
+            "Come vuoi ringraziare Dio oggi?"
+        ],
+        "commento": [
+            "\"Amo il Signore perché mi ascolta\": è l'amore che nasce dall'esperienza di essere stato ascoltato. Una fede fatta di esperienza, non solo di idee.",
+            "\"Ho creduto anche quando dicevo: sono troppo infelice\": la fede non è sempre allegria. Si può credere anche nel momento più nero.",
+            "\"Che cosa renderò al Signore?\": la risposta non è un grande gesto eroico, ma \"alzare il calice\" e invocare il suo nome. Ringraziare."
+        ],
+        "domande": [
+            "Hai fatto esperienza di essere ascoltato da Dio?",
+            "Hai mai creduto mentre stavi malissimo?",
+            "Che cosa potresti \"rendere\" a Dio questa settimana?"
+        ],
+        "commento_adulti": [
+            "Il Salmo 116 è un ringraziamento (todah) individuale dopo la guarigione da un pericolo mortale, nell'Hallel pasquale. Gesù lo cantò la notte dell'Ultima Cena.",
+            "\"Alzerò il calice della salvezza\" (v. 13): nel rito del sacrificio di comunione si alzava una coppa di vino. La Chiesa vi riconosce l'Eucaristia, che significa appunto \"rendimento di grazie\". Il Giovedì santo è il salmo responsoriale.",
+            "\"Ho creduto, perciò ho parlato\" (v. 10, versione greca): Paolo lo cita in 2Corinzi 4,13 per il ministero apostolico nella debolezza.",
+            "\"Preziosa agli occhi del Signore è la morte dei suoi fedeli\" (v. 15): la morte dei santi non è perdita per Dio. La Chiesa lo usa nella memoria dei martiri."
+        ],
+        "domande_adulti": [
+            "Partecipo all'Eucaristia come risposta alla domanda \"Che cosa renderò al Signore?\"",
+            "La mia fede regge nei momenti di grande infelicità?",
+            "Come guardo alla morte delle persone care alla luce di questo salmo?"
+        ]
+    },
+    "sal-117": {
+        "tema": "Lodate il Signore, popoli tutti",
+        "sintesi": "Il salmo più breve della Bibbia, due soli versetti: \"Genti tutte, lodate il Signore, popoli tutti, cantate la sua lode, perché forte è il suo amore per noi e la fedeltà del Signore dura per sempre\".",
+        "commento_bambini": [
+            "Questo è il Salmo più corto di tutta la Bibbia: solo due righe!",
+            "Invita tutti i popoli del mondo a lodare Dio, perché il suo amore è forte e dura per sempre. Puoi impararlo a memoria facilmente."
+        ],
+        "domande_bambini": [
+            "Proviamo a impararlo a memoria?",
+            "Come si dice \"grazie\" in altre lingue?"
+        ],
+        "commento": [
+            "Due versetti, ma un messaggio universale: tutti i popoli sono invitati. Nessuno è escluso dalla lode.",
+            "Il motivo è semplice: \"forte è il suo amore, la sua fedeltà dura per sempre\". Non servono lunghi discorsi.",
+            "A volte la preghiera più vera è la più breve."
+        ],
+        "domande": [
+            "Hai una preghiera breve che dici spesso?",
+            "Ti senti parte di una Chiesa di tutti i popoli?",
+            "Che cosa vuol dire per te \"amore forte\"?"
+        ],
+        "commento_adulti": [
+            "Il Salmo 117 è al centro del Salterio per numero di capitoli e il più breve. Concentra la lode universale in una formula: hesed ed emet, amore e fedeltà.",
+            "Paolo lo cita in Romani 15,11 per mostrare che la salvezza delle genti era prevista dalle Scritture: i pagani glorificano Dio per la sua misericordia.",
+            "È parte dell'Hallel pasquale e ritorna nella liturgia come acclamazione missionaria; è salmo responsoriale in molte celebrazioni per l'evangelizzazione.",
+            "Nella sua brevità è una scuola: l'essenziale della fede si può dire in poche parole, ma va vissuto per sempre."
+        ],
+        "domande_adulti": [
+            "Prego per l'evangelizzazione di tutti i popoli?",
+            "Riesco a dire l'essenziale della mia fede in poche parole?",
+            "La fedeltà di Dio \"per sempre\" sostiene le mie fedeltà?"
+        ]
+    },
+    "sal-118": {
+        "tema": "Questo è il giorno che ha fatto il Signore",
+        "sintesi": "\"Rendete grazie al Signore perché è buono, perché il suo amore è per sempre\". \"Nel pericolo ho gridato al Signore\"; \"il Signore è per me, non avrò timore\". \"È meglio rifugiarsi nel Signore che confidare nell'uomo\". \"Non morirò, ma resterò in vita\". \"Apritemi le porte della giustizia\". \"La pietra scartata dai costruttori è divenuta la pietra d'angolo\". \"Questo è il giorno che ha fatto il Signore: rallegriamoci ed esultiamo\". \"Benedetto colui che viene nel nome del Signore\".",
+        "commento_bambini": [
+            "È il Salmo di Pasqua: \"Questo è il giorno che ha fatto il Signore, facciamo festa!\".",
+            "Parla di una pietra scartata dai muratori che diventa la più importante. Quella pietra è Gesù: lo hanno rifiutato, ma Dio lo ha fatto risorgere."
+        ],
+        "domande_bambini": [
+            "Ti sei mai sentito \"scartato\"? Gesù ti capisce.",
+            "Che cosa canti a Pasqua?"
+        ],
+        "commento": [
+            "\"La pietra scartata è diventata pietra d'angolo\": Gesù stesso usa questa frase per sé. Ciò che il mondo scarta, Dio lo mette al centro.",
+            "\"Questo è il giorno che ha fatto il Signore\": lo cantiamo a Pasqua. Ma ogni giorno è suo, anche quello che non ci piace.",
+            "\"Benedetto colui che viene nel nome del Signore\": lo grida la folla quando Gesù entra a Gerusalemme, e lo cantiamo in ogni Messa nel Santo."
+        ],
+        "domande": [
+            "Ti è capitato di essere \"scartato\"? Che cosa ti dice questo salmo?",
+            "Come renderesti oggi \"il giorno che ha fatto il Signore\"?",
+            "Avevi notato che nel Santo della Messa si cita questo salmo?"
+        ],
+        "commento_adulti": [
+            "Il Salmo 118 chiude l'Hallel ed è una liturgia di ringraziamento con processione d'ingresso (vv. 19-20: \"Apritemi le porte della giustizia\"). Lutero lo considerava il suo salmo preferito.",
+            "Il v. 22 (\"la pietra scartata\") è citato da Gesù (Mc 12,10), da Pietro davanti al Sinedrio (At 4,11) e in 1Pietro 2,7: è la chiave della lettura pasquale. Il rifiuto diventa fondamento.",
+            "Il v. 24 è l'antifona della Pasqua, ripetuta per tutta l'ottava. Il v. 26 (\"Benedetto colui che viene\") è l'acclamazione delle Palme e del Sanctus.",
+            "\"Non morirò, ma resterò in vita e annuncerò le opere del Signore\" (v. 17): parole che la Chiesa legge sulle labbra del Risorto."
+        ],
+        "domande_adulti": [
+            "Vivo la domenica come \"giorno che ha fatto il Signore\"?",
+            "Come guardo a chi la società considera \"pietra scartata\"?",
+            "Confido più in Dio o nei potenti, come dice il v. 9?"
+        ]
+    },
+    "sal-119": {
+        "tema": "Lampada per i miei passi è la tua parola",
+        "sintesi": "Il salmo più lungo della Bibbia: 176 versetti in 22 strofe, una per ogni lettera dell'alfabeto ebraico. Quasi ogni verso parla della Parola di Dio con otto sinonimi (legge, testimonianze, precetti, comandi, decreti, giudizi, parola, promessa). \"Beato chi è integro nella sua via\". \"Come potrà un giovane tenere pura la sua via? Osservando la tua parola\". \"Lampada per i miei passi è la tua parola, luce sul mio cammino\". \"Mi sono smarrito come pecora perduta: cerca il tuo servo\".",
+        "commento_bambini": [
+            "Questo è il Salmo più lungo della Bibbia e parla tutto della Parola di Dio.",
+            "Dice: \"La tua parola è una lampada per i miei passi\". È come una torcia quando cammini al buio: ti fa vedere dove mettere i piedi."
+        ],
+        "domande_bambini": [
+            "Qual è la tua frase preferita della Bibbia?",
+            "Come una \"torcia\" ti aiuta la Parola di Dio?"
+        ],
+        "commento": [
+            "\"Come potrà un giovane tenere pura la sua via? Osservando la tua parola\": è uno dei pochi versi della Bibbia che parla direttamente ai giovani.",
+            "\"Lampada per i miei passi\": la Parola non illumina tutto il percorso in una volta, illumina il passo da fare adesso. Basta per camminare.",
+            "Il salmo finisce con un'ammissione: \"Mi sono smarrito come pecora perduta: cerca il tuo servo\". Anche chi ama la Parola si perde, e si fa ritrovare."
+        ],
+        "domande": [
+            "Leggi la Bibbia? Che cosa ti aiuta o ti blocca?",
+            "Quale \"prossimo passo\" ha bisogno di luce?",
+            "Ti senti mai \"pecora smarrita\"?"
+        ],
+        "commento_adulti": [
+            "Il Salmo 119 è un'opera monumentale di spiritualità della Torah: 22 strofe da 8 versi, ognuno con la stessa lettera iniziale. La forma comunica una totalità, dalla alef alla tav, come dire \"dalla A alla Z\".",
+            "La Legge non è un codice freddo ma una relazione: il salmista la \"ama\", la \"medita giorno e notte\", trova in essa \"delizia\". È il cuore della lectio divina, raccomandata dalla Dei Verbum (25).",
+            "Il v. 105 (\"Lampada per i miei passi\") esprime la funzione pratica della Parola: guida al discernimento quotidiano. Il v. 164 (\"Sette volte al giorno ti lodo\") ha ispirato le Ore canoniche.",
+            "La Chiesa lo distribuisce nell'Ora media di tutto il Salterio: ogni giorno il credente ne prega una strofa. Benedetto XVI lo ha commentato all'udienza del 9 novembre 2011."
+        ],
+        "domande_adulti": [
+            "Ho un tempo fisso per la lectio divina?",
+            "La Parola orienta davvero le mie decisioni quotidiane?",
+            "Vivo la legge di Dio come gioia o come peso?"
+        ]
+    },
+    "sal-120": {
+        "tema": "Io sono per la pace",
+        "sintesi": "Primo dei Canti delle salite, cantati dai pellegrini verso Gerusalemme. \"Nella mia angoscia ho gridato al Signore ed egli mi ha risposto. Signore, libera la mia vita dalle labbra bugiarde, dalla lingua ingannatrice\". Il salmista vive tra gente ostile, a Mesec e Kedar. \"Troppo tempo ho abitato con chi detesta la pace. Io sono per la pace, ma essi, appena parlo, sono per la guerra\".",
+        "commento_bambini": [
+            "Questo Salmo lo cantavano i pellegrini che andavano a Gerusalemme, camminando insieme.",
+            "Chi prega vive con persone che litigano sempre e dice: \"Io voglio la pace!\". Anche tu puoi essere uno che porta pace."
+        ],
+        "domande_bambini": [
+            "Che cosa fai quando gli altri litigano?",
+            "Come si porta la pace?"
+        ],
+        "commento": [
+            "Il cammino del pellegrino inizia da un disagio: \"Abito con chi detesta la pace\". A volte ci si mette in cammino proprio perché il posto dove si è non va.",
+            "Le \"labbra bugiarde e la lingua ingannatrice\": le parole possono ferire, ingannare, creare guerra. Oggi anche online.",
+            "\"Io sono per la pace\": non è debolezza, è una scelta di campo."
+        ],
+        "domande": [
+            "Ci sono ambienti in cui \"detestano la pace\"? Come ci stai?",
+            "Come usi le parole, anche sui social?",
+            "Che cosa ti mette in cammino verso Dio?"
+        ],
+        "commento_adulti": [
+            "Il Salmo 120 apre i Canti delle salite (120-134), probabilmente cantati dai pellegrini nelle salite al tempio per le feste. Insieme formano un piccolo itinerario spirituale.",
+            "Il punto di partenza è l'esilio interiore: Mesec (nel Caucaso) e Kedar (nel deserto arabico) indicano luoghi lontani e barbari, forse simbolici. Il pellegrinaggio nasce dalla nostalgia.",
+            "La lingua ingannatrice è la prima arma della guerra. La Lettera di Giacomo (3,1-12) svilupperà il tema; il Catechismo tratta i peccati contro la verità (CCC 2475-2487).",
+            "\"Io sono pace\" (letteralmente): l'identità del credente è essere shalom. Beati gli operatori di pace (Mt 5,9)."
+        ],
+        "domande_adulti": [
+            "Da quale \"Mesec\" interiore ho bisogno di partire?",
+            "Le mie parole costruiscono pace o alimentano conflitti?",
+            "Mi definisco davvero \"per la pace\" nelle relazioni difficili?"
+        ]
     }
 }
