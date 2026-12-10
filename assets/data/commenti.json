@@ -20891,5 +20891,325 @@
             "La mia casa è chiesa domestica?",
             "Considero la fede un dono e non un possesso?"
         ]
+    },
+    "gdc-1": {
+        "tema": "Una conquista incompiuta",
+        "sintesi": "Dopo la morte di Giosuè, gli Israeliti chiedono al Signore chi deve salire per primo a combattere: \"Salirà Giuda\". Giuda e Simeone avanzano; Caleb dà la figlia Acsa a Otnièl. Ma il capitolo è soprattutto un elenco di fallimenti: Beniamino non scaccia i Gebusei da Gerusalemme; Manasse, Èfraim, Zàbulon, Aser, Nèftali non scacciano i Cananei. \"Quando Israele divenne più forte, costrinse al lavoro coatto i Cananei, ma non li scacciò del tutto\". I Daniti vengono respinti sulle montagne.",
+        "commento_bambini": [
+            "Giosuè è morto, e il popolo deve continuare a vivere nella terra promessa. Ma non tutto va come dovrebbe.",
+            "Molte tribù non riescono a fare quello che Dio aveva chiesto. A volte anche noi non riusciamo a fare tutto bene, ma Dio non ci abbandona."
+        ],
+        "domande_bambini": [
+            "Chi muore all'inizio di questo libro?",
+            "Che cosa fai quando non riesci a fare una cosa?"
+        ],
+        "commento": [
+            "Il libro dei Giudici comincia con una lista di cose non fatte. Dopo il grande Giosuè, il popolo perde slancio.",
+            "\"Non li scacciò del tutto\": i compromessi iniziano piccoli. Si convive con ciò che allontana da Dio, pensando di controllarlo.",
+            "È un libro realistico: racconta un popolo che sbaglia, cade e viene risollevato. Proprio come noi."
+        ],
+        "domande": [
+            "Quali compromessi hai fatto con cose che ti allontanano dal bene?",
+            "Che cosa succede quando perdi la persona che ti guidava?",
+            "Ti consola sapere che la Bibbia racconta anche fallimenti?"
+        ],
+        "commento_adulti": [
+            "Gdc 1 offre un quadro della conquista diverso da Giosuè: graduale, parziale, con molte enclavi cananee. È un segno dell'onestà storica e teologica della Bibbia, che conserva tradizioni diverse (DV 12).",
+            "Il ritornello \"non scacciò\" prepara la tesi del libro: la convivenza con i culti cananei porterà all'idolatria. Il compromesso morale è un processo graduale (CCC 1865).",
+            "Il libro dei Giudici è un \"ciclo\" di peccato, oppressione, grido, liberazione: il paradigma di ogni storia umana bisognosa di salvezza."
+        ],
+        "domande_adulti": [
+            "Riconosco i compromessi progressivi nella mia vita spirituale?",
+            "Leggo la Bibbia accettando le sue diverse prospettive?",
+            "Riconosco nella mia storia il ciclo peccato-grido-salvezza?"
+        ]
+    },
+    "gdc-2": {
+        "tema": "Una generazione che non conosceva il Signore",
+        "sintesi": "L'angelo del Signore sale da Gàlgala a Bochìm e rimprovera il popolo per non aver distrutto gli altari cananei; il popolo piange. Morto Giosuè, \"anche tutta quella generazione fu riunita ai suoi padri; dopo di essa ne sorse un'altra, che non aveva conosciuto il Signore, né l'opera che aveva compiuto in favore d'Israele\". \"Gli Israeliti fecero ciò che è male agli occhi del Signore e servirono i Baal\". Dio li consegna ai nemici; poi \"il Signore fece sorgere dei giudici, che li salvavano\", \"perché il Signore si muoveva a compassione per i loro gemiti\". Ma morto il giudice, tornano a peccare peggio di prima.",
+        "commento_bambini": [
+            "Dopo Giosuè, nasce una nuova generazione di bambini che non conoscevano Dio, perché nessuno gli aveva raccontato le sue meraviglie.",
+            "Per questo è importante che i genitori e i nonni raccontino ai bambini quello che Dio ha fatto. E tu, chi ti racconta di Dio?"
+        ],
+        "domande_bambini": [
+            "Perché la nuova generazione non conosceva Dio?",
+            "Chi ti racconta di Dio?"
+        ],
+        "commento": [
+            "\"Sorse un'altra generazione che non aveva conosciuto il Signore\": in una sola generazione si può perdere tutto. La fede non si eredita automaticamente.",
+            "Ecco il ciclo del libro: peccato, oppressione, grido, Dio manda un salvatore, pace. Poi si ricomincia.",
+            "Dio non si stanca: \"si muoveva a compassione per i loro gemiti\". Ogni volta, di nuovo."
+        ],
+        "domande": [
+            "La tua fede è \"tua\" o solo ereditata?",
+            "Ti riconosci nel ciclo \"sbaglio-chiedo aiuto-riparto-risbaglio\"?",
+            "Ti stupisce la pazienza di Dio?"
+        ],
+        "commento_adulti": [
+            "Il c. 2 è la chiave teologica del libro: il ciclo deuteronomistico (vv. 11-19). L'oblio di Dio comincia dalla mancata trasmissione: \"un'altra generazione che non aveva conosciuto\" (v. 10). È il dramma della secolarizzazione in ogni epoca (cf. Evangelii gaudium 70).",
+            "I giudici (shofetim) sono più liberatori carismatici che magistrati: \"salvatori\" suscitati da Dio. La compassione di Dio per i \"gemiti\" (v. 18) richiama Es 2,24 e prefigura Cristo, il Salvatore definitivo.",
+            "La recidiva \"peggio dei padri\" (v. 19) mostra che senza un cuore nuovo il ciclo non si spezza: occorrerà la nuova alleanza (Ger 31,33; CCC 1965)."
+        ],
+        "domande_adulti": [
+            "Come contribuisco alla trasmissione della fede alla generazione successiva?",
+            "Riconosco in Cristo il Salvatore che spezza il ciclo del peccato?",
+            "Chiedo un cuore nuovo e non solo un aiuto momentaneo?"
+        ]
+    },
+    "gdc-3": {
+        "tema": "Otnièl ed Eud",
+        "sintesi": "Dio lascia alcune nazioni \"per mettere alla prova Israele\" e insegnare la guerra alle nuove generazioni. Israele si mescola con loro e serve Baal e Asera. Oppressi dal re di Aram, \"gli Israeliti gridarono al Signore e il Signore fece sorgere per loro un salvatore, Otnièl\": lo spirito del Signore fu su di lui e il paese ebbe pace quarant'anni. Poi Eglon, re di Moab, opprime Israele diciotto anni. Dio suscita \"Eud... che era mancino\": portando il tributo, uccide il re con una spada nascosta e guida Israele alla vittoria. Dopo di lui Samgar salva Israele dai Filistei.",
+        "commento_bambini": [
+            "Il popolo si allontana da Dio e viene oppresso dai nemici. Allora grida a Dio, e Dio manda dei salvatori: Otnièl, poi Eud, che era mancino.",
+            "Dio può usare chiunque, anche chi è diverso dagli altri, per fare cose grandi!"
+        ],
+        "domande_bambini": [
+            "Che cosa fa il popolo quando è in difficoltà?",
+            "Chi sceglie Dio per salvare il popolo?"
+        ],
+        "commento": [
+            "Il ciclo si ripete: peccato, oppressione, grido, salvatore. Il grido sincero è sempre ascoltato.",
+            "Eud è mancino: nell'antichità poteva essere considerato un difetto. Dio usa proprio questa \"diversità\" per salvare.",
+            "La storia di Eud è cruda e piena di violenza: racconta un'epoca dura. Ma il messaggio è che Dio non abbandona il suo popolo oppresso."
+        ],
+        "domande": [
+            "Gridi a Dio quando sei in difficoltà?",
+            "Quale tua \"diversità\" Dio potrebbe usare?",
+            "Come leggi le storie violente della Bibbia?"
+        ],
+        "commento_adulti": [
+            "Otnièl (vv. 7-11) è il giudice \"modello\": il racconto è lo schema puro del ciclo. Lo \"spirito del Signore\" (v. 10) è il dono carismatico che abilita il salvatore, anticipo della pienezza dello Spirito sul Messia (Is 11,2; CCC 702-704).",
+            "Il racconto di Eud (vv. 12-30) è una narrazione popolare di resistenza contro un oppressore, con tratti ironici. Va letto secondo DV 15: non giustifica la violenza, ma testimonia che Dio ascolta il grido degli oppressi.",
+            "Dio sceglie strumenti inattesi (un mancino, una donna, il più piccolo): è il tema di tutto il libro, che Paolo riassumerà così: \"Dio ha scelto ciò che è debole per il mondo\" (1Cor 1,27)."
+        ],
+        "domande_adulti": [
+            "Riconosco l'azione dello Spirito nei carismi dei fratelli?",
+            "So leggere la violenza della Bibbia senza farne un modello?",
+            "Credo che Dio possa servirsi della mia debolezza?"
+        ]
+    },
+    "gdc-4": {
+        "tema": "Debora e Giaele",
+        "sintesi": "Morto Eud, Israele torna a peccare ed è oppresso da Iabin, re di Canaan, il cui generale Sìsara ha novecento carri di ferro. \"In quel tempo era giudice d'Israele una donna, una profetessa, Dèbora\", che sedeva sotto una palma \"e gli Israeliti salivano da lei per ottenere giustizia\". Dèbora chiama Barak a combattere; lui accetta solo se lei va con lui: \"Bene, verrò con te; però non sarà tua la gloria... perché il Signore consegnerà Sìsara nelle mani di una donna\". Dal monte Tabor Barak sconfigge l'esercito. Sìsara fugge e si rifugia nella tenda di Giaele, che lo uccide nel sonno.",
+        "commento_bambini": [
+            "Debora era una donna saggia e coraggiosa, una profetessa. La gente andava da lei per avere consigli e giustizia.",
+            "Quando il popolo è in pericolo, è lei a guidarlo, insieme a Barak. Dio sceglie chi vuole, uomini e donne, per fare cose grandi!"
+        ],
+        "domande_bambini": [
+            "Chi era Debora?",
+            "Che cosa ci insegna Debora sul coraggio?"
+        ],
+        "commento": [
+            "In un mondo dominato dagli uomini, la guida d'Israele è una donna: Debora, profetessa e giudice. Dio non segue i nostri schemi.",
+            "Barak ha paura e chiede a Debora di andare con lui. Lei va, ma lo avverte: la gloria non sarà tua.",
+            "Il racconto di Giaele è crudo e appartiene a un'epoca di guerra. Il centro della storia però è la fede di Debora: \"Il Signore non è forse uscito davanti a te?\"."
+        ],
+        "domande": [
+            "Quali donne sono state guide di fede per te?",
+            "Hai bisogno di qualcuno accanto per avere coraggio?",
+            "Su chi conti quando affronti una sfida?"
+        ],
+        "commento_adulti": [
+            "Debora è profetessa e giudice nel senso pieno: amministra la giustizia e guida il popolo. La Bibbia riconosce il carisma profetico femminile (Miriam, Culda, Anna; At 21,9). La Chiesa onora la dignità e la vocazione della donna (Mulieris dignitatem 3; CCC 2334).",
+            "La vittoria su un esercito con carri di ferro esprime che la salvezza viene da Dio (v. 14). L'uccisione di Sìsara da parte di Giaele, celebrata nel c. 5, va letta nel suo contesto di guerra di liberazione e secondo DV 15.",
+            "Il tema \"nelle mani di una donna\" (v. 9) prepara la tipologia mariana: la liturgia applica a Maria alcune lodi rivolte alle donne salvatrici d'Israele (cf. Gdt 13,18; Lc 1,42)."
+        ],
+        "domande_adulti": [
+            "Valorizzo i carismi delle donne nella comunità?",
+            "Confido in Dio davanti ai \"carri di ferro\" della vita?",
+            "Leggo la tipologia mariana dell'AT con equilibrio?"
+        ]
+    },
+    "gdc-5": {
+        "tema": "Il cantico di Debora",
+        "sintesi": "\"In quel giorno Dèbora, con Barak... elevò questo canto\". \"Ascoltate, o re, porgete l'orecchio, o sovrani; io voglio cantare al Signore\". Il cantico celebra la venuta del Signore dal Seir, quando \"la terra tremò, i cieli stillarono\". Descrive l'oppressione: \"Era cessato ogni potere... finché non sorsi io, Dèbora... come madre in Israele\". Loda le tribù che hanno risposto all'appello e rimprovera quelle rimaste a casa. Celebra Giaele, \"benedetta fra le donne\", e immagina la madre di Sìsara che aspetta invano il figlio alla finestra. \"Ma coloro che ti amano siano come il sole, quando sorge con tutto lo splendore\".",
+        "commento_bambini": [
+            "Dopo la vittoria, Debora canta un canto bellissimo per ringraziare Dio.",
+            "Alla fine dice: \"Chi ama Dio sia come il sole quando sorge\". Chi ama Dio brilla e porta luce agli altri!"
+        ],
+        "domande_bambini": [
+            "Che cosa fa Debora dopo la vittoria?",
+            "Come diventa chi ama Dio, secondo il canto?"
+        ],
+        "commento": [
+            "È uno dei testi più antichi della Bibbia. Dopo la vittoria, Debora non si vanta: canta a Dio.",
+            "Si definisce \"madre in Israele\": la sua forza non è quella di un generale, è quella di una madre che si prende cura del suo popolo.",
+            "Il canto rimprovera le tribù che sono rimaste a casa mentre gli altri combattevano. L'indifferenza è una scelta."
+        ],
+        "domande": [
+            "Dopo un successo, ringrazi o ti vanti?",
+            "Chi è per te una \"madre\" nella fede?",
+            "Ti è capitato di \"restare a casa\" quando gli altri avevano bisogno?"
+        ],
+        "commento_adulti": [
+            "Il cantico di Debora è tra i testi poetici più antichi dell'AT. Celebra la teofania (vv. 4-5, cf. Sal 68,8-9) e interpreta la vittoria come opera di Dio, che combatte \"dal cielo\" (v. 20).",
+            "\"Madre in Israele\" (v. 7) è un titolo di autorità materna. \"Benedetta fra le donne\" (v. 24) sarà rivolto a Maria (Lc 1,42). La lode di Giaele, cruda, va letta come espressione di un canto di guerra antico (DV 15).",
+            "Il rimprovero alle tribù assenti (vv. 15-17.23) denuncia il disimpegno di fronte al bisogno comune. Il finale (v. 31) è una preghiera di benedizione per chi ama Dio, immagine della santità che illumina (Mt 13,43)."
+        ],
+        "domande_adulti": [
+            "So trasformare le vittorie in lode?",
+            "Esercito un'autorità materna, di cura?",
+            "Mi disimpegno quando la comunità ha bisogno?"
+        ]
+    },
+    "gdc-6": {
+        "tema": "La chiamata di Gedeone",
+        "sintesi": "Israele, oppresso dai Madianiti che devastano i raccolti, grida al Signore. L'angelo del Signore appare a Gedeone, che batte il grano di nascosto: \"Il Signore è con te, uomo forte e valoroso!\". Gedeone obietta: \"Se il Signore è con noi, perché ci è capitato tutto questo?\" e \"la mia famiglia è la più povera di Manasse e io sono il più piccolo\". \"Il Signore gli disse: Io sarò con te\". Gedeone costruisce un altare, \"Il Signore è pace\", e di notte abbatte l'altare di Baal di suo padre. Poi chiede un segno: il vello di lana bagnato di rugiada con il terreno asciutto, e poi il contrario. Dio lo esaudisce entrambe le volte.",
+        "commento_bambini": [
+            "Gedeone si nascondeva per paura dei nemici. Ma un angelo gli dice: \"Il Signore è con te, uomo forte e coraggioso!\".",
+            "Gedeone risponde: \"Io? Ma sono il più piccolo della famiglia!\". Dio non sceglie i più forti: rende forti quelli che sceglie."
+        ],
+        "domande_bambini": [
+            "Che cosa dice l'angelo a Gedeone?",
+            "Perché Gedeone pensa di non essere adatto?"
+        ],
+        "commento": [
+            "Gedeone fa le domande che facciamo tutti: \"Se Dio c'è, perché va tutto male?\". Dio non si offende: lo chiama.",
+            "\"Sono il più piccolo\": Dio non cerca curriculum perfetti. La risposta è sempre la stessa: \"Io sarò con te\".",
+            "Gedeone chiede segni, anche due volte. Dio ha pazienza con i dubbi di chi vuole davvero capire."
+        ],
+        "domande": [
+            "Hai mai chiesto: \"Dio, dove sei?\"",
+            "In che cosa ti senti \"il più piccolo\"?",
+            "Chiedi segni a Dio? Come li riconosci?"
+        ],
+        "commento_adulti": [
+            "La vocazione di Gedeone segue lo schema delle chiamate bibliche: saluto, obiezione, promessa (\"Io sarò con te\", cf. Es 3,12), segno. L'obiezione \"perché ci è capitato tutto questo?\" (v. 13) dà voce al lamento legittimo davanti al male (CCC 2559-2565; 309).",
+            "\"Il Signore è con te\" (v. 12) è il saluto che l'angelo rivolgerà a Maria (Lc 1,28). I Padri hanno visto nel vello bagnato di rugiada mentre intorno è asciutto un'immagine di Maria che accoglie il Verbo (cf. Sal 72,6 Vulgata).",
+            "La distruzione dell'altare di Baal di suo padre (vv. 25-32) mostra che la vocazione comincia dalla conversione in casa propria. Chiedere segni può essere segno di poca fede, ma Dio accompagna con pazienza chi cerca sinceramente."
+        ],
+        "domande_adulti": [
+            "So presentare a Dio le mie domande sul male?",
+            "Ascolto anche io il \"Il Signore è con te\"?",
+            "Quali \"altari di Baal\" devo abbattere in casa mia?"
+        ]
+    },
+    "gdc-7": {
+        "tema": "I trecento di Gedeone",
+        "sintesi": "Gedeone si accampa con trentaduemila uomini. \"Il Signore disse a Gedeone: La gente che è con te è troppo numerosa... Israele potrebbe vantarsi dinanzi a me e dire: La mia mano mi ha salvato\". Chi ha paura torna a casa: restano diecimila. Poi la prova dell'acqua: restano solo trecento uomini. \"Con questi trecento uomini... io vi salverò\". Di notte Gedeone, rassicurato da un sogno sentito nel campo nemico, divide i trecento in tre schiere con corni, brocche e fiaccole. Al segnale \"suonarono i corni e spezzarono le brocche\" gridando: \"La spada per il Signore e per Gedeone!\". I Madianiti, presi dal panico, si uccidono tra loro e fuggono.",
+        "commento_bambini": [
+            "Gedeone ha tantissimi soldati, ma Dio dice: \"Sono troppi!\". Così ne restano solo trecento.",
+            "Con trombe, brocche e fiaccole, di notte, mettono in fuga tutto l'esercito nemico. Così tutti capiscono che è Dio a salvare, non la forza dei soldati!"
+        ],
+        "domande_bambini": [
+            "Quanti soldati restano a Gedeone?",
+            "Perché Dio vuole pochi soldati?"
+        ],
+        "commento": [
+            "Dio riduce l'esercito da 32.000 a 300. Strategia assurda? No: così nessuno può dire \"ce l'ho fatta da solo\".",
+            "La prima selezione: chi ha paura torni a casa. Anche questo è onesto: Dio non vuole soldati per forza.",
+            "Brocche spezzate e fiaccole: la luce esce quando il vaso si rompe. Un'immagine bellissima della debolezza che diventa forza."
+        ],
+        "domande": [
+            "Ti capita di pensare \"ce l'ho fatta da solo\"?",
+            "Quando hai visto che \"pochi\" possono fare molto?",
+            "Come la tua fragilità può far uscire la luce?"
+        ],
+        "commento_adulti": [
+            "La riduzione dell'esercito (vv. 2-8) è il cuore teologico: la salvezza è dono di Dio, perché nessuno \"si vanti\" (v. 2; cf. 1Cor 1,29; Ef 2,8-9; CCC 2007-2011).",
+            "Paolo sembra evocare questa immagine: \"abbiamo questo tesoro in vasi di creta, affinché appaia che questa straordinaria potenza appartiene a Dio\" (2Cor 4,7). Le fiaccole nelle brocche spezzate sono un simbolo della luce che passa attraverso la fragilità.",
+            "Il sogno ascoltato nel campo nemico (vv. 9-15) mostra la pedagogia di Dio, che incoraggia il timoroso Gedeone prima della prova."
+        ],
+        "domande_adulti": [
+            "Attribuisco a me i successi che vengono da Dio?",
+            "Accetto di essere un \"vaso di creta\" che porta la luce?",
+            "Riconosco i segni con cui Dio incoraggia le mie paure?"
+        ]
+    },
+    "gdc-8": {
+        "tema": "Il Signore vi governerà",
+        "sintesi": "Gli uomini di Èfraim protestano per non essere stati chiamati; Gedeone li calma con parole umili. Inseguendo i re di Madian, Gedeone chiede pane alle città di Succot e Penuèl, che glielo negano: al ritorno le punisce duramente. Catturati i re Zebach e Salmunnà, li uccide. Gli Israeliti gli chiedono di regnare: \"Ma Gedeone rispose loro: Non vi governerò io né vi governerà mio figlio: il Signore vi governerà\". Però si fa dare l'oro del bottino e ne fa un efod, che diventa oggetto di idolatria, \"una causa di rovina per Gedeone e per la sua casa\". Morto Gedeone, Israele torna a Baal.",
+        "commento_bambini": [
+            "Dopo la vittoria, il popolo vuole fare Gedeone re. Ma lui dice: \"No, il vostro re è Dio!\". Che bella risposta!",
+            "Però poi Gedeone fa una statua d'oro e la gente comincia ad adorarla. Anche le persone brave possono sbagliare."
+        ],
+        "domande_bambini": [
+            "Che cosa risponde Gedeone quando vogliono farlo re?",
+            "Che errore fa Gedeone dopo?"
+        ],
+        "commento": [
+            "Gedeone rifiuta la corona: \"Il Signore vi governerà\". Una risposta da vero credente.",
+            "Ma subito dopo chiede l'oro e costruisce un oggetto che diventa un idolo. Rifiuta il potere, ma non resiste alla ricchezza e al prestigio religioso.",
+            "Anche i grandi hanno ombre. Il successo è spesso più pericoloso della sconfitta."
+        ],
+        "domande": [
+            "Sai rifiutare il potere quando non è tuo?",
+            "Quali \"efod d'oro\" possono diventare idoli per te?",
+            "Come reagisci al successo?"
+        ],
+        "commento_adulti": [
+            "Il rifiuto della regalità (v. 23) esprime la teocrazia ideale d'Israele: solo Dio è re. Il tema tornerà con Samuele (1Sam 8,7). Gesù rifiuterà di essere fatto re dalla folla (Gv 6,15).",
+            "L'efod (vv. 24-27) mostra come un oggetto religioso possa diventare idolo: la fede scade in superstizione o in strumento di prestigio. Il Catechismo mette in guardia contro l'idolatria anche sotto forme religiose (CCC 2113; 2138).",
+            "Le punizioni di Succot e Penuèl e l'uccisione dei re appartengono alla durezza delle guerre antiche. Il personaggio di Gedeone è ambivalente: un eroe di fede non privo di ombre, come molti personaggi biblici."
+        ],
+        "domande_adulti": [
+            "Riconosco Dio come unico re della mia vita?",
+            "Ci sono oggetti o pratiche religiose che ho trasformato in idoli?",
+            "Accetto l'ambivalenza dei modelli umani di fede?"
+        ]
+    },
+    "gdc-9": {
+        "tema": "Abimèlec e la favola degli alberi",
+        "sintesi": "Abimèlec, figlio di Gedeone e di una concubina di Sichem, si fa proclamare re dai Sichemiti e uccide settanta fratelli su una stessa pietra. Si salva solo Iotam, il più giovane, che dal monte Garizìm racconta una favola: \"Si misero in cammino gli alberi per ungere un re\". L'ulivo, il fico e la vite rifiutano, perché non vogliono lasciare i loro frutti; accetta solo il rovo: \"venite, rifugiatevi alla mia ombra; se no, esca un fuoco dal rovo e divori i cedri del Libano\". Dopo tre anni Sichem si ribella; Abimèlec distrugge la città. Assediando Tebes, una donna gli getta una macina da una torre e lo ferisce mortalmente. \"Così Dio fece ricadere sopra Abimèlec il male che egli aveva fatto\".",
+        "commento_bambini": [
+            "Abimèlec vuole diventare re a tutti i costi, anche facendo del male ai suoi fratelli. Ma chi fa il male, alla fine, raccoglie il male.",
+            "Iotam racconta una favola: gli alberi buoni non vogliono fare il re perché preferiscono fare frutto. Solo il rovo, che punge, vuole comandare!"
+        ],
+        "domande_bambini": [
+            "Chi vuole fare il re nella favola?",
+            "Perché gli alberi buoni non vogliono diventare re?"
+        ],
+        "commento": [
+            "La favola di Iotam è geniale: chi ha qualcosa di buono da dare (olio, frutti, vino) non ha bisogno del potere. Chi non produce niente, come il rovo, vuole comandare.",
+            "Il rovo promette ombra ma non può darne: può solo pungere e bruciare. Così fanno i leader che cercano solo il potere.",
+            "Abimèlec costruisce il suo potere sulla violenza, e la violenza lo distrugge."
+        ],
+        "domande": [
+            "Quali \"rovi\" seguono le persone oggi?",
+            "Che \"frutto\" porti agli altri?",
+            "Quando hai visto la violenza ritorcersi contro chi la usa?"
+        ],
+        "commento_adulti": [
+            "L'apologo di Iotam (vv. 7-15) è una delle più antiche critiche al potere monarchico nella letteratura: il potere attira gli incapaci e si fonda sulla minaccia. È una lezione politica sempre attuale sul bene comune (CCC 1902-1904; Fratelli tutti 154-160).",
+            "La storia di Abimèlec illustra la legge morale della retribuzione: \"Dio fece ricadere sopra Abimèlec il male che egli aveva fatto\" (v. 56). \"Chi semina ingiustizia raccoglie miseria\" (Pr 22,8; Gal 6,7).",
+            "Il fratricidio di Abimèlec richiama Caino: la sete di potere genera violenza tra fratelli."
+        ],
+        "domande_adulti": [
+            "Scelgo i miei rappresentanti guardando ai \"frutti\" o alle promesse?",
+            "Esercito il potere che ho come servizio o come dominio?",
+            "Riconosco che il male ricade su chi lo compie?"
+        ]
+    },
+    "gdc-10": {
+        "tema": "Abbiamo peccato",
+        "sintesi": "Dopo Abimèlec giudicano Israele Tola e Iair. Poi gli Israeliti tornano all'idolatria, servendo i Baal e gli dèi di molti popoli, e sono oppressi da Filistei e Ammoniti per diciotto anni. Gridano al Signore: \"Abbiamo peccato contro di te\". Dio risponde: \"Eppure, mi avete abbandonato e avete servito altri dèi; perciò io non vi salverò più. Andate a gridare agli dèi che avete scelto\". Gli Israeliti insistono: \"Abbiamo peccato! Fa' di noi ciò che sembra bene ai tuoi occhi; soltanto, liberaci in questo giorno\". \"Eliminarono gli dèi stranieri e servirono il Signore, il quale non tollerò più la tribolazione d'Israele\".",
+        "commento_bambini": [
+            "Il popolo ha sbagliato di nuovo e chiede aiuto a Dio. Dio sembra arrabbiato: \"Andate a chiedere aiuto ai vostri idoli!\".",
+            "Ma il popolo butta via gli idoli e torna davvero a Dio. E Dio non riesce a vederli soffrire. Il suo cuore è pieno di misericordia!"
+        ],
+        "domande_bambini": [
+            "Che cosa fa il popolo per dimostrare che è pentito?",
+            "Che cosa prova Dio vedendo il popolo soffrire?"
+        ],
+        "commento": [
+            "Dio sembra dire \"basta\": \"Andate a gridare ai vostri dèi\". È una provocazione per vedere se il pentimento è vero.",
+            "Il popolo non si limita alle parole: elimina gli idoli. Il pentimento vero cambia le cose concrete.",
+            "\"Non tollerò più la loro tribolazione\": Dio non resiste davanti al dolore dei suoi figli. Il suo cuore è più forte della sua rabbia."
+        ],
+        "domande": [
+            "Il tuo pentimento è fatto di parole o di gesti concreti?",
+            "Quali \"idoli\" dovresti eliminare?",
+            "Ti commuove l'idea che Dio non sopporta di vederti soffrire?"
+        ],
+        "commento_adulti": [
+            "Il dialogo (vv. 10-16) mostra la distinzione tra rimorso e conversione: alle parole \"abbiamo peccato\" Dio chiede i fatti, e il popolo \"eliminò gli dèi stranieri\". La penitenza autentica implica la conversione del cuore e il cambiamento di vita (CCC 1430-1431).",
+            "\"Non tollerò più la tribolazione d'Israele\" (v. 16): un antropomorfismo audace che rivela la compassione di Dio, che \"si commuove\" (cf. Os 11,8). È il Dio del figlio prodigo (Lc 15,20).",
+            "La preghiera \"Fa' di noi ciò che sembra bene ai tuoi occhi; soltanto, liberaci\" unisce abbandono e supplica: è la struttura della preghiera fiduciosa."
+        ],
+        "domande_adulti": [
+            "La mia confessione si traduce in gesti di conversione?",
+            "Credo in un Dio che si commuove per il mio dolore?",
+            "So unire abbandono alla volontà di Dio e supplica fiduciosa?"
+        ]
     }
 }
