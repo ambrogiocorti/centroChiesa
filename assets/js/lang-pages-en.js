@@ -226,6 +226,7 @@ window.CC_EN_PAGES = {
  },
  "titoli": {
   "Glossario – Centro Chiesa": "Glossary – Centro Chiesa",
+  "Santi – Centro Chiesa": "Saints – Centro Chiesa",
   "Calendario liturgico – Centro Chiesa": "Liturgical calendar – Centro Chiesa",
   "Bibbia – Centro Chiesa": "Bible – Centro Chiesa",
   "Cerca – Centro Chiesa": "Search – Centro Chiesa",

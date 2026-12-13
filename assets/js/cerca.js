@@ -6,7 +6,7 @@
     var form = document.getElementById('search-form'), input = document.getElementById('search-q');
     var LABELS = {
         pagina: ['Pagine', 'Pages'], bibbia: ['Libri della Bibbia', 'Books of the Bible'], commento: ['Commenti ai capitoli', 'Chapter commentaries'],
-        chiesa: ['Schede sulla Chiesa', 'Church cards'], glossario: ['Glossario', 'Glossary'], catechismo: ['Lezioni di catechismo', 'Catechism lessons'],
+        chiesa: ['Schede sulla Chiesa', 'Church cards'], glossario: ['Glossario', 'Glossary'], santo: ['Santi', 'Saints'], catechismo: ['Lezioni di catechismo', 'Catechism lessons'],
         preghiera: ['Preghiere', 'Prayers'], paramenti: ['Paramenti', 'Vestments']
     };
     var MAX_VERSES = 100;
@@ -40,7 +40,7 @@
             if (!inTitle && !matches(v.t + ' ' + (v.t_en || ''), ws)) return;
             (res[v.k] = res[v.k] || []).push({ v: v, score: inTitle ? 2 : 1 });
         });
-        var order = ['pagina', 'bibbia', 'preghiera', 'chiesa', 'glossario', 'catechismo', 'commento', 'paramenti'];
+        var order = ['pagina', 'bibbia', 'preghiera', 'chiesa', 'santo', 'glossario', 'catechismo', 'commento', 'paramenti'];
         var total = 0, html = '';
         order.forEach(function (k) {
             var list = res[k];
