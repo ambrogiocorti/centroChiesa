@@ -1,4 +1,4 @@
-/* Centro Chiesa – ricerca nel sito (indici creati da tools/crea_indice_ricerca.py) */
+/* Pane e Parola – ricerca nel sito (indici creati da tools/crea_indice_ricerca.py) */
 (function () {
     'use strict';
     var CC = window.CC;

@@ -1,4 +1,4 @@
-Centro Chiesa
+Pane e Parola
 Copyright (c) 2026 Ambrogio Corti. Tutti i diritti riservati.
 
 Il codice sorgente, la grafica e i contenuti originali di questo repository sono
@@ -18,7 +18,7 @@ Per richieste di permesso: corti.ambro@gmail.com
 
 ---
 
-Centro Chiesa
+Pane e Parola
 Copyright (c) 2026 Ambrogio Corti. All rights reserved.
 
 No licence is granted. Copying, modifying, distributing, publishing or otherwise

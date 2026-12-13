@@ -1,5 +1,5 @@
 /* =========================================================
-   Centro Chiesa – liturgia in inglese
+   Pane e Parola – liturgia in inglese
    1) LiturgyEN.title(): traduce titoli dei giorni, tempi, gradi e nomi dei santi
       (regole + dizionario; se non riconosce il testo restituisce null e si mostra l'italiano).
    2) LiturgyEN.sections(): sostituisce le letture con il testo della World English Bible

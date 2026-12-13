@@ -1,5 +1,5 @@
 /* =========================================================
-   Centro Chiesa – pannello di amministrazione
+   Pane e Parola – pannello di amministrazione
    Sito statico su GitHub Pages: ogni salvataggio è un commit
    nel repository tramite l'API di GitHub (token personale).
    ========================================================= */
@@ -650,7 +650,7 @@
                         columns: [
                             { l: 'Titolo', v: function (r) {
                                 var edit = '#/pagine/modifica?file=' + encodeURIComponent(r.f.path);
-                                return titleCell(r.title.replace(/\s*[–|-]\s*Centro Chiesa\s*$/, '') || r.f.name, edit, [
+                                return titleCell(r.title.replace(/\s*[–|-]\s*Pane e Parola\s*$/, '') || r.f.name, edit, [
                                     h('a', { href: edit }, 'Modifica'),
                                     h('a', { href: SITE + r.f.path, target: '_blank', rel: 'noopener' }, 'Visualizza'),
                                     r.f.name === 'index.html' ? null : delLink('Cestina', function () {
@@ -758,13 +758,13 @@
         };
     }
     function setTitle(html, title) {
-        var t = esc(title) + ' – Centro Chiesa';
+        var t = esc(title) + ' – Pane e Parola';
         return /<title[^>]*>[\s\S]*?<\/title>/i.test(html) ? html.replace(/(<title[^>]*>)[\s\S]*?(<\/title>)/i, '$1' + t.replace(/\$/g, '$$$$') + '$2') : html;
     }
     function editPage(path) {
         return getFile(path, true).then(function (f) {
             var titleIn = h('input', { class: 'title-input', type: 'text', placeholder: 'Titolo della pagina' });
-            titleIn.value = pageTitle(f.text).replace(/\s*[–|-]\s*Centro Chiesa\s*$/, '');
+            titleIn.value = pageTitle(f.text).replace(/\s*[–|-]\s*Pane e Parola\s*$/, '');
             titleIn.addEventListener('input', onEdit);
             var ed = pageEditor(f.text, onEdit);
             var name = path.split('/').pop();
@@ -776,7 +776,7 @@
                 onSave: function () {
                     var html = ed.getHTML();
                     var title = titleIn.value.trim();
-                    if (title && title !== pageTitle(html).replace(/\s*[–|-]\s*Centro Chiesa\s*$/, '')) html = setTitle(html, title);
+                    if (title && title !== pageTitle(html).replace(/\s*[–|-]\s*Pane e Parola\s*$/, '')) html = setTitle(html, title);
                     return getFile(path, true).then(function (cur) {
                         if (cur.sha !== f.sha && !confirm('La pagina è stata modificata da qualcun altro dopo che l\'hai aperta. Sovrascrivere comunque?')) throw new Error('Salvataggio annullato.');
                         return putFile(path, html, cur.sha, commitMsg('Aggiorna pagina ' + name));

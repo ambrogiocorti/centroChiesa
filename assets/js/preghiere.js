@@ -1,4 +1,4 @@
-/* Centro Chiesa – pagina Preghiere (dati: assets/data/preghiere.json) */
+/* Pane e Parola – pagina Preghiere (dati: assets/data/preghiere.json) */
 (function () {
     'use strict';
     var CC = window.CC, data = null, current = null;

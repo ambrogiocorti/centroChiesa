@@ -1,4 +1,4 @@
-/* Centro Chiesa – tema chiaro / scuro */
+/* Pane e Parola – tema chiaro / scuro */
 (function () {
     'use strict';
     var btn = document.getElementById('theme-toggle');

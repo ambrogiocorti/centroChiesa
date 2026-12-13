@@ -1,4 +1,4 @@
-/* Centro Chiesa – Liturgia delle Ore (ore.html?data=AAAA-MM-GG&ora=lodi-mattutine)
+/* Pane e Parola – Liturgia delle Ore (ore.html?data=AAAA-MM-GG&ora=lodi-mattutine)
    I testi sono in assets/data/ore/<rito>/AAAA-MM-GG.json (tools/importa_ore.py). */
 (function () {
     'use strict';

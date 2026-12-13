@@ -1,4 +1,4 @@
-/* Centro Chiesa – calendario liturgico del mese (calendario.html?mese=AAAA-MM)
+/* Pane e Parola – calendario liturgico del mese (calendario.html?mese=AAAA-MM)
    Tempo, celebrazione e colore vengono da liturgy.js; titolo e santo dai file del giorno, se presenti. */
 (function () {
     'use strict';

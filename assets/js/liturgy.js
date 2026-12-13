@@ -1,5 +1,5 @@
 /* =========================================================
-   Centro Chiesa – calcolo del tempo liturgico e del colore
+   Pane e Parola – calcolo del tempo liturgico e del colore
    Calcolo algoritmico (data della Pasqua + regole del calendario).
    Copre tempi, domeniche e principali solennità e feste.
    Santi e letture del giorno arrivano dai file in assets/data/liturgia.

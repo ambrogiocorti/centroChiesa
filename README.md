@@ -1,4 +1,4 @@
-# Centro Chiesa
+# Pane e Parola
 
 Sito statico ([centro-chiesa.it](https://centro-chiesa.it)) che spiega la fede cattolica in modo semplice: Bibbia con commenti per i giovani, liturgia del giorno, colori e paramenti, struttura della Chiesa e catechismo.
 

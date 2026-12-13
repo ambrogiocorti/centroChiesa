@@ -1,4 +1,4 @@
-/* Centro Chiesa – box "Oggi nella liturgia" in home */
+/* Pane e Parola – box "Oggi nella liturgia" in home */
 (function () {
     'use strict';
     if (!window.Liturgy) return;

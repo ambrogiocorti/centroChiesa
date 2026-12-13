@@ -1,5 +1,5 @@
 /* =========================================================
-   Centro Chiesa – componenti comuni
+   Pane e Parola – componenti comuni
    - menu di navigazione (definito una sola volta qui)
    - footer
    - menu mobile
@@ -129,7 +129,7 @@
         footer.innerHTML =
             '<div class="container">' +
             '<div class="footer-grid">' +
-            '<div><h4 class="footer-brand">Centro Chiesa</h4>' +
+            '<div><h4 class="footer-brand">Pane e Parola</h4>' +
             '<p data-lang-key="footer_about">La fede cattolica spiegata in modo semplice: Bibbia, liturgia, Chiesa e catechismo.</p></div>' +
             '<div><h4 data-lang-key="footer_discover">Scopri</h4><ul>' +
             '<li><a href="bibbia.html" data-lang-key="nav_bible">Bibbia</a></li>' +
@@ -150,7 +150,7 @@
             '<li><a href="fonti.html" data-lang-key="sources_title">Fonti</a></li>' +
             '<li><a href="privacy.html" data-lang-key="privacy_title">Privacy</a></li></ul></div>' +
             '</div>' +
-            '<div class="footer-bottom"><p data-lang-key="footer_text">&copy; ' + year + ' Ambrogio Corti – Centro Chiesa</p></div>' +
+            '<div class="footer-bottom"><p data-lang-key="footer_text">&copy; ' + year + ' Ambrogio Corti – Pane e Parola</p></div>' +
             '</div>';
     }
 

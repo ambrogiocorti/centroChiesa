@@ -1,4 +1,4 @@
-/* Centro Chiesa – voce "Bibbia" con menu a tendina
+/* Pane e Parola – voce "Bibbia" con menu a tendina
    Al passaggio del mouse si apre un pannello a fisarmonica:
    Introduzione · Antico/Nuovo Testamento → gruppi → libri → capitoli.
    Ogni livello ha la sua Introduzione (introduzione.html?id=...). */

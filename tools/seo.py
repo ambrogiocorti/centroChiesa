@@ -17,7 +17,7 @@ import re
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 BASE = 'https://centro-chiesa.it/'
 IMAGE = BASE + 'assets/img/og-image.jpg'
-NAME = 'Centro Chiesa'
+NAME = 'Pane e Parola'
 
 # Pagine con contenuto che dipende dall'indirizzo: canonical sulla pagina generica, fuori dalla sitemap
 DYNAMIC = {'capitolo.html', 'dettaglio-chiesa.html', 'lezione-catechismo.html', 'introduzione.html'}

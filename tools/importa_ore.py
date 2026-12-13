@@ -30,7 +30,7 @@ from bs4 import BeautifulSoup, NavigableString, Tag, Comment
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.join(ROOT, 'assets', 'data', 'ore')
-UA = {'User-Agent': 'Mozilla/5.0 (compatible; CentroChiesaLiturgia/1.0; +https://centro-chiesa.it)'}
+UA = {'User-Agent': 'Mozilla/5.0 (compatible; PaneEParolaLiturgia/1.0; +https://centro-chiesa.it)'}
 
 CEI = 'https://www.chiesacattolica.it/la-liturgia-delle-ore/?data-liturgia={d}'
 CEI_ORA = 'https://www.chiesacattolica.it/la-liturgia-delle-ore/?data-liturgia={d}&ora={o}'

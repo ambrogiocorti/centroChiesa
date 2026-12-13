@@ -16,7 +16,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(ROOT, 'assets', 'data')
 OUT = os.path.join(DATA, 'bibbia')
 BASE = 'https://www.bibbiaedu.it/CEI2008/{t}/{b}/{c}/'
-UA = 'CentroChiesa-import/1.0 (+https://centro-chiesa.it)'
+UA = 'PaneEParola-import/1.0 (+https://centro-chiesa.it)'
 
 
 def fetch(url, tries=6):

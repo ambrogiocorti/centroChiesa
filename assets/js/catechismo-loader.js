@@ -1,4 +1,4 @@
-/* Centro Chiesa – catechismo (catechismo.html e lezione-catechismo.html?lezione=1-2) */
+/* Pane e Parola – catechismo (catechismo.html e lezione-catechismo.html?lezione=1-2) */
 (function () {
     'use strict';
     var CC = window.CC;
@@ -45,7 +45,7 @@
         }
         var a = found.anno, l = found.lezione;
         var t = function (f) { return CC.t(l, f); };
-        document.title = t('titolo') + (en ? ' – Catechism' : ' – Catechismo') + ' – Centro Chiesa';
+        document.title = t('titolo') + (en ? ' – Catechism' : ' – Catechismo') + ' – Pane e Parola';
         document.getElementById('lesson-year-eyebrow').textContent = CC.t(a, 'nome') + ' · ' + (en ? 'Lesson ' : 'Lezione ') + (found.index + 1);
         document.getElementById('lesson-title').textContent = t('titolo');
         var back = document.querySelector('main a.contact-link[href^="catechismo.html"]');

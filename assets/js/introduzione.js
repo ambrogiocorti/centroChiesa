@@ -1,4 +1,4 @@
-/* Centro Chiesa – introduzione.html?id=bibbia|at|nt|<gruppo>|<libro> */
+/* Pane e Parola – introduzione.html?id=bibbia|at|nt|<gruppo>|<libro> */
 (function () {
     'use strict';
     var CC = window.CC, esc = CC.escape;
@@ -36,7 +36,7 @@
         document.getElementById('intro-eyebrow').textContent = en() ? 'Introduction' : 'Introduzione';
         var title = f.kind === 'libro' ? t(f.obj) : t(f.obj);
         document.getElementById('intro-title').textContent = title;
-        document.title = (en() ? 'Introduction: ' : 'Introduzione: ') + title + ' – Centro Chiesa';
+        document.title = (en() ? 'Introduction: ' : 'Introduzione: ') + title + ' – Pane e Parola';
         document.getElementById('intro-text').innerHTML = intro[id].map(function (p) { return '<p>' + esc(p) + '</p>'; }).join('');
 
         var more = '';

@@ -1,4 +1,4 @@
-/* Centro Chiesa – pagina Paramenti
+/* Pane e Parola – pagina Paramenti
    Figura stilizzata con i paramenti indosso: ogni paramento è cliccabile e prende il colore liturgico scelto.
    Dati (testi, colori, figure) in assets/data/paramenti.json. */
 (function () {

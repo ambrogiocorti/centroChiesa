@@ -1,5 +1,5 @@
 /* =========================================================
-   Centro Chiesa – testi delle pagine in inglese
+   Pane e Parola – testi delle pagine in inglese
    Chiave = HTML interno (normalizzato) dell'elemento italiano scritto nelle pagine;
    lang.js lo sostituisce quando la lingua è EN. Se un testo italiano cambia
    (es. dal pannello admin) e non c'è più corrispondenza, resta in italiano.
@@ -46,8 +46,10 @@ window.CC_EN_PAGES = {
   "Caricamento...": "Loading...",
   "Attendere prego, stiamo recuperando il testo del capitolo.": "Please wait, we are fetching the text of the chapter.",
   "Caricamento anni...": "Loading years...",
-  "Centro Chiesa è un sito gratuito che spiega la fede cattolica in modo semplice, pensato soprattutto per i ragazzi, i giovani, le famiglie e i catechisti.": "Centro Chiesa is a free website that explains the Catholic faith simply, designed above all for children, young people, families and catechists.",
+  "Pane e Parola è un sito gratuito che spiega la fede cattolica in modo semplice, pensato soprattutto per i ragazzi, i giovani, le famiglie e i catechisti.": "Pane e Parola (“Bread and Word”) is a free website that explains the Catholic faith simply, designed above all for children, young people, families and catechists.",
   "Che cosa trovi": "What you will find",
+  "Perché “Pane e Parola”": "Why “Pane e Parola”",
+  "Nella Messa la Chiesa nutre i fedeli a due mense: la mensa della Parola di Dio e la mensa del Corpo di Cristo. Il nome del sito vuole ricordare proprio questo: la Parola che si ascolta e il Pane che si riceve.": "“Pane e Parola” is Italian for “Bread and Word”. At Mass the Church feeds the faithful at two tables: the table of the Word of God and the table of the Body of Christ. The name of the site recalls exactly this: the Word we listen to and the Bread we receive.",
   "<a href=\"bibbia.html\">La Bibbia</a> completa nella traduzione CEI 2008, con introduzioni ai libri e commenti per bambini, giovani e adulti.": "<a href=\"bibbia.html\">The complete Bible</a> (in Italian, the CEI 2008 translation; in English, the World English Bible, Catholic Edition), with introductions to the books and commentaries for children, young people and adults.",
   "<a href=\"giorno.html\">La liturgia di ogni giorno</a>: santo, letture, Vangelo, tempo e colore liturgico, nel rito romano e nel rito ambrosiano.": "<a href=\"giorno.html\">The liturgy of every day</a>: saint, readings, Gospel, liturgical season and colour, in the Roman and Ambrosian rites.",
   "<a href=\"paramenti.html\">I paramenti</a> e i colori liturgici, spiegati su una figura interattiva.": "<a href=\"paramenti.html\">Vestments</a> and liturgical colours, explained on an interactive figure.",
@@ -151,11 +153,11 @@ window.CC_EN_PAGES = {
   "Curia romana": "Roman Curia",
   "Organismi che aiutano il Papa nel governo della Chiesa universale.": "The bodies that help the Pope govern the universal Church.",
   "Attendere prego, stiamo caricando le informazioni...": "Please wait, we are loading the information...",
-  "Da dove vengono i testi e le immagini che trovi su Centro Chiesa.": "Where the texts and images you find on Centro Chiesa come from.",
+  "Da dove vengono i testi e le immagini che trovi su Pane e Parola.": "Where the texts and images you find on Pane e Parola come from.",
   "Bibbia": "Bible",
   "Testo biblico: <strong>La Sacra Bibbia</strong>, traduzione ufficiale della Conferenza Episcopale Italiana (CEI 2008), da <a href=\"https://www.bibbiaedu.it\" rel=\"noopener\">bibbiaedu.it</a>. Il testo è pubblicato con autorizzazione. © Fondazione di Religione Santi Francesco d'Assisi e Caterina da Siena – CEI.": "Italian Bible text: <strong>La Sacra Bibbia</strong>, the official translation of the Italian Bishops' Conference (CEI 2008), from <a href=\"https://www.bibbiaedu.it\" rel=\"noopener\">bibbiaedu.it</a>. Published with permission. © Fondazione di Religione Santi Francesco d'Assisi e Caterina da Siena – CEI.",
   "Versione inglese del sito: testo biblico della <strong>World English Bible, Catholic Edition</strong>, di pubblico dominio, da <a href=\"https://ebible.org/find/show.php?id=eng-web-c\" rel=\"noopener\">eBible.org</a>. Le letture del giorno in inglese usano questo testo; le orazioni della Messa restano in italiano perché la traduzione liturgica inglese ufficiale è protetta da diritti.": "English Bible text: the <strong>World English Bible, Catholic Edition</strong>, in the public domain, from <a href=\"https://ebible.org/find/show.php?id=eng-web-c\" rel=\"noopener\">eBible.org</a>. The daily readings in English use this text; the prayers of the Mass stay in Italian because the official English liturgical translation is under copyright.",
-  "Le introduzioni ai libri e i commenti per bambini, giovani e adulti sono stati scritti per Centro Chiesa.": "The introductions to the books and the commentaries for children, young people and adults were written for Centro Chiesa.",
+  "Le introduzioni ai libri e i commenti per bambini, giovani e adulti sono stati scritti per Pane e Parola.": "The introductions to the books and the commentaries for children, young people and adults were written for Pane e Parola.",
   "Liturgia del giorno": "Liturgy of the day",
   "Rito romano: letture, orazioni e santo del giorno da <a href=\"https://www.chiesacattolica.it/liturgia-del-giorno/\" rel=\"noopener\">chiesacattolica.it</a> (Conferenza Episcopale Italiana). Testi liturgici © CEI.": "Roman rite: readings, prayers and saint of the day from <a href=\"https://www.chiesacattolica.it/liturgia-del-giorno/\" rel=\"noopener\">chiesacattolica.it</a> (Italian Bishops' Conference). Liturgical texts © CEI.",
   "Rito ambrosiano: letture e orazioni da <a href=\"https://www.chiesadimilano.it/letture-rito-ambrosiano\" rel=\"noopener\">chiesadimilano.it</a>. Testi liturgici del rito ambrosiano © Arcidiocesi di Milano; testi biblici © CEI.": "Ambrosian rite: readings and prayers from <a href=\"https://www.chiesadimilano.it/letture-rito-ambrosiano\" rel=\"noopener\">chiesadimilano.it</a>. Ambrosian liturgical texts © Archdiocese of Milan; biblical texts © CEI.",
@@ -164,7 +166,7 @@ window.CC_EN_PAGES = {
   "Chiesa e catechismo": "Church and catechism",
   "Le schede sulla Chiesa e le lezioni di catechismo seguono il <a href=\"https://www.vatican.va/archive/catechism_it/index_it.htm\" rel=\"noopener\">Catechismo della Chiesa Cattolica</a>, il Codice di Diritto Canonico e i documenti della Santa Sede (<a href=\"https://www.vatican.va\" rel=\"noopener\">vatican.va</a>). Le preghiere sono quelle tradizionali della Chiesa; il Padre nostro segue la terza edizione italiana del Messale Romano (2020).": "The pages on the Church and the catechism lessons follow the <a href=\"https://www.vatican.va/archive/ENG0015/_INDEX.HTM\" rel=\"noopener\">Catechism of the Catholic Church</a>, the Code of Canon Law and the documents of the Holy See (<a href=\"https://www.vatican.va\" rel=\"noopener\">vatican.va</a>). The prayers are the traditional prayers of the Church; in English they follow the traditional wording.",
   "Immagini": "Images",
-  "Le fotografie dei paramenti vengono da <a href=\"https://commons.wikimedia.org\" rel=\"noopener\">Wikimedia Commons</a>: autore e licenza sono indicati sotto ogni immagine. Le figure e le icone sono disegnate per Centro Chiesa.": "The photos of the vestments come from <a href=\"https://commons.wikimedia.org\" rel=\"noopener\">Wikimedia Commons</a>: author and licence are shown under each image. The figures and icons were drawn for Centro Chiesa.",
+  "Le fotografie dei paramenti vengono da <a href=\"https://commons.wikimedia.org\" rel=\"noopener\">Wikimedia Commons</a>: autore e licenza sono indicati sotto ogni immagine. Le figure e le icone sono disegnate per Pane e Parola.": "The photos of the vestments come from <a href=\"https://commons.wikimedia.org\" rel=\"noopener\">Wikimedia Commons</a>: author and licence are shown under each image. The figures and icons were drawn for Pane e Parola.",
   "Data": "Date",
   "Oggi": "Today",
   "Rito romano": "Roman rite",
@@ -183,7 +185,7 @@ window.CC_EN_PAGES = {
   "<strong>Immagini</strong>: le foto dei paramenti sono caricate da Wikimedia Commons. <a href=\"https://foundation.wikimedia.org/wiki/Policy:Privacy_policy\" rel=\"noopener\">Informativa di Wikimedia</a>.": "<strong>Images</strong>: the photos of the vestments are loaded from Wikimedia Commons. <a href=\"https://foundation.wikimedia.org/wiki/Policy:Privacy_policy\" rel=\"noopener\">Wikimedia privacy policy</a>.",
   "Area di amministrazione": "Administration area",
   "Chi gestisce il sito accede all'area <em>/admin</em> con una chiave personale di GitHub, salvata solo nel suo browser. I visitatori non sono interessati da quest'area.": "The site's managers access the <em>/admin</em> area with a personal GitHub key, saved only in their own browser. Visitors are not affected by this area.",
-  "Centro Chiesa non chiede di registrarsi, non usa cookie di profilazione o pubblicità e raccoglie dati personali solo se ci scrivi.": "Centro Chiesa does not ask you to register, does not use profiling or advertising cookies and collects personal data only if you write to us.",
+  "Pane e Parola non chiede di registrarsi, non usa cookie di profilazione o pubblicità e raccoglie dati personali solo se ci scrivi.": "Pane e Parola does not ask you to register, does not use profiling or advertising cookies and collects personal data only if you write to us.",
   "Per domande, segnalazioni o suggerimenti compila il modulo qui sotto, oppure scrivi a <a href=\"mailto:corti.ambro@gmail.com\">corti.ambro@gmail.com</a>.": "For questions, reports or suggestions fill in the form below, or write to <a href=\"mailto:corti.ambro@gmail.com\">corti.ambro@gmail.com</a>.",
   "Grazie! Il tuo messaggio è stato inviato: ti risponderemo il prima possibile.": "Thank you! Your message has been sent: we will reply as soon as possible.",
   "Nome": "Name",
@@ -225,22 +227,22 @@ window.CC_EN_PAGES = {
   "Vai al contenuto": "Skip to content"
  },
  "titoli": {
-  "Glossario – Centro Chiesa": "Glossary – Centro Chiesa",
-  "Santi – Centro Chiesa": "Saints – Centro Chiesa",
-  "Calendario liturgico – Centro Chiesa": "Liturgical calendar – Centro Chiesa",
-  "Bibbia – Centro Chiesa": "Bible – Centro Chiesa",
-  "Cerca – Centro Chiesa": "Search – Centro Chiesa",
-  "Chi siamo – Centro Chiesa": "About us – Centro Chiesa",
-  "Colori liturgici e paramenti – Centro Chiesa": "Liturgical colours and vestments – Centro Chiesa",
-  "Fonti – Centro Chiesa": "Sources – Centro Chiesa",
-  "Introduzione – Bibbia – Centro Chiesa": "Introduction – Bible – Centro Chiesa",
-  "La Bibbia – Centro Chiesa": "The Bible – Centro Chiesa",
-  "Lezione Catechismo – Centro Chiesa": "Catechism lesson – Centro Chiesa",
-  "Oggi nella liturgia – Centro Chiesa": "Today in the liturgy – Centro Chiesa",
-  "Preghiere – Centro Chiesa": "Prayers – Centro Chiesa",
-  "Privacy – Centro Chiesa": "Privacy – Centro Chiesa",
-  "Scheda – Centro Chiesa": "Page – Centro Chiesa",
-  "Struttura della Chiesa – Centro Chiesa": "Structure of the Church – Centro Chiesa",
-  "Catechismo – Centro Chiesa": "Catechism – Centro Chiesa"
+  "Glossario – Pane e Parola": "Glossary – Pane e Parola",
+  "Santi – Pane e Parola": "Saints – Pane e Parola",
+  "Calendario liturgico – Pane e Parola": "Liturgical calendar – Pane e Parola",
+  "Bibbia – Pane e Parola": "Bible – Pane e Parola",
+  "Cerca – Pane e Parola": "Search – Pane e Parola",
+  "Chi siamo – Pane e Parola": "About us – Pane e Parola",
+  "Colori liturgici e paramenti – Pane e Parola": "Liturgical colours and vestments – Pane e Parola",
+  "Fonti – Pane e Parola": "Sources – Pane e Parola",
+  "Introduzione – Bibbia – Pane e Parola": "Introduction – Bible – Pane e Parola",
+  "La Bibbia – Pane e Parola": "The Bible – Pane e Parola",
+  "Lezione Catechismo – Pane e Parola": "Catechism lesson – Pane e Parola",
+  "Oggi nella liturgia – Pane e Parola": "Today in the liturgy – Pane e Parola",
+  "Preghiere – Pane e Parola": "Prayers – Pane e Parola",
+  "Privacy – Pane e Parola": "Privacy – Pane e Parola",
+  "Scheda – Pane e Parola": "Page – Pane e Parola",
+  "Struttura della Chiesa – Pane e Parola": "Structure of the Church – Pane e Parola",
+  "Catechismo – Pane e Parola": "Catechism – Pane e Parola"
  }
 };
