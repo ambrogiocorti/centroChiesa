@@ -591,6 +591,14 @@
     "is-6": {
         "tema": "Eccomi, manda me",
         "sintesi": "Nel tempio il profeta Isaia vede la gloria di Dio, si sente indegno, viene purificato e, quando Dio chiede chi mandare, risponde: «Eccomi, manda me!».",
+        "commento_bambini": [
+            "Isaia vede Dio sul trono, circondato da angeli con sei ali che cantano: \"Santo, santo, santo!\". Anche noi lo cantiamo alla Messa!",
+            "Dio chiede: \"Chi manderò?\". E Isaia risponde: \"Eccomi, manda me!\". Anche tu puoi dire a Gesù: eccomi!"
+        ],
+        "domande_bambini": [
+            "Che cosa cantano gli angeli?",
+            "Che cosa risponde Isaia a Dio?"
+        ],
         "commento": [
             "Gli angeli cantano «Santo, santo, santo»: sono le parole che diciamo ogni domenica alla Messa, prima della consacrazione. Isaia ci insegna lo stupore davanti a Dio.",
             "Isaia si sente «un uomo dalle labbra impure». Riconoscere i propri limiti non è un ostacolo: è il punto da cui Dio può ripartire.",
@@ -600,6 +608,16 @@
             "Quando ti sei sentito pieno di stupore?",
             "Che cosa significa per te «Eccomi»?",
             "A quale servizio potresti dire di sì?"
+        ],
+        "commento_adulti": [
+            "La vocazione di Isaia (Is 6) contiene la triplice acclamazione del Sanctus (v. 3), ripresa nella liturgia eucaristica e in Ap 4,8: la Chiesa terrena si unisce al culto celeste (CCC 1352; 1090).",
+            "Il carbone ardente che purifica le labbra (vv. 6-7) è stato letto dai Padri come figura dell'Eucaristia; la confessione \"un uomo dalle labbra impure io sono\" è il modello dell'umiltà davanti al Santo (CCC 208; 2584).",
+            "I vv. 9-10 sull'indurimento sono citati da Gesù per spiegare l'incomprensione delle parabole (Mt 13,14-15; At 28,26-27): non è un destino imposto, ma la conseguenza del rifiuto (CCC 591)."
+        ],
+        "domande_adulti": [
+            "Canto il Sanctus consapevole di unirmi agli angeli?",
+            "Riconosco le mie labbra impure e mi lascio purificare?",
+            "Ho risposto \"Eccomi\" alla chiamata di Dio?"
         ],
         "tema_en": "Here I am, send me",
         "sintesi_en": "In the temple the prophet Isaiah sees God's glory, feels unworthy, is purified and, when God asks whom he should send, answers: «Here I am, send me!».",
@@ -35241,6 +35259,358 @@
             "Trasformo le liberazioni ricevute in lode?",
             "Cerco la sapienza con perseveranza?",
             "Mi metto alla scuola di Cristo, mite e umile?"
+        ]
+    },
+    "is-1": {
+        "tema": "Lavatevi, purificatevi",
+        "sintesi": "Isaia apre con un processo: \"Udite, o cieli, ascolta, o terra\". \"Il bue conosce il suo proprietario e l'asino la greppia del suo padrone, ma Israele non conosce\". Dio rifiuta un culto senza giustizia: \"Perché mi offrite i vostri sacrifici senza numero?\". E propone: \"Lavatevi, purificatevi... imparate a fare il bene, cercate la giustizia, soccorrete l'oppresso\". Poi un invito sorprendente: \"Su, venite e discutiamo - dice il Signore. Anche se i vostri peccati fossero come scarlatto, diventeranno bianchi come neve\".",
+        "commento_bambini": [
+            "Dio dice: anche il bue e l'asino conoscono il loro padrone, ma il mio popolo si è dimenticato di me!",
+            "Però Dio non si arrende. Promette: anche se hai fatto tante cose sbagliate, io posso renderti pulito e bianco come la neve!"
+        ],
+        "domande_bambini": [
+            "Chi conosce il suo padrone?",
+            "Che cosa può fare Dio con i nostri sbagli?"
+        ],
+        "commento": [
+            "Il bue e l'asino (che troveremo nel presepe) sono più fedeli del popolo: un'immagine ironica e forte.",
+            "Dio non vuole riti vuoti: preghiere e feste senza giustizia non gli piacciono. \"Imparate a fare il bene\": la fede si vede nella vita.",
+            "\"Su, venite e discutiamo\": Dio non condanna e basta, invita al dialogo e offre il perdono."
+        ],
+        "domande": [
+            "Che cosa rende vuota una preghiera?",
+            "Quale bene concreto puoi \"imparare a fare\"?",
+            "Che cosa ti colpisce dell'invito di Dio a \"discutere\"?"
+        ],
+        "commento_adulti": [
+            "Is 1 è il \"portale\" del libro: il processo dell'alleanza (rîb) e la critica profetica al culto disgiunto dalla giustizia (CCC 2100; Mt 9,13).",
+            "Il v. 3 è all'origine del bue e dell'asino nel presepe (tradizione patristica, san Francesco a Greccio): le creature riconoscono il Signore che il suo popolo ignora (Gv 1,11).",
+            "Il v. 18 è uno dei testi chiave sulla misericordia e sulla potenza del perdono (Sal 51,9; CCC 1430-1432; 1846)."
+        ],
+        "domande_adulti": [
+            "Il mio culto è unito alla giustizia?",
+            "Riconosco il Signore come il bue riconosce il padrone?",
+            "Accolgo l'invito a lasciarmi lavare?"
+        ]
+    },
+    "is-2": {
+        "tema": "Spezzeranno le spade e ne faranno aratri",
+        "sintesi": "\"Alla fine dei giorni, il monte del tempio del Signore sarà saldo sulla cima dei monti\". \"Verranno molti popoli e diranno: Venite, saliamo sul monte del Signore\". \"Spezzeranno le loro spade e ne faranno aratri, delle loro lance faranno falci; una nazione non alzerà più la spada contro un'altra nazione, non impareranno più l'arte della guerra\". \"Casa di Giacobbe, venite, camminiamo nella luce del Signore\". Poi il giorno del Signore contro ogni orgoglio: \"sarà esaltato il Signore, lui solo\".",
+        "commento_bambini": [
+            "Isaia sogna un giorno bellissimo: tutti i popoli saliranno sul monte di Dio, e le spade diventeranno attrezzi per coltivare i campi!",
+            "Niente più guerre! Possiamo cominciare noi, facendo la pace con chi litighiamo."
+        ],
+        "domande_bambini": [
+            "Che cosa diventeranno le spade?",
+            "Come possiamo cominciare a fare la pace?"
+        ],
+        "commento": [
+            "È uno dei sogni più belli della Bibbia: le armi trasformate in attrezzi da lavoro. Al posto della guerra, il pane.",
+            "Non è un sogno ingenuo: è una promessa di Dio, che comincia quando qualcuno accetta di camminare \"nella luce del Signore\".",
+            "La seconda parte del capitolo abbassa l'orgoglio umano: torri, navi, ricchezze. Davanti a Dio, ogni superbia si piega."
+        ],
+        "domande": [
+            "Quali \"spade\" puoi trasformare in \"aratri\" nella tua vita?",
+            "Credi possibile un mondo senza guerre?",
+            "Che cosa ti dà sicurezza: le tue \"torri\" o Dio?"
+        ],
+        "commento_adulti": [
+            "Is 2,1-5 è la prima lettura della I domenica di Avvento (anno A): il pellegrinaggio escatologico dei popoli verso Sion, compiuto nella Chiesa universale (CCC 762; 2317).",
+            "Il v. 4 è inciso presso la sede dell'ONU ed è citato dal Magistero sulla pace e il disarmo (GS 78; CCC 2307-2317).",
+            "I vv. 6-22 sul \"giorno del Signore\" contro l'orgoglio annunciano il rovesciamento del Magnificat (Lc 1,51-52)."
+        ],
+        "domande_adulti": [
+            "Mi lascio attirare verso il monte del Signore?",
+            "Sostengo la cultura della pace?",
+            "Riconosco i miei idoli d'argento e d'oro?"
+        ]
+    },
+    "is-3": {
+        "tema": "Il giudizio sui capi",
+        "sintesi": "Il Signore toglie a Gerusalemme ogni sostegno: il pane, l'acqua, i capi, i giudici, i profeti. \"Io metterò dei ragazzi come loro capi\". \"Beato il giusto, perché avrà bene\"; \"Guai all'empio\". \"Il Signore si erge per accusare\": \"Quale diritto avete di schiacciare il mio popolo, di pestare la faccia ai poveri?\". Poi la satira delle donne di Gerusalemme, piene di gioielli e di vanità: tutti gli ornamenti saranno tolti.",
+        "commento_bambini": [
+            "Quando chi comanda pensa solo a sé e non aiuta i poveri, tutto va male.",
+            "Dio sta sempre dalla parte dei poveri e di chi viene trattato male."
+        ],
+        "domande_bambini": [
+            "Che cosa succede quando chi comanda pensa solo a sé?",
+            "Da che parte sta Dio?"
+        ],
+        "commento": [
+            "Quando chi guida un popolo pensa solo a se stesso, la società crolla. Isaia lo dice senza mezzi termini: \"pestare la faccia ai poveri\".",
+            "La lunga lista di gioielli e vestiti delle donne ricche è una satira della vanità: tutto quel lusso mentre i poveri soffrono.",
+            "Il messaggio vale per uomini e donne: il lusso che ignora il povero è un'ingiustizia."
+        ],
+        "domande": [
+            "Che cosa pensi di chi usa il potere per sé?",
+            "Quanto conta per te l'apparenza?",
+            "Come conciliare il proprio benessere con l'attenzione ai poveri?"
+        ],
+        "commento_adulti": [
+            "Is 3,13-15 è un processo contro i responsabili del popolo: l'autorità è giudicata dal suo rapporto con i poveri (CCC 1903; 2237).",
+            "La satira dei vv. 16-24, rivolta alle donne dell'aristocrazia, colpisce il lusso ostentato in una società ingiusta; non è un giudizio sulle donne in quanto tali (DV 15; 1Pt 3,3-4).",
+            "I vv. 10-11 riprendono la sapienza della retribuzione (Sal 1)."
+        ],
+        "domande_adulti": [
+            "Valuto i responsabili dal loro rapporto con i poveri?",
+            "Vivo sobrietà nei beni?",
+            "Mi lascio giudicare dalla Parola?"
+        ]
+    },
+    "is-4": {
+        "tema": "Il germoglio del Signore",
+        "sintesi": "In quel giorno di desolazione, \"sette donne afferreranno un uomo solo\". Ma c'è una promessa: \"In quel giorno, il germoglio del Signore crescerà in onore e gloria\". \"Chi sarà rimasto in Sion... sarà chiamato santo\". Il Signore laverà le brutture di Gerusalemme e creerà sul monte Sion \"una nube di fumo durante il giorno e un bagliore di fuoco fiammeggiante durante la notte\", come nell'esodo: \"come una tenda sarà ombra contro il caldo di giorno e rifugio\".",
+        "commento_bambini": [
+            "Dopo tanti guai, Dio promette che farà spuntare un germoglio nuovo, come una pianta che rinasce.",
+            "Dio sarà come una tenda che ci ripara dal sole e dalla pioggia."
+        ],
+        "domande_bambini": [
+            "Che cosa farà spuntare Dio?",
+            "A che cosa è paragonato Dio?"
+        ],
+        "commento": [
+            "È un capitolo breve ma pieno di speranza: dopo il giudizio, un germoglio nuovo.",
+            "Il \"resto\" sarà chiamato santo: non sono i migliori, sono quelli che si lasciano purificare.",
+            "La nube di giorno e il fuoco di notte ricordano l'esodo: Dio torna ad accompagnare il suo popolo."
+        ],
+        "domande": [
+            "Hai visto qualcosa rinascere dopo una crisi?",
+            "Che cosa significa lasciarsi purificare?",
+            "Dove trovi \"riparo\" nei momenti difficili?"
+        ],
+        "commento_adulti": [
+            "Il \"germoglio del Signore\" (v. 2; cfr. Ger 23,5; Zc 3,8) è un titolo messianico che la tradizione applica a Cristo (Lc 1,78, il \"sole che sorge dall'alto\", in greco anatolè, lo stesso termine della LXX per \"germoglio\").",
+            "La santità del \"resto\" (v. 3) prepara la teologia del resto fedele (Rm 11,5; CCC 711).",
+            "La nube e il fuoco (v. 5) richiamano la Shekinah, la presenza di Dio, che il NT vede compiersi nello Spirito e nella Chiesa (CCC 697)."
+        ],
+        "domande_adulti": [
+            "Riconosco Cristo come germoglio di Dio?",
+            "Mi lascio purificare per appartenere al resto?",
+            "Abito sotto la tenda della presenza di Dio?"
+        ]
+    },
+    "is-5": {
+        "tema": "Il canto della vigna",
+        "sintesi": "\"Voglio cantare per il mio diletto il mio cantico d'amore per la sua vigna\". Il diletto ha fatto di tutto per la vigna, \"essa produsse, invece, acini acerbi\". \"Che cosa dovevo fare ancora alla mia vigna che io non abbia fatto?\". \"La vigna del Signore degli eserciti è la casa d'Israele\"; \"egli si aspettava giustizia ed ecco spargimento di sangue, attendeva rettitudine ed ecco grida di oppressi\". Seguono sei guai: a chi accumula case e campi, a chi si ubriaca, \"a coloro che chiamano bene il male e male il bene\".",
+        "commento_bambini": [
+            "Dio è come un contadino che ha curato con tanto amore la sua vigna: ha tolto i sassi, l'ha recintata, ha piantato le viti più belle.",
+            "Ma la vigna ha fatto solo uva acida! Dio vuole che noi facciamo frutti buoni: gentilezza, aiuto, giustizia."
+        ],
+        "domande_bambini": [
+            "Che cosa ha fatto il contadino per la sua vigna?",
+            "Quali frutti buoni possiamo dare noi?"
+        ],
+        "commento": [
+            "Il canto comincia come una canzone d'amore e finisce come un processo. Il colpo di scena: la vigna siamo noi.",
+            "\"Che cosa dovevo fare ancora?\": Dio ha fatto di tutto. La domanda è che cosa facciamo noi con ciò che abbiamo ricevuto.",
+            "\"Chiamano bene il male e male il bene\": capita anche oggi di confondere le cose, di chiamare libertà ciò che fa male."
+        ],
+        "domande": [
+            "Che cosa hai ricevuto da Dio e dagli altri?",
+            "Che frutti stai portando?",
+            "Ti è capitato di chiamare \"bene\" qualcosa che era male?"
+        ],
+        "commento_adulti": [
+            "Is 5,1-7 è proclamato nella XXVII domenica del Tempo Ordinario (anno A) con la parabola dei vignaioli omicidi (Mt 21,33-43); Gesù si presenta come la vera vite (Gv 15,1-8; CCC 755; 787).",
+            "Il gioco di parole ebraico del v. 7 (mishpat/mispah, tsedaqah/tseaqah) sottolinea che il frutto atteso è la giustizia.",
+            "Il \"guai\" del v. 8 contro l'accumulo di terre anticipa la dottrina sulla destinazione universale dei beni (CCC 2402-2406); il v. 20 denuncia la perversione della coscienza (CCC 1792; Veritatis splendor 93)."
+        ],
+        "domande_adulti": [
+            "Quale frutto porto come tralcio della vite?",
+            "Partecipo all'accumulo che esclude i poveri?",
+            "Formo la coscienza per non chiamare bene il male?"
+        ]
+    },
+    "is-7": {
+        "tema": "La vergine concepirà",
+        "sintesi": "Il re Acaz trema per l'attacco di Aram ed Èfraim: \"il suo cuore e il cuore del suo popolo si agitarono, come si agitano gli alberi della foresta per il vento\". Isaia gli dice: \"Fa' attenzione e sta' tranquillo, non temere\"; \"se non crederete, non resterete saldi\". Gli offre un segno, ma Acaz rifiuta: \"Non lo chiederò, non voglio tentare il Signore\". Allora: \"Il Signore stesso vi darà un segno. Ecco: la vergine concepirà e partorirà un figlio, che chiamerà Emmanuele\".",
+        "commento_bambini": [
+            "Il re Acaz aveva tanta paura. Ma Dio gli ha promesso un segno: una ragazza avrà un bambino che si chiamerà Emmanuele, cioè \"Dio con noi\".",
+            "Questo bambino è Gesù, figlio di Maria! Dio è sempre con noi."
+        ],
+        "domande_bambini": [
+            "Come si chiamerà il bambino?",
+            "Che cosa vuol dire Emmanuele?"
+        ],
+        "commento": [
+            "Acaz ha paura e cerca alleanze umane invece di fidarsi di Dio. Isaia gli dice: \"se non crederete, non resterete saldi\". La fede è ciò che ti tiene in piedi.",
+            "Acaz rifiuta il segno con una scusa religiosa (\"non voglio tentare il Signore\"), ma in realtà non vuole fidarsi.",
+            "Il segno arriva lo stesso: un bambino, Emmanuele, \"Dio con noi\". Matteo vi riconosce la nascita di Gesù da Maria."
+        ],
+        "domande": [
+            "Su che cosa ti appoggi quando hai paura?",
+            "Ti capita di usare scuse \"religiose\" per non fidarti?",
+            "Che cosa significa per te che Dio è \"con noi\"?"
+        ],
+        "commento_adulti": [
+            "Is 7,14 è citato in Mt 1,22-23 per il concepimento verginale di Gesù: la Chiesa lo legge come profezia messianica pienamente compiuta in Maria (CCC 497; 744). La LXX traduce 'almah con parthenos, vergine.",
+            "Il v. 9 (\"se non crederete, non resterete saldi\") gioca sulla radice 'aman (credere, essere saldo): la fede è fondamento (CCC 150; 1814; Benedetto XVI, Introduzione al cristianesimo).",
+            "Is 7,10-14 è proclamato nella IV domenica di Avvento (anno A) e nell'Annunciazione."
+        ],
+        "domande_adulti": [
+            "La mia sicurezza è nella fede o nelle alleanze umane?",
+            "Accolgo i segni che Dio mi offre?",
+            "Contemplo l'Emmanuele, Dio con noi?"
+        ]
+    },
+    "is-8": {
+        "tema": "Dio è con noi",
+        "sintesi": "Isaia scrive su una tavoletta il nome del figlio, Maher-salal-cas-baz (\"pronto saccheggio, veloce bottino\"), segno della rovina imminente di Damasco e Samaria. Il popolo ha rigettato \"le acque di Sìloe, che scorrono piano\", e verranno le acque impetuose dell'Assiria. Ma \"Dio è con noi\". \"Il Signore degli eserciti, lui solo ritenete santo\". Egli sarà \"pietra di ostacolo e scoglio d'inciampo\". \"Io ho fiducia nel Signore... e spero in lui\". Non interrogate i negromanti: \"attenetevi all'insegnamento\".",
+        "commento_bambini": [
+            "Il popolo non si fidava di Dio e cercava aiuto altrove. Ma Isaia dice: io ho fiducia nel Signore!",
+            "Anche noi possiamo dire: Gesù, mi fido di te!"
+        ],
+        "domande_bambini": [
+            "Di chi si fidava Isaia?",
+            "Che cosa puoi dire a Gesù?"
+        ],
+        "commento": [
+            "Le acque di Sìloe scorrono piano: sono il simbolo dell'aiuto di Dio, discreto e silenzioso. Il popolo preferisce le acque impetuose delle potenze umane.",
+            "\"Non temete ciò che esso teme\": non lasciarti contagiare dalle paure di tutti.",
+            "Isaia rifiuta indovini e maghi: per conoscere il futuro bisogna ascoltare Dio, non i \"negromanti e gli indovini che bisbigliano\"."
+        ],
+        "domande": [
+            "Preferisci soluzioni rumorose o la forza silenziosa di Dio?",
+            "Quali paure collettive ti contagiano?",
+            "Ti affidi a oroscopi o simili?"
+        ],
+        "commento_adulti": [
+            "La \"pietra di ostacolo\" (v. 14) è applicata a Cristo in Rm 9,32-33 e 1Pt 2,8: davanti a lui ci si decide (CCC 575-576).",
+            "I vv. 12-13 sono citati in 1Pt 3,14-15: \"adorate il Signore, Cristo, nei vostri cuori\".",
+            "I vv. 19-20 condannano la negromanzia (CCC 2116-2117); il v. 18 è citato in Eb 2,13 come parola di Cristo."
+        ],
+        "domande_adulti": [
+            "Riconosco Cristo come pietra angolare o d'inciampo?",
+            "Santifico il Signore nel cuore?",
+            "Rifiuto ogni forma di divinazione?"
+        ]
+    },
+    "is-9": {
+        "tema": "Un bambino è nato per noi",
+        "sintesi": "\"Il popolo che camminava nelle tenebre ha visto una grande luce; su coloro che abitavano in terra tenebrosa una luce rifulse\". \"Hai moltiplicato la gioia\". Il giogo dell'oppressore è spezzato. \"Perché un bambino è nato per noi, ci è stato dato un figlio. Sulle sue spalle è il potere e il suo nome sarà: Consigliere mirabile, Dio potente, Padre per sempre, Principe della pace\". \"Grande sarà il suo potere e la pace non avrà fine\". Seguono oracoli contro l'orgoglio di Israele.",
+        "commento_bambini": [
+            "\"Un bambino è nato per noi!\": sono le parole che ascoltiamo a Natale. Il bambino è Gesù, e porta la luce nel buio.",
+            "Gesù ha tanti nomi belli: Consigliere mirabile, Dio potente, Principe della pace!"
+        ],
+        "domande_bambini": [
+            "Chi è il bambino nato per noi?",
+            "Quali nomi ha il bambino?"
+        ],
+        "commento": [
+            "È la lettura della Messa della notte di Natale. Il buio della storia è rotto da una luce: un bambino.",
+            "I nomi del bambino sono straordinari: \"Dio potente\", \"Principe della pace\". Un bambino che ha il potere sulle spalle: Dio sceglie la via della piccolezza.",
+            "La gioia è paragonata a quella della mietitura e della vittoria: la liberazione da ogni oppressione."
+        ],
+        "domande": [
+            "Quale \"buio\" ha bisogno della luce di Gesù?",
+            "Quale nome del bambino senti più vicino?",
+            "Perché Dio sceglie di venire come un bambino?"
+        ],
+        "commento_adulti": [
+            "Is 9,1-6 è la prima lettura della Messa della notte di Natale: il Messia davidico nato bambino porta la luce e la pace (CCC 525-526; 711-712).",
+            "Mt 4,15-16 cita i vv. 1-2 all'inizio del ministero di Gesù in Galilea (8,23): la luce comincia dalla \"Galilea delle genti\".",
+            "I titoli del v. 5 (\"Dio potente\") superano la figura di un re umano e sono letti dalla Chiesa come annuncio della divinità del Messia (CCC 436; 2305: Cristo \"Principe della pace\")."
+        ],
+        "domande_adulti": [
+            "Accolgo la luce che viene nelle mie tenebre?",
+            "Vivo la pace del Principe della pace?",
+            "Adoro Dio fatto bambino?"
+        ]
+    },
+    "is-10": {
+        "tema": "L'Assiria, bastone nelle mani di Dio",
+        "sintesi": "\"Guai a coloro che fanno decreti iniqui e scrivono in fretta sentenze oppressive, per negare la giustizia ai miseri\". Poi l'Assiria: \"Oh! Assiria, verga del mio furore\": Dio la usa per punire, ma essa si insuperbisce. \"Può forse vantarsi la scure contro chi se ne serve per tagliare?\". Ma c'è speranza: \"Tornerà il resto, il resto di Giacobbe, al Dio forte\". \"Popolo mio, che abiti in Sion, non temere\". \"In quel giorno sarà tolto il suo fardello dalla tua spalla\".",
+        "commento_bambini": [
+            "Il re di Assiria si credeva fortissimo, ma era come un'ascia nelle mani di Dio: un'ascia non può vantarsi da sola!",
+            "Dio dice al suo popolo: \"Non temere\"."
+        ],
+        "domande_bambini": [
+            "Perché l'ascia non può vantarsi?",
+            "Che cosa dice Dio al suo popolo?"
+        ],
+        "commento": [
+            "Le leggi ingiuste che opprimono i poveri sono il primo \"guai\": la burocrazia può essere uno strumento di ingiustizia.",
+            "L'Assiria pensa di fare tutto con la propria forza: \"Con la forza della mia mano ho agito\". È la superbia di ogni potere che si crede assoluto.",
+            "Ma c'è sempre un \"resto\" che torna a Dio: la speranza non muore."
+        ],
+        "domande": [
+            "Conosci leggi o regole che opprimono i più deboli?",
+            "Ti capita di pensare di aver fatto tutto da solo?",
+            "Che cosa significa appartenere al \"resto\" fedele?"
+        ],
+        "commento_adulti": [
+            "Is 10,1-4 denuncia le \"strutture di peccato\" legislative (CCC 1869; Sollicitudo rei socialis 36).",
+            "I vv. 5-15 esprimono la signoria di Dio sulla storia: le potenze umane sono strumenti, non padroni, e saranno giudicate per il loro orgoglio (CCC 303-305).",
+            "\"Tornerà il resto\" (v. 21, il nome del figlio di Isaia, Seariasùb) è citato in Rm 9,27-28."
+        ],
+        "domande_adulti": [
+            "Riconosco le strutture di peccato?",
+            "Attribuisco a me ciò che viene da Dio?",
+            "Spero nel ritorno del resto?"
+        ]
+    },
+    "is-11": {
+        "tema": "Il germoglio di Iesse e il lupo con l'agnello",
+        "sintesi": "\"Un germoglio spunterà dal tronco di Iesse, un virgulto germoglierà dalle sue radici. Su di lui si poserà lo spirito del Signore, spirito di sapienza e d'intelligenza, spirito di consiglio e di fortezza, spirito di conoscenza e di timore del Signore\". \"Non giudicherà secondo le apparenze\", ma \"giudicherà con giustizia i miseri\". \"Il lupo dimorerà insieme con l'agnello\"; \"un piccolo fanciullo li guiderà\"; \"la conoscenza del Signore riempirà la terra come le acque ricoprono il mare\".",
+        "commento_bambini": [
+            "Isaia sogna un mondo in pace: il lupo e l'agnello insieme, il leone che mangia la paglia come il bue, e un bambino che li guida!",
+            "Questo mondo nuovo lo porterà Gesù, pieno dello Spirito Santo."
+        ],
+        "domande_bambini": [
+            "Quali animali stanno insieme in pace?",
+            "Chi porterà questo mondo nuovo?"
+        ],
+        "commento": [
+            "Da un tronco tagliato spunta un germoglio: dove tutto sembrava finito, Dio fa ripartire la vita.",
+            "Sul germoglio si posa lo Spirito con i suoi doni: sapienza, intelligenza, consiglio, fortezza, conoscenza, timore. Sono i doni che riceviamo nella Cresima.",
+            "Il lupo con l'agnello: non è solo poesia, è la riconciliazione di tutto ciò che è diviso. E a guidare è un bambino."
+        ],
+        "domande": [
+            "Dove hai visto qualcosa rinascere da un \"tronco tagliato\"?",
+            "Quale dono dello Spirito ti serve di più?",
+            "Quali \"lupi e agnelli\" potrebbero riconciliarsi intorno a te?"
+        ],
+        "commento_adulti": [
+            "Is 11,1-10 è proclamato nella II domenica di Avvento (anno A): il Messia davidico, ricolmo dello Spirito (CCC 436; 712; 1831).",
+            "I vv. 2-3 sono la fonte biblica dei sette doni dello Spirito Santo (la LXX e la Vulgata aggiungono la \"pietà\"), che i fedeli ricevono nella Confermazione (CCC 1299; 1831).",
+            "La pace cosmica dei vv. 6-9 annuncia i \"nuovi cieli e nuova terra\" (Is 65,25; Rm 8,19-22; CCC 1046-1047)."
+        ],
+        "domande_adulti": [
+            "Coltivo i doni dello Spirito ricevuti nella Cresima?",
+            "Giudico secondo le apparenze?",
+            "Lavoro per la riconciliazione che anticipa il Regno?"
+        ]
+    },
+    "is-12": {
+        "tema": "Attingerete acqua con gioia",
+        "sintesi": "Un breve inno di ringraziamento: \"Ti lodo, Signore; tu eri in collera con me, ma la tua collera si è placata e tu mi hai consolato. Ecco, Dio è la mia salvezza; io avrò fiducia, non avrò timore\". \"Attingerete acqua con gioia alle sorgenti della salvezza\". \"Rendete grazie al Signore e invocate il suo nome, proclamate fra i popoli le sue opere\". \"Canta ed esulta, tu che abiti in Sion, perché grande in mezzo a te è il Santo d'Israele\".",
+        "commento_bambini": [
+            "\"Attingerete acqua con gioia alle sorgenti della salvezza\": Dio è come una fontana fresca, che non finisce mai!",
+            "Cantiamo e ringraziamo Dio, perché è grande ed è in mezzo a noi."
+        ],
+        "domande_bambini": [
+            "A che cosa è paragonato Dio?",
+            "Che cosa possiamo fare per ringraziarlo?"
+        ],
+        "commento": [
+            "Dopo tanti oracoli severi, un canto di gioia: la collera di Dio non è l'ultima parola, l'ultima parola è la consolazione.",
+            "\"Io avrò fiducia, non avrò timore\": è una frase da imparare a memoria.",
+            "L'acqua dalla sorgente: la salvezza non si fabbrica, si attinge, come da un pozzo sempre pieno."
+        ],
+        "domande": [
+            "Quando hai sentito che Dio ti ha consolato?",
+            "Che cosa ti fa paura e potresti affidare a Dio?",
+            "Dove \"attingi\" la tua acqua spirituale?"
+        ],
+        "commento_adulti": [
+            "Is 12 è un cantico usato nelle Lodi e come salmo responsoriale della Veglia pasquale: la salvezza come nuovo esodo cantato (Es 15,2; CCC 2589).",
+            "Il v. 3 è letto alla luce di Gv 7,37-39: l'acqua viva è lo Spirito che sgorga dal costato di Cristo (CCC 694; 1225). Nella festa delle Capanne si attingeva acqua a Sìloe cantando questo versetto.",
+            "Il v. 6 (\"grande in mezzo a te è il Santo d'Israele\") anticipa l'Emmanuele e la presenza eucaristica."
+        ],
+        "domande_adulti": [
+            "Attingo alle sorgenti della salvezza nei sacramenti?",
+            "Trasformo la consolazione ricevuta in annuncio?",
+            "Riconosco il Santo in mezzo a noi?"
         ]
     }
 }
