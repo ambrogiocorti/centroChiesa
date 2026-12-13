@@ -412,6 +412,7 @@ button.contact-link:hover { background: var(--primary-hover-color); color: #fff;
 .breadcrumb a { color: var(--text-secondary-color); text-decoration: underline; text-underline-offset: 3px; }
 
 .questions-box { margin-top: 1.5rem; }
+.age-tabs { margin: 0.5rem 0 1.2rem; }
 .questions-box ol { padding-left: 1.2rem; color: var(--text-color); }
 
 .lesson-section { margin-top: 1.75rem; }

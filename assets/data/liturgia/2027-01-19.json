@@ -1,0 +1,68 @@
+{
+ "data": "2027-01-19",
+ "titolo": "MARTEDÌ DELLA II SETTIMANA DEL TEMPO ORDINARIO (ANNO DISPARI)",
+ "colore": "verde",
+ "sezioni": [
+  {
+   "titolo": "Antifona",
+   "testo": "A te si prostri tutta la terra, o Dio.\nA te canti inni, canti al tuo nome, o Altissimo. (Cf. Sal 65,4)"
+  },
+  {
+   "titolo": "Colletta",
+   "testo": "Dio onnipotente ed eterno,\nche governi il cielo e la terra,\nascolta con bontà le preghiere del tuo popolo\ne dona ai nostri giorni la tua pace.\nPer il nostro Signore Gesù Cristo."
+  },
+  {
+   "titolo": "Prima Lettura",
+   "sottotitolo": "La speranza che ci è proposta è come un'àncora sicura e salda.",
+   "rif": "Eb 6,10-20",
+   "intro": "Dalla lettera agli Ebrei",
+   "testo": "Fratelli, Dio non è ingiusto tanto da dimenticare il vostro lavoro e la carità che avete dimostrato verso il suo nome, con i servizi che avete reso e che tuttora rendete ai santi. Desideriamo soltanto che ciascuno di voi dimostri il medesimo zelo perché la sua speranza abbia compimento sino alla fine, perché non diventiate pigri, ma piuttosto imitatori di coloro che, con la fede e la costanza, divengono eredi delle promesse.\nQuando infatti Dio fece la promessa ad Abramo, non potendo giurare per uno superiore a sé, giurò per se stesso dicendo: «Ti benedirò con ogni benedizione e renderò molto numerosa la tua discendenza». Così Abramo, con la sua costanza, ottenne ciò che gli era stato promesso. Gli uomini infatti giurano per qualcuno maggiore di loro, e per loro il giuramento è una garanzia che pone fine a ogni controversia.\nPerciò Dio, volendo mostrare più chiaramente agli eredi della promessa l'irrevocabilità della sua decisione, intervenne con un giuramento, affinché, grazie a due atti irrevocabili, nei quali è impossibile che Dio mentisca, noi, che abbiamo cercato rifugio in lui, abbiamo un forte incoraggiamento ad afferrarci saldamente alla speranza che ci è proposta. In essa infatti abbiamo come un'àncora sicura e salda per la nostra vita: essa entra fino al di là del velo del santuario, dove Gesù è entrato come precursore per noi, divenuto sommo sacerdote per sempre secondo l'ordine di Melchìsedek.\n\nParola di Dio."
+  },
+  {
+   "titolo": "Salmo Responsoriale",
+   "intro": "Dal Sal 110 (111)",
+   "testo": "R. Il Signore si ricorda sempre della sua alleanza.\n\nRenderò grazie al Signore con tutto il cuore,\ntra gli uomini retti riuniti in assemblea.\nGrandi sono le opere del Signore:\nle ricerchino coloro che le amano. R.\n\nHa lasciato un ricordo delle sue meraviglie:\nmisericordioso e pietoso è il Signore.\nEgli dà il cibo a chi lo teme,\nsi ricorda sempre della sua alleanza. R.\n\nMandò a liberare il suo popolo,\nstabilì la sua alleanza per sempre.\nSanto e terribile è il suo nome.\nLa lode del Signore rimane per sempre. R."
+  },
+  {
+   "titolo": "Acclamazione al Vangelo",
+   "testo": "Alleluia, alleluia.\n\nIl Padre del Signore nostro Gesù Cristo\nillumini gli occhi del nostro cuore\nper farci comprendere a quale speranza ci ha chiamati. (Cf. Ef 1,17-18)\n\nAlleluia."
+  },
+  {
+   "titolo": "Vangelo",
+   "sottotitolo": "Il sabato è stato fatto per l'uomo e non l'uomo per il sabato!",
+   "rif": "Mc 2,23-28",
+   "intro": "Dal Vangelo secondo Marco",
+   "testo": "In quel tempo, di sabato Gesù passava fra campi di grano e i suoi discepoli, mentre camminavano, si misero a cogliere le spighe.\nI farisei gli dicevano: «Guarda! Perché fanno in giorno di sabato quello che non è lecito?». Ed egli rispose loro: «Non avete mai letto quello che fece Davide quando si trovò nel bisogno e lui e i suoi compagni ebbero fame? Sotto il sommo sacerdote Abiatàr, entrò nella casa di Dio e mangiò i pani dell'offerta, che non è lecito mangiare se non ai sacerdoti, e ne diede anche ai suoi compagni!».\nE diceva loro: «Il sabato è stato fatto per l'uomo e non l'uomo per il sabato! Perciò il Figlio dell'uomo è signore anche del sabato».\n\nParola del Signore."
+  },
+  {
+   "titolo": "Sulle offerte",
+   "testo": "Concedi a noi tuoi fedeli, o Padre,\ndi partecipare con viva fede ai santi misteri,\npoiché ogni volta che celebriamo questo memoriale\ndel sacrificio del tuo Figlio,\nsi compie l’opera della nostra redenzione.\nPer Cristo nostro Signore."
+  },
+  {
+   "titolo": "Antifona alla comunione",
+   "testo": "Davanti a me tu prepari una mensa;\nil mio calice trabocca. (Sal 22,5)\n\nOppure:\n\nAbbiamo conosciuto e creduto\nl'amore che Dio ha in noi. (1Gv 4,16)"
+  },
+  {
+   "titolo": "Dopo la comunione",
+   "testo": "Infondi in noi, o Padre, lo Spirito del tuo amore,\nperché saziati dall’unico pane del cielo,\nnell’unica fede siamo resi un solo corpo.\nPer Cristo nostro Signore."
+  }
+ ],
+ "santo": {
+  "nome": "San Ponziano, martire",
+  "grado": "",
+  "martirologio": "Presso Spoleto in Umbria, san Ponziano, martire, che si tramanda sia stato per Cristo atrocemente battuto con le verghe al tempo dell'imperatore Antonino e infine trafitto con la spada.",
+  "altri": [
+   "San Germanico, martire",
+   "Santi Mario, Marta, Audíface e Abaco, martiri",
+   "San Macario, detto Alessandrino",
+   "San Bassiano, vescovo",
+   "Sante Liberata e Faustina, sorelle e vergini",
+   "San Launomaro, abate",
+   "San Giovanni, vescovo",
+   "San Remigio, vescovo",
+   "Sant’Arsenio, vescovo",
+   "Beato Marcello Spínola y Maestre, vescovo"
+  ]
+ },
+ "fonte": "Liturgia del giorno e Santo del giorno – chiesacattolica.it (CEI)"
+}

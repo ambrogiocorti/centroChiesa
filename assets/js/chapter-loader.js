@@ -104,17 +104,58 @@
         textEl.innerHTML = html;
         highlight();
 
-        if (c) {
-            var ch = CC.t(c, 'commento').map(function (p) { return '<p>' + CC.escape(p) + '</p>'; }).join('');
-            var dom = CC.t(c, 'domande');
+        renderCommentary(c);
+    }
+
+    // Commento in tre versioni: bambini (commento_bambini), giovani (commento) e adulti (commento_adulti),
+    // ciascuna con le sue domande. Si mostrano solo le versioni presenti; la scelta resta in localStorage.
+    var AGES = [
+        { id: 'bambini', suf: '_bambini', it: 'Bambini', en: 'Children', h: ['Il commento per i bambini', 'Commentary for children'] },
+        { id: 'giovani', suf: '', it: 'Giovani', en: 'Young people', h: ['Il commento per i giovani', 'Commentary for young people'] },
+        { id: 'adulti', suf: '_adulti', it: 'Adulti', en: 'Adults', h: ['Il commento per gli adulti', 'Commentary for adults'] }
+    ];
+    function renderCommentary(c) {
+        var en = CC.lang() === 'en';
+        var titleEl = document.querySelector('#commentary-section h2');
+        var avail = c ? AGES.filter(function (a) { var v = c['commento' + a.suf]; return v && v.length; }) : [];
+        if (!avail.length) {
+            if (titleEl) titleEl.textContent = en ? 'Commentary' : 'Il commento';
+            commEl.innerHTML = '<p>' + (en ? 'Commentary not yet available for this chapter.' : 'Il commento per questo capitolo non è ancora disponibile.') + '</p>';
+            return;
+        }
+        var saved = null;
+        try { saved = localStorage.getItem('commentAge'); } catch (e) { /* niente */ }
+        var cur = avail.filter(function (a) { return a.id === saved; })[0] || avail.filter(function (a) { return a.id === 'giovani'; })[0] || avail[0];
+        function body(a) {
+            var paras = c['commento' + a.suf + '_en'], dom = c['domande' + a.suf + '_en'], note = '';
+            if (!en || !paras || !paras.length) {
+                if (en) note = '<p class="sources">This commentary is available in Italian only for now.</p>';
+                paras = c['commento' + a.suf]; dom = c['domande' + a.suf];
+            }
+            var out = note + paras.map(function (p) { return '<p>' + CC.escape(p) + '</p>'; }).join('');
             if (dom && dom.length) {
-                ch += '<div class="questions-box"><h3>' + (en ? 'Questions for reflection' : 'Domande per riflettere') + '</h3><ol>' +
+                out += '<div class="questions-box"><h3>' + (en ? 'Questions for reflection' : 'Domande per riflettere') + '</h3><ol>' +
                     dom.map(function (q) { return '<li>' + CC.escape(q) + '</li>'; }).join('') + '</ol></div>';
             }
-            commEl.innerHTML = ch;
-        } else {
-            commEl.innerHTML = '<p>' + (en ? 'Commentary not yet available for this chapter.' : 'Il commento per questo capitolo non è ancora disponibile.') + '</p>';
+            return out;
         }
+        function show(a) {
+            cur = a;
+            if (titleEl) titleEl.textContent = a.h[en ? 1 : 0];
+            commEl.innerHTML = (avail.length > 1 ? '<div class="hours-tabs age-tabs" role="tablist" aria-label="' + (en ? 'Choose the age group' : 'Scegli la fascia d\'età') + '">' +
+                avail.map(function (x) {
+                    return '<button type="button" role="tab" data-age="' + x.id + '" aria-selected="' + (x === a) + '">' + (en ? x.en : x.it) + '</button>';
+                }).join('') + '</div>' : '') + '<div role="tabpanel">' + body(a) + '</div>';
+            Array.prototype.forEach.call(commEl.querySelectorAll('.age-tabs button'), function (btn) {
+                btn.addEventListener('click', function () {
+                    var next = avail.filter(function (x) { return x.id === btn.getAttribute('data-age'); })[0];
+                    try { localStorage.setItem('commentAge', next.id); } catch (e) { /* niente */ }
+                    show(next);
+                    var b = commEl.querySelector('.age-tabs button[data-age="' + next.id + '"]'); if (b) b.focus();
+                });
+            });
+        }
+        show(cur);
     }
 
     // In inglese il testo viene dalla World English Bible, Catholic Edition (dominio pubblico)
