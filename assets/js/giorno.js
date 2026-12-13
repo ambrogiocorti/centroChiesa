@@ -1,4 +1,4 @@
-/* Centro Chiesa – pagina "Oggi" (giorno.html?data=AAAA-MM-GG) */
+/* Pane e Parola – pagina "Oggi" (giorno.html?data=AAAA-MM-GG) */
 (function () {
     'use strict';
     var CC = window.CC, L = window.Liturgy, esc = CC.escape;

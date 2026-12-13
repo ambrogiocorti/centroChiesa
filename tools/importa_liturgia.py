@@ -15,7 +15,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.join(ROOT, 'assets', 'data', 'liturgia')
 MESSA = 'https://www.chiesacattolica.it/liturgia-del-giorno/?data-liturgia={d}'
 SANTO = 'https://www.chiesacattolica.it/santo-del-giorno/?data-liturgia={d}'
-UA = 'CentroChiesa-import/1.0 (+https://centro-chiesa.it)'
+UA = 'PaneEParola-import/1.0 (+https://centro-chiesa.it)'
 
 
 def fetch(url, tries=5):

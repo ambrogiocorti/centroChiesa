@@ -23,7 +23,7 @@ from bs4 import BeautifulSoup, NavigableString
 BASE = 'https://www.chiesadimilano.it'
 INDEX_URL = BASE + '/letture-rito-ambrosiano'
 OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'assets', 'data', 'liturgia', 'ambrosiano')
-UA = {'User-Agent': 'Mozilla/5.0 (compatible; CentroChiesaLiturgia/1.0)'}
+UA = {'User-Agent': 'Mozilla/5.0 (compatible; PaneEParolaLiturgia/1.0)'}
 MESI = ['gennaio', 'febbraio', 'marzo', 'aprile', 'maggio', 'giugno', 'luglio', 'agosto',
         'settembre', 'ottobre', 'novembre', 'dicembre']
 TITOLI = {'LETTURA': 'Lettura', 'SALMO': 'Salmo', 'EPISTOLA': 'Epistola', 'VANGELO': 'Vangelo',

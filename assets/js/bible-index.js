@@ -1,4 +1,4 @@
-/* Centro Chiesa – indice della Bibbia (bibbia.html) */
+/* Pane e Parola – indice della Bibbia (bibbia.html) */
 (function () {
     'use strict';
     var CC = window.CC;

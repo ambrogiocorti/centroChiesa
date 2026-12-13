@@ -1,4 +1,4 @@
-/* Centro Chiesa – pagina capitolo (capitolo.html?libro=lc&cap=15) */
+/* Pane e Parola – pagina capitolo (capitolo.html?libro=lc&cap=15) */
 (function () {
     'use strict';
     var CC = window.CC;
@@ -54,7 +54,7 @@
         var name = CC.t(b, 'nome');
         var label = name + ' ' + cap;
         titleEl.textContent = label;
-        document.title = label + ' – Centro Chiesa';
+        document.title = label + ' – Pane e Parola';
 
         var bc = document.getElementById('chapter-breadcrumb');
         var bcHtml = '<a href="bibbia.html">' + (en ? 'Bible' : 'Bibbia') + '</a> › ' +

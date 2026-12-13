@@ -1,5 +1,5 @@
 /* =========================================================
-   Centro Chiesa – lingua (IT / EN)
+   Pane e Parola – lingua (IT / EN)
    Il testo italiano è quello scritto nell'HTML; qui ci sono
    solo le traduzioni inglesi. Gli elementi tradotti usano
    l'attributo data-lang-key.
@@ -8,7 +8,7 @@
     'use strict';
 
     var EN = {
-        title: 'Centro Chiesa – The Catholic faith, clear and close',
+        title: 'Pane e Parola – The Catholic faith, clear and close',
         nav_home: 'Home', nav_bible: 'Bible', nav_today: 'Today', nav_vestments: 'Vestments',
         nav_church: 'Church', nav_catechism: 'Catechism', nav_prayers: 'Prayers',
         nav_liturgy: 'Liturgy', nav_faith: 'Faith', nav_today_long: 'Today in the liturgy', nav_calendar: 'Liturgical calendar', nav_vestments_long: 'Vestments and colours', nav_prayers_daily: 'Everyday prayers', nav_church_long: 'The Church', footer_hours: 'Liturgy of the Hours',
@@ -29,10 +29,10 @@
         bible_search_placeholder: 'Search a book (e.g. Luke, Psalms)…',
 
         hero_title: 'The faith, clear and close.',
-        hero_subtitle: 'Centro Chiesa helps you read the Bible, follow the liturgy of the day, understand how the Church works and walk the catechism path.',
+        hero_subtitle: 'Pane e Parola helps you read the Bible, follow the liturgy of the day, understand how the Church works and walk the catechism path.',
         hero_cta_bible: 'Open the Bible', hero_cta_today: 'What we celebrate today',
         today_eyebrow: 'Today in the liturgy', today_open: 'Open the day',
-        sections_title: 'Explore Centro Chiesa',
+        sections_title: 'Explore Pane e Parola',
         sec_bible_title: 'Bible', sec_bible_text: 'All 73 books, chapter by chapter, with commentaries for children, young people and adults.',
         sec_today_title: 'Today', sec_today_text: 'Saint, readings and colour of every day, in the Roman and Ambrosian rites.',
         sec_vestments_title: 'Vestments', sec_vestments_text: 'Colours and liturgical garments: what they are and what they mean.',
@@ -57,7 +57,7 @@
         saints_sources: 'Dates and ranks of the celebrations: General Roman Calendar with the proper calendar for Italy (CEI) and Ambrosian calendar (Archdiocese of Milan). Images: Wikimedia Commons, with author and licence shown on each card.',
 
         commentary_loading: 'Commentary not yet available.',
-        catechism_title: 'Catechism – Centro Chiesa', catechism_eyebrow: 'Formation paths', catechism_hero_title: 'Catechism',
+        catechism_title: 'Catechism – Pane e Parola', catechism_eyebrow: 'Formation paths', catechism_hero_title: 'Catechism',
         catechism_hero_subtitle: 'Faith journeys divided by year, designed to help children and young people grow together in the love of Jesus.',
         back_to_catechism: 'Back to Catechism', back_to_church: 'Back to the Church',
         church_detail_eyebrow: 'Structure detail', did_you_know: 'Did you know?', key_examples: 'Key elements and examples',

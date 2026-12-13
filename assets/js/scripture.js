@@ -1,5 +1,5 @@
 /* =========================================================
-   Centro Chiesa – testo biblico per riferimento (IT / EN)
+   Pane e Parola – testo biblico per riferimento (IT / EN)
    Italiano: CEI 2008 (assets/data/bibbia). Inglese: World English Bible,
    Catholic Edition, dominio pubblico (assets/data/bible-en).
    Usato da letture del giorno e versetto del giorno.

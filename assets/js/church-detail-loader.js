@@ -1,4 +1,4 @@
-/* Centro Chiesa – schede di dettaglio (dettaglio-chiesa.html?id=pope) */
+/* Pane e Parola – schede di dettaglio (dettaglio-chiesa.html?id=pope) */
 (function () {
     'use strict';
     var CC = window.CC;
@@ -20,7 +20,7 @@
             return;
         }
         var t = function (f) { return CC.t(item, f); };
-        document.title = t('titolo') + ' – Centro Chiesa';
+        document.title = t('titolo') + ' – Pane e Parola';
         title.textContent = t('titolo');
         var html = '<p class="breadcrumb"><a href="chiesa.html#mappa">' + (en ? 'Church' : 'Chiesa') + '</a> › ' + CC.escape(t('sezione')) + '</p>';
         html += t('descrizione').map(function (p) { return '<p>' + CC.escape(p) + '</p>'; }).join('');
