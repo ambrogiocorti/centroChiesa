@@ -635,6 +635,15 @@
     "ger-1": {
         "tema": "Sono giovane",
         "sintesi": "Dio chiama Geremia a essere profeta. Lui obietta: «Non so parlare, sono giovane». Dio risponde: «Non dire sono giovane… io sono con te».",
+        "commento_bambini": [
+            "Dio dice a Geremia: \"Prima di formarti nel grembo materno, ti ho conosciuto\". Dio ti conosceva e ti voleva bene ancora prima che tu nascessi!",
+            "Geremia ha paura: si sente piccolo. Ma Dio gli dice: \"Non aver paura di fronte a loro, perché io sono con te per proteggerti\".",
+            "Dio fa vedere a Geremia un ramo di mandorlo, il primo albero che fiorisce in primavera: Dio è sveglio e mantiene le sue promesse."
+        ],
+        "domande_bambini": [
+            "Che cosa sapeva Dio di te prima che tu nascessi?",
+            "Quando hai paura, chi ti dice \"io sono con te\"?"
+        ],
         "commento": [
             "Geremia usa la stessa scusa che useremmo noi: sono troppo giovane, non sono capace. Dio non gli dà ragione: l'età non è un limite per lui.",
             "«Prima di formarti nel grembo ti conoscevo». La vocazione non è un incidente: Dio pensa a ciascuno da sempre, con un progetto preciso.",
@@ -644,6 +653,16 @@
             "Ti è mai capitato di sentirti «troppo giovane» per qualcosa?",
             "Che cosa pensi che Dio sogni per te?",
             "Chi ti incoraggia quando ti senti incapace?"
+        ],
+        "commento_adulti": [
+            "Ger 1,4-5.17-19 si proclama nella IV domenica del Tempo Ordinario (anno C), con il rifiuto di Gesù a Nazaret (Lc 4,21-30); Ger 1,4-10 nella Messa vespertina della vigilia della Natività di Giovanni Battista. La vocazione profetica è anticipata \"nel grembo\" come quella del Servo (Is 49,1) e di Paolo (Gal 1,15).",
+            "Il testo fonda la dignità della vita prima della nascita: Dio conosce e chiama la persona fin dal concepimento (CCC 2270; Evangelium vitae 61).",
+            "Il gioco di parole tra mandorlo (shaqed) e vigilare (shoqed) dice che Dio vigila sulla sua parola per realizzarla: la Parola è efficace. Il profeta sarà \"una colonna di ferro e un muro di bronzo\", non per durezza propria ma perché il Signore è con lui (CCC 2584)."
+        ],
+        "domande_adulti": [
+            "Riconosco la mia vita come chiamata pensata da Dio prima di me?",
+            "Quali scuse oppongo a ciò che Dio mi chiede?",
+            "Difendo la dignità di ogni vita fin dal grembo?"
         ],
         "tema_en": "I am too young",
         "sintesi_en": "God calls Jeremiah to be a prophet. He objects: «I do not know how to speak, I am too young». God answers: «Do not say I am too young… I am with you».",
@@ -37339,6 +37358,358 @@
             "Tremo con amore alla Parola?",
             "Mi lascio consolare dal Dio materno?",
             "Vivo la cattolicità della Chiesa?"
+        ]
+    },
+    "ger-2": {
+        "tema": "Sorgente di acqua viva",
+        "sintesi": "Dio ricorda il primo amore del suo popolo: \"Mi ricordo di te, dell'affetto della tua giovinezza, dell'amore al tempo del tuo fidanzamento\", quando Israele lo seguiva nel deserto. Ma il popolo ha cambiato Dio con idoli vuoti. Il rimprovero è un'immagine potente: il popolo \"ha abbandonato me, sorgente di acqua viva, e si è scavato cisterne, cisterne piene di crepe, che non trattengono l'acqua\".",
+        "commento_bambini": [
+            "Dio è come una fonte di acqua fresca che non finisce mai. Il popolo invece è andato a cercare acqua in pozzi rotti, che la lasciano scappare.",
+            "Dio si ricorda di quando il suo popolo gli voleva bene, come due fidanzati. E spera che torni."
+        ],
+        "domande_bambini": [
+            "Che cosa succede all'acqua in un secchio bucato?",
+            "Perché Dio è come una sorgente?"
+        ],
+        "commento": [
+            "Dio parla come un innamorato ferito: ricorda il fidanzamento nel deserto, quando Israele lo seguiva senza riserve.",
+            "Le \"cisterne piene di crepe\" sono tutte le cose che promettono felicità e poi la perdono: successo, like, possesso. Lasciano più assetati di prima.",
+            "Il peccato qui non è una regola infranta, ma uno scambio sbagliato: lasciare la sorgente per una pozza."
+        ],
+        "domande": [
+            "Quali \"cisterne bucate\" ti promettono felicità?",
+            "Hai mai vissuto un \"primo amore\" con Dio? Com'era?",
+            "Che cosa ti disseta davvero?"
+        ],
+        "commento_adulti": [
+            "Ger 2 usa il linguaggio nuziale dell'alleanza (Os 2,16-17): l'idolatria è infedeltà sponsale (CCC 2112-2114; 2380).",
+            "L'immagine della sorgente di acqua viva trova compimento in Cristo che offre l'acqua viva alla samaritana (Gv 4,10-14) e nello Spirito (Gv 7,37-39; CCC 694; 2560-2561).",
+            "\"Mi ricordo di te\": la memoria di Dio precede la conversione. Il ritorno nasce dal ricordo di essere stati amati (Ap 2,4-5)."
+        ],
+        "domande_adulti": [
+            "Che cosa ha preso il posto della sorgente nella mia vita?",
+            "Coltivo la memoria del primo amore?",
+            "Bevo alla sorgente nei sacramenti e nella preghiera?"
+        ]
+    },
+    "ger-3": {
+        "tema": "Ritornate, figli traviati",
+        "sintesi": "Israele ha tradito come una sposa infedele, e anche Giuda, la sorella, non ha imparato. Eppure Dio non chiude la porta: invita a ritornare e promette \"Vi darò pastori secondo il mio cuore\". Verrà un giorno in cui Gerusalemme sarà chiamata trono del Signore e non servirà più l'arca. Il capitolo si chiude con l'appello: \"Ritornate, figli traviati, io risanerò le vostre ribellioni\".",
+        "commento_bambini": [
+            "Dio è come un papà che chiama i figli che si sono persi: \"Tornate a casa!\". E promette di guarire il male che hanno fatto.",
+            "Dio promette anche buoni pastori, cioè guide buone che vogliono bene al popolo."
+        ],
+        "domande_bambini": [
+            "Che cosa fa un papà quando un figlio torna a casa?",
+            "Chi sono i pastori buoni oggi?"
+        ],
+        "commento": [
+            "Dio non dice: ritornate quando sarete perfetti. Dice: tornate, e io guarirò. La guarigione viene dopo il ritorno, non prima.",
+            "\"Pastori secondo il mio cuore\": Dio sa che un popolo ha bisogno di guide buone, non di capi che pensano a sé.",
+            "La conversione è un movimento: girarsi e camminare verso casa."
+        ],
+        "domande": [
+            "Che cosa ti trattiene dal \"ritornare\"?",
+            "Pensi di dover essere perfetto per tornare a Dio?",
+            "Chi è stato per te un pastore secondo il cuore di Dio?"
+        ],
+        "commento_adulti": [
+            "Il verbo \"ritornare\" (shub) è la parola chiave della conversione profetica (CCC 1430-1433): è grazia prima che sforzo (Lam 5,21; CCC 1432).",
+            "\"Pastori secondo il mio cuore\" (v. 15) è il titolo dell'esortazione apostolica Pastores dabo vobis (1992) sulla formazione dei sacerdoti.",
+            "L'annuncio che l'arca non sarà più ricordata (v. 16) orienta verso una presenza di Dio più interiore, compiuta nel Verbo fatto carne (Gv 1,14; CCC 2580)."
+        ],
+        "domande_adulti": [
+            "Prego per i pastori della Chiesa?",
+            "Credo che il Signore risani le mie ribellioni?",
+            "Il mio ritorno a Dio è un evento o un cammino?"
+        ]
+    },
+    "ger-4": {
+        "tema": "Circoncidete il cuore",
+        "sintesi": "Dio chiede un ritorno sincero: \"circoncidete il vostro cuore\", cioè cambiate dentro, non solo fuori. Poi annuncia un nemico dal settentrione, come un leone uscito dalla boscaglia. Il profeta sente il dolore del suo popolo nel corpo: \"Le mie viscere, le mie viscere!\". In una visione vede la terra tornata vuota e informe come prima della creazione, ma Dio aggiunge che non farà una distruzione totale.",
+        "commento_bambini": [
+            "Dio non vuole solo gesti esteriori: vuole un cuore cambiato, un cuore buono.",
+            "Geremia soffre tanto per il suo popolo che sente male dentro, come quando si vuole bene a qualcuno che sbaglia."
+        ],
+        "domande_bambini": [
+            "Che cosa vuol dire avere un cuore cambiato?",
+            "Come ti senti quando un amico si fa del male?"
+        ],
+        "commento": [
+            "\"Circoncidete il vostro cuore\": la religione dei segni non basta, serve un cambiamento che arriva dove nessuno vede.",
+            "\"Le mie viscere!\": il profeta non annuncia la sventura con distacco. Soffre con chi sbaglia, come chi ama davvero.",
+            "La visione della terra vuota mostra che il peccato \"disfa\" la creazione. Ma Dio non distrugge del tutto: resta sempre un futuro."
+        ],
+        "domande": [
+            "La tua fede è più esteriore o interiore?",
+            "Sai soffrire per gli altri senza giudicarli dall'alto?",
+            "Che cosa \"disfa\" il mondo attorno a te?"
+        ],
+        "commento_adulti": [
+            "La circoncisione del cuore (Dt 10,16; 30,6) è ripresa da Paolo: \"la circoncisione è quella del cuore, nello spirito\" (Rm 2,29; CCC 527; 1150).",
+            "La visione dei vv. 23-26 rovescia Gen 1: il peccato è de-creazione (CCC 400-401).",
+            "Il dolore fisico del profeta (v. 19) anticipa la compassione di Cristo che piange su Gerusalemme (Lc 19,41-44)."
+        ],
+        "domande_adulti": [
+            "Che cosa nel mio cuore attende di essere \"circonciso\"?",
+            "Il peccato sociale distrugge la creazione: come contribuisco a ricostruire?",
+            "So piangere per la mia città?"
+        ]
+    },
+    "ger-5": {
+        "tema": "Cercate un uomo giusto",
+        "sintesi": "Dio sfida il profeta: \"cercate nelle sue piazze se c'è un uomo che pratichi il diritto\", e perdonerà la città. Ma piccoli e grandi hanno rifiutato la correzione. Il popolo dice che Dio non farà nulla; i profeti parlano a vuoto; i ricchi si arricchiscono con l'inganno e non difendono la causa dell'orfano e del povero. Eppure Dio ripete che non farà una distruzione totale.",
+        "commento_bambini": [
+            "Dio dice: se trovo anche una sola persona buona in città, perdono tutti! Una persona buona vale tantissimo.",
+            "Dio è triste perché i ricchi non aiutano gli orfani e i poveri."
+        ],
+        "domande_bambini": [
+            "Perché anche una sola persona buona è importante?",
+            "Come puoi aiutare chi ha meno di te?"
+        ],
+        "commento": [
+            "Come Abramo per Sòdoma, qui basta un solo giusto. La giustizia di uno può salvare una città intera.",
+            "Il problema è il cuore \"indocile e ribelle\" che non accetta correzioni: di Dio dicono: \"Non esiste!\".",
+            "Dio vede la ricchezza fatta con l'inganno e l'abbandono degli orfani: l'ingiustizia sociale è un peccato contro di lui."
+        ],
+        "domande": [
+            "Pensi che una sola persona possa cambiare qualcosa?",
+            "Come reagisci quando qualcuno ti corregge?",
+            "Quali ingiustizie vedi intorno a te?"
+        ],
+        "commento_adulti": [
+            "L'intercessione per la città (cfr. Gen 18,23-32) trova compimento nell'unico Giusto, Cristo, la cui obbedienza giustifica i molti (Rm 5,19; CCC 615).",
+            "La denuncia dei vv. 26-28 fonda la dottrina sociale: il ricco che opprime il povero offende Dio (CCC 2443-2449; 1867).",
+            "Il popolo che dice di Dio \"Non esiste!\" è il deismo pratico di ogni epoca (CCC 2125)."
+        ],
+        "domande_adulti": [
+            "Vivo come se Dio non giudicasse la storia?",
+            "Difendo la causa dell'orfano e del povero?",
+            "Accolgo la correzione fraterna?"
+        ]
+    },
+    "ger-6": {
+        "tema": "Pace, pace, ma pace non c'è",
+        "sintesi": "L'esercito nemico assedia Gerusalemme. Il popolo non ascolta, e i suoi capi ingannano: \"Curano alla leggera la ferita del mio popolo, dicendo: Pace, pace!, ma pace non c'è\". Dio offre un'altra strada: \"Fermatevi nelle strade e guardate, informatevi dei sentieri del passato\", cercate la via buona. Il popolo risponde: \"Non la prenderemo!\". Il profeta è come un saggiatore che prova i metalli e trova solo scorie.",
+        "commento_bambini": [
+            "Alcuni dicevano: \"Va tutto bene!\" anche quando le cose andavano male. Dio vuole che diciamo la verità, anche quando è difficile.",
+            "Dio dice: fermati e guarda bene la strada, scegli quella buona."
+        ],
+        "domande_bambini": [
+            "Perché è sbagliato dire che va tutto bene quando non è vero?",
+            "Come fai a scegliere la strada giusta?"
+        ],
+        "commento": [
+            "I falsi profeti mettono un cerotto su una ferita profonda. Dire \"pace\" senza curare la causa è una bugia gentile ma pericolosa.",
+            "\"Fermatevi nelle strade e guardate\": prima di decidere, serve fermarsi, guardare e chiedere a chi è venuto prima.",
+            "Il popolo risponde \"Non la prenderemo!\": il problema non è non sapere la strada, ma non volerla prendere."
+        ],
+        "domande": [
+            "Ti piacciono di più le persone che ti dicono la verità o quelle che ti consolano sempre?",
+            "Ti fermi prima delle decisioni importanti?",
+            "Quale \"sentiero del passato\" ti può aiutare oggi?"
+        ],
+        "commento_adulti": [
+            "Il v. 14 (ripreso in 8,11) critica la falsa profezia che rassicura senza convertire (Ez 13,10; 1Ts 5,3). La vera pace è frutto della giustizia (Is 32,17; CCC 2304-2305).",
+            "Il v. 16 è un invito al discernimento con la memoria della Tradizione: la via buona fa trovare \"pace per la vostra vita\" (cfr. Mt 11,29).",
+            "L'immagine del saggiatore (vv. 27-30) indica il ministero profetico come discernimento dei cuori (Eb 4,12)."
+        ],
+        "domande_adulti": [
+            "Nella mia famiglia o comunità curo le ferite \"alla leggera\"?",
+            "Interrogo la Tradizione prima di scegliere?",
+            "Ho il coraggio di nominare il male?"
+        ]
+    },
+    "ger-7": {
+        "tema": "Il tempio non è un amuleto",
+        "sintesi": "Alla porta del tempio Geremia predica: non fidatevi di parole false come \"Questo è il tempio del Signore, il tempio del Signore, il tempio del Signore!\". Non si può rubare, uccidere, commettere adulterio e poi sentirsi al sicuro nella casa di Dio: \"Forse per voi è un covo di ladri questo tempio\". Dio ricorda Silo, il santuario distrutto. Dio non chiedeva soltanto sacrifici, ma: \"Ascoltate la mia voce, e io sarò il vostro Dio e voi sarete il mio popolo\".",
+        "commento_bambini": [
+            "Andare in chiesa è bellissimo. Ma Dio vuole anche che fuori dalla chiesa siamo buoni con tutti.",
+            "Dio dice: \"Ascoltate la mia voce\". La cosa più importante è ascoltarlo."
+        ],
+        "domande_bambini": [
+            "Che cosa fai di buono dopo essere andato in chiesa?",
+            "Come si ascolta la voce di Dio?"
+        ],
+        "commento": [
+            "Il popolo ripete \"il tempio del Signore\" come una formula magica. Ma un luogo sacro non protegge chi vive nell'ingiustizia.",
+            "\"Covo di ladri\": i ladri si nascondono nella grotta dopo il furto. Così chi pecca e poi si rifugia nel culto per sentirsi a posto.",
+            "Dio non vuole riti vuoti, ma ascolto. La messa la domenica e la vita il lunedì devono parlarsi."
+        ],
+        "domande": [
+            "La tua fede cambia come tratti gli altri?",
+            "Usi mai la religione per sentirti \"a posto\"?",
+            "Che cosa vuol dire per te ascoltare la voce di Dio?"
+        ],
+        "commento_adulti": [
+            "Gesù cita il v. 11 purificando il tempio (Mt 21,13; Mc 11,17; Lc 19,46; CCC 584). Il discorso del tempio costerà a Geremia un processo (Ger 26), come a Gesù (Mc 14,58).",
+            "Il culto senza giustizia è ripudiato dai profeti (Am 5,21-24; Is 1,11-17; CCC 2100): la liturgia esige la coerenza della vita (CCC 1327; 2101).",
+            "Il v. 23 è la formula dell'alleanza (Lv 26,12), che troverà compimento nella nuova alleanza (Ger 31,33; Ap 21,3)."
+        ],
+        "domande_adulti": [
+            "Il mio culto è coerente con la mia vita sociale e familiare?",
+            "Uso i sacramenti come garanzia o come incontro?",
+            "Che cosa ascolto prima di offrire?"
+        ]
+    },
+    "ger-8": {
+        "tema": "Non c'è più balsamo?",
+        "sintesi": "Il popolo non torna indietro dopo essere caduto, mentre perfino gli uccelli seguono il loro ordine: \"La cicogna nel cielo conosce il tempo per migrare\", ma il popolo non conosce il diritto del Signore. I saggi hanno rifiutato la parola. Il profeta si lamenta: \"È passata la stagione della messe, è finita l'estate e noi non siamo stati salvati\". E chiede: \"Non v'è più balsamo in Gàlaad? Non c'è più nessun medico?\".",
+        "commento_bambini": [
+            "Le cicogne sanno quando partire e quando tornare. Le persone invece a volte dimenticano di tornare a Dio!",
+            "Geremia è triste perché il suo popolo è malato nel cuore, e lui vorrebbe una medicina per guarirlo."
+        ],
+        "domande_bambini": [
+            "Come fanno gli uccelli a sapere quando partire?",
+            "Qual è la medicina per un cuore triste?"
+        ],
+        "commento": [
+            "La natura segue il suo ritmo; l'uomo è l'unico che può dire di no al suo Creatore. Questa è la sua grandezza e il suo rischio.",
+            "\"È finita l'estate e noi non siamo stati salvati\": c'è un tempo per convertirsi, e si può sprecarlo.",
+            "\"Non c'è più nessun medico?\": il profeta non smette di sperare in una cura, anche mentre piange."
+        ],
+        "domande": [
+            "Che cosa ti fa \"tornare\" quando sbagli?",
+            "C'è un'occasione che rischi di lasciar passare?",
+            "Chi è il medico per le tue ferite?"
+        ],
+        "commento_adulti": [
+            "Il v. 7 oppone l'istinto delle creature alla libertà umana chiamata a conoscere la legge di Dio (CCC 1954-1956; Is 1,3).",
+            "L'interrogativo del v. 22 è ripreso dallo spiritual \"There Is a Balm in Gilead\", che risponde con Cristo medico delle anime (Mc 2,17; CCC 1503; 1421).",
+            "Il v. 20 richiama l'urgenza del tempo favorevole (2Cor 6,2; CCC 1041)."
+        ],
+        "domande_adulti": [
+            "Riconosco la stagione di grazia che sto vivendo?",
+            "Mi lascio curare da Cristo nel sacramento della riconciliazione?",
+            "So stare accanto a chi soffre senza fuggire?"
+        ]
+    },
+    "ger-9": {
+        "tema": "Chi si vanta, si vanti del Signore",
+        "sintesi": "Geremia vorrebbe piangere giorno e notte: \"Chi farà del mio capo una fonte di acqua, dei miei occhi una sorgente di lacrime\". Ognuno inganna il fratello, le lingue sono frecce. Dio chiama le lamentatrici. Poi la grande parola: \"Non si vanti il sapiente della sua sapienza, non si vanti il forte della sua forza, non si vanti il ricco della sua ricchezza\"; ci si vanti piuttosto \"di avere senno e di conoscere me\", il Signore che agisce con amore, diritto e giustizia.",
+        "commento_bambini": [
+            "Le bugie fanno male come frecce. Dio vuole che usiamo la bocca per dire cose vere e buone.",
+            "Non serve vantarsi di essere forte, bravo o ricco. La cosa più bella è conoscere Dio."
+        ],
+        "domande_bambini": [
+            "Di che cosa ti piace vantarti?",
+            "Come si fa a conoscere Dio?"
+        ],
+        "commento": [
+            "La lingua \"Saetta micidiale\" è la calunnia: oggi viaggia anche online.",
+            "Intelligenza, forza e soldi sono i tre grandi idoli di ogni tempo. Non sono cattivi, ma non bastano per costruire la vita.",
+            "Il vero motivo di orgoglio è conoscere un Dio che ama la misericordia, il diritto e la giustizia, e somigliargli."
+        ],
+        "domande": [
+            "Di che cosa ti vanti davanti agli altri?",
+            "Hai mai ferito qualcuno con le parole, anche sui social?",
+            "Che cosa vuol dire conoscere Dio, non solo sapere qualcosa di lui?"
+        ],
+        "commento_adulti": [
+            "Paolo riassume i vv. 22-23 in \"chi si vanta, si vanti nel Signore\" (1Cor 1,31; 2Cor 10,17): la sapienza della croce rovescia i vanti umani (CCC 272).",
+            "La denuncia dell'inganno (vv. 2-8) illumina l'ottavo comandamento (CCC 2475-2487).",
+            "Le lacrime del profeta (v. 17 ss.) educano a una spiritualità della compassione (CCC 1435)."
+        ],
+        "domande_adulti": [
+            "Su che cosa fondo la mia sicurezza?",
+            "Le mie parole costruiscono o colpiscono?",
+            "Conoscere Dio mi rende più giusto e misericordioso?"
+        ]
+    },
+    "ger-10": {
+        "tema": "Il Dio vivente e gli idoli",
+        "sintesi": "Geremia ironizza sugli idoli: si taglia un albero, lo si riveste d'argento e d'oro, lo si fissa con chiodi perché non si muova; sono come spaventapasseri in un campo di cocomeri, non parlano e non camminano. Il Signore invece \"è Dio vivente e re eterno\", che ha fatto la terra con potenza. Alla fine il profeta prega: \"l'uomo non è padrone della sua via\". \"Correggimi, Signore, ma con giusta misura\".",
+        "commento_bambini": [
+            "Un idolo è una statua che non parla e non si muove. Il nostro Dio invece è vivo, ci ascolta e ci vuole bene!",
+            "Geremia chiede a Dio: correggimi con dolcezza. Anche noi possiamo chiedere a Dio di aiutarci a migliorare."
+        ],
+        "domande_bambini": [
+            "Che differenza c'è tra una statua e una persona viva?",
+            "Ti piace quando qualcuno ti corregge con gentilezza?"
+        ],
+        "commento": [
+            "Gli idoli si costruiscono e poi bisogna inchiodarli perché non cadano: sono cose che dobbiamo sostenere noi. Dio invece sostiene noi.",
+            "Gli idoli moderni non sono di legno: soldi, immagine, successo. Promettono molto ma non possono parlare né salvare.",
+            "\"L'uomo non è padrone della sua via\": riconoscerlo non è debolezza, ma il primo passo per chiedere aiuto."
+        ],
+        "domande": [
+            "Quali \"idoli\" devi continuamente sostenere tu?",
+            "Ti fidi di più di te stesso o di Dio?",
+            "Come accogli le correzioni?"
+        ],
+        "commento_adulti": [
+            "La satira degli idoli (Is 44,9-20; Sap 13-15; Sal 115) fonda il primo comandamento (CCC 2112-2114). Il v. 11 è l'unico versetto in aramaico del libro.",
+            "\"Dio vivente e re eterno\" (v. 10) è professione di fede nel Dio creatore (CCC 290-292).",
+            "La preghiera dei vv. 23-24 esprime l'umiltà creaturale e la fiducia nella correzione paterna di Dio (Eb 12,5-11; CCC 2559)."
+        ],
+        "domande_adulti": [
+            "Quale idolo contemporaneo mi seduce di più?",
+            "Riconosco che non sono padrone della mia via?",
+            "Chiedo a Dio di correggermi?"
+        ]
+    },
+    "ger-11": {
+        "tema": "Come un agnello mansueto",
+        "sintesi": "Geremia ricorda al popolo le parole dell'alleanza, che i padri non hanno ascoltato. Israele era un \"ulivo verde, maestoso\", ma ora il fuoco brucia i suoi rami. Poi il profeta scopre una congiura contro di lui proprio nel suo paese, Anatòt: \"E io, come un agnello mansueto che viene portato al macello, non sapevo che tramavano contro di me\". Affida la sua causa al Signore, giusto giudice.",
+        "commento_bambini": [
+            "Alcune persone volevano fare del male a Geremia, persino nel suo paese. Lui era indifeso come un agnellino.",
+            "Geremia non si vendica da solo: racconta tutto a Dio e si affida a lui."
+        ],
+        "domande_bambini": [
+            "Che cosa fai quando qualcuno ti tratta male?",
+            "Perché è importante raccontare a Dio quello che ci fa soffrire?"
+        ],
+        "commento": [
+            "Il tradimento più doloroso viene da chi è vicino: la gente del proprio paese, gli amici.",
+            "Geremia si sente \"un agnello mansueto\": non attacca, ma porta il suo dolore davanti a Dio.",
+            "\"A te ho affidato la mia causa\": quando la giustizia umana sembra lontana, la preghiera rimette tutto in mani più grandi."
+        ],
+        "domande": [
+            "Ti sei mai sentito tradito da qualcuno vicino?",
+            "Che cosa fai con la rabbia quando subisci un torto?",
+            "Sai affidare a Dio le situazioni ingiuste?"
+        ],
+        "commento_adulti": [
+            "Ger 11,18-20 si proclama il sabato della IV settimana di Quaresima, accanto alle divisioni su Gesù (Gv 7,40-53): Geremia è figura di Cristo, l'Agnello condotto al macello (Is 53,7; At 8,32; CCC 608).",
+            "La richiesta di vendetta (v. 20) va letta con DV 15 come grido di giustizia rimesso a Dio, non come vendetta personale; il Vangelo la porta al perdono (Lc 23,34; CCC 2303).",
+            "Le \"confessioni\" di Geremia (11,18-12,6; 15; 17; 18; 20) sono un tesoro di preghiera nella prova (CCC 2584)."
+        ],
+        "domande_adulti": [
+            "Nella persecuzione mi rifugio nella preghiera o nella vendetta?",
+            "Vedo in Geremia un'immagine di Gesù?",
+            "Come porto davanti a Dio il desiderio di giustizia?"
+        ]
+    },
+    "ger-12": {
+        "tema": "Perché i malvagi prosperano?",
+        "sintesi": "Geremia pone a Dio una domanda coraggiosa: \"Perché la via degli empi prospera? Perché tutti i traditori sono tranquilli?\". Sono vicini a Dio con la bocca ma lontani col cuore. Dio non spiega, ma lo prepara a prove più dure: \"Se, correndo con i pedoni, ti stanchi, come potrai gareggiare con i cavalli?\". Poi Dio piange sulla sua eredità devastata. Alla fine c'è una promessa anche per i popoli vicini: Dio avrà di nuovo compassione di loro.",
+        "commento_bambini": [
+            "Geremia fa a Dio una domanda difficile: perché chi fa il male a volte sta bene? Si può parlare con Dio di tutto, anche delle domande difficili!",
+            "Dio vuole bene anche ai popoli stranieri e promette di avere compassione di loro."
+        ],
+        "domande_bambini": [
+            "Quale domanda difficile vorresti fare a Dio?",
+            "Dio vuole bene solo a qualcuno o a tutti?"
+        ],
+        "commento": [
+            "Geremia discute con Dio. La fede non è stare zitti: è anche protestare, chiedere, lottare con lui.",
+            "La risposta di Dio è strana: non spiega, ma allena. Le difficoltà di oggi preparano per sfide più grandi.",
+            "Anche Dio soffre: \"Ho abbandonato la mia casa\". Non è un giudice freddo, ma qualcuno ferito dall'amore tradito."
+        ],
+        "domande": [
+            "Hai mai \"litigato\" con Dio? Com'è andata?",
+            "Che cosa ti allena alle prove più grandi?",
+            "Perché secondo te chi fa il male a volte prospera?"
+        ],
+        "commento_adulti": [
+            "La domanda del v. 1 percorre Giobbe e i Salmi (Sal 37; 73): il mistero del male trova risposta non in una teoria ma nella croce e risurrezione di Cristo (CCC 309; 324).",
+            "\"Vicino alla loro bocca, ma lontano dal loro intimo\" (v. 2) anticipa Is 29,13, citato da Gesù (Mt 15,8).",
+            "I vv. 14-17 aprono alle nazioni la prospettiva della salvezza se impareranno le vie del popolo di Dio (CCC 781; 839-842)."
+        ],
+        "domande_adulti": [
+            "Ho il coraggio di portare a Dio le mie domande sul male?",
+            "La mia preghiera viene dal cuore o solo dalla bocca?",
+            "Leggo le prove come un allenamento della fede?"
         ]
     }
 }
