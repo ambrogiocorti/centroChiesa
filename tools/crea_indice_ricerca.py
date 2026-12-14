@@ -66,7 +66,7 @@ def main():
         ('Paramenti', 'paramenti.html', 'Colori liturgici e vesti del sacerdote, del diacono e del vescovo', 'Vestments', 'Liturgical colours and the vestments of the priest, deacon and bishop'),
         ('Chiesa', 'chiesa.html', 'Gerarchia, luoghi, santi, documenti, glossario', 'Church', 'Hierarchy, places, saints, documents, glossary'),
         ('Catechismo', 'catechismo.html', 'Percorsi di catechismo per anni con lezioni', 'Catechism', 'Catechism paths by year with lessons'),
-        ('Preghiere', 'preghiere.html', 'Padre nostro, Ave Maria, Credo, Rosario e altre preghiere', 'Prayers', 'Our Father, Hail Mary, Creed, Rosary and other prayers'),
+        ('Preghiere', 'preghiere.html', 'Padre nostro, Ave Maria, Credo, Ti adoro del mattino e della sera, Rosario e altre preghiere', 'Prayers', 'Our Father, Hail Mary, Creed, morning and evening prayers, Rosary and other prayers'),
         ('Calendario liturgico', 'calendario.html', 'Calendario del mese con tempi, feste, santi e colori liturgici', 'Liturgical calendar', 'Monthly calendar with seasons, feasts, saints and liturgical colours'),
         ('Santi', 'santi.html', 'Vite dei santi del calendario romano e ambrosiano: opere, miracoli, patronati, feste', 'Saints', 'Lives of the saints of the Roman and Ambrosian calendars: works, miracles, patronages, feasts'),
         ('Glossario', 'glossario.html', 'Le parole della fede spiegate in modo semplice', 'Glossary', 'The words of faith explained simply'),

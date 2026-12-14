@@ -92,6 +92,46 @@
    "nota_en": "The summary of the faith of the Church of Rome, used for Baptism since the early centuries."
   },
   {
+   "id": "ti-adoro-mattino",
+   "cat": "base",
+   "n": "Ti adoro (preghiera del mattino)",
+   "n_en": "I adore you (morning prayer)",
+   "t": [
+    "Ti adoro, mio Dio, e ti amo con tutto il cuore.",
+    "Ti ringrazio di avermi creato, fatto cristiano e conservato in questa notte.",
+    "Ti offro le azioni della giornata: fa' che siano tutte secondo la tua santa volontà e per la maggior gloria tua.",
+    "Preservami dal peccato e da ogni male. La grazia tua sia sempre con me e con tutti i miei cari. Amen."
+   ],
+   "t_en": [
+    "I adore you, my God, and I love you with all my heart.",
+    "I thank you for having created me, made me a Christian and kept me safe this night.",
+    "I offer you the actions of this day: grant that they may all be according to your holy will and for your greater glory.",
+    "Keep me from sin and from every evil. May your grace be always with me and with all my loved ones. Amen."
+   ],
+   "nota": "Preghiera tradizionale da recitare al risveglio, per iniziare la giornata affidandola a Dio.",
+   "nota_en": "A traditional prayer said on waking, to begin the day by entrusting it to God."
+  },
+  {
+   "id": "ti-adoro-sera",
+   "cat": "base",
+   "n": "Ti adoro (preghiera della sera)",
+   "n_en": "I adore you (evening prayer)",
+   "t": [
+    "Ti adoro, mio Dio, e ti amo con tutto il cuore.",
+    "Ti ringrazio di avermi creato, fatto cristiano e conservato in questo giorno.",
+    "Perdonami il male oggi commesso e, se qualche bene ho compiuto, accettalo.",
+    "Custodiscimi nel riposo e liberami dai pericoli. La grazia tua sia sempre con me e con tutti i miei cari. Amen."
+   ],
+   "t_en": [
+    "I adore you, my God, and I love you with all my heart.",
+    "I thank you for having created me, made me a Christian and kept me safe this day.",
+    "Forgive me the wrong I have done today and, if I have done any good, accept it.",
+    "Watch over me while I rest and deliver me from all dangers. May your grace be always with me and with all my loved ones. Amen."
+   ],
+   "nota": "Preghiera tradizionale da recitare prima di dormire, spesso insieme a un breve esame di coscienza e all'Atto di dolore.",
+   "nota_en": "A traditional prayer said before going to sleep, often together with a short examination of conscience and the Act of Contrition."
+  },
+  {
    "id": "angelo-di-dio",
    "cat": "base",
    "n": "Angelo di Dio",
