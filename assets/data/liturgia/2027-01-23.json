@@ -1,0 +1,64 @@
+{
+ "data": "2027-01-23",
+ "titolo": "SABATO DELLA II SETTIMANA DEL TEMPO ORDINARIO (ANNO DISPARI)",
+ "colore": "verde",
+ "sezioni": [
+  {
+   "titolo": "Antifona",
+   "testo": "A te si prostri tutta la terra, o Dio.\nA te canti inni, canti al tuo nome, o Altissimo. (Cf. Sal 65,4)"
+  },
+  {
+   "titolo": "Colletta",
+   "testo": "Dio onnipotente ed eterno,\nche governi il cielo e la terra,\nascolta con bontà le preghiere del tuo popolo\ne dona ai nostri giorni la tua pace.\nPer il nostro Signore Gesù Cristo."
+  },
+  {
+   "titolo": "Prima Lettura",
+   "sottotitolo": "Cristo entrò una volta per sempre nel santuario in virtù del proprio sangue.",
+   "rif": "Eb 9,2-3.11-14",
+   "intro": "Dalla lettera agli Ebrei",
+   "testo": "Fratelli, fu costruita una tenda, la prima, nella quale vi erano il candelabro, la tavola e i pani dell’offerta; essa veniva chiamata il Santo. Dietro il secondo velo, poi, c’era la tenda chiamata Santo dei Santi.\nCristo, invece, è venuto come sommo sacerdote dei beni futuri, attraverso una tenda più grande e più perfetta, non costruita da mano d’uomo, cioè non appartenente a questa creazione. Egli entrò una volta per sempre nel santuario, non mediante il sangue di capri e di vitelli, ma in virtù del proprio sangue, ottenendo così una redenzione eterna.\nInfatti, se il sangue dei capri e dei vitelli e la cenere di una giovenca, sparsa su quelli che sono contaminati, li santificano purificandoli nella carne, quanto più il sangue di Cristo – il quale, mosso dallo Spirito eterno, offrì se stesso senza macchia a Dio – purificherà la nostra coscienza dalle opere di morte, perché serviamo al Dio vivente?\n\nParola di Dio."
+  },
+  {
+   "titolo": "Salmo Responsoriale",
+   "intro": "Dal Sal 46 (47)",
+   "testo": "R. Ascende Dio tra le acclamazioni.\nOppure:\nR. Cantate inni a Dio, cantate inni.\n\nPopoli tutti, battete le mani!\nAcclamate Dio con grida di gioia,\nperché terribile è il Signore, l’Altissimo,\ngrande re su tutta la terra. R.\n\nAscende Dio tra le acclamazioni,\nil Signore al suono di tromba.\nCantate inni a Dio, cantate inni,\ncantate inni al nostro re, cantate inni. R.\n\nPerché Dio è re di tutta la terra,\ncantate inni con arte.\nDio regna sulle genti,\nDio siede sul suo trono santo. R."
+  },
+  {
+   "titolo": "Acclamazione al Vangelo",
+   "testo": "Alleluia, alleluia.\n\nApri, Signore, il nostro cuore\ne comprenderemo le parole del Figlio tuo. (Cf. At 16,14b)\n\nAlleluia."
+  },
+  {
+   "titolo": "Vangelo",
+   "sottotitolo": "I suoi dicevano: «È fuori di sé».",
+   "rif": "Mc 3,20-21",
+   "intro": "Dal Vangelo secondo Marco",
+   "testo": "In quel tempo, Gesù entrò in una casa e di nuovo si radunò una folla, tanto che non potevano neppure mangiare.\nAllora i suoi, sentito questo, uscirono per andare a prenderlo; dicevano infatti: «È fuori di sé».\n\nParola del Signore."
+  },
+  {
+   "titolo": "Sulle offerte",
+   "testo": "Concedi a noi tuoi fedeli, o Padre,\ndi partecipare con viva fede ai santi misteri,\npoiché ogni volta che celebriamo questo memoriale\ndel sacrificio del tuo Figlio,\nsi compie l’opera della nostra redenzione.\nPer Cristo nostro Signore."
+  },
+  {
+   "titolo": "Antifona alla comunione",
+   "testo": "Davanti a me tu prepari una mensa;\nil mio calice trabocca. (Sal 22,5)\n\nOppure:\n\nAbbiamo conosciuto e creduto\nl'amore che Dio ha in noi. (1Gv 4,16)"
+  },
+  {
+   "titolo": "Dopo la comunione",
+   "testo": "Infondi in noi, o Padre, lo Spirito del tuo amore,\nperché saziati dall’unico pane del cielo,\nnell’unica fede siamo resi un solo corpo.\nPer Cristo nostro Signore."
+  }
+ ],
+ "santo": {
+  "nome": "Santa Emerenziana",
+  "grado": "",
+  "martirologio": "A Roma sulla via Nomentana nel cimitero Maggiore, santa Emerenziana, martire.",
+  "altri": [
+   "Santi martiri Severiano e Aquila",
+   "Santi Clemente, vescovo, e Agatangelo, martiri",
+   "Sant’Amasio, vescovo",
+   "Sant’Ildefonso, vescovo",
+   "San Maimbodo",
+   "Sant”Andrea Chong (Tyong) Hwagyong, catechista e martire"
+  ]
+ },
+ "fonte": "Liturgia del giorno e Santo del giorno – chiesacattolica.it (CEI)"
+}
