@@ -122,6 +122,21 @@
         document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && li.classList.contains('open')) { setOpen(false); btn.focus(); } });
     }
 
+    // Motto del sito sotto il nome nell'header
+    function addMotto() {
+        var text = document.querySelector('body > header .logo-text');
+        if (!text || text.parentNode.classList.contains('logo-words')) return;
+        var wrap = document.createElement('span');
+        wrap.className = 'logo-words';
+        text.parentNode.insertBefore(wrap, text);
+        wrap.appendChild(text);
+        var motto = document.createElement('span');
+        motto.className = 'logo-motto';
+        motto.setAttribute('data-lang-key', 'site_motto');
+        motto.textContent = 'in cammino nella fede';
+        wrap.appendChild(motto);
+    }
+
     function buildFooter() {
         var footer = document.querySelector('body > footer');
         if (!footer) return;
@@ -130,6 +145,7 @@
             '<div class="container">' +
             '<div class="footer-grid">' +
             '<div><h4 class="footer-brand">Pane e Parola</h4>' +
+            '<p class="footer-motto" data-lang-key="site_motto">in cammino nella fede</p>' +
             '<p data-lang-key="footer_about">La fede cattolica spiegata in modo semplice: Bibbia, liturgia, Chiesa e catechismo.</p></div>' +
             '<div><h4 data-lang-key="footer_discover">Scopri</h4><ul>' +
             '<li><a href="bibbia.html" data-lang-key="nav_bible">Bibbia</a></li>' +
@@ -246,6 +262,7 @@
 
     buildNav();
     addSearchButton();
+    addMotto();
     buildFooter();
     setupMobileMenu();
     addSkipLink();
