@@ -65,7 +65,26 @@
         day_title: 'What we celebrate today',
         day_subtitle: 'Saint of the day, Mass readings and Gospel, liturgical season and colour, in the Roman and Ambrosian rites.',
         vestments_title: 'Discover the vestments',
-        vestments_subtitle: 'Choose the rite, the figure and the colour: the vestments change colour. Tap a vestment to find out what it is.'
+        vestments_subtitle: 'Choose the rite, the figure and the colour: the vestments change colour. Tap a vestment to find out what it is.',
+        offline_title: 'Use without Internet',
+        offline_lead: 'Pane e Parola also works without a connection: when travelling, in church or wherever your phone has no signal.',
+        offline_ready_title: 'Already on your device',
+        offline_ready_text: 'After your first visit, without doing anything, these stay available offline:',
+        offline_ready_1: 'all the pages of the site, the prayers, the saints, the glossary, the catechism, the Church cards and the vestments;',
+        offline_ready_2: 'the liturgy of the day and the Liturgy of the Hours for today and the next 7 days, in the Roman and Ambrosian rites, updated by themselves when you are online;',
+        offline_ready_3: 'the Bible chapters and the pages you have already opened.',
+        offline_more_title: 'To download, if you like',
+        offline_more_text: 'To always have everything with you, download these contents while on Wi-Fi. They stay saved and update by themselves.',
+        offline_good_title: 'Good to know',
+        offline_good_1: 'When you are offline a small notice appears at the bottom: everything already saved keeps working.',
+        offline_good_2: 'Sending a message with the “Write to us” form needs Internet: what you write stays saved until you are back online.',
+        offline_good_3: 'The photos of saints and vestments come from Wikimedia Commons: offline you only see the ones you have already looked at.',
+        offline_good_4: 'If you do not open the site for many weeks, some browsers (especially on iPhone) may free up the space: just download again.',
+        offline_page_title: 'You are offline',
+        offline_page_text: 'This page is not saved on your device yet and there is no Internet connection right now.',
+        offline_page_hint: 'Meanwhile you can read what is already saved:',
+        offline_retry: 'Try again',
+        loading: 'Loading…'
     };
 
     var originals = new WeakMap();

@@ -131,7 +131,35 @@
         if (/[?&]inviato=1/.test(location.search)) {
             document.getElementById('form-ok').hidden = false;
             document.querySelector('.contact-form').hidden = true;
+            try { localStorage.removeItem('cc-contact-draft'); } catch (e) { /* */ }
         }
+        // Senza Internet il messaggio non si può inviare: il testo resta salvato come bozza
+        (function () {
+            var form = document.querySelector('.contact-form'); if (!form) return;
+            var btn = form.querySelector('button[type="submit"]');
+            var fields = ['nome', 'email', 'messaggio'];
+            var note = document.createElement('p'); note.className = 'form-offline'; note.setAttribute('role', 'status');
+            form.insertBefore(note, btn);
+            try {
+                var d = JSON.parse(localStorage.getItem('cc-contact-draft') || 'null');
+                if (d) fields.forEach(function (f) { if (d[f] && !form.elements[f].value) form.elements[f].value = d[f]; });
+            } catch (e) { /* */ }
+            form.addEventListener('input', function () {
+                var d = {}; fields.forEach(function (f) { d[f] = form.elements[f].value; });
+                try { localStorage.setItem('cc-contact-draft', JSON.stringify(d)); } catch (e) { /* */ }
+            });
+            function sync() {
+                var off = !navigator.onLine, en = window.CC && CC.lang() === 'en';
+                btn.disabled = off;
+                note.hidden = !off;
+                note.textContent = en ? 'You are offline: to send the message you need an Internet connection. What you write stays saved here.'
+                    : 'Sei offline: per inviare il messaggio serve la connessione a Internet. Quello che scrivi resta salvato qui.';
+            }
+            form.addEventListener('submit', function (e) { if (!navigator.onLine) { e.preventDefault(); sync(); } });
+            window.addEventListener('online', sync); window.addEventListener('offline', sync);
+            document.addEventListener('languagechange', sync);
+            sync();
+        })();
     </script>
 </body>
 </html>
