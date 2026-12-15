@@ -20,6 +20,7 @@ IMAGE = BASE + 'assets/img/og-image.jpg'
 NAME = 'Pane e Parola'
 
 # Pagine con contenuto che dipende dall'indirizzo: canonical sulla pagina generica, fuori dalla sitemap
+NOINDEX = {'offline.html'}  # pagina mostrata solo senza connessione
 DYNAMIC = {'capitolo.html', 'dettaglio-chiesa.html', 'lezione-catechismo.html', 'introduzione.html'}
 # Priorità nella sitemap
 PRIORITY = {'index.html': '1.0', 'giorno.html': '0.9', 'ore.html': '0.9', 'bibbia.html': '0.9', 'preghiere.html': '0.8',
@@ -74,6 +75,8 @@ def block(page, title, desc):
 def main():
     pages = sorted(os.path.basename(p) for p in glob.glob(os.path.join(ROOT, '*.html')))
     for page in pages:
+        if page in NOINDEX:
+            continue
         path = os.path.join(ROOT, page)
         s = open(path, encoding='utf-8').read()
         title = html.unescape(re.search(r'<title[^>]*>(.*?)</title>', s, re.S).group(1).strip())
@@ -86,7 +89,7 @@ def main():
         open(path, 'w', encoding='utf-8').write(s)
 
     today = datetime.date.today().isoformat()
-    urls = [(url_of(p), PRIORITY.get(p, '0.6'), CHANGEFREQ.get(p, 'monthly')) for p in pages if p not in DYNAMIC]
+    urls = [(url_of(p), PRIORITY.get(p, '0.6'), CHANGEFREQ.get(p, 'monthly')) for p in pages if p not in DYNAMIC and p not in NOINDEX]
     libri = json.load(open(os.path.join(ROOT, 'assets', 'data', 'libri.json'), encoding='utf-8'))
     intro = json.load(open(os.path.join(ROOT, 'assets', 'data', 'introduzioni.json'), encoding='utf-8'))
     for k in intro:

@@ -179,7 +179,7 @@ window.CC_EN_PAGES = {
   "Colore liturgico": "Liturgical colour",
   "Tocca o clicca un paramento sulla figura o nell'elenco.": "Tap or click a vestment on the figure or in the list.",
   "Preferenze salvate nel tuo browser": "Preferences saved in your browser",
-  "Per ricordare le tue scelte il sito salva nel tuo browser (localStorage) solo la lingua, il tema chiaro o scuro e il rito scelto. Questi dati non vengono inviati a nessuno e puoi cancellarli in qualsiasi momento dalle impostazioni del browser.": "To remember your choices, the site saves only the language, the light or dark theme and the chosen rite in your browser (localStorage). This data is not sent to anyone and you can delete it at any time from your browser settings.",
+  "Per ricordare le tue scelte il sito salva nel tuo browser (localStorage) solo la lingua, il tema chiaro o scuro e il rito scelto. Per funzionare anche senza Internet salva inoltre nel browser una copia delle pagine e dei testi (Bibbia, liturgia, preghiere) e delle foto già viste. Questi dati restano sul tuo dispositivo, non vengono inviati a nessuno e puoi cancellarli in qualsiasi momento dalla pagina <a href=\"uso-offline.html\">Usa senza Internet</a> o dalle impostazioni del browser.": "To remember your choices, the site saves only the language, the light or dark theme and the chosen rite in your browser (localStorage). To work without Internet it also saves in the browser a copy of the pages and texts (Bible, liturgy, prayers) and of the photos you have already seen. This data stays on your device, is not sent to anyone and you can delete it at any time from the <a href=\"uso-offline.html\">Use without Internet</a> page or from your browser settings.",
   "Servizi esterni": "External services",
   "<strong>Hosting</strong>: il sito è ospitato su GitHub Pages (GitHub Inc.), che può registrare per motivi tecnici e di sicurezza l'indirizzo IP dei visitatori. <a href=\"https://docs.github.com/it/site-policy/privacy-policies/github-general-privacy-statement\" rel=\"noopener\">Informativa di GitHub</a>.": "<strong>Hosting</strong>: the site is hosted on GitHub Pages (GitHub Inc.), which may log visitors' IP addresses for technical and security reasons. <a href=\"https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement\" rel=\"noopener\">GitHub privacy statement</a>.",
   "<strong>Immagini</strong>: le foto dei paramenti sono caricate da Wikimedia Commons. <a href=\"https://foundation.wikimedia.org/wiki/Policy:Privacy_policy\" rel=\"noopener\">Informativa di Wikimedia</a>.": "<strong>Images</strong>: the photos of the vestments are loaded from Wikimedia Commons. <a href=\"https://foundation.wikimedia.org/wiki/Policy:Privacy_policy\" rel=\"noopener\">Wikimedia privacy policy</a>.",
@@ -243,6 +243,8 @@ window.CC_EN_PAGES = {
   "Oggi nella liturgia – Pane e Parola": "Today in the liturgy – Pane e Parola",
   "Preghiere – Pane e Parola": "Prayers – Pane e Parola",
   "Privacy – Pane e Parola": "Privacy – Pane e Parola",
+  "Usa senza Internet – Pane e Parola": "Use without Internet – Pane e Parola",
+  "Sei offline – Pane e Parola": "You are offline – Pane e Parola",
   "Scheda – Pane e Parola": "Page – Pane e Parola",
   "Struttura della Chiesa – Pane e Parola": "Structure of the Church – Pane e Parola",
   "Catechismo – Pane e Parola": "Catechism – Pane e Parola"

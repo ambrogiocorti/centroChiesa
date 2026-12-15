@@ -164,7 +164,8 @@
             '<li><a href="chi-siamo.html" data-lang-key="about_title">Chi siamo</a></li>' +
             '<li><a href="chi-siamo.html#contatti" data-lang-key="contact_title">Scrivici</a></li>' +
             '<li><a href="fonti.html" data-lang-key="sources_title">Fonti</a></li>' +
-            '<li><a href="privacy.html" data-lang-key="privacy_title">Privacy</a></li></ul></div>' +
+            '<li><a href="privacy.html" data-lang-key="privacy_title">Privacy</a></li>' +
+            '<li><a href="uso-offline.html" data-lang-key="offline_title">Usa senza Internet</a></li></ul></div>' +
             '</div>' +
             '<div class="footer-bottom"><p data-lang-key="footer_text">&copy; ' + year + ' Ambrogio Corti – Pane e Parola</p></div>' +
             '</div>';
@@ -238,6 +239,9 @@
         return fetch(path, { cache: 'no-cache' }).then(function (r) {
             if (!r.ok) throw new Error(r.status + ' ' + path);
             return r.json();
+        }).catch(function (err) {
+            if (!navigator.onLine) offlineMissing();
+            throw err;
         });
     };
 
@@ -258,6 +262,62 @@
     // Sito installabile come app e leggibile offline (sw.js)
     if ('serviceWorker' in navigator && location.protocol === 'https:') {
         window.addEventListener('load', function () { navigator.serviceWorker.register('sw.js').catch(function () {}); });
+        // Ogni tanto il service worker prepara i prossimi giorni di liturgia (7, o 40 se è stato scaricato il pacchetto Liturgia)
+        var askPrefetch = function (force) {
+            if (!navigator.onLine) return;
+            try {
+                var last = +localStorage.getItem('cc-prefetch-at') || 0;
+                if (!force && Date.now() - last < 3 * 3600 * 1000) return;
+                localStorage.setItem('cc-prefetch-at', String(Date.now()));
+            } catch (e) { /* */ }
+            navigator.serviceWorker.ready.then(function (reg) {
+                var packs = [];
+                try { packs = JSON.parse(localStorage.getItem('cc-offline-packs') || '[]'); } catch (e) { /* */ }
+                if (reg.active) reg.active.postMessage({ type: 'prefetch', days: packs.indexOf('liturgia') !== -1 ? 40 : 7, lang: window.CC.lang() });
+            });
+        };
+        window.CC.prefetch = askPrefetch;
+        window.addEventListener('load', function () { setTimeout(function () { askPrefetch(false); }, 2500); });
+        window.addEventListener('online', function () { askPrefetch(false); });
+    }
+
+    // Avviso discreto quando manca la connessione
+    var offlineBar = null, missingShown = false;
+    function offlineText() {
+        var en = window.CC.lang() === 'en';
+        if (missingShown) return en
+            ? 'You are offline and part of this page is not saved on this device yet. <a href="uso-offline.html">Download for offline use</a>'
+            : 'Sei offline e una parte di questa pagina non è ancora salvata sul dispositivo. <a href="uso-offline.html">Scarica per l’uso offline</a>';
+        return en
+            ? 'You are offline: everything already saved is still available. <a href="uso-offline.html">What can I read?</a>'
+            : 'Sei offline: tutto ciò che è già salvato resta disponibile. <a href="uso-offline.html">Cosa posso leggere?</a>';
+    }
+    function showOfflineBar(mode) {
+        if (!document.body) return;
+        if (!offlineBar) {
+            offlineBar = document.createElement('div');
+            offlineBar.className = 'net-status';
+            offlineBar.setAttribute('role', 'status');
+            document.body.appendChild(offlineBar);
+        }
+        clearTimeout(offlineBar._t);
+        offlineBar.classList.toggle('is-online', mode === 'online');
+        if (mode === 'online') {
+            offlineBar.innerHTML = window.CC.lang() === 'en' ? 'Back online' : 'Di nuovo online';
+            offlineBar._t = setTimeout(function () { offlineBar.hidden = true; }, 3000);
+        } else {
+            offlineBar.innerHTML = offlineText();
+        }
+        offlineBar.hidden = false;
+        document.documentElement.classList.toggle('is-offline', mode !== 'online');
+    }
+    function offlineMissing() { missingShown = true; showOfflineBar('offline'); }
+    window.addEventListener('offline', function () { showOfflineBar('offline'); });
+    window.addEventListener('online', function () { missingShown = false; if (offlineBar && !offlineBar.hidden) showOfflineBar('online'); });
+    document.addEventListener('languagechange', function () { if (offlineBar && !offlineBar.hidden && !offlineBar.classList.contains('is-online')) offlineBar.innerHTML = offlineText(); });
+    if (!navigator.onLine) {
+        if (document.body) showOfflineBar('offline');
+        else document.addEventListener('DOMContentLoaded', function () { if (!navigator.onLine) showOfflineBar('offline'); });
     }
 
     buildNav();
