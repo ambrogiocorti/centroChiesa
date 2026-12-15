@@ -183,6 +183,8 @@ window.CC_EN_PAGES = {
   "Servizi esterni": "External services",
   "<strong>Hosting</strong>: il sito è ospitato su GitHub Pages (GitHub Inc.), che può registrare per motivi tecnici e di sicurezza l'indirizzo IP dei visitatori. <a href=\"https://docs.github.com/it/site-policy/privacy-policies/github-general-privacy-statement\" rel=\"noopener\">Informativa di GitHub</a>.": "<strong>Hosting</strong>: the site is hosted on GitHub Pages (GitHub Inc.), which may log visitors' IP addresses for technical and security reasons. <a href=\"https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement\" rel=\"noopener\">GitHub privacy statement</a>.",
   "<strong>Immagini</strong>: le foto dei paramenti sono caricate da Wikimedia Commons. <a href=\"https://foundation.wikimedia.org/wiki/Policy:Privacy_policy\" rel=\"noopener\">Informativa di Wikimedia</a>.": "<strong>Images</strong>: the photos of the vestments are loaded from Wikimedia Commons. <a href=\"https://foundation.wikimedia.org/wiki/Policy:Privacy_policy\" rel=\"noopener\">Wikimedia privacy policy</a>.",
+  "App per Android": "Android app",
+  "L'app Pane e Parola su Google Play mostra questo stesso sito dentro Chrome, senza barre del browser. Non raccoglie dati in più rispetto al sito: niente account, niente pubblicità, niente statistiche. Valgono quindi le stesse regole descritte in questa pagina.": "The Pane e Parola app on Google Play shows this same site inside Chrome, without the browser bars. It collects no more data than the site: no accounts, no ads, no analytics. The same rules described on this page therefore apply.",
   "Area di amministrazione": "Administration area",
   "Chi gestisce il sito accede all'area <em>/admin</em> con una chiave personale di GitHub, salvata solo nel suo browser. I visitatori non sono interessati da quest'area.": "The site's managers access the <em>/admin</em> area with a personal GitHub key, saved only in their own browser. Visitors are not affected by this area.",
   "Pane e Parola non chiede di registrarsi, non usa cookie di profilazione o pubblicità e raccoglie dati personali solo se ci scrivi.": "Pane e Parola does not ask you to register, does not use profiling or advertising cookies and collects personal data only if you write to us.",
@@ -199,8 +201,8 @@ window.CC_EN_PAGES = {
   "Il titolare del trattamento dei dati è <strong>Ambrogio Corti</strong>, che puoi contattare a <a href=\"mailto:corti.ambro@gmail.com\">corti.ambro@gmail.com</a>.": "The data controller is <strong>Ambrogio Corti</strong>, who you can contact at <a href=\"mailto:corti.ambro@gmail.com\">corti.ambro@gmail.com</a>.",
   "I tuoi diritti": "Your rights",
   "Puoi chiedere in ogni momento di vedere, correggere o cancellare i dati che ci hai inviato, oppure opporti al loro uso, scrivendo all'indirizzo qui sopra. Se ritieni che i tuoi dati siano trattati in modo non corretto puoi rivolgerti al <a href=\"https://www.garanteprivacy.it/\" rel=\"noopener\">Garante per la protezione dei dati personali</a>.": "You can ask at any time to see, correct or delete the data you sent us, or object to its use, by writing to the address above. If you think your data is not being handled correctly you can contact the Italian data protection authority, the <a href=\"https://www.garanteprivacy.it/\" rel=\"noopener\">Garante per la protezione dei dati personali</a>.",
-  "<small>Ultimo aggiornamento: 9 dicembre 2026.</small>": "<small>Last updated: 9 December 2026.</small>",
-  "Ultimo aggiornamento: 9 dicembre 2026.": "Last updated: 9 December 2026."
+  "<small>Ultimo aggiornamento: 15 dicembre 2026.</small>": "<small>Last updated: 15 December 2026.</small>",
+  "Ultimo aggiornamento: 15 dicembre 2026.": "Last updated: 15 December 2026."
  },
  "attributi": {
   "Italiano": "Italian",
