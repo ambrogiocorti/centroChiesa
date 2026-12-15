@@ -9,6 +9,7 @@
 
     var EN = {
         title: 'Pane e Parola – The Catholic faith, clear and close',
+        site_motto: 'walking in faith',
         nav_home: 'Home', nav_bible: 'Bible', nav_today: 'Today', nav_vestments: 'Vestments',
         nav_church: 'Church', nav_catechism: 'Catechism', nav_prayers: 'Prayers',
         nav_liturgy: 'Liturgy', nav_faith: 'Faith', nav_today_long: 'Today in the liturgy', nav_calendar: 'Liturgical calendar', nav_vestments_long: 'Vestments and colours', nav_prayers_daily: 'Everyday prayers', nav_church_long: 'The Church', footer_hours: 'Liturgy of the Hours',
