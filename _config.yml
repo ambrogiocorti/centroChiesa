@@ -1,0 +1,2 @@
+# GitHub Pages: pubblica anche la cartella nascosta .well-known (serve all'app Android)
+include: [".well-known"]

@@ -2,7 +2,7 @@
    - Pagine e risorse del sito: subito dalla cache, aggiornate in background.
    - Dati (assets/data/…): prima dalla rete, dalla cache se si è offline.
    Cambiare VERSION a ogni modifica importante di HTML/CSS/JS. */
-var VERSION = 'cc-v6';
+var VERSION = 'cc-v7';
 var SHELL = [
     './', 'index.html', 'bibbia.html', 'capitolo.html', 'introduzione.html', 'giorno.html', 'calendario.html', 'ore.html',
     'paramenti.html', 'preghiere.html', 'chiesa.html', 'dettaglio-chiesa.html', 'glossario.html', 'santi.html', 'catechismo.html',
