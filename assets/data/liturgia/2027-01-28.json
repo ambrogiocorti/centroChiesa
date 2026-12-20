@@ -1,0 +1,67 @@
+{
+ "data": "2027-01-28",
+ "titolo": "SAN TOMMASO D'AQUINO, PRESBITERO E DOTTORE DELLA CHIESA - MEMORIA",
+ "colore": "bianco",
+ "sezioni": [
+  {
+   "titolo": "Antifona",
+   "testo": "In mezzo alla Chiesa gli ha aperto la bocca,\nil Signore lo ha colmato dello spirito\ndi sapienza e d’intelligenza;\ngli ha fatto indossare una veste di gloria. (Cf. Sir 15,5)\n\nOppure:\n\nLa bocca del giusto medita sapienza\ne la sua lingua esprime verità;\nla legge del suo Dio è nel suo cuore. (Cf. Sal 36,30-31)"
+  },
+  {
+   "titolo": "Colletta",
+   "testo": "O Dio, che hai reso grande san Tommaso [d’Aquino]\nper la ricerca della santità di vita\ne la passione per la sacra dottrina,\ndonaci di comprendere i suoi insegnamenti\ne di imitare i suoi esempi.\nPer il nostro Signore Gesù Cristo."
+  },
+  {
+   "titolo": "Prima Lettura",
+   "sottotitolo": "Nella pienezza della fede, manteniamo senza vacillare la professione della nostra speranza per stimolarci a vicenda nella carità.",
+   "rif": "Eb 10,19-25",
+   "intro": "Dalla lettera agli Ebrei",
+   "testo": "Fratelli, poiché abbiamo piena libertà di entrare nel santuario per mezzo del sangue di Gesù, via nuova e vivente che egli ha inaugurato per noi attraverso il velo, cioè la sua carne, e poiché abbiamo un sacerdote grande nella casa di Dio, accostiamoci con cuore sincero, nella pienezza della fede, con i cuori purificati da ogni cattiva coscienza e il corpo lavato con acqua pura.\nManteniamo senza vacillare la professione della nostra speranza, perché è degno di fede colui che ha promesso.\nPrestiamo attenzione gli uni agli altri, per stimolarci a vicenda nella carità e nelle opere buone. Non disertiamo le nostre riunioni, come alcuni hanno l’abitudine di fare, ma esortiamoci a vicenda, tanto più che vedete avvicinarsi il giorno del Signore.\n\nParola di Dio."
+  },
+  {
+   "titolo": "Salmo Responsoriale",
+   "intro": "Dal Sal 23 (24)",
+   "testo": "R. Noi cerchiamo il tuo volto, Signore.\n\nDel Signore è la terra e quanto contiene:\nil mondo, con i suoi abitanti.\nÈ lui che l’ha fondato sui mari\ne sui fiumi l’ha stabilito. R.\n\nChi potrà salire il monte del Signore?\nChi potrà stare nel suo luogo santo?\nChi ha mani innocenti e cuore puro,\nchi non si rivolge agli idoli. R.\n\nEgli otterrà benedizione dal Signore,\ngiustizia da Dio sua salvezza.\nEcco la generazione che lo cerca,\nche cerca il tuo volto, Dio di Giacobbe. R."
+  },
+  {
+   "titolo": "Acclamazione al Vangelo",
+   "testo": "Alleluia, alleluia.\n\nLampada per i miei passi è la tua parola,\nluce sul mio cammino. (Sal 118 (119),105)\n\nAlleluia."
+  },
+  {
+   "titolo": "Vangelo",
+   "sottotitolo": "La lampada viene per essere messa sul candelabro. Con la misura con la quale misurate sarà misurato a voi.",
+   "rif": "Mc 4,21-25",
+   "intro": "Dal Vangelo secondo Marco",
+   "testo": "In quel tempo, Gesù diceva [alla folla]: «Viene forse la lampada per essere messa sotto il moggio o sotto il letto? O non invece per essere messa sul candelabro? Non vi è infatti nulla di segreto che non debba essere manifestato e nulla di nascosto che non debba essere messo in luce. Se uno ha orecchi per ascoltare, ascolti!».\nDiceva loro: «Fate attenzione a quello che ascoltate. Con la misura con la quale misurate sarà misurato a voi; anzi, vi sarà dato di più. Perché a chi ha, sarà dato; ma a chi non ha, sarà tolto anche quello che ha».\n\nParola del Signore."
+  },
+  {
+   "titolo": "Sulle offerte",
+   "testo": "Sia a te gradito, o Dio, il sacrificio che ti offriamo con gioia\nnella memoria di san Tommaso [d’Aquino],\nche ci ha insegnato a offrirti tutta la nostra vita\nin un unico canto di lode.\nPer Cristo nostro Signore."
+  },
+  {
+   "titolo": "Antifona alla comunione",
+   "testo": "Ecco il servo fedele e prudente,\nche il Signore ha messo a capo della sua famiglia,\nper nutrirla al tempo opportuno. (Cf. Lc 12,42)\n\nOppure:\n\nChi medita giorno e notte la legge del Signore,\nporterà frutto a suo tempo. (Cf. Sal 1,2-3)"
+  },
+  {
+   "titolo": "Dopo la comunione",
+   "testo": "O Signore, che ci hai nutriti di Cristo, pane vivo,\nnella memoria di san Tommaso [d’Aquino],\nformaci alla scuola del Vangelo,\nperché conosciamo la tua verità\ne la viviamo nella carità fraterna.\nPer Cristo nostro Signore."
+  }
+ ],
+ "santo": {
+  "nome": "San Tommaso d'Aquino, sacerdote",
+  "grado": "Memoria",
+  "martirologio": "Memoria di san Tommaso d’Aquino, sacerdote dell’Ordine dei Predicatori e dottore della Chiesa, che, dotato di grandissimi doni d’intelletto, trasmise agli altri con discorsi e scritti la sua straordinaria sapienza. Invitato dal beato papa Gregorio X a partecipare al secondo Concilio Ecumenico di Lione, morì il 7 marzo lungo il viaggio nel monastero di Fossanova nel Lazio e dopo molti anni il suo corpo fu in questo giorno traslato a Tolosa.",
+  "altri": [
+   "San Giovanni, sacerdote",
+   "San Giacomo, eremita",
+   "San Giuliano, vescovo",
+   "Beato Bartolomeo Aiutamicristo, religioso",
+   "Beato Giuliano Maunoir, sacerdote",
+   "Santi martiri Agata Lin Zhao, vergine, Girolamo Lu Tingmei e Lorenzo Wang Bing",
+   "San Giuseppe Freinademetz, sacerdote",
+   "Beata Maria Luisa Montesinos Orduña, vergine e martire",
+   "Beata Olimpia (Olga) Bidà, vergine"
+  ]
+ },
+ "fonte": "Liturgia del giorno e Santo del giorno – chiesacattolica.it (CEI)"
+}
