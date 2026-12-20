@@ -133,6 +133,11 @@
             s.innerHTML = '';
         }
         renderRites(day);
+        var dm = document.getElementById('day-mass');
+        if (dm) {
+            dm.hidden = rt !== 'ambrosian';
+            document.getElementById('day-mass-link').href = 'messa.html?data=' + day;
+        }
         var hl = document.getElementById('day-hours-link');
         if (hl) hl.href = 'ore.html?data=' + day;
     }

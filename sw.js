@@ -11,14 +11,14 @@
    - una pagina mai vista e senza rete: offline.html.
    La pagina chiede (messaggio "prefetch") di preparare i prossimi giorni di liturgia.
    Cambiare VERSION a ogni modifica importante di HTML/CSS/JS. */
-var VERSION = 'cc-v8';
+var VERSION = 'cc-v9';
 var DATA = 'cc-data';
 var IMG = 'cc-img';
 var IMG_MAX = 60;
 var NET_WAIT = 3500;
 
 var SHELL = [
-    './', 'index.html', 'bibbia.html', 'capitolo.html', 'introduzione.html', 'giorno.html', 'calendario.html', 'ore.html',
+    './', 'index.html', 'bibbia.html', 'capitolo.html', 'introduzione.html', 'giorno.html', 'calendario.html', 'ore.html', 'messa.html',
     'paramenti.html', 'preghiere.html', 'chiesa.html', 'dettaglio-chiesa.html', 'glossario.html', 'santi.html', 'catechismo.html',
     'lezione-catechismo.html', 'cerca.html', 'chi-siamo.html', 'fonti.html', 'privacy.html', 'uso-offline.html', 'offline.html',
     'manifest.webmanifest',
@@ -28,13 +28,13 @@ var SHELL = [
     'assets/js/main.js', 'assets/js/bible-menu.js', 'assets/js/lang.js', 'assets/js/lang-pages-en.js', 'assets/js/theme.js',
     'assets/js/liturgy.js', 'assets/js/liturgy-en.js', 'assets/js/scripture.js', 'assets/js/home.js', 'assets/js/resume.js',
     'assets/js/bible-index.js', 'assets/js/chapter-loader.js', 'assets/js/introduzione.js', 'assets/js/giorno.js', 'assets/js/calendario.js',
-    'assets/js/ore.js', 'assets/js/paramenti.js', 'assets/js/preghiere.js', 'assets/js/church-detail-loader.js', 'assets/js/glossario.js',
+    'assets/js/ore.js', 'assets/js/messa.js', 'assets/js/paramenti.js', 'assets/js/preghiere.js', 'assets/js/church-detail-loader.js', 'assets/js/glossario.js',
     'assets/js/santi.js', 'assets/js/catechismo-loader.js', 'assets/js/cerca.js', 'assets/js/uso-offline.js'
 ];
 // Dati piccoli, sempre disponibili offline (circa 1 MB in tutto)
 var DATA_SMALL = [
     'libri.json', 'preghiere.json', 'glossario.json', 'versetti.json', 'santi.json', 'paramenti.json', 'chiesa.json',
-    'catechismo.json', 'introduzioni.json', 'introduzioni-en.json', 'offline.json',
+    'catechismo.json', 'introduzioni.json', 'introduzioni-en.json', 'offline.json', 'messale/ordinario.json', 'messale/guida.json',
     'bibbia/indice.json', 'bibbia/info.json', 'bible-en/indice.json', 'bible-en/info.json'
 ].map(function (f) { return 'assets/data/' + f; });
 // Cartelle con un file per giorno (e il loro indice.json)
