@@ -19,6 +19,7 @@
         { id: 'bible-menu-container' },
         { key: 'nav_liturgy', label: 'Liturgia', href: 'giorno.html', children: [
             { href: 'giorno.html', key: 'nav_today_long', label: 'Oggi nella liturgia' },
+            { href: 'messa.html', key: 'nav_mass', label: 'La Messa ambrosiana' },
             { href: 'ore.html', key: 'footer_hours', label: 'Liturgia delle Ore' },
             { href: 'calendario.html', key: 'nav_calendar', label: 'Calendario liturgico' },
             { href: 'paramenti.html', key: 'nav_vestments_long', label: 'Paramenti e colori' }

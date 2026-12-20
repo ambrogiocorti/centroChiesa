@@ -910,3 +910,68 @@ a.cal-cell:hover { border-color: var(--primary-color); color: var(--text-color);
 .form-offline { color: #b45309 !important; font-weight: 600; }
 .offline-actions { display: flex; gap: 8px; margin-left: auto; }
 #offline-all[hidden], .net-status[hidden] { display: none; }
+
+/* ---------- La Messa ambrosiana (messa.html) ---------- */
+.mass-views-title { font-size: 1.15rem; margin: 1.5rem 0 0.6rem; }
+.mass-views { display: flex; flex-wrap: wrap; gap: 6px; }
+.mass-views button { border: 1px solid var(--border-color); background: var(--surface-color); color: var(--text-color); border-radius: 999px; padding: 0.5rem 1rem; font: inherit; font-weight: 600; font-size: 0.95rem; cursor: pointer; min-height: 42px; }
+.mass-views button:hover { border-color: var(--primary-color); }
+.mass-views button[aria-selected="true"] { background: var(--primary-color); border-color: var(--primary-color); color: #fff; }
+[data-theme="dark"] .mass-views button[aria-selected="true"] { color: #0e1420; }
+.mass-view-desc { margin: 0.6rem 0 0; color: var(--text-secondary-color); }
+.mass-options { display: flex; flex-wrap: wrap; gap: 0.75rem 1.25rem; align-items: center; }
+.mass-opt { display: inline-flex; gap: 0.5rem; align-items: center; font-weight: 600; font-size: 0.95rem; }
+.mass-opt select { font: inherit; font-weight: 400; padding: 0.35rem 0.5rem; border: 1px solid var(--border-color); border-radius: 8px; background: var(--surface-color); color: var(--text-color); max-width: 70vw; }
+.mass-opt input { width: 18px; height: 18px; }
+.mass-layout { display: grid; grid-template-columns: 220px minmax(0, 1fr); gap: 1.5rem; align-items: start; }
+.mass-toc { position: sticky; top: 90px; max-height: calc(100vh - 110px); overflow: auto; display: flex; flex-direction: column; gap: 2px; font-size: 0.9rem; }
+.mass-toc-title { font-weight: 700; margin: 0 0 0.3rem; color: var(--text-color); cursor: pointer; }
+.mass-toc-list { display: flex; flex-direction: column; gap: 2px; }
+.mass-toc a { padding: 0.25rem 0.5rem; border-radius: 6px; color: var(--text-secondary-color); }
+.mass-toc a:hover { background: var(--primary-soft-color); color: var(--primary-color); }
+.mass-text { max-width: none; }
+.mass-part { font-size: calc(1.5rem * var(--hours-scale)); margin: 1.6rem 0 0.4rem; color: var(--primary-color); }
+.mass-part:first-child { margin-top: 0; }
+.mass-moment { scroll-margin-top: 90px; padding: 0.6rem 0 0.8rem; border-bottom: 1px solid var(--border-color); }
+.mass-moment:last-child { border-bottom: 0; }
+.mass-moment-title { font-size: calc(1.15rem * var(--hours-scale)); margin: 0.6rem 0 0.5rem; display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: baseline; }
+.mass-posture { font-family: var(--font-body, inherit); font-size: 0.78rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.03em; color: var(--accent-color); border: 1px solid currentColor; border-radius: 999px; padding: 0.05rem 0.55rem; }
+.mass-text .mass-rub { color: #b3261e; }
+[data-theme="dark"] .mass-text .mass-rub { color: #ff8a80; }
+.mass-rub { font-size: calc(0.92rem * var(--hours-scale)); font-weight: 500; font-family: var(--font-body, inherit); line-height: 1.5; margin: 0.4rem 0; }
+.mass-h { font-size: calc(1rem * var(--hours-scale)); margin: 0.9rem 0 0.3rem; color: #b3261e; }
+[data-theme="dark"] .mass-h { color: #ff8a80; }
+.mass-x { margin: 0.35rem 0 0.7rem; font-weight: 600; }
+.mass-resp { font-weight: 700; }
+.mass-x-popolo, .mass-x-tutti { color: var(--primary-deep-color); }
+[data-theme="dark"] .mass-x-popolo, [data-theme="dark"] .mass-x-tutti { color: var(--primary-hover-color); }
+.mass-quiet { font-weight: 400; font-style: italic; }
+.mass-sv, .mass-lab { font-family: var(--font-body, inherit); font-style: normal; font-size: 0.75rem; font-weight: 600; color: #b3261e; text-transform: uppercase; letter-spacing: 0.03em; }
+.mass-who { font-family: var(--font-body, inherit); font-size: 0.78rem; font-weight: 700; color: #b3261e; text-transform: uppercase; letter-spacing: 0.03em; }
+.mass-who-popolo { font-size: 1rem; }
+[data-theme="dark"] .mass-who, [data-theme="dark"] .mass-sv, [data-theme="dark"] .mass-lab { color: #ff8a80; }
+.mass-cel { font-family: var(--font-body, inherit); font-size: 0.72rem; font-weight: 700; color: #b3261e; border: 1px solid currentColor; border-radius: 4px; padding: 0 0.25rem; text-decoration: none; }
+.mass-sep { border: 0; border-top: 1px dashed var(--border-color); margin: 0.8rem 0; }
+.mass-cue { font-weight: 400; font-size: calc(0.95rem * var(--hours-scale)); color: var(--text-secondary-color); margin: 0.5rem 0 0.15rem; }
+.mass-mine { background: color-mix(in srgb, var(--accent-color) 16%, transparent); border-left: 4px solid var(--accent-color); padding: 0.3rem 0.6rem; border-radius: 0 8px 8px 0; }
+.mass-dim { opacity: 0.55; }
+.mass-note { background: var(--primary-soft-color); border-radius: 10px; padding: 0.7rem 0.9rem; margin: 0.4rem 0 0.8rem; font-family: var(--font-body, inherit); font-size: calc(0.98rem * var(--hours-scale)); line-height: 1.6; }
+.mass-note p { margin: 0; color: var(--text-color); }
+.mass-note .mass-note-title { font-weight: 700; font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.04em; color: var(--primary-color); margin-bottom: 0.25rem; }
+.mass-proper { border: 1px solid var(--border-color); border-left: 4px solid var(--accent-color); border-radius: 10px; margin: 0.5rem 0 0.8rem; background: var(--bg-color, transparent); }
+.mass-proper > summary { cursor: pointer; padding: 0.55rem 0.8rem; font-weight: 600; font-family: var(--font-body, inherit); font-size: 0.95rem; }
+.mass-proper-body { padding: 0 0.9rem 0.4rem; }
+.mass-proper-body p { color: var(--text-color); }
+.mass-proper-tag { font-size: 0.72rem; font-weight: 700; text-transform: uppercase; color: #fff; background: var(--accent-color); border-radius: 4px; padding: 0.05rem 0.35rem; margin-right: 0.2rem; }
+[data-theme="dark"] .mass-proper-tag { color: #0e1420; }
+.mass-appx { border: 1px solid var(--border-color); border-radius: 10px; padding: 0.5rem 0.9rem; margin-bottom: 0.8rem; }
+.mass-appx > summary { cursor: pointer; font-weight: 700; }
+.mass-appx-link { min-height: 40px; }
+@media (max-width: 860px) {
+    .mass-layout { grid-template-columns: 1fr; }
+    .mass-toc { position: static; max-height: none; border: 1px solid var(--border-color); border-radius: 10px; padding: 0.6rem 0.8rem; }
+    .mass-toc-title { margin: 0; }
+    .mass-toc-list { flex-direction: row; flex-wrap: wrap; gap: 4px; margin-top: 0.5rem; }
+    .mass-toc a { border: 1px solid var(--border-color); font-size: 0.82rem; }
+    .mass-text { padding: 1rem; }
+}
