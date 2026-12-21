@@ -44,6 +44,7 @@ def main():
         pack('bible-en', files_in('bible-en/*.json')),
         pack('commenti', files_in('commenti.json', 'introduzioni.json', 'introduzioni-en.json')),
         pack('liturgia', giorni),
+        pack('messale', files_in('messale/proprio/*.json')),
         pack('ricerca', files_in('ricerca.json', 'ricerca-bibbia.json', 'ricerca-bibbia-en.json')),
     ]
     out = {'generato': datetime.date.today().isoformat(), 'pacchetti': pacchetti}
