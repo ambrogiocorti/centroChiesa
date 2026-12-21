@@ -11,7 +11,7 @@
    - una pagina mai vista e senza rete: offline.html.
    La pagina chiede (messaggio "prefetch") di preparare i prossimi giorni di liturgia.
    Cambiare VERSION a ogni modifica importante di HTML/CSS/JS. */
-var VERSION = 'cc-v9';
+var VERSION = 'cc-v10';
 var DATA = 'cc-data';
 var IMG = 'cc-img';
 var IMG_MAX = 60;
@@ -34,7 +34,7 @@ var SHELL = [
 // Dati piccoli, sempre disponibili offline (circa 1 MB in tutto)
 var DATA_SMALL = [
     'libri.json', 'preghiere.json', 'glossario.json', 'versetti.json', 'santi.json', 'paramenti.json', 'chiesa.json',
-    'catechismo.json', 'introduzioni.json', 'introduzioni-en.json', 'offline.json', 'messale/ordinario.json', 'messale/guida.json',
+    'catechismo.json', 'introduzioni.json', 'introduzioni-en.json', 'offline.json', 'messale/ordinario.json', 'messale/guida.json', 'messale/proprio/indice.json',
     'bibbia/indice.json', 'bibbia/info.json', 'bible-en/indice.json', 'bible-en/info.json'
 ].map(function (f) { return 'assets/data/' + f; });
 // Cartelle con un file per giorno (e il loro indice.json)

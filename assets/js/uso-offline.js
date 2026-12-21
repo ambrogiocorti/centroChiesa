@@ -15,6 +15,8 @@
                     en: ['Commentaries and introductions', 'Chapter commentaries for children, young people and adults, and the introductions to the books.'] },
         liturgia: { it: ['Liturgia dei prossimi 40 giorni', 'Letture, santo del giorno e Liturgia delle Ore, rito romano e ambrosiano. Quando sei online si aggiorna da sola.'],
                     en: ['Liturgy for the next 40 days', 'Readings, saint of the day and Liturgy of the Hours, Roman and Ambrosian rites. It updates itself when you are online.'] },
+        messale: { it: ['Il Messale ambrosiano completo', 'Tutti i formulari di Messa dell’anno: tempo, santi, comuni, Messe rituali, votive e dei defunti.'],
+                   en: ['The complete Ambrosian Missal', 'All the Mass formularies of the year, in Italian: seasons, saints, commons, ritual, votive and funeral Masses.'] },
         ricerca: { it: ['Ricerca senza Internet', 'Per cercare parole nella Bibbia e nel sito anche quando sei offline.'],
                    en: ['Search without Internet', 'To search words in the Bible and on the site even when you are offline.'] }
     };

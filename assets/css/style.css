@@ -975,3 +975,16 @@ a.cal-cell:hover { border-color: var(--primary-color); color: var(--text-color);
     .mass-toc a { border: 1px solid var(--border-color); font-size: 0.82rem; }
     .mass-text { padding: 1rem; }
 }
+
+/* Messa: scelta del formulario del Messale */
+.mass-form-sub { margin: -0.2rem 0 0.4rem; font-style: italic; color: var(--muted-color, #666); }
+.mass-form-pick { display: flex; flex-direction: column; gap: 0.25rem; font-size: 0.85rem; font-weight: 600; margin: 0.5rem 0; max-width: 34rem; }
+.mass-form-pick select { font: inherit; font-weight: 400; padding: 0.4rem 0.5rem; border-radius: 8px; border: 1px solid var(--border-color); background: var(--bg-color, #fff); color: var(--text-color); max-width: 100%; }
+.mass-pre { margin: 0.4rem 0; font-size: 0.9rem; }
+.mass-pre > summary { cursor: pointer; font-weight: 600; }
+.mass-pre .mass-rub, .mass-proper-body .mass-rub { color: #b3261e; font-size: 0.9em; }
+[data-theme="dark"] .mass-pre .mass-rub, [data-theme="dark"] .mass-proper-body .mass-rub { color: #ff8a80; }
+.link-button { background: none; border: 0; padding: 0; color: var(--accent-color); text-decoration: underline; cursor: pointer; font: inherit; }
+.mass-page .today-card > div { min-width: 0; }
+.mass-form-pick select { width: 100%; }
+@media (max-width: 640px) { .mass-page .today-card { flex-wrap: wrap; } }
