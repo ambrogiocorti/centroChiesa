@@ -17,6 +17,8 @@
                     en: ['Liturgy for the next 40 days', 'Readings, saint of the day and Liturgy of the Hours, Roman and Ambrosian rites. It updates itself when you are online.'] },
         messale: { it: ['Il Messale ambrosiano completo', 'Tutti i formulari di Messa dell’anno: tempo, santi, comuni, Messe rituali, votive e dei defunti.'],
                    en: ['The complete Ambrosian Missal', 'All the Mass formularies of the year, in Italian: seasons, saints, commons, ritual, votive and funeral Masses.'] },
+        'messale-romano': { it: ['Il Messale romano completo', 'Tutti i formulari di Messa dell’anno (CEI 2020): tempo, santi, comuni, Messe rituali, per varie necessità, votive e dei defunti.'],
+                            en: ['The complete Roman Missal', 'All the Mass formularies of the year, in Italian (CEI 2020): seasons, saints, commons, ritual, votive and funeral Masses.'] },
         ricerca: { it: ['Ricerca senza Internet', 'Per cercare parole nella Bibbia e nel sito anche quando sei offline.'],
                    en: ['Search without Internet', 'To search words in the Bible and on the site even when you are offline.'] }
     };

@@ -1,0 +1,203 @@
+{
+ "nota": "Testi esplicativi di Pane e Parola (non del Messale). Fonte delle indicazioni: Ordinamento Generale del Messale Romano (terza edizione italiana, 2020) e Precisazioni della Conferenza Episcopale Italiana.",
+ "viste": [
+  {"id": "fedele", "nome": "Fedele", "desc": "Le risposte e le preghiere dell’assemblea, con l’atteggiamento del corpo in ogni momento."},
+  {"id": "celebrante", "nome": "Celebrante", "desc": "Il Rito della Messa completo, con le rubriche in rosso, il prefazio e le preghiere eucaristiche."},
+  {"id": "diacono", "nome": "Diacono", "desc": "Tutto il rito, con in evidenza le parti e i gesti del diacono."},
+  {"id": "lettore", "nome": "Lettore", "desc": "Letture, salmo e preghiera dei fedeli: quando salire all’ambone e che cosa dire."},
+  {"id": "ministranti", "nome": "Ministranti", "desc": "I gesti dei chierichetti momento per momento: croce, ceri, libro, turibolo, ampolline, campanello."},
+  {"id": "guida", "nome": "Voce guida", "desc": "Quando intervenire, quali atteggiamenti suggerire all’assemblea e qualche esempio di monizione."},
+  {"id": "capire", "nome": "Capire la Messa", "desc": "Ogni momento spiegato in parole semplici, secondo l’Ordinamento del Messale Romano."}
+ ],
+ "momenti": [
+  {
+   "id": "ingresso", "titolo": "Canto d’ingresso", "parte": "introduzione",
+   "match": {"r": "Quando il popolo è radunato"}, "postura": "in piedi",
+   "capire": "La Messa comincia con una processione: il sacerdote e i ministri vanno all’altare mentre tutti cantano. Il canto apre la celebrazione, unisce i presenti in un solo popolo e introduce nel mistero del tempo liturgico o della festa. Se non si canta, si legge l’antifona d’ingresso. Arrivati, il sacerdote e il diacono baciano l’altare, segno di Cristo.",
+   "guida": "Prima che inizi il canto puoi dare il benvenuto e presentare in una frase la Messa del giorno, poi invitare ad alzarsi. Esempio: «Ci alziamo e accogliamo il celebrante cantando».",
+   "ministranti": "La processione va in quest’ordine: turiferario con il turibolo fumante (se c’è l’incenso), croce astile tra due ceroferari con i ceri accesi, gli altri ministranti, il lettore (che può portare l’Evangeliario, ma non il Lezionario), il diacono con l’Evangeliario, il sacerdote. All’altare chi porta croce e ceri non fa l’inchino: la croce si mette vicino all’altare e i ceri sull’altare o accanto. Tutti gli altri fanno un inchino profondo (o la genuflessione, se il tabernacolo è nel presbiterio) e vanno al proprio posto.",
+   "proprio": ["Antifona d’ingresso", "Antifona"],
+   "dopo": "Quando il popolo è radunato"
+  },
+  {
+   "id": "saluto", "titolo": "Segno della croce e saluto", "parte": "introduzione",
+   "match": {"r": "si fanno il Segno della Croce"}, "postura": "in piedi",
+   "capire": "Il segno della croce dice nel nome di chi siamo riuniti. Con il saluto il sacerdote annuncia alla comunità che il Signore è presente; la risposta del popolo manifesta il mistero della Chiesa radunata.",
+   "guida": "Dopo il saluto il sacerdote, il diacono o un ministro laico può introdurre brevemente la Messa del giorno: se te lo chiedono, questo è il tuo momento. Due o tre frasi, sobrie.",
+   "ministranti": "Il ministro del libro si tiene pronto con il Messale: lo porta al sacerdote alla sede e lo regge aperto quando serve."
+  },
+  {
+   "id": "atto-penitenziale", "titolo": "Atto penitenziale", "parte": "introduzione",
+   "match": {"r": "Segue l’Atto penitenziale"}, "postura": "in piedi",
+   "capire": "Il sacerdote invita a riconoscersi peccatori; dopo una breve pausa di silenzio tutti chiedono perdono, con il «Confesso» o con altre formule, e il sacerdote conclude con l’assoluzione. Non ha l’efficacia del sacramento della Penitenza. La domenica, specialmente nel Tempo pasquale, si può sostituire con la benedizione e l’aspersione dell’acqua, in ricordo del Battesimo.",
+   "guida": "Lascia davvero il silenzio dopo l’invito del sacerdote: non aggiungere commenti.",
+   "ministranti": "Se si fa l’aspersione, portate al sacerdote il secchiello con l’acqua e l’aspersorio, e accompagnatelo mentre passa tra i fedeli."
+  },
+  {
+   "id": "kyrie", "titolo": "Signore, pietà", "parte": "introduzione",
+   "match": {"r": "Seguono le Invocazioni"}, "postura": "in piedi",
+   "capire": "È un canto con cui i fedeli acclamano il Signore e implorano la sua misericordia. Di solito ogni invocazione si ripete due volte. Si omette se le invocazioni sono già state fatte nell’atto penitenziale.",
+   "guida": "Se si canta a due cori (cantori e assemblea), aiuta l’assemblea a entrare al momento giusto."
+  },
+  {
+   "id": "gloria", "titolo": "Gloria", "parte": "introduzione",
+   "match": {"r": "si canta o si proclama l’Inno"}, "postura": "in piedi",
+   "capire": "Un inno antichissimo con cui la Chiesa, radunata nello Spirito Santo, glorifica e supplica Dio Padre e l’Agnello. Si canta o si dice le domeniche fuori dell’Avvento e della Quaresima, nelle solennità, nelle feste e in celebrazioni particolari più solenni.",
+   "guida": "Se il Gloria non è cantato, può aiutare un invito a recitarlo tutti insieme, a cori alterni."
+  },
+  {
+   "id": "colletta", "titolo": "Colletta", "parte": "introduzione",
+   "match": {"r": "Terminato l’inno"}, "postura": "in piedi",
+   "capire": "Il sacerdote dice «Preghiamo» e tutti restano un momento in silenzio, per mettersi davanti a Dio e formulare nel cuore le proprie intenzioni. Poi il sacerdote dice l’orazione chiamata «colletta», che esprime il carattere della celebrazione. Con l’«Amen» il popolo la fa propria. Qui terminano i riti di introduzione.",
+   "ministranti": "Il ministro del libro regge il Messale aperto davanti al sacerdote alla sede.",
+   "proprio": ["Colletta"],
+   "dopo": "dice o canta la Colletta"
+  },
+  {
+   "id": "prima-lettura", "titolo": "Prima lettura", "parte": "parola",
+   "match": {"r": "proclama la Prima Lettura"}, "postura": "seduti",
+   "capire": "Ora Dio parla al suo popolo. Le letture si proclamano dall’ambone; la prima è di solito dall’Antico Testamento (nel Tempo pasquale dagli Atti degli Apostoli) ed è legata al Vangelo del giorno. Le letture prima del Vangelo sono compito del lettore, non del sacerdote.",
+   "guida": "Prima delle letture puoi invitare a sedersi e, se preparato, introdurre in una frase che cosa ascolteremo. Non leggere i commenti dall’ambone: l’ambone è riservato alla Parola.",
+   "lettore": "Quando l’orazione è finita e tutti siedono, vai all’ambone senza fretta (se passi davanti all’altare, fai un inchino). Non dire «Prima lettura»: annuncia il titolo («Dal libro del profeta…»), leggi con calma e alla fine, dopo un attimo, di’ «Parola di Dio». Aspetta la risposta e il breve silenzio prima di passare al salmo.",
+   "proprio": ["Prima Lettura", "Prima lettura"],
+   "dopo": "proclama la Prima Lettura"
+  },
+  {
+   "id": "salmo", "titolo": "Salmo responsoriale", "parte": "parola",
+   "match": {"r": "canta o proclama il Salmo"}, "postura": "seduti",
+   "capire": "Il salmo è parte della liturgia della Parola: le parole di Dio diventano la nostra risposta orante. Il salmista dice le strofe dall’ambone e tutti rispondono con il ritornello. È bene che sia cantato, almeno nel ritornello.",
+   "lettore": "Il salmo si dice dall’ambone. Proponi il ritornello una volta, lascia che l’assemblea lo ripeta, poi alterna strofe e ritornello. Non dire «Salmo responsoriale» né il numero del salmo.",
+   "proprio": ["Salmo Responsoriale", "Salmo responsoriale"],
+   "dopo": "canta o proclama il Salmo"
+  },
+  {
+   "id": "seconda-lettura", "titolo": "Seconda lettura", "parte": "parola",
+   "match": {"r": "proclama dall’ambone la Seconda Lettura"}, "postura": "seduti",
+   "capire": "Le domeniche e le solennità c’è una seconda lettura, presa dalle lettere degli apostoli o dall’Apocalisse. Dopo ogni lettura è bene un breve silenzio, per lasciar posare la Parola nel cuore.",
+   "lettore": "Se leggi la seconda lettura, vai all’ambone quando il salmo è finito. Annuncia il titolo («Dalla lettera di san Paolo apostolo ai…»), leggi e alla fine di’ «Parola di Dio». Poi torna al tuo posto: tutti si alzano per l’acclamazione al Vangelo.",
+   "proprio": ["Seconda Lettura", "Seconda lettura"],
+   "dopo": "proclama dall’ambone la Seconda Lettura"
+  },
+  {
+   "id": "alleluia", "titolo": "Acclamazione al Vangelo", "parte": "parola",
+   "match": {"r": "Segue l’Alleluia"}, "postura": "in piedi",
+   "capire": "Con l’Alleluia l’assemblea accoglie e saluta il Signore che sta per parlare nel Vangelo, e professa la sua fede con il canto. Si sta in piedi. In Quaresima, al posto dell’Alleluia, si canta un’altra acclamazione.",
+   "guida": "Invita ad alzarsi per acclamare il Vangelo, se l’assemblea non lo fa da sé.",
+   "ministranti": "Il turiferario porta il turibolo al sacerdote, che vi mette l’incenso. Poi turiferario e ceroferari accompagnano all’ambone il diacono (o il sacerdote) con l’Evangeliario: turibolo davanti, ceri ai lati.",
+   "proprio": ["Acclamazione al Vangelo", "Canto al Vangelo"],
+   "dopo": "Segue l’Alleluia"
+  },
+  {
+   "id": "vangelo", "titolo": "Vangelo", "parte": "parola",
+   "match": {"r": "si reca all’ambone, accompagnato"}, "postura": "in piedi",
+   "capire": "Il culmine della liturgia della Parola: è Cristo stesso che parla. Per questo lo proclama un ministro ordinato, che prima chiede la benedizione o prega in silenzio; ci si alza, ci si segna su fronte, bocca e petto (perché la Parola sia nella mente, sulle labbra e nel cuore), si incensa il libro, lo si bacia e si acclama «Lode a te, o Cristo».",
+   "ministranti": "All’ambone il turiferario porge il turibolo per incensare il libro, poi lo riprende. I ceroferari stanno ai lati dell’ambone, rivolti l’uno verso l’altro, fino a «Lode a te, o Cristo»; poi riportano i ceri al loro posto.",
+   "proprio": ["Vangelo"],
+   "dopo": "incensa il libro e proclama"
+  },
+  {
+   "id": "omelia", "titolo": "Omelia", "parte": "parola",
+   "match": {"r": "Segue l’Omelia"}, "postura": "seduti",
+   "capire": "Il sacerdote (o il diacono) spiega le letture o un altro testo della Messa e le collega al mistero celebrato e alla vita di chi ascolta. È obbligatoria la domenica e nelle feste di precetto, raccomandata negli altri giorni. Dopo l’omelia è bene un breve silenzio."
+  },
+  {
+   "id": "credo", "titolo": "Professione di fede", "parte": "parola",
+   "match": {"r": "Quando è prescritto, si proclama o si canta il Simbolo"}, "postura": "in piedi",
+   "capire": "Con il Simbolo tutto il popolo risponde alla Parola ascoltata e richiama le grandi verità della fede, prima di celebrarle nell’Eucaristia. Si dice le domeniche e nelle solennità. Alle parole «e per opera dello Spirito Santo… si è fatto uomo» tutti si inchinano; a Natale e all’Annunciazione si genuflette. Nel Tempo di Quaresima e di Pasqua si può usare il Simbolo degli Apostoli.",
+   "guida": "Invita ad alzarsi per la professione di fede, se l’assemblea è seduta, e ricorda l’inchino a Natale o all’Annunciazione se è il caso."
+  },
+  {
+   "id": "preghiera-fedeli", "titolo": "Preghiera universale", "parte": "parola",
+   "match": {"r": "Segue la Preghiera universale"}, "postura": "in piedi",
+   "capire": "Nutrito dalla Parola, il popolo esercita il suo sacerdozio battesimale e prega per tutti: per la Chiesa, per chi governa e per la salvezza del mondo, per chi è in difficoltà, per la comunità. Il sacerdote introduce e conclude; le intenzioni le dice un diacono, un lettore o un altro fedele.",
+   "guida": "Le intenzioni si leggono dall’ambone o da un altro luogo adatto. Se le leggi tu, falle brevi, chiare e scritte per questa comunità; lascia rispondere l’assemblea dopo ognuna. Ordine consigliato: Chiesa, governanti e mondo, chi soffre, comunità locale.",
+   "lettore": "Vai all’ambone quando il sacerdote ha fatto l’invito. Leggi un’intenzione alla volta e fermati: l’assemblea risponde. Dopo l’ultima resta al tuo posto finché il sacerdote non ha detto l’orazione conclusiva e tutti hanno risposto «Amen».",
+   "ministranti": "Il ministro del libro regge il Messale al sacerdote per l’orazione finale."
+  },
+  {
+   "id": "offertorio", "titolo": "Presentazione dei doni", "parte": "eucaristica",
+   "match": {"r": "Terminata la Liturgia della Parola"}, "postura": "seduti",
+   "capire": "Inizia la liturgia eucaristica. Si prepara l’altare e si portano il pane e il vino, gli stessi elementi che Gesù prese nelle sue mani; è bene che li portino i fedeli. Si possono portare anche offerte per i poveri e per la Chiesa, che si mettono in un luogo adatto, non sulla mensa. Il sacerdote benedice Dio per il pane e il vino, poi si lava le mani, segno del desiderio di purificazione interiore.",
+   "guida": "Puoi accompagnare chi porta i doni e, se si raccoglie l’offerta, dare il via ai raccoglitori. Se si incensa l’assemblea, ci si alza.",
+   "ministranti": "Portate all’altare il corporale, il purificatoio, il calice e il Messale (se non c’è il diacono). Aiutate il sacerdote a ricevere i doni dai fedeli. Portate le ampolline: prima quella del vino, poi quella dell’acqua. Per il lavabo, un ministro versa l’acqua sulle mani del sacerdote e un altro porge l’asciugamano. Se c’è l’incenso, porgete il turibolo al sacerdote; poi il turiferario incensa il sacerdote e il popolo.",
+   "proprio": ["Antifona all’offertorio"]
+  },
+  {
+   "id": "orate-fratres", "titolo": "Pregate, fratelli e sorelle", "parte": "eucaristica",
+   "match": {"r": "ritornato al centro dell’altare"}, "postura": "in piedi",
+   "capire": "Il sacerdote invita tutti a unirsi alla sua preghiera: il sacrificio è suo e di tutta l’assemblea. Il popolo si alza e risponde. Da qui in poi si sta in piedi.",
+   "guida": "Se l’assemblea resta seduta, alzati per primo: gli altri ti seguiranno."
+  },
+  {
+   "id": "sulle-offerte", "titolo": "Orazione sulle offerte", "parte": "eucaristica",
+   "match": {"r": "dice l’Orazione sulle offerte"}, "postura": "in piedi",
+   "capire": "L’orazione conclude la preparazione dei doni e introduce la preghiera eucaristica.",
+   "ministranti": "Se il Messale è già sull’altare non serve reggerlo; altrimenti il ministro del libro lo porta all’altare aperto alla pagina dell’orazione.",
+   "proprio": ["Sulle offerte", "Orazione sulle offerte"],
+   "dopo": "dice l’Orazione sulle offerte"
+  },
+  {
+   "id": "prefazio", "titolo": "Prefazio e Santo", "parte": "prefazio",
+   "match": {"r": "inizia la Preghiera Eucaristica con il Prefazio"}, "postura": "in piedi",
+   "capire": "Comincia il centro e il culmine di tutta la celebrazione, la preghiera eucaristica, preghiera di azione di grazie e di santificazione. Con il dialogo («In alto i nostri cuori») il sacerdote invita tutti a rivolgersi al Signore; nel prefazio rende grazie per l’opera della salvezza o per un suo aspetto, secondo il giorno; con il Santo tutta l’assemblea si unisce agli angeli.",
+   "ministranti": "Restate composti ai vostri posti. Il campanello si prepara per la consacrazione.",
+   "proprio": ["Prefazio"],
+   "dopo": "Il sacerdote continua il prefazio"
+  },
+  {
+   "id": "preghiera-eucaristica", "titolo": "Preghiera eucaristica", "parte": "pe",
+   "match": {"pe": true}, "postura": "in ginocchio dall’epiclesi al «Mistero della fede», poi in piedi",
+   "capire": "Il sacerdote, a nome di tutti, rende grazie al Padre e invoca lo Spirito Santo perché il pane e il vino diventino il Corpo e il Sangue di Cristo (epiclesi). Con il racconto dell’istituzione le parole e i gesti di Gesù nell’ultima cena rendono presente il suo sacrificio. Seguono il memoriale, l’offerta, le intercessioni per la Chiesa, per i vivi e per i defunti, e la dossologia «Per Cristo, con Cristo e in Cristo», che l’assemblea fa propria con l’«Amen». In Italia ci si inginocchia, se possibile, dall’epiclesi (quando il sacerdote stende le mani sulle offerte) fino al «Mistero della fede»; chi non può si inchina profondamente quando il sacerdote genuflette.",
+   "guida": "Durante la preghiera eucaristica non si interviene. Puoi solo, se è l’uso, inginocchiarti per primo all’epiclesi e alzarti dopo il «Mistero della fede», perché l’assemblea ti segua.",
+   "ministranti": "Poco prima della consacrazione, quando il sacerdote stende le mani sulle offerte, si può suonare il campanello; si suona poi quando mostra al popolo l’ostia e il calice, secondo l’uso della parrocchia. Se c’è l’incenso, il turiferario incensa l’ostia e il calice quando vengono mostrati. Il diacono sta in ginocchio dall’epiclesi all’ostensione del calice; alla dossologia finale tiene sollevato il calice."
+  },
+  {
+   "id": "padre-nostro", "titolo": "Padre nostro", "parte": "comunione",
+   "match": {"r": "deposti il calice e la patena"}, "postura": "in piedi",
+   "capire": "Iniziano i riti di comunione. Nella preghiera che Gesù ci ha insegnato si chiede il pane di ogni giorno, che per i cristiani richiama anche il pane eucaristico, e la purificazione dai peccati. Si possono tenere le braccia allargate, con dignità e sobrietà. Il sacerdote prosegue da solo («Liberaci, o Signore») e il popolo conclude con la dossologia «Tuo è il regno»."
+  },
+  {
+   "id": "pace", "titolo": "Rito della pace", "parte": "comunione",
+   "match": {"r": "Il sacerdote, con le braccia allargate, dice ad alta voce"}, "postura": "in piedi",
+   "capire": "La Chiesa chiede la pace e l’unità per sé e per tutta la famiglia umana, e i fedeli si scambiano un segno di comunione prima di ricevere il Sacramento. In Italia il modo ordinario è la stretta di mano; conviene darla solo a chi è vicino, in modo sobrio. Non si canta durante lo scambio della pace. Si può dire «La pace del Signore sia con te» e rispondere «E con il tuo spirito».",
+   "guida": "L’invito «Scambiatevi il dono della pace» lo dice il diacono, o il sacerdote: tu non aggiungere nulla.",
+   "ministranti": "Ricevete la pace dal sacerdote o dal diacono, se ve la danno, e scambiatela con chi vi è vicino, senza lasciare il vostro posto."
+  },
+  {
+   "id": "frazione", "titolo": "Frazione del pane", "parte": "comunione",
+   "match": {"r": "la spezza sopra la patena"}, "postura": "in piedi",
+   "capire": "Il sacerdote spezza il pane eucaristico, il gesto di Gesù nell’ultima cena che dava il nome a tutta la Messa nei tempi apostolici: i molti, mangiando dell’unico pane della vita, che è Cristo, diventano un solo corpo. Intanto si canta l’«Agnello di Dio». Il sacerdote mette un frammento dell’ostia nel calice, segno dell’unità del Corpo e del Sangue del Signore.",
+   "ministranti": "Se si usano più pissidi, portatele all’altare dal tabernacolo o dalla credenza, se ve lo chiedono."
+  },
+  {
+   "id": "comunione", "titolo": "Comunione", "parte": "comunione",
+   "match": {"r": "Il sacerdote genuflette, prende l’ostia"}, "postura": "in piedi, poi in processione",
+   "capire": "Il sacerdote mostra l’ostia: «Ecco l’Agnello di Dio». Tutti rispondono con le parole del centurione del Vangelo. Ci si avvicina in processione, cantando; prima di ricevere il Corpo di Cristo si fa un segno di riverenza; si risponde «Amen» e si riceve l’ostia in bocca o sulla mano. Dopo la comunione ci si può inginocchiare o sedere fino all’orazione.",
+   "guida": "Se serve, aiuta l’ordine della processione alla comunione, senza fretta. Il canto di comunione comincia quando il sacerdote si comunica.",
+   "ministranti": "Il ministro con il piattello accompagna il sacerdote (o il ministro) che distribuisce la comunione e lo tiene sotto il mento o le mani di chi riceve. Alla fine, se ve lo chiedono, aiutate a purificare i vasi sacri alla credenza e riportate calice e ampolline.",
+   "proprio": ["Antifona alla comunione", "Antifona alla Comunione"],
+   "dopo": "si inizia il Canto di comunione"
+  },
+  {
+   "id": "dopo-comunione", "titolo": "Orazione dopo la comunione", "parte": "comunione",
+   "match": {"r": "stando alla sede o all’altare"}, "postura": "in piedi",
+   "capire": "Dopo la comunione si può restare in silenzio per ringraziare, oppure cantare un salmo o un inno di lode. Poi il sacerdote dice «Preghiamo» e chiede che il mistero celebrato porti frutto nella vita. Tutti si alzano.",
+   "guida": "Lascia il silenzio dopo la comunione: non è un momento per annunci. Invita ad alzarsi solo quando il sacerdote dice «Preghiamo», se serve.",
+   "ministranti": "Il ministro del libro regge il Messale al sacerdote, alla sede o all’altare.",
+   "proprio": ["Dopo la comunione", "Orazione dopo la comunione"],
+   "dopo": "pregano per qualche momento in silenzio"
+  },
+  {
+   "id": "avvisi", "titolo": "Avvisi", "parte": "conclusione",
+   "match": {"r": "brevi comunicazioni al popolo"}, "postura": "seduti o in piedi",
+   "capire": "Iniziano i riti di conclusione. Se occorre, si danno brevi comunicazioni per la vita della comunità, dopo l’orazione e prima della benedizione.",
+   "guida": "Se gli avvisi li dai tu, questo è il momento: pochi e brevi, letti con calma."
+  },
+  {
+   "id": "congedo", "titolo": "Benedizione e congedo", "parte": "conclusione",
+   "match": {"r": "Segue il congedo"}, "postura": "in piedi",
+   "capire": "Il sacerdote saluta e benedice il popolo; in certi giorni usa una benedizione solenne o un’orazione sul popolo. Poi il diacono (o il sacerdote) congeda l’assemblea, perché ognuno torni alle sue opere lodando e benedicendo Dio: la Messa continua nella vita di ogni giorno.",
+   "ministranti": "Dopo il congedo prendete croce e ceri: il sacerdote bacia l’altare, tutti fanno l’inchino profondo e si torna in sacrestia in processione, nello stesso ordine dell’ingresso."
+  }
+ ]
+}

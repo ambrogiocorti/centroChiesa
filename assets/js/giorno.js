@@ -135,8 +135,8 @@
         renderRites(day);
         var dm = document.getElementById('day-mass');
         if (dm) {
-            dm.hidden = rt !== 'ambrosian';
-            document.getElementById('day-mass-link').href = 'messa.html?data=' + day;
+            dm.hidden = false;
+            document.getElementById('day-mass-link').href = 'messa.html?data=' + day + '&rito=' + rt;
         }
         var hl = document.getElementById('day-hours-link');
         if (hl) hl.href = 'ore.html?data=' + day;

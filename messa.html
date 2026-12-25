@@ -3,22 +3,22 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>La Messa ambrosiana – Pane e Parola</title>
-    <meta name="description" content="Il Rito della Messa ambrosiana dal Messale Ambrosiano: da seguire come fedele, celebrante, diacono, lettore, ministrante o voce guida, con le spiegazioni di ogni momento.">
+    <title>La Messa – Pane e Parola</title>
+    <meta name="description" content="Il Rito della Messa dal Messale Romano e dal Messale Ambrosiano: da seguire come fedele, celebrante, diacono, lettore, ministrante o voce guida, con le parti del giorno e le spiegazioni di ogni momento.">
     <!-- SEO -->
     <link rel="canonical" href="https://centro-chiesa.it/messa.html">
     <meta property="og:site_name" content="Pane e Parola">
     <meta property="og:locale" content="it_IT">
     <meta property="og:type" content="website">
-    <meta property="og:title" content="La Messa ambrosiana – Pane e Parola">
-    <meta property="og:description" content="Il Rito della Messa ambrosiana dal Messale Ambrosiano: da seguire come fedele, celebrante, diacono, lettore, ministrante o voce guida, con le spiegazioni di ogni momento.">
+    <meta property="og:title" content="La Messa – Pane e Parola">
+    <meta property="og:description" content="Il Rito della Messa dal Messale Romano e dal Messale Ambrosiano: da seguire come fedele, celebrante, diacono, lettore, ministrante o voce guida, con le parti del giorno e le spiegazioni di ogni momento.">
     <meta property="og:url" content="https://centro-chiesa.it/messa.html">
     <meta property="og:image" content="https://centro-chiesa.it/assets/img/og-image.jpg">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="theme-color" content="#0f5fd6">
-    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "La Messa ambrosiana – Pane e Parola", "url": "https://centro-chiesa.it/messa.html", "description": "Il Rito della Messa ambrosiana dal Messale Ambrosiano: da seguire come fedele, celebrante, diacono, lettore, ministrante o voce guida, con le spiegazioni di ogni momento.", "inLanguage": "it-IT", "isPartOf": {"@type": "WebSite", "name": "Pane e Parola", "url": "https://centro-chiesa.it/"}, "breadcrumb": {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://centro-chiesa.it/"}, {"@type": "ListItem", "position": 2, "name": "La Messa ambrosiana", "item": "https://centro-chiesa.it/messa.html"}]}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "La Messa – Pane e Parola", "url": "https://centro-chiesa.it/messa.html", "description": "Il Rito della Messa dal Messale Romano e dal Messale Ambrosiano: da seguire come fedele, celebrante, diacono, lettore, ministrante o voce guida, con le parti del giorno e le spiegazioni di ogni momento.", "inLanguage": "it-IT", "isPartOf": {"@type": "WebSite", "name": "Pane e Parola", "url": "https://centro-chiesa.it/"}, "breadcrumb": {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://centro-chiesa.it/"}, {"@type": "ListItem", "position": 2, "name": "La Messa", "item": "https://centro-chiesa.it/messa.html"}]}}</script>
     <!-- /SEO -->
     <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
     <link rel="manifest" href="manifest.webmanifest">
@@ -65,9 +65,9 @@
     <section class="church-hero page-hero">
         <div class="container">
             <div class="church-hero-content">
-                <p class="eyebrow">Messale Ambrosiano</p>
-                <h1 data-lang-key="mass_title" class="page-title">La Messa ambrosiana</h1>
-                <p data-lang-key="mass_subtitle">Il Rito della Messa dal Messale Ambrosiano, da seguire dal punto di vista di chi partecipa: fedele, celebrante, diacono, lettore, ministranti o voce guida. Oppure per capirla, momento per momento.</p>
+                <p class="eyebrow" id="mass-eyebrow">Messale Romano</p>
+                <h1 class="page-title" id="mass-title">La Messa</h1>
+                <p data-lang-key="mass_subtitle">Il Rito della Messa dal Messale Romano o dal Messale Ambrosiano, con le parti del giorno al loro posto, da seguire dal punto di vista di chi partecipa: fedele, celebrante, diacono, lettore, ministranti o voce guida. Oppure per capirla, momento per momento.</p>
             </div>
         </div>
     </section>
@@ -80,6 +80,10 @@
                 <input id="date-input" type="date" class="day-date">
                 <button type="button" class="btn btn-secondary" id="day-next" aria-label="Giorno successivo">→</button>
                 <button type="button" class="btn btn-secondary" id="day-today">Oggi</button>
+            </div>
+            <div class="segmented day-rite" id="mass-rite" role="group" aria-label="Rito">
+                <button type="button" data-rite="roman">Rito romano</button>
+                <button type="button" data-rite="ambrosian">Rito ambrosiano</button>
             </div>
 
             <div id="mass-summary" aria-live="polite"></div>
