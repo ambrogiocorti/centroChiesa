@@ -59,16 +59,23 @@
   },
   {
    "titolo": "Dopo la comunione",
-   "testo": "Ricevi la nostra riconoscenza, o Padre, che ci hai voluto commensali al tuo convito di grazia, e lo Spirito Santo, che accese nel grembo inviolato della Vergine la vita umana del tuo Unigenito, ci raduni e ci inserisca nel corpo vivo della tua Chiesa. Per Cristo nostro Signore. Amen\n\n———————————————————————————————————————————————————\n\nLITURGIA VIGILIARE VESPERTINA del Battesimo del Signore"
-  },
+   "testo": "Ricevi la nostra riconoscenza, o Padre, che ci hai voluto commensali al tuo convito di grazia, e lo Spirito Santo, che accese nel grembo inviolato della Vergine la vita umana del tuo Unigenito, ci raduni e ci inserisca nel corpo vivo della tua Chiesa. Per Cristo nostro Signore. Amen\n\n———————————————————————————————————————————————————"
+  }
+ ],
+ "altre_messe": [
   {
-   "titolo": "Vangelo della risurrezione",
-   "rif": "Mc 16, 9-16",
-   "testo": "Annuncio della Risurrezione del Signore Nostro Gesù Cristo secondo Marco\n\nRisorto al mattino, il primo giorno dopo il sabato, il Signore Gesù apparve prima a Maria di Màgdala, dalla quale aveva scacciato sette demòni. Questa andò ad annunciarlo a quanti erano stati con lui ed erano in lutto e in pianto. Ma essi, udito che era vivo e che era stato visto da lei, non credettero. Dopo questo, apparve sotto altro aspetto a due di loro, mentre erano in cammino verso la campagna. Anch’essi ritornarono ad annunciarlo agli altri; ma non credettero neppure a loro. Alla fine apparve anche agli Undici, mentre erano a tavola, e li rimproverò per la loro incredulità e durezza di cuore, perché non avevano creduto a quelli che lo avevano visto risorto. E disse loro: «Andate in tutto il mondo e proclamate il Vangelo a ogni creatura. Chi crederà e sarà battezzato sarà salvato, ma chi non crederà sarà condannato»."
-  },
-  {
-   "titolo": "Orazione",
-   "testo": "Dio onnipotente, dona di assaporare le gioie della vita eterna a quanti celebrano con fede pura e con cuore devoto il mistero della Pasqua di Cristo, tuo Figlio, nostro Signore e nostro Dio, che vive e regna con te, nell’unità dello Spirito Santo, per tutti i secoli dei secoli. Amen\n\nSeguono le letture della liturgia domenicale"
+   "titolo": "LITURGIA VIGILIARE VESPERTINA del Battesimo del Signore",
+   "sezioni": [
+    {
+     "titolo": "Vangelo della risurrezione",
+     "rif": "Mc 16, 9-16",
+     "testo": "Annuncio della Risurrezione del Signore Nostro Gesù Cristo secondo Marco\n\nRisorto al mattino, il primo giorno dopo il sabato, il Signore Gesù apparve prima a Maria di Màgdala, dalla quale aveva scacciato sette demòni. Questa andò ad annunciarlo a quanti erano stati con lui ed erano in lutto e in pianto. Ma essi, udito che era vivo e che era stato visto da lei, non credettero. Dopo questo, apparve sotto altro aspetto a due di loro, mentre erano in cammino verso la campagna. Anch’essi ritornarono ad annunciarlo agli altri; ma non credettero neppure a loro. Alla fine apparve anche agli Undici, mentre erano a tavola, e li rimproverò per la loro incredulità e durezza di cuore, perché non avevano creduto a quelli che lo avevano visto risorto. E disse loro: «Andate in tutto il mondo e proclamate il Vangelo a ogni creatura. Chi crederà e sarà battezzato sarà salvato, ma chi non crederà sarà condannato»."
+    },
+    {
+     "titolo": "Orazione",
+     "testo": "Dio onnipotente, dona di assaporare le gioie della vita eterna a quanti celebrano con fede pura e con cuore devoto il mistero della Pasqua di Cristo, tuo Figlio, nostro Signore e nostro Dio, che vive e regna con te, nell’unità dello Spirito Santo, per tutti i secoli dei secoli. Amen\n\nSeguono le letture della liturgia domenicale"
+    }
+   ]
   }
  ],
  "fonte": "Chiesa di Milano – Letture rito ambrosiano (chiesadimilano.it)",

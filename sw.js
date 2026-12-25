@@ -11,7 +11,7 @@
    - una pagina mai vista e senza rete: offline.html.
    La pagina chiede (messaggio "prefetch") di preparare i prossimi giorni di liturgia.
    Cambiare VERSION a ogni modifica importante di HTML/CSS/JS. */
-var VERSION = 'cc-v11';
+var VERSION = 'cc-v12';
 var DATA = 'cc-data';
 var IMG = 'cc-img';
 var IMG_MAX = 60;

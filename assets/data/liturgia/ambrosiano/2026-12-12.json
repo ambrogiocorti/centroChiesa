@@ -59,16 +59,23 @@
   },
   {
    "titolo": "Dopo la comunione",
-   "testo": "A noi, radunàti nella tua casa, dona, o Dio, la tua misericordia perché degnamente ci prepariamo a celebrare la festa della nostra redenzione.\n\nPer Cristo nostro Signore. Amen\n\n———————————————————————————————————————————————————-\n\nLITURGIA VIGILIARE VESPERTINA della V domenica di Avvento"
-  },
+   "testo": "A noi, radunàti nella tua casa, dona, o Dio, la tua misericordia perché degnamente ci prepariamo a celebrare la festa della nostra redenzione.\n\nPer Cristo nostro Signore. Amen\n\n———————————————————————————————————————————————————-"
+  }
+ ],
+ "altre_messe": [
   {
-   "titolo": "Vangelo della risurrezione",
-   "rif": "Gv 21, 1-14",
-   "testo": "Annuncio della Risurrezione del Signore Nostro Gesù Cristo secondo Giovanni\n\nDopo questi fatti, il Signore Gesù si manifestò di nuovo ai discepoli sul mare di Tiberìade. E si manifestò così: si trovavano insieme Simon Pietro, Tommaso detto Dìdimo, Natanaele di Cana di Galilea, i figli di Zebedeo e altri due discepoli. Disse loro Simon Pietro: «Io vado a pescare». Gli dissero: «Veniamo anche noi con te». Allora uscirono e salirono sulla barca; ma quella notte non presero nulla. Quando già era l’alba, Gesù stette sulla riva, ma i discepoli non si erano accorti che era Gesù. Gesù disse loro: «Figlioli, non avete nulla da mangiare?». Gli risposero: «No». Allora egli disse loro: «Gettate la rete dalla parte destra della barca e troverete». La gettarono e non riuscivano più a tirarla su per la grande quantità di pesci. Allora quel discepolo che Gesù amava disse a Pietro: «È il Signore!». Simon Pietro, appena udì che era il Signore, si strinse la veste attorno ai fianchi, perché era svestito, e si gettò in mare. Gli altri discepoli invece vennero con la barca, trascinando la rete piena di pesci: non erano infatti lontani da terra se non un centinaio di metri. Appena scesi a terra, videro un fuoco di brace con del pesce sopra, e del pane. Disse loro Gesù: «Portate un po’ del pesce che avete preso ora». Allora Simon Pietro salì nella barca e trasse a terra la rete piena di centocinquantatré grossi pesci. E benché fossero tanti, la rete non si squarciò. Gesù disse loro: «Venite a mangiare». E nessuno dei discepoli osava domandargli: «Chi sei?», perché sapevano bene che era il Signore. Gesù si avvicinò, prese il pane e lo diede loro, e così pure il pesce. Era la terza volta che Gesù si manifestava ai discepoli, dopo essere risorto dai morti."
-  },
-  {
-   "titolo": "Orazione",
-   "testo": "Donaci, o Padre, un animo lieto, e il mistero pasquale, celebrato con gioia, ci protegga sempre e ci salvi.\n\nPer Gesù Cristo, tuo Figlio, nostro Signore e nostro Dio, che vive e regna con te, nell’unità dello Spirito Santo, per tutti i secoli dei secoli. Amen\n\nSeguono le letture della liturgia domenicale"
+   "titolo": "LITURGIA VIGILIARE VESPERTINA della V domenica di Avvento",
+   "sezioni": [
+    {
+     "titolo": "Vangelo della risurrezione",
+     "rif": "Gv 21, 1-14",
+     "testo": "Annuncio della Risurrezione del Signore Nostro Gesù Cristo secondo Giovanni\n\nDopo questi fatti, il Signore Gesù si manifestò di nuovo ai discepoli sul mare di Tiberìade. E si manifestò così: si trovavano insieme Simon Pietro, Tommaso detto Dìdimo, Natanaele di Cana di Galilea, i figli di Zebedeo e altri due discepoli. Disse loro Simon Pietro: «Io vado a pescare». Gli dissero: «Veniamo anche noi con te». Allora uscirono e salirono sulla barca; ma quella notte non presero nulla. Quando già era l’alba, Gesù stette sulla riva, ma i discepoli non si erano accorti che era Gesù. Gesù disse loro: «Figlioli, non avete nulla da mangiare?». Gli risposero: «No». Allora egli disse loro: «Gettate la rete dalla parte destra della barca e troverete». La gettarono e non riuscivano più a tirarla su per la grande quantità di pesci. Allora quel discepolo che Gesù amava disse a Pietro: «È il Signore!». Simon Pietro, appena udì che era il Signore, si strinse la veste attorno ai fianchi, perché era svestito, e si gettò in mare. Gli altri discepoli invece vennero con la barca, trascinando la rete piena di pesci: non erano infatti lontani da terra se non un centinaio di metri. Appena scesi a terra, videro un fuoco di brace con del pesce sopra, e del pane. Disse loro Gesù: «Portate un po’ del pesce che avete preso ora». Allora Simon Pietro salì nella barca e trasse a terra la rete piena di centocinquantatré grossi pesci. E benché fossero tanti, la rete non si squarciò. Gesù disse loro: «Venite a mangiare». E nessuno dei discepoli osava domandargli: «Chi sei?», perché sapevano bene che era il Signore. Gesù si avvicinò, prese il pane e lo diede loro, e così pure il pesce. Era la terza volta che Gesù si manifestava ai discepoli, dopo essere risorto dai morti."
+    },
+    {
+     "titolo": "Orazione",
+     "testo": "Donaci, o Padre, un animo lieto, e il mistero pasquale, celebrato con gioia, ci protegga sempre e ci salvi.\n\nPer Gesù Cristo, tuo Figlio, nostro Signore e nostro Dio, che vive e regna con te, nell’unità dello Spirito Santo, per tutti i secoli dei secoli. Amen\n\nSeguono le letture della liturgia domenicale"
+    }
+   ]
   }
  ],
  "fonte": "Chiesa di Milano – Letture rito ambrosiano (chiesadimilano.it)",

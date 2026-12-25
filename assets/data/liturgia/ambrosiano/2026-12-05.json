@@ -59,16 +59,23 @@
   },
   {
    "titolo": "Dopo la comunione",
-   "testo": "Custodisci, o Dio, da ogni insidia del tempo presente la tua Chiesa che ha partecipato alla mensa di Cristo e conservala a te fedele perché sia invitata al banchetto delle nozze eterne dell’Agnello, che vive e regna nei secoli dei secoli. Amen\n\n———————————————————————————————————————————————————\n\nLITURGIA VIGILIARE VESPERTINA della IV domenica di Avvento"
-  },
+   "testo": "Custodisci, o Dio, da ogni insidia del tempo presente la tua Chiesa che ha partecipato alla mensa di Cristo e conservala a te fedele perché sia invitata al banchetto delle nozze eterne dell’Agnello, che vive e regna nei secoli dei secoli. Amen\n\n———————————————————————————————————————————————————"
+  }
+ ],
+ "altre_messe": [
   {
-   "titolo": "Vangelo della risurrezione",
-   "rif": "Mt 28, 8-10",
-   "testo": "Annuncio della Risurrezione del Signore Nostro Gesù Cristo secondo Matteo\n\nAbbandonato in fretta il sepolcro con timore e gioia grande, le donne corsero a dare l’annuncio ai suoi discepoli. Ed ecco, il Signore Gesù venne loro incontro e disse: «Salute a voi!». Ed esse si avvicinarono, gli abbracciarono i piedi e lo adorarono. Allora Gesù disse loro: «Non temete; andate ad annunciare ai miei fratelli che vadano in Galilea: là mi vedranno»."
-  },
-  {
-   "titolo": "Orazione",
-   "testo": "Gesù, nostro Salvatore, che, superata vittoriosamente la passione, sei tornato ai tuoi discepoli con potenza più manifesta, concedi a noi, che celebriamo il mistero della tua gloria, di camminare sempre nella gioia della tua presenza, o Figlio di Dio, o nostro fratello, che vivi e regni con il Padre, nell’unità dello Spirito Santo, per tutti i secoli dei secoli. Amen\n\nSeguono le letture della liturgia domenicale"
+   "titolo": "LITURGIA VIGILIARE VESPERTINA della IV domenica di Avvento",
+   "sezioni": [
+    {
+     "titolo": "Vangelo della risurrezione",
+     "rif": "Mt 28, 8-10",
+     "testo": "Annuncio della Risurrezione del Signore Nostro Gesù Cristo secondo Matteo\n\nAbbandonato in fretta il sepolcro con timore e gioia grande, le donne corsero a dare l’annuncio ai suoi discepoli. Ed ecco, il Signore Gesù venne loro incontro e disse: «Salute a voi!». Ed esse si avvicinarono, gli abbracciarono i piedi e lo adorarono. Allora Gesù disse loro: «Non temete; andate ad annunciare ai miei fratelli che vadano in Galilea: là mi vedranno»."
+    },
+    {
+     "titolo": "Orazione",
+     "testo": "Gesù, nostro Salvatore, che, superata vittoriosamente la passione, sei tornato ai tuoi discepoli con potenza più manifesta, concedi a noi, che celebriamo il mistero della tua gloria, di camminare sempre nella gioia della tua presenza, o Figlio di Dio, o nostro fratello, che vivi e regni con il Padre, nell’unità dello Spirito Santo, per tutti i secoli dei secoli. Amen\n\nSeguono le letture della liturgia domenicale"
+    }
+   ]
   }
  ],
  "fonte": "Chiesa di Milano – Letture rito ambrosiano (chiesadimilano.it)",

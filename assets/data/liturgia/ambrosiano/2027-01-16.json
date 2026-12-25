@@ -59,16 +59,23 @@
   },
   {
    "titolo": "Dopo la comunione",
-   "testo": "O Dio fedele, che non ti stanchi di rianimarci con i divini misteri, non lasciarci mancare mai il dono del tuo provvido aiuto.\n\nPer Cristo nostro Signore. Amen\n\n———————————————————————————————————————————————————\n\nLITURGIA VIGILIARE VESPERTINA della II domenica dopo l’Epifania"
-  },
+   "testo": "O Dio fedele, che non ti stanchi di rianimarci con i divini misteri, non lasciarci mancare mai il dono del tuo provvido aiuto.\n\nPer Cristo nostro Signore. Amen\n\n———————————————————————————————————————————————————"
+  }
+ ],
+ "altre_messe": [
   {
-   "titolo": "Vangelo della risurrezione",
-   "rif": "Lc 24, 1-8",
-   "testo": "Annuncio della Risurrezione del Signore Nostro Gesù Cristo secondo Luca\n\nIl primo giorno della settimana, al mattino presto le donne si recarono al sepolcro, portando con sé gli aromi che avevano preparato. Trovarono che la pietra era stata rimossa dal sepolcro e, entrate, non trovarono il corpo del Signore Gesù. Mentre si domandavano che senso avesse tutto questo, ecco due uomini presentarsi a loro in abito sfolgorante. Le donne, impaurite, tenevano il volto chinato a terra, ma quelli dissero loro: «Perché cercate tra i morti colui che è vivo? Non è qui, è risorto. Ricordatevi come vi parlò quando era ancora in Galilea e diceva: “Bisogna che il Figlio dell’uomo sia consegnato in mano ai peccatori, sia crocifisso e risorga il terzo giorno”». Ed esse si ricordarono delle sue parole."
-  },
-  {
-   "titolo": "Orazione",
-   "testo": "O Dio onnipotente ed eterno, che nella Pasqua del tuo Figlio hai offerto agli uomini il patto della riconciliazione e della pace, donaci di testimoniare nella vita il mistero che celebriamo nella fede.\n\nPer Gesù Cristo, tuo Figlio, nostro Signore e nostro Dio, che vive e regna con te, nell’unità dello Spirito Santo, per tutti i secoli dei secoli. Amen\n\nSeguono le letture della liturgia domenicale"
+   "titolo": "LITURGIA VIGILIARE VESPERTINA della II domenica dopo l’Epifania",
+   "sezioni": [
+    {
+     "titolo": "Vangelo della risurrezione",
+     "rif": "Lc 24, 1-8",
+     "testo": "Annuncio della Risurrezione del Signore Nostro Gesù Cristo secondo Luca\n\nIl primo giorno della settimana, al mattino presto le donne si recarono al sepolcro, portando con sé gli aromi che avevano preparato. Trovarono che la pietra era stata rimossa dal sepolcro e, entrate, non trovarono il corpo del Signore Gesù. Mentre si domandavano che senso avesse tutto questo, ecco due uomini presentarsi a loro in abito sfolgorante. Le donne, impaurite, tenevano il volto chinato a terra, ma quelli dissero loro: «Perché cercate tra i morti colui che è vivo? Non è qui, è risorto. Ricordatevi come vi parlò quando era ancora in Galilea e diceva: “Bisogna che il Figlio dell’uomo sia consegnato in mano ai peccatori, sia crocifisso e risorga il terzo giorno”». Ed esse si ricordarono delle sue parole."
+    },
+    {
+     "titolo": "Orazione",
+     "testo": "O Dio onnipotente ed eterno, che nella Pasqua del tuo Figlio hai offerto agli uomini il patto della riconciliazione e della pace, donaci di testimoniare nella vita il mistero che celebriamo nella fede.\n\nPer Gesù Cristo, tuo Figlio, nostro Signore e nostro Dio, che vive e regna con te, nell’unità dello Spirito Santo, per tutti i secoli dei secoli. Amen\n\nSeguono le letture della liturgia domenicale"
+    }
+   ]
   }
  ],
  "fonte": "Chiesa di Milano – Letture rito ambrosiano (chiesadimilano.it)",
