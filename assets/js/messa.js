@@ -114,7 +114,7 @@
         if (dE > 42 && dE < 49) return W + ' della VII settimana di Pasqua';
         if (dE > 49 && dE < 56) return 'Settimana dopo Pentecoste';
         if (d.getMonth() === 11 && d.getDate() >= 29) return wd === 0 ? 'Domenica nell’Ottava del Natale del Signore' : ['V', 'VI', 'VII'][d.getDate() - 29] + ' giorno dell’Ottava del Natale del Signore';
-        if (c.celebration && !/aliturgico/.test(c.celebration)) return c.celebration;
+        if (c.celebration && !/aliturgico/.test(c.celebration)) return c.celebration.replace(/B\. V\. Maria/g, 'beata Vergine Maria');
         if (c.celebration) return '';
         var sun = null, sunDate = null;
         for (var i = 1; i <= 6 && !sun; i++) {
