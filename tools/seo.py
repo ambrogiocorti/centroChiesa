@@ -20,7 +20,7 @@ IMAGE = BASE + 'assets/img/og-image.jpg'
 NAME = 'Pane e Parola'
 
 # Pagine con contenuto che dipende dall'indirizzo: canonical sulla pagina generica, fuori dalla sitemap
-NOINDEX = {'offline.html'}  # pagina mostrata solo senza connessione
+NOINDEX = {'offline.html', '404.html'}  # pagine mostrate solo senza connessione o a un indirizzo sbagliato
 DYNAMIC = {'capitolo.html', 'dettaglio-chiesa.html', 'lezione-catechismo.html', 'introduzione.html'}
 # Priorità nella sitemap
 PRIORITY = {'index.html': '1.0', 'giorno.html': '0.9', 'ore.html': '0.9', 'messa.html': '0.8', 'bibbia.html': '0.9', 'preghiere.html': '0.8',

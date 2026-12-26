@@ -115,6 +115,14 @@ def parse_messa(html):
             sec['rif'] = re.sub(r'^(\d?[A-Za-z]+)', r'\1 ', rif) if rif else sec['rif']
         text = to_text(content).strip()
         text = re.sub(r'^[\s.]+', '', text)
+        # A volte la pagina non ha il link al riferimento, che resta in testo semplice:
+        # «Dal libro del profeta Isaìa / Is 55,1-11 / testo»
+        if 'rif' not in sec and sec['titolo'] in ('Prima Lettura', 'Seconda Lettura', 'Vangelo'):
+            m = re.match(r'(D[^\n]{5,150})\n+(\d? ?[A-Z][a-z]{1,4} ?\d+,[\da-z.,;–-]+)\n+', text)
+            if m:
+                sec['intro'] = m.group(1).strip()
+                sec['rif'] = re.sub(r'^(\d?) ?([A-Za-z]+) ?', r'\1\2 ', m.group(2))
+                text = text[m.end():]
         sec['testo'] = text
         if not sec['titolo']:
             sec['rubrica'] = True  # indicazione come "Si dice il Credo."

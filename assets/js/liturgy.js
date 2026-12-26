@@ -74,8 +74,45 @@
             1225: ['Natale del Signore', 'white', 'Solennità'],
             1226: ['Santo Stefano, primo martire', 'red', 'Festa'],
             1227: ['San Giovanni, apostolo ed evangelista', 'white', 'Festa'],
-            1228: ['Santi Innocenti, martiri', 'red', 'Festa']
+            1228: ['Santi Innocenti, martiri', 'red', 'Festa'],
+            // Feste del calendario romano generale e del proprio d'Italia
+            125: ['Conversione di San Paolo, apostolo', 'white', 'Festa'],
+            214: ['Santi Cirillo, monaco, e Metodio, vescovo, patroni d\'Europa', 'white', 'Festa'],
+            222: ['Cattedra di San Pietro, apostolo', 'white', 'Festa'],
+            425: ['San Marco, evangelista', 'red', 'Festa'],
+            429: ['Santa Caterina da Siena, vergine e dottore della Chiesa, patrona d\'Italia e d\'Europa', 'white', 'Festa'],
+            503: ['Santi Filippo e Giacomo, apostoli', 'red', 'Festa'],
+            514: ['San Mattia, apostolo', 'red', 'Festa'],
+            531: ['Visitazione della B. V. Maria', 'white', 'Festa'],
+            703: ['San Tommaso, apostolo', 'red', 'Festa'],
+            711: ['San Benedetto, abate, patrono d\'Europa', 'white', 'Festa'],
+            722: ['Santa Maria Maddalena', 'white', 'Festa'],
+            723: ['Santa Brigida, religiosa, patrona d\'Europa', 'white', 'Festa'],
+            725: ['San Giacomo, apostolo', 'red', 'Festa'],
+            809: ['Santa Teresa Benedetta della Croce, vergine e martire, patrona d\'Europa', 'red', 'Festa'],
+            810: ['San Lorenzo, diacono e martire', 'red', 'Festa'],
+            824: ['San Bartolomeo, apostolo', 'red', 'Festa'],
+            908: ['Natività della B. V. Maria', 'white', 'Festa'],
+            921: ['San Matteo, apostolo ed evangelista', 'red', 'Festa'],
+            929: ['Santi Michele, Gabriele e Raffaele, arcangeli', 'white', 'Festa'],
+            1018: ['San Luca, evangelista', 'red', 'Festa'],
+            1028: ['Santi Simone e Giuda, apostoli', 'red', 'Festa'],
+            1109: ['Dedicazione della Basilica Lateranense', 'white', 'Festa'],
+            1130: ['Sant\'Andrea, apostolo', 'red', 'Festa']
         };
+        // San Giuseppe e l'Annunciazione si spostano quando cadono di domenica, nella Settimana Santa
+        // o nell'Ottava di Pasqua (Norme per l'ordinamento dell'anno liturgico, n. 5 e 60)
+        var joseph = d(y, 3, 19), annunciation = d(y, 3, 25);
+        if (joseph >= palm && joseph < E) joseph = add(palm, -1);
+        else if (joseph.getUTCDay() === 0) joseph = add(joseph, 1);
+        if (annunciation >= palm && annunciation <= add(E, 7)) annunciation = add(E, 8);
+        else if (annunciation.getUTCDay() === 0) annunciation = add(annunciation, 1);
+        var moved = { 319: joseph, 325: annunciation };
+        [319, 325].forEach(function (k) {
+            var feast = fixed[k];
+            delete fixed[k];
+            if (same(date, moved[k])) fixed[md] = feast;
+        });
 
         // Triduo e Settimana Santa
         if (same(date, holyThu)) return r('Triduo pasquale', 'white', 'Giovedì Santo – Messa nella Cena del Signore');
@@ -131,8 +168,11 @@
         var f = fixed[md];
         if (f) {
             var strong = f[2] === 'Solennità' || f[2] === 'Commemorazione';
-            var protectedSeason = (season === 'Avvento' || season === 'Quaresima' || season === 'Tempo di Pasqua') && isSunday;
-            if ((strong && !protectedSeason) || (!strong && !isSunday)) {
+            // Le feste del Signore prevalgono sulle domeniche del Tempo ordinario; in Italia l'Immacolata resta l'8 dicembre
+            var ofTheLord = [202, 806, 914, 1109].indexOf(md) !== -1 && season === 'Tempo ordinario';
+            var protectedSeason = (season === 'Avvento' || season === 'Quaresima' || season === 'Tempo di Pasqua') && isSunday && md !== 1208;
+            var inOctave = date > E && date < add(E, 7) || date > palm && date < E;
+            if (!inOctave && ((strong && !protectedSeason) || (!strong && (!isSunday || ofTheLord)))) {
                 return r(season, f[1], f[0], f[2]);
             }
         }

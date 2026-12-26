@@ -48,6 +48,8 @@ NOMI_ROMANO = {
     'compieta-dopo-i-primi-vespri': 'Compieta (dopo i Primi Vespri)',
     'compieta-dopo-i-secondi-vespri': 'Compieta',
 }
+# Un giorno con meno ore di così è incompleto
+ORE_ATTESE = {'romano': 6, 'ambrosiano': 5}
 ID_AMBROSIANO = {'UDL': 'ufficio-delle-letture', 'LODI': 'lodi-mattutine', 'ORAMEDIA': 'ora-media',
                  'VESPR0': 'vespri', 'VESPRI': 'vespri', 'COMPIETA': 'compieta'}
 
@@ -283,6 +285,14 @@ def salva(rito, data):
         json.dump(data, f, ensure_ascii=False, separators=(',', ':'))
 
 
+def ore_salvate(path):
+    """Quante ore ci sono nel file del giorno (0 se il file manca)."""
+    if not os.path.exists(path):
+        return 0
+    with open(path, encoding='utf-8') as f:
+        return len(json.load(f)['ore'])
+
+
 def aggiorna_indice(rito):
     d = os.path.join(OUT, rito)
     if not os.path.isdir(d):
@@ -317,7 +327,11 @@ def main():
         for n in range(days):
             g = (start + dt.timedelta(days=n)).isoformat()
             path = os.path.join(OUT, rito, g + '.json')
-            if os.path.exists(path) and not forza:
+            vecchie = ore_salvate(path)
+            # Le fonti a volte pubblicano prima solo una parte delle ore, o le correggono:
+            # si riscaricano i giorni incompleti e i prossimi tre giorni.
+            vicino = 0 <= (dt.date.fromisoformat(g) - dt.date.today()).days <= 3
+            if vecchie >= ORE_ATTESE[rito] and not vicino and not forza:
                 continue
             try:
                 if rito == 'romano':
@@ -327,6 +341,9 @@ def main():
                         print(rito, g, 'non ancora pubblicato')
                         continue
                     data = ambrosiano(g, cal[g])
+                if len(data['ore']) < vecchie:
+                    print(rito, g, 'la fonte ha meno ore di quelle salvate: non sovrascritto')
+                    continue
                 salva(rito, data)
                 print(rito, g, data['titolo'][:60], '·', len(data['ore']), 'ore')
             except Exception as e:  # noqa: BLE001
