@@ -244,6 +244,7 @@ window.CC_EN_PAGES = {
   "Preghiere – Pane e Parola": "Prayers – Pane e Parola",
   "Privacy – Pane e Parola": "Privacy – Pane e Parola",
   "Usa senza Internet – Pane e Parola": "Use without Internet – Pane e Parola",
+  "Pagina non trovata – Pane e Parola": "Page not found – Pane e Parola",
   "Sei offline – Pane e Parola": "You are offline – Pane e Parola",
   "Scheda – Pane e Parola": "Page – Pane e Parola",
   "Struttura della Chiesa – Pane e Parola": "Structure of the Church – Pane e Parola",

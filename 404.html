@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <!-- GitHub Pages mostra questa pagina a qualsiasi indirizzo sbagliato, anche dentro cartelle: gli indirizzi partono dalla radice -->
+    <base href="/">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pagina non trovata – Pane e Parola</title>
+    <meta name="description" content="La pagina cercata non esiste o è stata spostata.">
+    <meta name="robots" content="noindex">
+    <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+    <link rel="manifest" href="manifest.webmanifest">
+    <link rel="apple-touch-icon" href="assets/img/icon-192.png">
+
+    <!-- Caratteri (ospitati sul sito) -->
+    <link rel="preload" href="assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="assets/fonts/fonts.css">
+
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+    <!-- HEADER -->
+    <header>
+        <div class="header-container">
+            <div class="logo">
+                <a href="index.html" aria-label="Home page">
+                    <img src="assets/img/logo.svg" alt="">
+                    <span class="logo-text">Pane e Parola</span>
+                </a>
+            </div>
+
+            <nav>
+                <ul>
+                    <li id="bible-menu-container"><a href="bibbia.html" data-lang-key="nav_bible">Bibbia</a></li>
+                    <li><a href="giorno.html" data-lang-key="nav_liturgy">Liturgia</a></li>
+                    <li><a href="preghiere.html" data-lang-key="nav_prayers">Preghiere</a></li>
+                    <li><a href="chiesa.html" data-lang-key="nav_faith">Fede</a></li>
+                </ul>
+            </nav>
+
+            <div class="header-controls">
+                <button id="lang-it" onclick="setLanguage('it')" class="control-btn" aria-label="Italiano">IT</button>
+                <button id="lang-en" onclick="setLanguage('en')" class="control-btn" aria-label="Inglese">EN</button>
+                <button id="theme-toggle" class="control-btn" aria-label="Cambia tema"></button>
+                <button class="menu-toggle" aria-label="Apri/chiudi menu">
+                    <span class="menu-icon-line"></span>
+                    <span class="menu-icon-line"></span>
+                    <span class="menu-icon-line"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="section page-section">
+            <div class="container prose offline-page offline-fallback">
+                <p class="offline-icon" aria-hidden="true">✝</p>
+                <h1 class="page-title" data-lang-key="page404_title">Pagina non trovata</h1>
+                <p class="lead" data-lang-key="page404_text">L'indirizzo potrebbe essere scritto male, oppure la pagina è stata spostata.</p>
+                <p data-lang-key="page404_hint">Puoi ripartire da qui:</p>
+                <ul class="offline-links">
+                    <li><a href="index.html" data-lang-key="nav_home">Home</a></li>
+                    <li><a href="giorno.html" data-lang-key="nav_today_long">Oggi nella liturgia</a></li>
+                    <li><a href="bibbia.html" data-lang-key="nav_bible">Bibbia</a></li>
+                    <li><a href="preghiere.html" data-lang-key="nav_prayers">Preghiere</a></li>
+                    <li><a href="cerca.html" data-lang-key="search_eyebrow">Cerca</a></li>
+                </ul>
+            </div>
+        </section>
+    </main>
+
+    <footer></footer>
+
+    <script src="assets/js/main.js"></script>
+    <script>
+        // Con <base href="/"> il link "Vai al contenuto" porterebbe alla home: resta su questo indirizzo
+        (function () { var s = document.querySelector(".skip-link"); if (s) s.href = location.pathname + location.search + s.getAttribute("href"); })();
+    </script>
+    <script src="assets/js/bible-menu.js"></script>
+    <script src="assets/js/lang-pages-en.js"></script>
+    <script src="assets/js/lang.js"></script>
+    <script src="assets/js/theme.js"></script>
+</body>
+</html>

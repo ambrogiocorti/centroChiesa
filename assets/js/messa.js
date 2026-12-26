@@ -109,9 +109,9 @@
         if (EASTER[dE]) return EASTER[dE];
         if (dE > -7 && dE < -3) return W + ' della settimana Autentica';
         if (dE > 0 && dE < 6) return W + ' in Albis Messa nel giorno';
-        if (dE > 7 && dE < 14) return W + ' della II settimana di Pasqua';
+        if (dE > 7 && dE < 14 && !c.celebration) return W + ' della II settimana di Pasqua';
         if (dE === 40 || dE === 41) return W + ' dopo l’Ascensione';
-        if (dE > 42 && dE < 49) return W + ' della VII settimana di Pasqua';
+        if (dE > 42 && dE < 49 && !c.celebration) return W + ' della VII settimana di Pasqua';
         if (dE > 49 && dE < 56) return 'Settimana dopo Pentecoste';
         if (d.getMonth() === 11 && d.getDate() >= 29) return wd === 0 ? 'Domenica nell’Ottava del Natale del Signore' : ['V', 'VI', 'VII'][d.getDate() - 29] + ' giorno dell’Ottava del Natale del Signore';
         if (c.celebration && !/aliturgico/.test(c.celebration)) return c.celebration.replace(/B\. V\. Maria/g, 'beata Vergine Maria');
@@ -257,6 +257,9 @@
             pool = pool.filter(function (e) { return e.gruppo === 'Tempo di Natale' && nt(e.titolo) === w; });
             targets = [GIORNI[d.getDay()]];
         }
+        // Una solennità spostata a un altro giorno (es. San Giuseppe) conserva il suo formulario
+        var cal = L.forDate(day, 'ambrosian');
+        var moved = !title && cal.rank === 'Solennità' && cal.celebration ? nt(T.split(',')[0]) : '';
         var best = null, bestScore = 0;
         var SEASON = ['avvento', 'natale', 'epifania', 'quaresima', 'autentica', 'pasqua', 'albis', 'ascensione', 'pentecoste', 'martirio', 'dedicazione'];
         var lead = function (t) { var w = nt(t).split(' ')[0]; return /^[ivx]+$/.test(w) ? w : null; };
@@ -271,7 +274,7 @@
                 sc = Math.max(sc, v);
             });
             if (e.data === md) sc += e.sez === 'tempo' ? 0.8 : 0.35;
-            else if (e.data) sc -= 0.4;
+            else if (e.data && !(moved && nt(e.titolo).indexOf(moved) === 0)) sc -= 0.4;
             if (!e.sotto || /nel giorno/i.test(e.sotto)) sc += 0.02;
             if (/vigili|vigilia/i.test(e.sotto || '') && !/vigil/.test(Tn)) sc -= 0.1;
             if (/indicazioni/.test(e.sotto || '')) sc -= 0.5;
