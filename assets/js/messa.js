@@ -113,6 +113,7 @@
         if (dE === 40 || dE === 41) return W + ' dopo l’Ascensione';
         if (dE > 42 && dE < 49) return W + ' della VII settimana di Pasqua';
         if (dE > 49 && dE < 56) return 'Settimana dopo Pentecoste';
+        if (d.getMonth() === 11 && d.getDate() >= 29) return wd === 0 ? 'Domenica nell’Ottava del Natale del Signore' : ['V', 'VI', 'VII'][d.getDate() - 29] + ' giorno dell’Ottava del Natale del Signore';
         if (c.celebration && !/aliturgico/.test(c.celebration)) return c.celebration;
         if (c.celebration) return '';
         var sun = null, sunDate = null;
@@ -209,7 +210,7 @@
         var d = new Date(day + 'T12:00:00'), md = d.getDate() + ' ' + MESI[d.getMonth()];
         var T = title ? romanClean(title) : computedTitleRoman(day), Tn = nt(T);
         var targets = [T];
-        if (title && /[–-]/.test(title)) title.split(/\s+[–-]\s+/).forEach(function (p) { var c = romanClean(p); if (c && c.length > 6 && targets.indexOf(c) === -1) targets.push(c); });
+        if (title && /[–-]/.test(title)) title.split(/\s+[–-]\s+/).forEach(function (p) { var c = romanClean(p); if (c && c.length > 6 && !/^messa\b/i.test(c) && targets.indexOf(c) === -1) targets.push(c); });
         if (!title) { var cel = L.forDate(day, 'roman').celebration; if (cel && nt(cel) !== Tn) targets.push(cel); }
         var pool = indice.formulari.filter(function (e) { return e.sez === 'tempo' || e.sez === 'santi'; });
         var SEASON = ['avvento', 'natale', 'epifania', 'quaresima', 'ceneri', 'pasqua', 'ascensione', 'pentecoste', 'ordinario'];
@@ -309,17 +310,57 @@
     }
     function key(t) { var n = nt(t); return n === 'antifona' ? 'antifona d ingresso' : /^prefazio\b/.test(n) && RITE === 'roman' ? 'prefazio' : n; }
     function rank(t) { var R = C().rank, i = R.indexOf(key(t)); return i === -1 ? R.indexOf('*') : i; }
+    function partsText(parti) { return parti.filter(function (b) { return b.k === 'x'; }).map(function (b) { return b.t; }).join(' '); }
+    // Somiglianza fra due testi: coppie di parole consecutive in comune (le sole parole comuni sono troppo generiche)
+    function bigrams(t) { var w = nt((t || '').slice(0, 400)).split(' ').filter(Boolean), o = []; for (var i = 1; i < w.length; i++) o.push(w[i - 1] + ' ' + w[i]); return o; }
+    function textSim(a, b) {
+        var A = bigrams(a), B = bigrams(b);
+        if (!A.length || !B.length) return 0;
+        var inter = A.filter(function (x) { return B.indexOf(x) !== -1; }).length;
+        return (inter / A.length + inter / B.length) / 2;
+    }
+    // Più testi alternativi introdotti da una rubrica («prima dell’Epifania», «dopo l’Epifania»):
+    // si tiene quello letto oggi a Milano, oppure quello giusto per la data
+    function pickVariant(sec, dailyText, day) {
+        var groups = [], cur = null;
+        sec.parti.forEach(function (b) {
+            if (b.k === 'r' || !cur) { cur = { parti: [] }; groups.push(cur); }
+            cur.parti.push(b);
+        });
+        var withText = groups.filter(function (g) { return g.parti.some(function (b) { return b.k === 'x'; }) && g.parti[0].k === 'r'; });
+        if (withText.length < 2 || withText.length !== groups.filter(function (g) { return g.parti.some(function (b) { return b.k === 'x'; }); }).length) return;
+        var best = null, bs = 0;
+        if (dailyText) withText.forEach(function (g) { var v = textSim(dailyText, partsText(g.parti)); if (v > bs) { bs = v; best = g; } });
+        if (!best || bs < 0.5) {
+            var d = new Date(day + 'T12:00:00'), before = d.getMonth() === 0 && d.getDate() < 6;
+            best = withText.filter(function (g) { var r = nt(g.parti[0].t); return before ? /^prima dell epifania/.test(r) : /^dopo l epifania/.test(r); })[0];
+        }
+        if (best) sec.parti = groups.filter(function (g) { return withText.indexOf(g) === -1; }).reduce(function (a, g) { return a.concat(g.parti); }, []).concat(best.parti.slice(1));
+    }
     // Unisce il formulario del Messale con le letture del giorno (chiesadimilano.it)
     function mergeSections(fs, daily) {
         var mine = fs.sezioni.slice(), used = [];
-        if (!daily || !daily.sezioni) return mine;
+        if (!daily || !daily.sezioni) {
+            if (RITE === 'ambrosian') mine.forEach(function (x) { if (rank(x.titolo) !== C().rank.indexOf('*')) pickVariant(x, null, input.value); });
+            return mine;
+        }
         var res = daily.sezioni.map(function (d) {
             var k = key(d.titolo);
             var hit = mine.filter(function (x) { return used.indexOf(x) === -1 && key(x.titolo) === k; })[0];
-            if (hit) { used.push(hit); if (!hit.rif && d.rif) hit.rif = d.rif; return hit; }
+            if (hit) {
+                used.push(hit);
+                if (!hit.rif && d.rif) hit.rif = d.rif;
+                if (RITE === 'ambrosian' && d.testo && rank(d.titolo) !== C().rank.indexOf('*')) {
+                    pickVariant(hit, d.testo, input.value);
+                    // il Messale dice altro da ciò che si legge oggi (memoria, testo proprio): vale il testo del giorno
+                    if (textSim(d.testo, partsText(hit.parti)) < 0.35) return d;
+                }
+                return hit;
+            }
             // dal giorno teniamo letture e canti non presenti nel Messale; nel rito romano anche le orazioni che il formulario
             // non ha (chiesacattolica.it le prende dal Comune indicato)
-            return RITE === 'roman' || rank(d.titolo) === C().rank.indexOf('*') ? d : null;
+            // (una memoria ha spesso solo l’orazione propria: il resto lo dà il giorno)
+            return d;
         }).filter(Boolean);
         mine.forEach(function (x) {
             if (used.indexOf(x) !== -1) return;
@@ -681,11 +722,49 @@
             var g = formularioDelGiorno(day, proprio && proprio.titolo);
             if (g.main) { autoId = g.main.id; candidati.push(g.main); }
             candidati = candidati.concat(g.alt);
-            return loadForm(formId || autoId).catch(function () { return null; });
+            return loadForm(formId || autoId).catch(function () { return null; }).then(function (f) {
+                return formId ? f : checkByText(f, day);
+            });
         }).then(function (f) {
             if (formId && !f) formId = null;
             applyForm(f);
             renderSummary(day); render();
+        });
+    }
+    // Controllo sul testo: chiesadimilano.it a volte titola il giorno con la feria ma legge le orazioni di una memoria
+    // (o della Messa e non della processione). Se l’orazione d’inizio non coincide, si cerca il formulario che la contiene.
+    var OPEN = 'all inizio dell assemblea liturgica';
+    function formPrayer(f) {
+        var on = false, out = [];
+        (f ? f.blocchi : []).forEach(function (b) {
+            if (b.k === 'h' && !b.lv) on = nt(b.t) === OPEN;
+            else if (on && b.k === 'x') out.push(b.t);
+        });
+        return out;
+    }
+    function prayerSim(t, f) { return formPrayer(f).reduce(function (m, p) { return Math.max(m, textSim(t, p)); }, 0); }
+    function checkByText(f, day) {
+        if (RITE !== 'ambrosian' || !proprio || !proprio.sezioni) return Promise.resolve(f);
+        var ds = proprio.sezioni.filter(function (s) { return nt(s.titolo) === OPEN && s.testo; })[0];
+        if (!ds) return Promise.resolve(f);
+        if (f && prayerSim(ds.testo, f) >= 0.5) return Promise.resolve(f);
+        var d = new Date(day + 'T12:00:00');
+        var want = ['santi-' + MESI[d.getMonth()], 'comune'];
+        if (f && want.indexOf(f.meta.file) === -1) want.push(f.meta.file);
+        var ids = indice.formulari.filter(function (e) { return want.indexOf(e.file) !== -1; });
+        return Promise.all(ids.map(function (e) { return loadForm(e.id).catch(function () { return null; }); })).then(function (list) {
+            var best = null, bs = 0;
+            list.forEach(function (x) {
+                if (!x) return;
+                var v = prayerSim(ds.testo, x);
+                if (x.meta.data === d.getDate() + ' ' + MESI[d.getMonth()]) v += 0.05;
+                if (v > bs) { bs = v; best = x; }
+            });
+            if (!best || bs < 0.6) return f;
+            if (f && candidati.indexOf(f.meta) === -1) candidati.push(f.meta);
+            if (candidati.indexOf(best.meta) === -1) candidati.unshift(best.meta);
+            autoId = best.id;
+            return best;
         });
     }
     function pickForm(id) {

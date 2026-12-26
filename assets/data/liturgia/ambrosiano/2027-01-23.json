@@ -59,16 +59,23 @@
   },
   {
    "titolo": "Dopo la comunione",
-   "testo": "Con la forza e la gioia dell’alimento celeste, di cui ci hai paternamente nutrito alla tua mensa, fa’ crescere in noi, o Dio vivo e vero, l’opera della tua grazia; e concedi che questo pane di vita ci renda capaci di conseguire i beni eterni offerti alla nostra speranza.\n\nPer Cristo nostro Signore. Amen\n\n————————————————————————————————————————————————————–\n\nLITURGIA VIGILIARE VESPERTINA della III Domenica dopo l’Epifania"
-  },
+   "testo": "Con la forza e la gioia dell’alimento celeste, di cui ci hai paternamente nutrito alla tua mensa, fa’ crescere in noi, o Dio vivo e vero, l’opera della tua grazia; e concedi che questo pane di vita ci renda capaci di conseguire i beni eterni offerti alla nostra speranza.\n\nPer Cristo nostro Signore. Amen\n\n————————————————————————————————————————————————————–"
+  }
+ ],
+ "altre_messe": [
   {
-   "titolo": "Vangelo della risurrezione",
-   "rif": "Mc 16, 1-8a",
-   "testo": "Annuncio della Risurrezione del Signore Nostro Gesù Cristo secondo Marco\n\nPassato il sabato, Maria di Màgdala, Maria madre di Giacomo e Salome comprarono oli aromatici per andare a ungere il corpo del Signore Gesù. Di buon mattino, il primo giorno della settimana, vennero al sepolcro al levare del sole. Dicevano tra loro: «Chi ci farà rotolare via la pietra dall’ingresso del sepolcro?». Alzando lo sguardo, osservarono che la pietra era già stata fatta rotolare, benché fosse molto grande. Entrate nel sepolcro, videro un giovane, seduto sulla destra, vestito d’una veste bianca, ed ebbero paura. Ma egli disse loro: «Non abbiate paura! Voi cercate Gesù Nazareno, il crocifisso. È risorto, non è qui. Ecco il luogo dove l’avevano posto. Ma andate, dite ai suoi discepoli e a Pietro: “Egli vi precede in Galilea. Là lo vedrete, come vi ha detto”». Esse uscirono e fuggirono via dal sepolcro, perché erano piene di spavento e di stupore."
-  },
-  {
-   "titolo": "Orazione",
-   "testo": "Dio misericordioso, il mistero pasquale che celebriamo ricolmi dei suoi doni tutta la nostra vita. Per Gesù Cristo, tuo Figlio, nostro Signore e nostro Dio, che vive e regna con te, nell’unità dello Spirito Santo, per tutti i secoli dei secoli. Amen\n\nSeguono le letture della liturgia domenicale"
+   "titolo": "LITURGIA VIGILIARE VESPERTINA della III Domenica dopo l’Epifania",
+   "sezioni": [
+    {
+     "titolo": "Vangelo della risurrezione",
+     "rif": "Mc 16, 1-8a",
+     "testo": "Annuncio della Risurrezione del Signore Nostro Gesù Cristo secondo Marco\n\nPassato il sabato, Maria di Màgdala, Maria madre di Giacomo e Salome comprarono oli aromatici per andare a ungere il corpo del Signore Gesù. Di buon mattino, il primo giorno della settimana, vennero al sepolcro al levare del sole. Dicevano tra loro: «Chi ci farà rotolare via la pietra dall’ingresso del sepolcro?». Alzando lo sguardo, osservarono che la pietra era già stata fatta rotolare, benché fosse molto grande. Entrate nel sepolcro, videro un giovane, seduto sulla destra, vestito d’una veste bianca, ed ebbero paura. Ma egli disse loro: «Non abbiate paura! Voi cercate Gesù Nazareno, il crocifisso. È risorto, non è qui. Ecco il luogo dove l’avevano posto. Ma andate, dite ai suoi discepoli e a Pietro: “Egli vi precede in Galilea. Là lo vedrete, come vi ha detto”». Esse uscirono e fuggirono via dal sepolcro, perché erano piene di spavento e di stupore."
+    },
+    {
+     "titolo": "Orazione",
+     "testo": "Dio misericordioso, il mistero pasquale che celebriamo ricolmi dei suoi doni tutta la nostra vita. Per Gesù Cristo, tuo Figlio, nostro Signore e nostro Dio, che vive e regna con te, nell’unità dello Spirito Santo, per tutti i secoli dei secoli. Amen\n\nSeguono le letture della liturgia domenicale"
+    }
+   ]
   }
  ],
  "fonte": "Chiesa di Milano – Letture rito ambrosiano (chiesadimilano.it)",

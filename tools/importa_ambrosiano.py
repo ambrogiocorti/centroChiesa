@@ -114,6 +114,10 @@ def parse(html):
     for blk in ec.find_all(['p', 'h1', 'h2', 'h3', 'h4', 'h5', 'h6', 'div', 'li']):
         blk.insert_after(NavigableString('\n\n'))
     text = ec.get_text()
+    # Intestazioni di un'altra celebrazione scritte in parte in minuscolo
+    # (es. «LITURGIA VIGILIARE VESPERTINA dell’Epifania del Signore»)
+    text = re.sub(r'(?m)^[ \t\xa0]*((?:MESSA|LITURGIA|CELEBRAZIONE)(?: [A-ZÀ-Ù’\']{2,})+(?: [^\n@]*)?)[ \t\xa0]*$',
+                  lambda m: '@@H:' + m.group(1).strip() + '@@', text)
     parts = re.split(r'@@H:(.*?)@@', text)
     principale = sezioni = []
     messe = []
@@ -144,6 +148,10 @@ def parse(html):
             skip_blank()
             if lines and len(lines[0]) < 120 and re.match(r'^(Lettura|Lettera|Prima|Seconda|Terza|Dal|Dalla|Inizio)', lines[0]):
                 sec['sottotitolo'] = lines.pop(0).strip()
+                # «Gv 1, 1-10» con sottotitolo «prima lettera di san Giovanni»: manca il numero del libro
+                n = re.search(r'\b(prima|seconda|terza|primo|secondo)\b (lettera|libro)', sec['sottotitolo'], re.I)
+                if n and re.match(r'^[A-Z][a-z]', sec['rif']):
+                    sec['rif'] = {'prima': '1', 'primo': '1', 'seconda': '2', 'secondo': '2', 'terza': '3'}[n.group(1).lower()] + sec['rif']
         elif lines and sec['titolo'] == 'Lettura vigiliare' and len(lines[0]) < 120:
             sec['sottotitolo'] = lines.pop(0).strip()
         skip_blank()

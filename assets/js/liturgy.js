@@ -176,8 +176,38 @@
             829: ['Martirio di San Giovanni il Precursore', 'red', 'Festa'],
             1101: ['Tutti i Santi', 'white', 'Solennità'],
             1102: ['Commemorazione di tutti i fedeli defunti', 'violet', 'Commemorazione'],
-            1104: ['San Carlo Borromeo, vescovo', 'white', 'Solennità']
+            1104: ['San Carlo Borromeo, vescovo', 'white', 'Solennità'],
+            // Feste del calendario ambrosiano (Messale Ambrosiano 2024, Proprio dei santi)
+            1111: ['San Martino di Tours, vescovo', 'white', 'Festa'],
+            1130: ['Sant\'Andrea, apostolo', 'red', 'Festa'],
+            214: ['Santi Cirillo, monaco, e Metodio, vescovo, patroni d\'Europa', 'white', 'Festa'],
+            425: ['San Marco, evangelista', 'red', 'Festa'],
+            429: ['Santa Caterina da Siena, vergine e dottore della Chiesa, patrona d\'Italia e d\'Europa', 'white', 'Festa'],
+            503: ['Santi Filippo e Giacomo, apostoli', 'red', 'Festa'],
+            509: ['Elevazione dei corpi dei santi Ambrogio, Gervaso e Protaso', 'red', 'Festa'],
+            514: ['San Mattia, apostolo', 'red', 'Festa'],
+            531: ['Visitazione della B. V. Maria', 'white', 'Festa'],
+            611: ['San Barnaba, apostolo', 'red', 'Festa'],
+            703: ['San Tommaso, apostolo', 'red', 'Festa'],
+            711: ['San Benedetto, abate, patrono d\'Europa', 'white', 'Festa'],
+            722: ['Santa Maria Maddalena', 'white', 'Festa'],
+            723: ['Santa Brigida, religiosa, patrona d\'Europa', 'white', 'Festa'],
+            725: ['San Giacomo, apostolo', 'red', 'Festa'],
+            806: ['Trasfigurazione del Signore', 'white', 'Festa'],
+            809: ['Santa Teresa Benedetta della Croce, vergine e martire, patrona d\'Europa', 'red', 'Festa'],
+            810: ['San Lorenzo, diacono e martire', 'red', 'Festa'],
+            824: ['San Bartolomeo, apostolo', 'red', 'Festa'],
+            908: ['Natività della B. V. Maria', 'white', 'Festa'],
+            914: ['Esaltazione della Santa Croce', 'red', 'Festa'],
+            921: ['San Matteo, apostolo ed evangelista', 'red', 'Festa'],
+            925: ['Sant\'Anatalo e tutti i santi vescovi milanesi', 'white', 'Festa'],
+            929: ['Santi Michele, Gabriele e Raffaele, arcangeli', 'white', 'Festa'],
+            1018: ['San Luca, evangelista', 'red', 'Festa'],
+            1028: ['Santi Simone e Giuda, apostoli', 'red', 'Festa'],
+            1109: ['Dedicazione della Basilica Lateranense', 'white', 'Festa']
         };
+        // Se il 7 dicembre è domenica, l'Ordinazione di sant'Ambrogio si anticipa al sabato 6 (così nel 2025)
+        if (md === 1206 && d(y, 12, 7).getUTCDay() === 0) fixed[1206] = fixed[1207];
 
         // Settimana Autentica e Pasqua
         if (same(date, palm)) return r('Settimana Autentica', 'red', 'Domenica delle Palme nella Passione del Signore');
@@ -202,7 +232,10 @@
             season = 'Avvento ambrosiano'; color = 'violet';
             var w = Math.floor(diffDays(date, advent1) / 7) + 1;
             var adv = ['', 'della venuta del Signore', 'dei figli del Regno', 'delle profezie adempiute', 'dell\'ingresso del Messia', 'del Precursore', 'dell\'Incarnazione o della divina maternità della B. V. Maria'];
-            if (isSunday) { celebration = ORD[w] + ' Domenica di Avvento – ' + adv[w]; if (w === 6) color = 'white'; }
+            if (isSunday) {
+                celebration = w === 6 ? 'Domenica dell\'Incarnazione o della divina maternità della B. V. Maria' : ORD[w] + ' Domenica di Avvento – ' + adv[w];
+                if (w === 6) color = 'white';
+            }
             else if (md >= 1217 && md <= 1223) celebration = 'Feria prenatalizia «dell\'Accolto»';
         } else if (date >= christmas || date <= baptism) {
             season = 'Tempo di Natale'; color = 'white';
@@ -228,7 +261,9 @@
             else if (isSunday) celebration = ORD[diffDays(date, E) / 7 + 1] + ' Domenica di Pasqua';
         } else if (date > pentecost && date < martyr) {
             season = 'Tempo dopo Pentecoste'; color = 'red';
-            if (isSunday) celebration = ORD[Math.floor(diffDays(date, pentecost) / 7) + 1] + ' Domenica dopo Pentecoste';
+            // la domenica dopo Pentecoste è la Santissima Trinità: la II è la seconda domenica dopo Pentecoste
+            if (isSunday) celebration = diffDays(martyr, date) <= 7 ? 'Domenica che precede il Martirio di San Giovanni il Precursore'
+                : ORD[Math.floor(diffDays(date, pentecost) / 7)] + ' Domenica dopo Pentecoste';
         } else if (date >= martyr && date < dedication) {
             season = 'Tempo dopo il Martirio di San Giovanni il Precursore'; color = 'red';
             if (isSunday) celebration = ORD[Math.floor(diffDays(date, martyr) / 7) + 1] + ' Domenica dopo il Martirio';
