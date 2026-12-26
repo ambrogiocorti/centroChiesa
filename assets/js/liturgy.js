@@ -246,6 +246,12 @@
             1028: ['Santi Simone e Giuda, apostoli', 'red', 'Festa'],
             1109: ['Dedicazione della Basilica Lateranense', 'white', 'Festa']
         };
+        // Annunciazione e San Giuseppe dal sabato in Traditione Symboli all'Ottava di Pasqua: passano al lunedì dopo la
+        // II domenica di Pasqua (San Giuseppe al martedì, se il lunedì è occupato). Messale Ambrosiano, 19 marzo.
+        var hit = function (day) { return day >= traditio && day <= add(E, 7); };
+        var annHit = hit(d(y, 3, 25)), josHit = hit(d(y, 3, 19));
+        if (annHit && same(date, add(E, 8))) fixed[md] = fixed[325];
+        if (josHit && same(date, add(E, annHit ? 9 : 8))) fixed[md] = fixed[319];
         // Se il 7 dicembre è domenica, l'Ordinazione di sant'Ambrogio si anticipa al sabato 6 (così nel 2025)
         if (md === 1206 && d(y, 12, 7).getUTCDay() === 0) fixed[1206] = fixed[1207];
         // «La domenica cede soltanto alle solennità e alle feste del Signore» (Norme generali ambrosiane, n. 4):
