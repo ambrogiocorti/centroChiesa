@@ -208,6 +208,10 @@
         };
         // Se il 7 dicembre è domenica, l'Ordinazione di sant'Ambrogio si anticipa al sabato 6 (così nel 2025)
         if (md === 1206 && d(y, 12, 7).getUTCDay() === 0) fixed[1206] = fixed[1207];
+        // «La domenica cede soltanto alle solennità e alle feste del Signore» (Norme generali ambrosiane, n. 4):
+        // una solennità della Vergine o dei santi che cade di domenica passa al lunedì (decreto per l'Assunta del 2021)
+        var yest = add(date, -1), ymd = (yest.getUTCMonth() + 1) * 100 + yest.getUTCDate();
+        if (yest.getUTCDay() === 0 && [1208, 319, 624, 629, 815].indexOf(ymd) !== -1 && !fixed[md]) fixed[md] = fixed[ymd];
 
         // Settimana Autentica e Pasqua
         if (same(date, palm)) return r('Settimana Autentica', 'red', 'Domenica delle Palme nella Passione del Signore');
