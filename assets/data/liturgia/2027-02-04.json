@@ -1,0 +1,70 @@
+{
+ "data": "2027-02-04",
+ "titolo": "GIOVEDÌ DELLA IV SETTIMANA DEL TEMPO ORDINARIO (ANNO DISPARI)",
+ "colore": "verde",
+ "sezioni": [
+  {
+   "titolo": "Antifona",
+   "testo": "Salvaci, Signore Dio nostro,\nradunaci dalle genti,\nperché ringraziamo il tuo nome santo:\nlodarti sarà la nostra gloria. (Sal 105,47)"
+  },
+  {
+   "titolo": "Colletta",
+   "testo": "Signore Dio nostro,\nconcedi a noi tuoi fedeli\ndi adorarti con tutta l’anima\ne di amare tutti gli uomini con la carità di Cristo.\nEgli è Dio, e vive e regna con te."
+  },
+  {
+   "titolo": "Prima Lettura",
+   "sottotitolo": "Voi vi siete accostati al monte Sion, alla città del Dio vivente.",
+   "rif": "Eb 12,18-19.21-24",
+   "intro": "Dalla lettera agli Ebrei",
+   "testo": "Fratelli, voi non vi siete avvicinati a qualcosa di tangibile né a un fuoco ardente né a oscurità, tenebra e tempesta, né a squillo di tromba e a suono di parole, mentre quelli che lo udivano scongiuravano Dio di non rivolgere più a loro la parola. Lo spettacolo, in realtà, era così terrificante che Mosè disse: «Ho paura e tremo».\nVoi invece vi siete accostati al monte Sion, alla città del Dio vivente, alla Gerusalemme celeste e a migliaia di angeli, all’adunanza festosa e all’assemblea dei primogeniti i cui nomi sono scritti nei cieli, al Dio giudice di tutti e agli spiriti dei giusti resi perfetti, a Gesù, mediatore dell’alleanza nuova, e al sangue purificatore, che è più eloquente di quello di Abele.\n\nParola di Dio."
+  },
+  {
+   "titolo": "Salmo Responsoriale",
+   "intro": "Dal Sal 47 (48)",
+   "testo": "R. Abbiamo conosciuto, Signore, il tuo amore.\n\nGrande è il Signore e degno di ogni lode\nnella città del nostro Dio.\nLa tua santa montagna, altura stupenda,\nè la gioia di tutta la terra. R.\n\nIl monte Sion, vera dimora divina,\nè la capitale del grande re.\nDio nei suoi palazzi\nun baluardo si è dimostrato. R.\n\nCome avevamo udito, così abbiamo visto\nnella città del Signore degli eserciti,\nnella città del nostro Dio;\nDio l’ha fondata per sempre. R.\n\nO Dio, meditiamo il tuo amore\ndentro il tuo tempio.\nCome il tuo nome, o Dio,\ncosì la tua lode si estende\nsino all’estremità della terra;\ndi giustizia è piena la tua destra. R."
+  },
+  {
+   "titolo": "Acclamazione al Vangelo",
+   "testo": "Alleluia, alleluia.\n\nIl regno di Dio è vicino, dice il Signore:\nconvertitevi e credete nel Vangelo. (Mc 1,15)\n\nAlleluia."
+  },
+  {
+   "titolo": "Vangelo",
+   "sottotitolo": "Prese a mandarli.",
+   "rif": "Mc 6,7-13",
+   "intro": "Dal Vangelo secondo Marco",
+   "testo": "In quel tempo, Gesù chiamò a sé i Dodici e prese a mandarli a due a due e dava loro potere sugli spiriti impuri. E ordinò loro di non prendere per il viaggio nient’altro che un bastone: né pane, né sacca, né denaro nella cintura; ma di calzare sandali e di non portare due tuniche.\nE diceva loro: «Dovunque entriate in una casa, rimanetevi finché non sarete partiti di lì. Se in qualche luogo non vi accogliessero e non vi ascoltassero, andatevene e scuotete la polvere sotto i vostri piedi come testimonianza per loro».\nEd essi, partiti, proclamarono che la gente si convertisse, scacciavano molti demòni, ungevano con olio molti infermi e li guarivano.\n\nParola del Signore."
+  },
+  {
+   "titolo": "Sulle offerte",
+   "testo": "Accogli con bontà, o Signore,\ni doni del nostro servizio sacerdotale:\nli deponiamo sull’altare\nperché diventino sacramento della nostra redenzione.\nPer Cristo nostro Signore."
+  },
+  {
+   "titolo": "Antifona alla comunione",
+   "testo": "Sul tuo servo fa’ splendere il tuo volto,\nsalvami per la tua misericordia.\nSignore, che io non debba vergognarmi\nper averti invocato. (Cf. Sal 30,17-18)"
+  },
+  {
+   "titolo": "Dopo la comunione",
+   "testo": "O Signore, che ci hai nutriti con il dono della redenzione,\nfa’ che per la forza di questo sacramento di eterna salvezza\ncresca sempre più la vera fede.\nPer Cristo nostro Signore."
+  }
+ ],
+ "santo": {
+  "nome": "Sant'Eutichio, martire",
+  "grado": "",
+  "martirologio": "A Roma ad Catacumbas sulla via Appia, sant'Eutichio, martire, che, per lungo tempo condannato all'insonnia e alla fame, gettato infine in un baratro, per la fede in Cristo riportò la vittoria su tutti i crudeli ordini del tiranno.",
+  "altri": [
+   "Santi Pápia, Diodoro e Claudiano, martiri",
+   "Santi martiri Filea, vescovo, e Filorómo, tribuno",
+   "Sant’Isidoro, sacerdote",
+   "Sant’Aventino, vescovo di Chartres",
+   "Sant’Aventino di Troyes",
+   "San Rabáno, detto Mauro, vescovo",
+   "San Nicola Studita, monaco",
+   "San Gilberto, sacerdote",
+   "Santa Giovanna di Valois, regina di Francia",
+   "Beato Giovanni Speed, martire",
+   "San Giuseppe da Leonessa, sacerdote",
+   "San Giovanni de Britto, sacerdote"
+  ]
+ },
+ "fonte": "Liturgia del giorno e Santo del giorno – chiesacattolica.it (CEI)"
+}
