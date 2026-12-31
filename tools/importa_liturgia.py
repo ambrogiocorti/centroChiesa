@@ -175,6 +175,14 @@ def import_day(day):
     return len(data['sezioni'])
 
 
+def pota(oggi, tieni=14):
+    """Toglie i giorni più vecchi di `tieni` giorni, come per la Liturgia delle Ore."""
+    limite = (oggi - datetime.timedelta(days=tieni)).isoformat()
+    for f in os.listdir(OUT):
+        if re.match(r'^\d{4}-\d{2}-\d{2}\.json$', f) and f[:-5] < limite:
+            os.remove(os.path.join(OUT, f))
+
+
 def main():
     os.makedirs(OUT, exist_ok=True)
     start = datetime.date.fromisoformat(sys.argv[1]) if len(sys.argv) > 1 else datetime.date.today()
@@ -189,6 +197,7 @@ def main():
             errors += 1
             print(day, 'ERRORE', e, flush=True)
         time.sleep(1)
+    pota(datetime.date.today())
     # indice delle date disponibili
     dates = sorted(f[:-5] for f in os.listdir(OUT) if re.match(r'^\d{4}-\d{2}-\d{2}\.json$', f))
     with open(os.path.join(OUT, 'indice.json'), 'w', encoding='utf-8') as f:

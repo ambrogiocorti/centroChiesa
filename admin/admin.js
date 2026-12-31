@@ -573,7 +573,7 @@
     VIEWS.bacheca = function () {
         return Promise.all([
             getJSON(DATA + 'catechismo.json').catch(function () { return { anni: [] }; }),
-            getJSON(DATA + 'commenti.json').catch(function () { return {}; }),
+            getJSON(DATA + 'commenti/indice.json').catch(function () { return []; }),
             getJSON(DATA + 'chiesa.json').catch(function () { return {}; }),
             getJSON(DATA + 'glossario.json').catch(function () { return { voci: [] }; }),
             getJSON(DATA + 'liturgia/indice.json').catch(function () { return []; }),
@@ -590,7 +590,7 @@
                 ['#/pagine', pages, 'Pagine'],
                 ['#/percorsi', cat.anni.length, 'Percorsi di catechismo'],
                 ['#/lezioni', lezioni, 'Lezioni'],
-                ['#/commenti', Object.keys(r[1]).length, 'Commenti ai capitoli'],
+                ['#/commenti', r[1].length, 'Libri con i commenti'],
                 ['#/schede', Object.keys(r[2]).length, 'Schede Chiesa'],
                 ['#/glossario', (r[3].voci || []).length, 'Voci di glossario'],
                 ['#/liturgia', dates.length, 'Giorni di liturgia']
@@ -1010,18 +1010,28 @@
     }
 
     // ---------- Commenti ai capitoli ----------
-    var COMM = DATA + 'commenti.json';
+    // Un file per libro: assets/data/commenti/<libro>.json, con il numero del capitolo come chiave
+    var COMM_DIR = DATA + 'commenti/';
+    function commFile(libro) { return COMM_DIR + libro + '.json'; }
+    function loadComm(libro) {
+        return getJSON(commFile(libro), true).catch(function (e) { if (e.status === 404) return {}; throw e; });
+    }
     function splitKey(k) { var m = /^(.*)-(\d+)$/.exec(k); return m ? { libro: m[1], cap: Number(m[2]) } : { libro: k, cap: '' }; }
     VIEWS.commenti = function (p) {
-        if (p.action === 'modifica' || p.action === 'nuovo') return editCommento(p.params.get('id'));
-        return Promise.all([getJSON(COMM, true), loadLibri()]).then(function (r) {
-            var d = r[0];
-            var order = {}; libri.forEach(function (b, i) { order[b.id] = i; });
-            var rows = Object.keys(d).map(function (k) { var s = splitKey(k); return { k: k, c: d[k], libro: s.libro, cap: s.cap }; })
-                .sort(function (a, b) { return (order[a.libro] - order[b.libro]) || (a.cap - b.cap); });
-            return h('div', null, head('Commenti ai capitoli', addNew('#/commenti/nuovo'), 'Sintesi, commenti (bambini, giovani, adulti) e domande mostrati sotto il testo di un capitolo della Bibbia.'),
+        if (p.action === 'modifica' || p.action === 'nuovo') return editCommento(p.params.get('id'), p.params.get('libro'));
+        var libro;
+        return loadLibri().then(function () {
+            libro = (libri.find(function (b) { return b.id === p.params.get('libro'); }) || libri[0]).id;
+            return loadComm(libro);
+        }).then(function (d) {
+            var bookSel = h('select', { class: 'filter', 'aria-label': 'Libro' }, libri.map(function (b) { return h('option', { value: b.id }, b.nome); }));
+            bookSel.value = libro;
+            bookSel.addEventListener('change', function () { go('#/commenti?libro=' + bookSel.value); });
+            var rows = Object.keys(d).map(function (cap) { return { k: libro + '-' + cap, c: d[cap], libro: libro, cap: Number(cap) }; })
+                .sort(function (a, b) { return a.cap - b.cap; });
+            return h('div', null, head('Commenti ai capitoli', addNew('#/commenti/nuovo?libro=' + libro), 'Sintesi, commenti (bambini, giovani, adulti) e domande mostrati sotto il testo di un capitolo della Bibbia. Scegli il libro.'),
                 listTable({
-                    rows: rows, search: function (r) { return bookName(r.libro) + ' ' + r.cap + ' ' + r.c.tema + ' ' + r.c.sintesi; },
+                    rows: rows, filters: bookSel, empty: 'Nessun commento per questo libro.', search: function (r) { return bookName(r.libro) + ' ' + r.cap + ' ' + r.c.tema + ' ' + r.c.sintesi; },
                     columns: [
                         { l: 'Tema', v: function (r) {
                             var edit = '#/commenti/modifica?id=' + encodeURIComponent(r.k);
@@ -1042,22 +1052,23 @@
     };
     function deleteCommento(k) {
         if (!confirm('Eliminare il commento a ' + k + '?')) return;
-        commitJSON(COMM, function (d) { delete d[k]; }, commitMsg('Elimina commento ' + k))
-            .then(function () { toast('Commento eliminato.'); go('#/commenti', true); }).catch(function (e) { toast(e.message, true); });
+        var s = splitKey(k);
+        commitJSON(commFile(s.libro), function (d) { delete d[s.cap]; }, commitMsg('Elimina commento ' + k))
+            .then(function () { toast('Commento eliminato.'); go('#/commenti?libro=' + s.libro, true); }).catch(function (e) { toast(e.message, true); });
     }
-    function editCommento(id) {
-        return Promise.all([getJSON(COMM, true), loadLibri()]).then(function (r) {
+    function editCommento(id, libro) {
+        return Promise.all([id ? loadComm(splitKey(id).libro) : {}, loadLibri()]).then(function (r) {
             var d = r[0];
-            if (id && !d[id]) throw new Error('Commento non trovato.');
-            var obj = id ? clone(d[id]) : {};
-            var s = id ? splitKey(id) : { libro: libri[0].id, cap: 1 };
+            var s = id ? splitKey(id) : { libro: libro || libri[0].id, cap: 1 };
+            if (id && !d[s.cap]) throw new Error('Commento non trovato.');
+            var obj = id ? clone(d[s.cap]) : {};
             obj._libro = s.libro; obj._cap = s.cap;
             var fields = COMMENTO_FIELDS();
             var titleIn = h('input', { class: 'title-input', type: 'text', placeholder: 'Tema del capitolo (es. La creazione)', required: true });
             titleIn.value = obj.tema || '';
             titleIn.addEventListener('input', function () { obj.tema = titleIn.value; onEdit(); });
             return editScreen({
-                title: id ? 'Modifica commento' : 'Nuovo commento', isNew: !id, backHash: '#/commenti',
+                title: id ? 'Modifica commento' : 'Nuovo commento', isNew: !id, backHash: '#/commenti?libro=' + s.libro,
                 viewUrl: id ? SITE + 'capitolo.html?libro=' + s.libro + '&cap=' + s.cap : null,
                 main: [titleIn, h('div', { class: 'postbox' }, h('div', { class: 'inside' }, buildForm(fields, obj)))],
                 onDelete: id ? function () { deleteCommento(id); } : null,
@@ -1068,14 +1079,17 @@
                     var key = book.id + '-' + cap;
                     var out = prune(fields, clone(obj)); delete out._libro; delete out._cap;
                     out.tema = (out.tema || '').trim();
-                    return commitJSON(COMM, function (data) {
-                        if (key !== id && data[key]) throw new Error('Esiste già un commento per ' + book.nome + ' ' + cap + '.');
-                        var base = id && data[id] ? data[id] : {};
-                        fields.forEach(function (f) { if (f.k) delete base[f.k]; });
-                        delete base.tema;
-                        if (id && key !== id) delete data[id];
-                        data[key] = Object.assign(base, out);
-                    }, commitMsg((id ? 'Aggiorna' : 'Nuovo') + ' commento ' + book.nome + ' ' + cap)).then(function () {
+                    var old = id && d[s.cap] ? clone(d[s.cap]) : {};
+                    fields.forEach(function (f) { if (f.k) delete old[f.k]; });
+                    delete old.tema;
+                    return commitJSON(commFile(book.id), function (data) {
+                        if (key !== id && data[cap]) throw new Error('Esiste già un commento per ' + book.nome + ' ' + cap + '.');
+                        if (id && key !== id && book.id === s.libro) delete data[s.cap];
+                        data[cap] = Object.assign(old, out);
+                    }, commitMsg((id ? 'Aggiorna' : 'Nuovo') + ' commento ' + book.nome + ' ' + cap), {}).then(function () {
+                        // spostato in un altro libro: si toglie dal file di partenza
+                        if (id && book.id !== s.libro) return commitJSON(commFile(s.libro), function (data) { delete data[s.cap]; }, commitMsg('Sposta commento ' + id));
+                    }).then(function () {
                         go('#/commenti/modifica?id=' + encodeURIComponent(key), true);
                     });
                 }

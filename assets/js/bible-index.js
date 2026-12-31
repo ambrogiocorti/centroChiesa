@@ -4,7 +4,7 @@
     var CC = window.CC;
     var root = document.getElementById('bible-index');
     var filter = document.getElementById('book-filter');
-    var libri = null, commenti = {};
+    var libri = null, commenti = [];  // commenti: id dei libri che li hanno
 
     function norm(s) { return s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, ''); }
 
@@ -50,8 +50,8 @@
         var panel = document.createElement('div');
         panel.className = 'chapters-panel';
         var links = '';
+        var hasC = commenti.indexOf(b.id) !== -1;
         for (var i = 1; i <= b.capitoli; i++) {
-            var hasC = commenti[b.id + '-' + i];
             links += '<a href="capitolo.html?libro=' + b.id + '&cap=' + i + '"' + (hasC ? ' class="has-commentary" title="' + (en ? 'With commentary' : 'Con commento') + '"' : '') + '>' + i + '</a>';
         }
         panel.innerHTML = '<h4>' + CC.escape(CC.t(b, 'nome')) + ' – ' + (en ? 'choose a chapter' : 'scegli un capitolo') + '</h4><div class="chapters-grid">' + links + '</div>';
@@ -72,7 +72,7 @@
 
     Promise.all([
         CC.fetchJSON('assets/data/libri.json'),
-        CC.fetchJSON('assets/data/commenti.json').catch(function () { return {}; })
+        CC.fetchJSON('assets/data/commenti/indice.json').catch(function () { return []; })
     ]).then(function (res) {
         libri = res[0]; commenti = res[1];
         render();

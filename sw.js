@@ -11,7 +11,7 @@
    - una pagina mai vista e senza rete: offline.html.
    La pagina chiede (messaggio "prefetch") di preparare i prossimi giorni di liturgia.
    Cambiare VERSION a ogni modifica importante di HTML/CSS/JS. */
-var VERSION = 'cc-v14';
+var VERSION = 'cc-v15';
 var DATA = 'cc-data';
 var IMG = 'cc-img';
 var IMG_MAX = 60;
@@ -24,7 +24,7 @@ var SHELL = [
     'manifest.webmanifest',
     'assets/css/style.css', 'assets/fonts/fonts.css',
     'assets/fonts/inter-latin-ext-wght-normal.woff2', 'assets/fonts/inter-latin-wght-normal.woff2', 'assets/fonts/lora-latin-ext-wght-italic.woff2', 'assets/fonts/lora-latin-ext-wght-normal.woff2', 'assets/fonts/lora-latin-wght-italic.woff2', 'assets/fonts/lora-latin-wght-normal.woff2',
-    'assets/img/logo.svg', 'assets/img/favicon.svg', 'assets/img/placeholder.svg', 'assets/img/icon-192.png', 'assets/img/icon-512.png',
+    'assets/img/logo.svg', 'assets/img/favicon.svg', 'assets/img/icon-192.png', 'assets/img/icon-512.png',
     'assets/js/main.js', 'assets/js/bible-menu.js', 'assets/js/lang.js', 'assets/js/lang-pages-en.js', 'assets/js/theme.js',
     'assets/js/liturgy.js', 'assets/js/liturgy-en.js', 'assets/js/scripture.js', 'assets/js/home.js', 'assets/js/resume.js',
     'assets/js/bible-index.js', 'assets/js/chapter-loader.js', 'assets/js/introduzione.js', 'assets/js/giorno.js', 'assets/js/calendario.js',
@@ -224,13 +224,15 @@ function prefetch(opts) {
             }));
         }).then(function () {
             // I commenti (circa 3,5 MB) servono in ogni capitolo: si scaricano una volta sola, poi si aggiornano visitando.
-            // In inglese c'è un file per libro; finché non ci sono tutti i 73 libri serve anche l'italiano.
-            var it = ['assets/data/commenti.json'];
-            if (opts.lang !== 'en') return it;
-            return readJSON(c, 'assets/data/commenti-en/indice.json').then(function (idx) {
-                if (!Array.isArray(idx)) return it;
-                var list = idx.map(function (b) { return 'assets/data/commenti-en/' + b + '.json'; });
-                return idx.length < 73 ? list.concat(it) : list;
+            // C'è un file per libro; in inglese, finché non ci sono tutti i 73 libri, serve anche l'italiano.
+            function books(dir) {
+                return readJSON(c, dir + 'indice.json').then(function (idx) {
+                    return Array.isArray(idx) ? idx.map(function (b) { return dir + b + '.json'; }) : [];
+                });
+            }
+            if (opts.lang !== 'en') return books('assets/data/commenti/');
+            return books('assets/data/commenti-en/').then(function (en) {
+                return en.length >= 73 ? en : books('assets/data/commenti/').then(function (it) { return en.concat(it); });
             });
         }).then(function (list) {
             return missing(c, list).then(function (m) { return getAll(c, m); });
@@ -245,6 +247,7 @@ function prefetch(opts) {
             // 4) i giorni passati da più di due settimane non servono più
             return c.keys().then(function (reqs) {
                 return Promise.all(reqs.filter(function (r) {
+                    if (/\/assets\/data\/commenti\.json$/.test(r.url)) return true;  // vecchio file unico dei commenti
                     var m = /\/assets\/data\/(?:liturgia|ore)\/.*?(\d{4}-\d{2}-\d{2})\.json$/.exec(r.url);
                     return m && m[1] < oldest;
                 }).map(function (r) { return c.delete(r); }));

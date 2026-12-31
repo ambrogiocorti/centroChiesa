@@ -176,13 +176,12 @@
             .then(function () { return out; });
     }
 
-    // Commenti: in italiano da commenti.json; in inglese da commenti-en/<libro>.json (un file per libro).
+    // Commenti: un file per libro, in commenti/<libro>.json (italiano) e commenti-en/<libro>.json (inglese).
     // Se in inglese manca qualcosa si aggiunge l'italiano, che renderCommentary mostra con una nota.
     var AGE_KEYS = ['commento_bambini', 'commento', 'commento_adulti'];
     function loadCommento() {
-        var key = bookId + '-' + cap;
         function italian() {
-            return CC.fetchJSON('assets/data/commenti.json').then(function (d) { return d[key] || null; }).catch(function () { return null; });
+            return CC.fetchJSON('assets/data/commenti/' + bookId + '.json').then(function (d) { return d[cap] || null; }).catch(function () { return null; });
         }
         if (CC.lang() !== 'en') return italian();
         return CC.fetchJSON('assets/data/commenti-en/' + bookId + '.json').then(function (d) { return d[cap]; }).catch(function () { return null; }).then(function (e) {
