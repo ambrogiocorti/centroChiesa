@@ -32,7 +32,8 @@ assets/
   js/liturgy.js          calcolo di tempo, colore e solennità
   js/*-loader.js         caricatori di capitoli, lezioni, schede
   data/libri.json        libri e numero di capitoli
-  data/commenti.json     commenti per capitolo
+  data/commenti/         commenti in italiano, un file per libro (indice.json: libri presenti)
+  data/commenti-en/      commenti in inglese, un file per libro (indice.json: libri presenti)
   data/preghiere.json    preghiere e misteri del Rosario
   data/versetti.json     versetti del giorno (uno al giorno, a rotazione)
   data/ricerca*.json     indici di ricerca (creati da tools/crea_indice_ricerca.py) (chiave "libro-capitolo")
@@ -59,7 +60,7 @@ Il menu Bibbia (`bible-menu.js`) si apre al passaggio del mouse ed è a fisarmon
 
 ## Aggiungere contenuti
 
-- **Commento a un capitolo**: aggiungi una voce in `assets/data/commenti.json`, ad esempio `"mc-4": { "tema", "sintesi", "commento": [...], "domande": [...] }`.
+- **Commento a un capitolo**: aggiungi una voce in `assets/data/commenti/<libro>.json`, ad esempio in `mc.json` il capitolo `"4": { "tema", "sintesi", "commento": [...], "domande": [...] }`.
 - **Testo biblico**: il testo CEI 2008 completo (1.328 capitoli, note escluse) è in `assets/data/bibbia/<libro>-<capitolo>.json`, pubblicato con l'autorizzazione della parrocchia. Si rigenera con `python3 tools/importa_cei.py [id libri]` (richiede `beautifulsoup4` e accesso a bibbiaedu.it; salta i capitoli già presenti). La dicitura di copyright è in `assets/data/bibbia/info.json`. I versetti assenti nei manoscritti più antichi (es. Mt 17,21) sono marcati `"omesso": true`.
 - **Liturgia del giorno**: `python3 tools/importa_liturgia.py [AAAA-MM-GG] [giorni]` scarica da chiesacattolica.it letture, orazioni e santo del giorno (predefinito: oggi e i 40 giorni successivi). La GitHub Action `.github/workflows/liturgia.yml` lo esegue ogni notte e fa il commit dei nuovi file. Le letture sono quelle del rito romano.
 - **Letture ambrosiane**: `python3 tools/importa_ambrosiano.py [AAAA-MM-GG] [giorni]` scarica da chiesadimilano.it (calendario «Letture rito ambrosiano») letture, salmo, epistola, Vangelo e, nei giorni con più Messe (vigilie, Natale), le altre Messe in `altre_messe`. Scrive in `assets/data/liturgia/ambrosiano/` e aggiorna `indice.json`. La stessa Action lo esegue ogni notte.

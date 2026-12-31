@@ -42,7 +42,7 @@ def main():
     pacchetti = [
         pack('bibbia', files_in('bibbia/*.json')),
         pack('bible-en', files_in('bible-en/*.json')),
-        pack('commenti', files_in('commenti.json', 'introduzioni.json', 'introduzioni-en.json')),
+        pack('commenti', files_in('commenti/*.json', 'commenti-en/*.json', 'introduzioni.json', 'introduzioni-en.json')),
         pack('liturgia', giorni),
         pack('messale', files_in('messale/proprio/*.json')),
         pack('messale-romano', files_in('messale-romano/proprio/*.json')),

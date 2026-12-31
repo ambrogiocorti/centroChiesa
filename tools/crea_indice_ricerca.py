@@ -91,8 +91,17 @@ def main():
     nomi = {b['id']: b['nome'] for g in libri['gruppi'] for b in g['libri']}
     nomi_en = {b['id']: b.get('nome_en', b['nome']) for g in libri['gruppi'] for b in g['libri']}
 
-    for key, c in load('commenti.json').items():
-        libro, cap = key.rsplit('-', 1)
+    # Commenti: un file per libro in commenti/ (italiano) e commenti-en/ (inglese), con gli stessi campi
+    def commenti(cartella, libro):
+        esiste = os.path.exists(os.path.join(DATA, cartella, libro + '.json'))
+        return load('%s/%s.json' % (cartella, libro)) if esiste else {}
+
+    voci = []
+    for libro in nomi:
+        inglese = commenti('commenti-en', libro)
+        for cap, c in commenti('commenti', libro).items():
+            voci.append((libro, cap, dict(c, **{k + '_en': v for k, v in inglese.get(cap, {}).items()})))
+    for libro, cap, c in voci:
         add('commento', '%s %s – %s' % (nomi.get(libro, libro), cap, c.get('tema', '')), flat({k: v for k, v in c.items() if not k.endswith('_en')}), 'capitolo.html?libro=%s&cap=%s' % (libro, cap),
             '%s %s – %s' % (nomi_en.get(libro, libro), cap, en(c, 'tema') or ''), flat([en(c, 'sintesi'), en(c, 'commento'), en(c, 'domande'), en(c, 'commento_bambini'), en(c, 'commento_adulti')]))
 

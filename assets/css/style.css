@@ -161,10 +161,6 @@ nav a.active { color: var(--primary-color); background: var(--primary-soft-color
 .nav-dropdown.open .nav-dropdown-menu { display: flex; }
 .nav-dropdown-menu a { width: 100%; white-space: nowrap; }
 .nav-dropdown-menu::before { content: ''; position: absolute; left: 0; right: 0; top: -8px; height: 8px; }
-.nav-dropdown-menu .dropdown-label {
-    font-size: 0.72rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.06em;
-    color: var(--text-secondary-color); padding: 8px 12px 2px;
-}
 
 .header-controls { display: flex; align-items: center; gap: 6px; }
 .control-btn {
@@ -271,21 +267,6 @@ footer {
 .verse-text { font-family: var(--font-heading); font-size: clamp(1.25rem, 2.6vw, 1.7rem); font-style: italic; color: var(--text-color); }
 .verse-reference { font-weight: 600; color: var(--primary-color); margin: 0; }
 
-.split-layout { display: grid; grid-template-columns: 1.2fr 1fr; gap: 3rem; align-items: center; }
-.split-image {
-    min-height: 280px; border-radius: var(--border-radius);
-    background:
-        radial-gradient(circle at 30% 30%, rgba(255,255,255,0.35), transparent 40%),
-        linear-gradient(135deg, var(--primary-deep-color), var(--primary-color) 60%, var(--accent-color));
-    position: relative; overflow: hidden;
-}
-.split-image::after {
-    content: ""; position: absolute; left: 50%; top: 50%; width: 46px; height: 140px; transform: translate(-50%, -50%);
-    background: linear-gradient(#fff, #fff) center 34px / 140px 18px no-repeat, linear-gradient(#fff, #fff) center / 18px 140px no-repeat;
-    opacity: 0.85; width: 140px;
-}
-@media (max-width: 800px) { .split-layout { grid-template-columns: 1fr; } .split-image { min-height: 200px; } }
-
 .sections-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1rem; }
 @media (max-width: 1000px) { .sections-grid { grid-template-columns: repeat(2, 1fr); } }
 @media (max-width: 520px) { .sections-grid { grid-template-columns: 1fr; } }
@@ -302,14 +283,7 @@ footer {
 .section-card .card-link { margin-top: auto; padding-top: 0.5rem; font-weight: 600; color: var(--primary-color); font-size: 0.9rem; }
 
 #features .container { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.25rem; }
-.feature-list-item { padding: 1.5rem; border-radius: var(--border-radius); background: var(--bg-secondary-color); border: 1px solid var(--border-color); }
-.feature-icon { display: inline-block; font-family: var(--font-heading); font-size: 1.6rem; color: var(--primary-color); margin-bottom: 0.5rem; }
 @media (max-width: 800px) { #features .container { grid-template-columns: 1fr; } }
-
-.cta-section { padding: 72px 0; text-align: center; background: linear-gradient(120deg, var(--primary-deep-color), var(--primary-color)); }
-.cta-section h2, .cta-section p { color: #fff; }
-.cta-section p { opacity: 0.9; }
-.cta-section .btn { background: #fff; color: var(--primary-deep-color); }
 
 .contact-wrapper { text-align: center; max-width: 640px; margin: 0 auto; }
 .contact-links { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; }
@@ -470,9 +444,7 @@ button.contact-link:hover { background: var(--primary-hover-color); color: var(-
 .chapters-grid a.has-commentary { border-color: var(--accent-color); font-weight: 700; }
 
 /* ---------- Strumenti (giorno, paramenti) ---------- */
-.tool-layout { display: grid; grid-template-columns: minmax(0, 1fr) minmax(320px, 0.9fr); gap: 2rem; align-items: start; }
 @media (max-width: 900px) {
-    .tool-layout,
     main div[style*="grid-template-columns: minmax(0,1fr) minmax(320px,0.9fr)"],
     main div[style*="grid-template-columns: minmax(0, 1fr) minmax(320px, 0.9fr)"],
     #vestments-popup div[style*="grid-template-columns: 220px"] {
@@ -481,14 +453,8 @@ button.contact-link:hover { background: var(--primary-hover-color); color: var(-
 }
 #vestments-popup[hidden] { display: none !important; }
 
-.season-banner {
-    display: flex; gap: 1rem; align-items: center; padding: 1rem 1.25rem; border-radius: var(--border-radius);
-    background: var(--surface-color); border: 1px solid var(--border-color); box-shadow: var(--shadow-card);
-}
-
 /* ---------- Utility ---------- */
 .visually-hidden { position: absolute !important; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
-.text-center { text-align: center; }
 
 @media (max-width: 640px) {
     .section { padding: 52px 0; }

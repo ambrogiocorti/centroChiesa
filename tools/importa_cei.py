@@ -16,6 +16,10 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(ROOT, 'assets', 'data')
 OUT = os.path.join(DATA, 'bibbia')
 BASE = 'https://www.bibbiaedu.it/CEI2008/{t}/{b}/{c}/'
+# Lettere ebraiche che aprono i versetti dei poemi alfabetici (Lamentazioni, Proverbi 31, Naum 1)
+LETTERE = 'Alef|Bet|Ghimel|Dalet|He|Vau|Zain|Het|Tet|Iod|Caf|Lamed|Mem|Nun|Samec|Ain|Pe|Sade|Kof|Res|Sin|Tau'
+# Parole attaccate alla lettera ebraica nella pagina di origine (Salmi 111 e 112)
+REFUSI = [('AlefBeato', 'Alef Beato'), ('Bete nei', 'Bet e nei'), ('Daletle ', 'Dalet le ')]
 UA = 'PaneEParola-import/1.0 (+https://centro-chiesa.it)'
 
 
@@ -62,6 +66,11 @@ def parse(html):
         text = clean(span.get_text(''))
         text = re.sub(r'\s+([,.;:!?])', r'\1', text)
         text = re.sub(r"(\w)' (?=\w)", r"\1'", text)  # apostrofo prima di una parola in corsivo
+        text = re.sub(r"\b([Vv]a|[Dd]a|[Ff]a|[Ss]ta|[Dd]i|[Pp]o|[Bb]e|[Mm]o)'(?=\w)", r"\1' ", text)  # va' in, po' di: qui lo spazio resta
+        text = re.sub(r'\b(%s) ?\d+ ?(?=\W?[^\W\d])' % LETTERE, r'\1 ', text)  # acrostici: "Bet 2Piange" -> "Bet Piange"
+        text = re.sub(r"\b[EÈ]' ?(?=\w)", 'È ', text)
+        for male, bene in REFUSI:
+            text = text.replace(male, bene)
         if not text:
             continue
         if num:
