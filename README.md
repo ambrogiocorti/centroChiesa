@@ -33,6 +33,7 @@ assets/
   js/*-loader.js         caricatori di capitoli, lezioni, schede
   data/libri.json        libri e numero di capitoli
   data/commenti.json     commenti per capitolo
+  data/commenti-en/      commenti in inglese, un file per libro (indice.json: libri presenti)
   data/preghiere.json    preghiere e misteri del Rosario
   data/versetti.json     versetti del giorno (uno al giorno, a rotazione)
   data/ricerca*.json     indici di ricerca (creati da tools/crea_indice_ricerca.py) (chiave "libro-capitolo")

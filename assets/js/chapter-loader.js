@@ -162,36 +162,63 @@
     // in assets/data/bible-en/; in italiano dalla CEI 2008 in assets/data/bibbia/.
     function loadText() {
         var dir = CC.lang() === 'en' ? 'assets/data/bible-en/' : 'assets/data/bibbia/';
-        data.testo = null; data.info = null;
+        var out = { testo: null, info: null };
         return Promise.all([
             CC.fetchJSON(dir + 'indice.json'),
             CC.fetchJSON(dir + 'info.json').catch(function () { return {}; })
         ])
             .then(function (r) {
-                var idx = r[0]; data.info = r[1];
+                var idx = r[0]; out.info = r[1];
                 if (idx.indexOf(bookId + '-' + cap) === -1) return;
-                return CC.fetchJSON(dir + bookId + '-' + cap + '.json').then(function (t) { data.testo = t; });
+                return CC.fetchJSON(dir + bookId + '-' + cap + '.json').then(function (t) { out.testo = t; });
             })
             .catch(function () { /* testo non ancora presente */ })
-            .then(render);
+            .then(function () { return out; });
     }
 
-    Promise.all([
-        CC.fetchJSON('assets/data/libri.json'),
-        CC.fetchJSON('assets/data/commenti.json').catch(function () { return {}; })
-    ]).then(function (res) {
-        var libri = res[0];
+    // Commenti: in italiano da commenti.json; in inglese da commenti-en/<libro>.json (un file per libro).
+    // Se in inglese manca qualcosa si aggiunge l'italiano, che renderCommentary mostra con una nota.
+    var AGE_KEYS = ['commento_bambini', 'commento', 'commento_adulti'];
+    function loadCommento() {
+        var key = bookId + '-' + cap;
+        function italian() {
+            return CC.fetchJSON('assets/data/commenti.json').then(function (d) { return d[key] || null; }).catch(function () { return null; });
+        }
+        if (CC.lang() !== 'en') return italian();
+        return CC.fetchJSON('assets/data/commenti-en/' + bookId + '.json').then(function (d) { return d[cap]; }).catch(function () { return null; }).then(function (e) {
+            if (!e) return italian();
+            var full = AGE_KEYS.every(function (k) { return e[k] && e[k].length; });
+            return (full ? Promise.resolve(e) : italian()).then(function (base) {
+                var c = Object.assign({}, base || e);
+                Object.keys(e).forEach(function (k) { c[k + '_en'] = e[k]; });
+                return c;
+            });
+        });
+    }
+
+    // Testo e commento insieme; se nel frattempo la lingua cambia, vale l'ultima richiesta
+    var loadId = 0;
+    function load() {
+        var id = ++loadId;
+        return Promise.all([loadText(), loadCommento()]).then(function (r) {
+            if (id !== loadId) return;
+            data.testo = r[0].testo; data.info = r[0].info; data.commento = r[1];
+            render();
+        });
+    }
+
+    CC.fetchJSON('assets/data/libri.json').then(function (libri) {
         var found = bookId ? findBook(libri, bookId) : null;
         if (found && (cap < 1 || cap > found.book.capitoli)) found = null;
-        data = { libri: libri, found: found, commento: found ? res[1][bookId + '-' + cap] : null };
+        data = { libri: libri, found: found, commento: null };
         if (!found) return render();
         // Testo opzionale: assets/data/bibbia/<libro>-<cap>.json  { "versetti": [...], "fonte": "..." }
         // l'indice elenca i capitoli il cui testo è già presente (es. "lc-15")
-        return loadText();
+        return load();
     }).catch(function () {
         titleEl.textContent = CC.lang() === 'en' ? 'Error' : 'Errore';
         textEl.innerHTML = '<p class="notice">' + (CC.lang() === 'en' ? 'Could not load the data. Please try again later.' : 'Impossibile caricare i dati. Riprova più tardi.') + '</p>';
     });
 
-    document.addEventListener('languagechange', function () { if (data && data.found) loadText(); else render(); });
+    document.addEventListener('languagechange', function () { if (data && data.found) load(); else render(); });
 })();
