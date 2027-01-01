@@ -11,7 +11,7 @@
    - una pagina mai vista e senza rete: offline.html.
    La pagina chiede (messaggio "prefetch") di preparare i prossimi giorni di liturgia.
    Cambiare VERSION a ogni modifica importante di HTML/CSS/JS. */
-var VERSION = 'cc-v13';
+var VERSION = 'cc-v14';
 var DATA = 'cc-data';
 var IMG = 'cc-img';
 var IMG_MAX = 60;
@@ -223,8 +223,17 @@ function prefetch(opts) {
                 });
             }));
         }).then(function () {
-            // I commenti (circa 3,5 MB) servono in ogni capitolo: si scaricano una volta sola, poi si aggiornano visitando
-            return missing(c, ['assets/data/commenti.json']).then(function (m) { return getAll(c, m); });
+            // I commenti (circa 3,5 MB) servono in ogni capitolo: si scaricano una volta sola, poi si aggiornano visitando.
+            // In inglese c'è un file per libro; finché non ci sono tutti i 73 libri serve anche l'italiano.
+            var it = ['assets/data/commenti.json'];
+            if (opts.lang !== 'en') return it;
+            return readJSON(c, 'assets/data/commenti-en/indice.json').then(function (idx) {
+                if (!Array.isArray(idx)) return it;
+                var list = idx.map(function (b) { return 'assets/data/commenti-en/' + b + '.json'; });
+                return idx.length < 73 ? list.concat(it) : list;
+            });
+        }).then(function (list) {
+            return missing(c, list).then(function (m) { return getAll(c, m); });
         }).then(function () {
             // 3) i capitoli dei versetti del giorno della prossima settimana
             return c.match(abs('assets/data/versetti.json')).then(function (r) { return r ? r.json() : null; }).then(function (v) {
